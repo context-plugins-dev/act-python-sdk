@@ -212,17 +212,13 @@ from ..models.act_web_api_models_opportunities_opportunity_act_web_api_opportuni
     ActWebApiModelsOpportunitiesOpportunityActWebApiOpportunitiesApi,
 )
 from ..models.act_web_api_models_opportunities_opportunity_product import ActWebApiModelsOpportunitiesOpportunityProduct
-from ..models.act_web_api_models_opportunities_process1 import (
-    ActWebApiModelsOpportunitiesProcess1,
-    ActWebApiModelsOpportunitiesProcess1Dict,
-)
 from ..models.act_web_api_models_opportunities_process_act_web_api_opportunities_api import (
     ActWebApiModelsOpportunitiesProcessActWebApiOpportunitiesApi,
 )
 from ..models.act_web_api_models_opportunities_process_request import ActWebApiModelsOpportunitiesProcessRequest
-from ..models.act_web_api_models_opportunities_stage1 import (
-    ActWebApiModelsOpportunitiesStage1,
-    ActWebApiModelsOpportunitiesStage1Dict,
+from ..models.act_web_api_models_opportunities_process_variant_aziqqt import (
+    ActWebApiModelsOpportunitiesProcessVariantAziqqt,
+    ActWebApiModelsOpportunitiesProcessVariantAziqqtDict,
 )
 from ..models.act_web_api_models_opportunities_stage_act_web_api_opportunities_api import (
     ActWebApiModelsOpportunitiesStageActWebApiOpportunitiesApi,
@@ -232,11 +228,15 @@ from ..models.act_web_api_models_opportunities_stage_info import (
     ActWebApiModelsOpportunitiesStageInfo,
     ActWebApiModelsOpportunitiesStageInfoDict,
 )
+from ..models.act_web_api_models_opportunities_stage_variant_vthvwc import (
+    ActWebApiModelsOpportunitiesStageVariantVthvwc,
+    ActWebApiModelsOpportunitiesStageVariantVthvwcDict,
+)
 from ..models.act_web_api_models_users_accessor import ActWebApiModelsUsersAccessor, ActWebApiModelsUsersAccessorDict
 from ..models.enums.phone_format import PhoneFormatOrStr
-from ..models.enums.status1 import Status1OrStr
-from ..models.enums.status1_act_web_api_opportunities_api import Status1ActWebApiOpportunitiesApiOrStr
 from ..models.enums.status_act_web_api_groups_api import StatusActWebApiGroupsApiOrStr
+from ..models.enums.status_open import StatusOpenOrStr
+from ..models.enums.status_variant_hzilgy import StatusVariantHzilgyOrStr
 from ..models.enums.type import TypeOrStr
 from ..server.server import Server
 
@@ -251,7 +251,7 @@ class Opportunities:
         *,
         opportunities: list[str] | None = None,
         request_options: RequestOptionsOrDict | None = None,
-    ) -> Any:
+    ) -> dict[str, Any]:
         """Send a ``DELETE`` request.
 
         Args:
@@ -278,7 +278,7 @@ class Opportunities:
 
     def opportunities_delete_associated_opportunities_from_company_dbeae28_f(
         self, company_id: str, opportunity_id: str, *, request_options: RequestOptionsOrDict | None = None
-    ) -> Any:
+    ) -> dict[str, Any]:
         """Send a ``DELETE`` request.
 
         Args:
@@ -305,7 +305,7 @@ class Opportunities:
 
     def opportunities_delete_associated_opportunities_from_contact_5_c2_f219_c(
         self, contact_id: str, opportunity_id: str, *, request_options: RequestOptionsOrDict | None = None
-    ) -> Any:
+    ) -> dict[str, Any]:
         """Send a ``DELETE`` request.
 
         Args:
@@ -336,7 +336,7 @@ class Opportunities:
         *,
         opportunities: list[str] | None = None,
         request_options: RequestOptionsOrDict | None = None,
-    ) -> Any:
+    ) -> dict[str, Any]:
         """Send a ``DELETE`` request.
 
         Args:
@@ -419,7 +419,7 @@ class Opportunities:
 
     def opportunities_delete_opportunity_process_97684_f2_c(
         self, process_id: str, *, request_options: RequestOptionsOrDict | None = None
-    ) -> Any:
+    ) -> dict[str, Any]:
         """Send a ``DELETE`` request.
 
         Args:
@@ -445,7 +445,7 @@ class Opportunities:
 
     def opportunities_delete_opportunity_product_82_b0765_d(
         self, opportunity_id: str, product_id: str, *, request_options: RequestOptionsOrDict | None = None
-    ) -> Any:
+    ) -> dict[str, Any]:
         """Send a ``DELETE`` request.
 
         Args:
@@ -472,7 +472,7 @@ class Opportunities:
 
     def opportunities_delete_opportunity_stage_fbc359_ae(
         self, stage_id: str, *, request_options: RequestOptionsOrDict | None = None
-    ) -> Any:
+    ) -> dict[str, Any]:
         """Send a ``DELETE`` request.
 
         Args:
@@ -498,7 +498,7 @@ class Opportunities:
 
     def opportunities_delete_opportunity_c205_c3_a0(
         self, opportunity_id: str, *, request_options: RequestOptionsOrDict | None = None
-    ) -> Any:
+    ) -> dict[str, Any]:
         """Send a ``DELETE`` request.
 
         Args:
@@ -617,7 +617,9 @@ class Opportunities:
             ),
         )
 
-    def opportunities_get_lookup_bee648_b9(self, *, request_options: RequestOptionsOrDict | None = None) -> Any:
+    def opportunities_get_lookup_bee648_b9(
+        self, *, request_options: RequestOptionsOrDict | None = None
+    ) -> dict[str, Any]:
         """Send a ``GET`` request.
 
         Args:
@@ -965,7 +967,7 @@ class Opportunities:
         type_: str | None = None,
         total: float | None = None,
         is_quickbooks_product: bool | None = None,
-        custom_fields: dict[str, Any] | None = None,
+        custom_fields: dict[str, dict[str, Any]] | None = None,
         created: RFC3339DateTime | None = None,
         edited: RFC3339DateTime | None = None,
         edited_by: str | None = None,
@@ -1046,7 +1048,11 @@ class Opportunities:
         description: str | None = None,
         probability: int | None = None,
         number: int | None = None,
-        process: ActWebApiModelsOpportunitiesProcess1 | ActWebApiModelsOpportunitiesProcess1Dict | None = None,
+        process: (
+            ActWebApiModelsOpportunitiesProcessVariantAziqqt
+            | ActWebApiModelsOpportunitiesProcessVariantAziqqtDict
+            | None
+        ) = None,
         request_options: RequestOptionsOrDict | None = None,
     ) -> ActWebApiModelsOpportunitiesStageActWebApiOpportunitiesApi:
         """Send a ``PATCH`` request.
@@ -1115,8 +1121,10 @@ class Opportunities:
         reason: str | None = None,
         source: str | None = None,
         source_id: str | None = None,
-        stage: ActWebApiModelsOpportunitiesStage1 | ActWebApiModelsOpportunitiesStage1Dict | None = None,
-        status: Status1OrStr | None = None,
+        stage: (
+            ActWebApiModelsOpportunitiesStageVariantVthvwc | ActWebApiModelsOpportunitiesStageVariantVthvwcDict | None
+        ) = None,
+        status: StatusOpenOrStr | None = None,
         status_name: str | None = None,
         import_date: RFC3339DateTime | None = None,
         total_per_company: float | None = None,
@@ -1126,7 +1134,7 @@ class Opportunities:
         quickbooks_invoice_id: str | None = None,
         related_entities_resolver: bool | None = None,
         record_manager_id: str | None = None,
-        custom_fields: dict[str, Any] | None = None,
+        custom_fields: dict[str, dict[str, Any]] | None = None,
         created: RFC3339DateTime | None = None,
         edited: RFC3339DateTime | None = None,
         edited_by: str | None = None,
@@ -1238,7 +1246,7 @@ class Opportunities:
         self,
         *,
         name: str | None = None,
-        status: Status1ActWebApiOpportunitiesApiOrStr | None = None,
+        status: StatusVariantHzilgyOrStr | None = None,
         description: str | None = None,
         stages: list[ActWebApiModelsOpportunitiesStageInfo | ActWebApiModelsOpportunitiesStageInfoDict] | None = None,
         request_options: RequestOptionsOrDict | None = None,
@@ -1287,7 +1295,7 @@ class Opportunities:
         type_: str | None = None,
         total: float | None = None,
         is_quickbooks_product: bool | None = None,
-        custom_fields: dict[str, Any] | None = None,
+        custom_fields: dict[str, dict[str, Any]] | None = None,
         created: RFC3339DateTime | None = None,
         edited: RFC3339DateTime | None = None,
         edited_by: str | None = None,
@@ -1428,8 +1436,10 @@ class Opportunities:
         reason: str | None = None,
         source: str | None = None,
         source_id: str | None = None,
-        stage: ActWebApiModelsOpportunitiesStage1 | ActWebApiModelsOpportunitiesStage1Dict | None = None,
-        status: Status1OrStr | None = None,
+        stage: (
+            ActWebApiModelsOpportunitiesStageVariantVthvwc | ActWebApiModelsOpportunitiesStageVariantVthvwcDict | None
+        ) = None,
+        status: StatusOpenOrStr | None = None,
         status_name: str | None = None,
         import_date: RFC3339DateTime | None = None,
         total_per_company: float | None = None,
@@ -1439,7 +1449,7 @@ class Opportunities:
         quickbooks_invoice_id: str | None = None,
         related_entities_resolver: bool | None = None,
         record_manager_id: str | None = None,
-        custom_fields: dict[str, Any] | None = None,
+        custom_fields: dict[str, dict[str, Any]] | None = None,
         created: RFC3339DateTime | None = None,
         edited: RFC3339DateTime | None = None,
         edited_by: str | None = None,
@@ -1824,7 +1834,7 @@ class Opportunities:
         type_: str | None = None,
         total: float | None = None,
         is_quickbooks_product: bool | None = None,
-        custom_fields: dict[str, Any] | None = None,
+        custom_fields: dict[str, dict[str, Any]] | None = None,
         created: RFC3339DateTime | None = None,
         edited: RFC3339DateTime | None = None,
         edited_by: str | None = None,
@@ -1905,7 +1915,11 @@ class Opportunities:
         description: str | None = None,
         probability: int | None = None,
         number: int | None = None,
-        process: ActWebApiModelsOpportunitiesProcess1 | ActWebApiModelsOpportunitiesProcess1Dict | None = None,
+        process: (
+            ActWebApiModelsOpportunitiesProcessVariantAziqqt
+            | ActWebApiModelsOpportunitiesProcessVariantAziqqtDict
+            | None
+        ) = None,
         request_options: RequestOptionsOrDict | None = None,
     ) -> ActWebApiModelsOpportunitiesStageActWebApiOpportunitiesApi:
         """Send a ``PUT`` request.
@@ -1974,8 +1988,10 @@ class Opportunities:
         reason: str | None = None,
         source: str | None = None,
         source_id: str | None = None,
-        stage: ActWebApiModelsOpportunitiesStage1 | ActWebApiModelsOpportunitiesStage1Dict | None = None,
-        status: Status1OrStr | None = None,
+        stage: (
+            ActWebApiModelsOpportunitiesStageVariantVthvwc | ActWebApiModelsOpportunitiesStageVariantVthvwcDict | None
+        ) = None,
+        status: StatusOpenOrStr | None = None,
         status_name: str | None = None,
         import_date: RFC3339DateTime | None = None,
         total_per_company: float | None = None,
@@ -1985,7 +2001,7 @@ class Opportunities:
         quickbooks_invoice_id: str | None = None,
         related_entities_resolver: bool | None = None,
         record_manager_id: str | None = None,
-        custom_fields: dict[str, Any] | None = None,
+        custom_fields: dict[str, dict[str, Any]] | None = None,
         created: RFC3339DateTime | None = None,
         edited: RFC3339DateTime | None = None,
         edited_by: str | None = None,
@@ -2108,7 +2124,7 @@ class AsyncOpportunities:
         *,
         opportunities: list[str] | None = None,
         request_options: AsyncRequestOptionsOrDict | None = None,
-    ) -> Any:
+    ) -> dict[str, Any]:
         """Send a ``DELETE`` request.
 
         Args:
@@ -2135,7 +2151,7 @@ class AsyncOpportunities:
 
     async def opportunities_delete_associated_opportunities_from_company_dbeae28_f(
         self, company_id: str, opportunity_id: str, *, request_options: AsyncRequestOptionsOrDict | None = None
-    ) -> Any:
+    ) -> dict[str, Any]:
         """Send a ``DELETE`` request.
 
         Args:
@@ -2162,7 +2178,7 @@ class AsyncOpportunities:
 
     async def opportunities_delete_associated_opportunities_from_contact_5_c2_f219_c(
         self, contact_id: str, opportunity_id: str, *, request_options: AsyncRequestOptionsOrDict | None = None
-    ) -> Any:
+    ) -> dict[str, Any]:
         """Send a ``DELETE`` request.
 
         Args:
@@ -2193,7 +2209,7 @@ class AsyncOpportunities:
         *,
         opportunities: list[str] | None = None,
         request_options: AsyncRequestOptionsOrDict | None = None,
-    ) -> Any:
+    ) -> dict[str, Any]:
         """Send a ``DELETE`` request.
 
         Args:
@@ -2276,7 +2292,7 @@ class AsyncOpportunities:
 
     async def opportunities_delete_opportunity_process_97684_f2_c(
         self, process_id: str, *, request_options: AsyncRequestOptionsOrDict | None = None
-    ) -> Any:
+    ) -> dict[str, Any]:
         """Send a ``DELETE`` request.
 
         Args:
@@ -2302,7 +2318,7 @@ class AsyncOpportunities:
 
     async def opportunities_delete_opportunity_product_82_b0765_d(
         self, opportunity_id: str, product_id: str, *, request_options: AsyncRequestOptionsOrDict | None = None
-    ) -> Any:
+    ) -> dict[str, Any]:
         """Send a ``DELETE`` request.
 
         Args:
@@ -2329,7 +2345,7 @@ class AsyncOpportunities:
 
     async def opportunities_delete_opportunity_stage_fbc359_ae(
         self, stage_id: str, *, request_options: AsyncRequestOptionsOrDict | None = None
-    ) -> Any:
+    ) -> dict[str, Any]:
         """Send a ``DELETE`` request.
 
         Args:
@@ -2355,7 +2371,7 @@ class AsyncOpportunities:
 
     async def opportunities_delete_opportunity_c205_c3_a0(
         self, opportunity_id: str, *, request_options: AsyncRequestOptionsOrDict | None = None
-    ) -> Any:
+    ) -> dict[str, Any]:
         """Send a ``DELETE`` request.
 
         Args:
@@ -2476,7 +2492,7 @@ class AsyncOpportunities:
 
     async def opportunities_get_lookup_bee648_b9(
         self, *, request_options: AsyncRequestOptionsOrDict | None = None
-    ) -> Any:
+    ) -> dict[str, Any]:
         """Send a ``GET`` request.
 
         Args:
@@ -2830,7 +2846,7 @@ class AsyncOpportunities:
         type_: str | None = None,
         total: float | None = None,
         is_quickbooks_product: bool | None = None,
-        custom_fields: dict[str, Any] | None = None,
+        custom_fields: dict[str, dict[str, Any]] | None = None,
         created: RFC3339DateTime | None = None,
         edited: RFC3339DateTime | None = None,
         edited_by: str | None = None,
@@ -2911,7 +2927,11 @@ class AsyncOpportunities:
         description: str | None = None,
         probability: int | None = None,
         number: int | None = None,
-        process: ActWebApiModelsOpportunitiesProcess1 | ActWebApiModelsOpportunitiesProcess1Dict | None = None,
+        process: (
+            ActWebApiModelsOpportunitiesProcessVariantAziqqt
+            | ActWebApiModelsOpportunitiesProcessVariantAziqqtDict
+            | None
+        ) = None,
         request_options: AsyncRequestOptionsOrDict | None = None,
     ) -> ActWebApiModelsOpportunitiesStageActWebApiOpportunitiesApi:
         """Send a ``PATCH`` request.
@@ -2980,8 +3000,10 @@ class AsyncOpportunities:
         reason: str | None = None,
         source: str | None = None,
         source_id: str | None = None,
-        stage: ActWebApiModelsOpportunitiesStage1 | ActWebApiModelsOpportunitiesStage1Dict | None = None,
-        status: Status1OrStr | None = None,
+        stage: (
+            ActWebApiModelsOpportunitiesStageVariantVthvwc | ActWebApiModelsOpportunitiesStageVariantVthvwcDict | None
+        ) = None,
+        status: StatusOpenOrStr | None = None,
         status_name: str | None = None,
         import_date: RFC3339DateTime | None = None,
         total_per_company: float | None = None,
@@ -2991,7 +3013,7 @@ class AsyncOpportunities:
         quickbooks_invoice_id: str | None = None,
         related_entities_resolver: bool | None = None,
         record_manager_id: str | None = None,
-        custom_fields: dict[str, Any] | None = None,
+        custom_fields: dict[str, dict[str, Any]] | None = None,
         created: RFC3339DateTime | None = None,
         edited: RFC3339DateTime | None = None,
         edited_by: str | None = None,
@@ -3103,7 +3125,7 @@ class AsyncOpportunities:
         self,
         *,
         name: str | None = None,
-        status: Status1ActWebApiOpportunitiesApiOrStr | None = None,
+        status: StatusVariantHzilgyOrStr | None = None,
         description: str | None = None,
         stages: list[ActWebApiModelsOpportunitiesStageInfo | ActWebApiModelsOpportunitiesStageInfoDict] | None = None,
         request_options: AsyncRequestOptionsOrDict | None = None,
@@ -3152,7 +3174,7 @@ class AsyncOpportunities:
         type_: str | None = None,
         total: float | None = None,
         is_quickbooks_product: bool | None = None,
-        custom_fields: dict[str, Any] | None = None,
+        custom_fields: dict[str, dict[str, Any]] | None = None,
         created: RFC3339DateTime | None = None,
         edited: RFC3339DateTime | None = None,
         edited_by: str | None = None,
@@ -3293,8 +3315,10 @@ class AsyncOpportunities:
         reason: str | None = None,
         source: str | None = None,
         source_id: str | None = None,
-        stage: ActWebApiModelsOpportunitiesStage1 | ActWebApiModelsOpportunitiesStage1Dict | None = None,
-        status: Status1OrStr | None = None,
+        stage: (
+            ActWebApiModelsOpportunitiesStageVariantVthvwc | ActWebApiModelsOpportunitiesStageVariantVthvwcDict | None
+        ) = None,
+        status: StatusOpenOrStr | None = None,
         status_name: str | None = None,
         import_date: RFC3339DateTime | None = None,
         total_per_company: float | None = None,
@@ -3304,7 +3328,7 @@ class AsyncOpportunities:
         quickbooks_invoice_id: str | None = None,
         related_entities_resolver: bool | None = None,
         record_manager_id: str | None = None,
-        custom_fields: dict[str, Any] | None = None,
+        custom_fields: dict[str, dict[str, Any]] | None = None,
         created: RFC3339DateTime | None = None,
         edited: RFC3339DateTime | None = None,
         edited_by: str | None = None,
@@ -3689,7 +3713,7 @@ class AsyncOpportunities:
         type_: str | None = None,
         total: float | None = None,
         is_quickbooks_product: bool | None = None,
-        custom_fields: dict[str, Any] | None = None,
+        custom_fields: dict[str, dict[str, Any]] | None = None,
         created: RFC3339DateTime | None = None,
         edited: RFC3339DateTime | None = None,
         edited_by: str | None = None,
@@ -3770,7 +3794,11 @@ class AsyncOpportunities:
         description: str | None = None,
         probability: int | None = None,
         number: int | None = None,
-        process: ActWebApiModelsOpportunitiesProcess1 | ActWebApiModelsOpportunitiesProcess1Dict | None = None,
+        process: (
+            ActWebApiModelsOpportunitiesProcessVariantAziqqt
+            | ActWebApiModelsOpportunitiesProcessVariantAziqqtDict
+            | None
+        ) = None,
         request_options: AsyncRequestOptionsOrDict | None = None,
     ) -> ActWebApiModelsOpportunitiesStageActWebApiOpportunitiesApi:
         """Send a ``PUT`` request.
@@ -3839,8 +3867,10 @@ class AsyncOpportunities:
         reason: str | None = None,
         source: str | None = None,
         source_id: str | None = None,
-        stage: ActWebApiModelsOpportunitiesStage1 | ActWebApiModelsOpportunitiesStage1Dict | None = None,
-        status: Status1OrStr | None = None,
+        stage: (
+            ActWebApiModelsOpportunitiesStageVariantVthvwc | ActWebApiModelsOpportunitiesStageVariantVthvwcDict | None
+        ) = None,
+        status: StatusOpenOrStr | None = None,
         status_name: str | None = None,
         import_date: RFC3339DateTime | None = None,
         total_per_company: float | None = None,
@@ -3850,7 +3880,7 @@ class AsyncOpportunities:
         quickbooks_invoice_id: str | None = None,
         related_entities_resolver: bool | None = None,
         record_manager_id: str | None = None,
-        custom_fields: dict[str, Any] | None = None,
+        custom_fields: dict[str, dict[str, Any]] | None = None,
         created: RFC3339DateTime | None = None,
         edited: RFC3339DateTime | None = None,
         edited_by: str | None = None,
@@ -3970,7 +4000,7 @@ class OpportunitiesWithRawResponse(BaseRawResponse[RawClient, Server]):
         *,
         opportunities: list[str] | None = None,
         request_options: RequestOptionsOrDict | None = None,
-    ) -> ApiResult[Any, OpportunitiesDeleteAssociatedOpportunitiesFromCompany041429A2ErrorBody]:
+    ) -> ApiResult[dict[str, Any], OpportunitiesDeleteAssociatedOpportunitiesFromCompany041429A2ErrorBody]:
         """Send a ``DELETE`` request.
 
         Args:
@@ -3987,14 +4017,14 @@ class OpportunitiesWithRawResponse(BaseRawResponse[RawClient, Server]):
             path_params=[param[str]("companyId", company_id)],
             headers=[param[UUID]("Idempotency-Key", uuid4())],
             body=form_body(param[list[str] | None]("opportunities", opportunities)),
-            decoder=json_decoder[Any],
+            decoder=json_decoder[dict[str, Any]],
             error_mapper=opportunities_delete_associated_opportunities_from_company041429_a2_error_mapper,
             request_options=request_options,
         )
 
     def opportunities_delete_associated_opportunities_from_company_dbeae28_f(
         self, company_id: str, opportunity_id: str, *, request_options: RequestOptionsOrDict | None = None
-    ) -> ApiResult[Any, OpportunitiesDeleteAssociatedOpportunitiesFromCompanyDbeae28FErrorBody]:
+    ) -> ApiResult[dict[str, Any], OpportunitiesDeleteAssociatedOpportunitiesFromCompanyDbeae28FErrorBody]:
         """Send a ``DELETE`` request.
 
         Args:
@@ -4010,14 +4040,14 @@ class OpportunitiesWithRawResponse(BaseRawResponse[RawClient, Server]):
             url_template=self._server.default("/api/companies/{companyId}/associated-opportunities/{opportunityId}"),
             path_params=[param[str]("companyId", company_id), param[str]("opportunityId", opportunity_id)],
             headers=[param[UUID]("Idempotency-Key", uuid4())],
-            decoder=json_decoder[Any],
+            decoder=json_decoder[dict[str, Any]],
             error_mapper=opportunities_delete_associated_opportunities_from_company_dbeae28_f_error_mapper,
             request_options=request_options,
         )
 
     def opportunities_delete_associated_opportunities_from_contact_5_c2_f219_c(
         self, contact_id: str, opportunity_id: str, *, request_options: RequestOptionsOrDict | None = None
-    ) -> ApiResult[Any, OpportunitiesDeleteAssociatedOpportunitiesFromContact5C2F219CErrorBody]:
+    ) -> ApiResult[dict[str, Any], OpportunitiesDeleteAssociatedOpportunitiesFromContact5C2F219CErrorBody]:
         """Send a ``DELETE`` request.
 
         Args:
@@ -4033,7 +4063,7 @@ class OpportunitiesWithRawResponse(BaseRawResponse[RawClient, Server]):
             url_template=self._server.default("/api/contacts/{contactId}/associated-opportunities/{opportunityId}"),
             path_params=[param[str]("contactId", contact_id), param[str]("opportunityId", opportunity_id)],
             headers=[param[UUID]("Idempotency-Key", uuid4())],
-            decoder=json_decoder[Any],
+            decoder=json_decoder[dict[str, Any]],
             error_mapper=opportunities_delete_associated_opportunities_from_contact5_c2_f219_c_error_mapper,
             request_options=request_options,
         )
@@ -4044,7 +4074,7 @@ class OpportunitiesWithRawResponse(BaseRawResponse[RawClient, Server]):
         *,
         opportunities: list[str] | None = None,
         request_options: RequestOptionsOrDict | None = None,
-    ) -> ApiResult[Any, OpportunitiesDeleteAssociatedOpportunitiesFromContact73Bca205ErrorBody]:
+    ) -> ApiResult[dict[str, Any], OpportunitiesDeleteAssociatedOpportunitiesFromContact73Bca205ErrorBody]:
         """Send a ``DELETE`` request.
 
         Args:
@@ -4061,7 +4091,7 @@ class OpportunitiesWithRawResponse(BaseRawResponse[RawClient, Server]):
             path_params=[param[str]("contactId", contact_id)],
             headers=[param[UUID]("Idempotency-Key", uuid4())],
             body=form_body(param[list[str] | None]("opportunities", opportunities)),
-            decoder=json_decoder[Any],
+            decoder=json_decoder[dict[str, Any]],
             error_mapper=opportunities_delete_associated_opportunities_from_contact73_bca205_error_mapper,
             request_options=request_options,
         )
@@ -4125,7 +4155,7 @@ class OpportunitiesWithRawResponse(BaseRawResponse[RawClient, Server]):
 
     def opportunities_delete_opportunity_process_97684_f2_c(
         self, process_id: str, *, request_options: RequestOptionsOrDict | None = None
-    ) -> ApiResult[Any, OpportunitiesDeleteOpportunityProcess97684F2CErrorBody]:
+    ) -> ApiResult[dict[str, Any], OpportunitiesDeleteOpportunityProcess97684F2CErrorBody]:
         """Send a ``DELETE`` request.
 
         Args:
@@ -4140,14 +4170,14 @@ class OpportunitiesWithRawResponse(BaseRawResponse[RawClient, Server]):
             url_template=self._server.default("/api/opportunities/processes/{processId}"),
             path_params=[param[str]("processId", process_id)],
             headers=[param[UUID]("Idempotency-Key", uuid4())],
-            decoder=json_decoder[Any],
+            decoder=json_decoder[dict[str, Any]],
             error_mapper=opportunities_delete_opportunity_process97684_f2_c_error_mapper,
             request_options=request_options,
         )
 
     def opportunities_delete_opportunity_product_82_b0765_d(
         self, opportunity_id: str, product_id: str, *, request_options: RequestOptionsOrDict | None = None
-    ) -> ApiResult[Any, OpportunitiesDeleteOpportunityProduct82B0765DErrorBody]:
+    ) -> ApiResult[dict[str, Any], OpportunitiesDeleteOpportunityProduct82B0765DErrorBody]:
         """Send a ``DELETE`` request.
 
         Args:
@@ -4163,14 +4193,14 @@ class OpportunitiesWithRawResponse(BaseRawResponse[RawClient, Server]):
             url_template=self._server.default("/api/opportunities/{opportunityId}/products/{productId}"),
             path_params=[param[str]("opportunityId", opportunity_id), param[str]("productId", product_id)],
             headers=[param[UUID]("Idempotency-Key", uuid4())],
-            decoder=json_decoder[Any],
+            decoder=json_decoder[dict[str, Any]],
             error_mapper=opportunities_delete_opportunity_product82_b0765_d_error_mapper,
             request_options=request_options,
         )
 
     def opportunities_delete_opportunity_stage_fbc359_ae(
         self, stage_id: str, *, request_options: RequestOptionsOrDict | None = None
-    ) -> ApiResult[Any, OpportunitiesDeleteOpportunityStageFbc359AeErrorBody]:
+    ) -> ApiResult[dict[str, Any], OpportunitiesDeleteOpportunityStageFbc359AeErrorBody]:
         """Send a ``DELETE`` request.
 
         Args:
@@ -4185,14 +4215,14 @@ class OpportunitiesWithRawResponse(BaseRawResponse[RawClient, Server]):
             url_template=self._server.default("/api/opportunities/stages/{stageId}"),
             path_params=[param[str]("stageId", stage_id)],
             headers=[param[UUID]("Idempotency-Key", uuid4())],
-            decoder=json_decoder[Any],
+            decoder=json_decoder[dict[str, Any]],
             error_mapper=opportunities_delete_opportunity_stage_fbc359_ae_error_mapper,
             request_options=request_options,
         )
 
     def opportunities_delete_opportunity_c205_c3_a0(
         self, opportunity_id: str, *, request_options: RequestOptionsOrDict | None = None
-    ) -> ApiResult[Any, OpportunitiesDeleteOpportunityC205C3A0ErrorBody]:
+    ) -> ApiResult[dict[str, Any], OpportunitiesDeleteOpportunityC205C3A0ErrorBody]:
         """Send a ``DELETE`` request.
 
         Args:
@@ -4207,7 +4237,7 @@ class OpportunitiesWithRawResponse(BaseRawResponse[RawClient, Server]):
             url_template=self._server.default("/api/opportunities/{opportunityId}"),
             path_params=[param[str]("opportunityId", opportunity_id)],
             headers=[param[UUID]("Idempotency-Key", uuid4())],
-            decoder=json_decoder[Any],
+            decoder=json_decoder[dict[str, Any]],
             error_mapper=opportunities_delete_opportunity_c205_c3_a0_error_mapper,
             request_options=request_options,
         )
@@ -4311,7 +4341,7 @@ class OpportunitiesWithRawResponse(BaseRawResponse[RawClient, Server]):
 
     def opportunities_get_lookup_bee648_b9(
         self, *, request_options: RequestOptionsOrDict | None = None
-    ) -> ApiResult[Any, RawError]:
+    ) -> ApiResult[dict[str, Any], RawError]:
         """Send a ``GET`` request.
 
         Args:
@@ -4323,7 +4353,7 @@ class OpportunitiesWithRawResponse(BaseRawResponse[RawClient, Server]):
         return self._client.execute(
             http_method="GET",
             url_template=self._server.default("/api/opportunities/lookup"),
-            decoder=json_decoder[Any],
+            decoder=json_decoder[dict[str, Any]],
             error_mapper=raw_error_response,
             request_options=request_options,
         )
@@ -4664,7 +4694,7 @@ class OpportunitiesWithRawResponse(BaseRawResponse[RawClient, Server]):
         type_: str | None = None,
         total: float | None = None,
         is_quickbooks_product: bool | None = None,
-        custom_fields: dict[str, Any] | None = None,
+        custom_fields: dict[str, dict[str, Any]] | None = None,
         created: RFC3339DateTime | None = None,
         edited: RFC3339DateTime | None = None,
         edited_by: str | None = None,
@@ -4707,7 +4737,8 @@ class OpportunitiesWithRawResponse(BaseRawResponse[RawClient, Server]):
             http_method="PATCH",
             url_template=self._server.default("/api/opportunities/{opportunityId}/products/{productId}"),
             path_params=[
-                param[str]("opportunityId", opportunity_id_template), param[str]("productId", product_id_template)
+                param[str]("opportunityId", opportunity_id_template),
+                param[str]("productId", product_id_template),
             ],
             headers=[param[UUID]("Idempotency-Key", uuid4())],
             body=form_body(
@@ -4726,7 +4757,7 @@ class OpportunitiesWithRawResponse(BaseRawResponse[RawClient, Server]):
                 param[str | None]("type", type_),
                 param[float | None]("total", total),
                 param[bool | None]("isQuickbooksProduct", is_quickbooks_product),
-                param[dict[str, Any] | None]("customFields", custom_fields),
+                param[dict[str, dict[str, Any]] | None]("customFields", custom_fields),
                 param[RFC3339DateTime | None]("created", created),
                 param[RFC3339DateTime | None]("edited", edited),
                 param[str | None]("editedBy", edited_by),
@@ -4746,7 +4777,11 @@ class OpportunitiesWithRawResponse(BaseRawResponse[RawClient, Server]):
         description: str | None = None,
         probability: int | None = None,
         number: int | None = None,
-        process: ActWebApiModelsOpportunitiesProcess1 | ActWebApiModelsOpportunitiesProcess1Dict | None = None,
+        process: (
+            ActWebApiModelsOpportunitiesProcessVariantAziqqt
+            | ActWebApiModelsOpportunitiesProcessVariantAziqqtDict
+            | None
+        ) = None,
         request_options: RequestOptionsOrDict | None = None,
     ) -> ApiResult[
         ActWebApiModelsOpportunitiesStageActWebApiOpportunitiesApi, OpportunitiesPatchOpportunityStage33Fd1F55ErrorBody
@@ -4777,9 +4812,13 @@ class OpportunitiesWithRawResponse(BaseRawResponse[RawClient, Server]):
                 param[str | None]("description", description),
                 param[int | None]("probability", probability),
                 param[int | None]("number", number),
-                param[ActWebApiModelsOpportunitiesProcess1 | ActWebApiModelsOpportunitiesProcess1Dict | None](
-                    "process", process
-                ),
+                param[
+                    (
+                        ActWebApiModelsOpportunitiesProcessVariantAziqqt
+                        | ActWebApiModelsOpportunitiesProcessVariantAziqqtDict
+                        | None
+                    )
+                ]("process", process),
             ),
             decoder=json_decoder[ActWebApiModelsOpportunitiesStageActWebApiOpportunitiesApi],
             error_mapper=opportunities_patch_opportunity_stage33_fd1_f55_error_mapper,
@@ -4817,8 +4856,10 @@ class OpportunitiesWithRawResponse(BaseRawResponse[RawClient, Server]):
         reason: str | None = None,
         source: str | None = None,
         source_id: str | None = None,
-        stage: ActWebApiModelsOpportunitiesStage1 | ActWebApiModelsOpportunitiesStage1Dict | None = None,
-        status: Status1OrStr | None = None,
+        stage: (
+            ActWebApiModelsOpportunitiesStageVariantVthvwc | ActWebApiModelsOpportunitiesStageVariantVthvwcDict | None
+        ) = None,
+        status: StatusOpenOrStr | None = None,
         status_name: str | None = None,
         import_date: RFC3339DateTime | None = None,
         total_per_company: float | None = None,
@@ -4828,7 +4869,7 @@ class OpportunitiesWithRawResponse(BaseRawResponse[RawClient, Server]):
         quickbooks_invoice_id: str | None = None,
         related_entities_resolver: bool | None = None,
         record_manager_id: str | None = None,
-        custom_fields: dict[str, Any] | None = None,
+        custom_fields: dict[str, dict[str, Any]] | None = None,
         created: RFC3339DateTime | None = None,
         edited: RFC3339DateTime | None = None,
         edited_by: str | None = None,
@@ -4920,10 +4961,14 @@ class OpportunitiesWithRawResponse(BaseRawResponse[RawClient, Server]):
                 param[str | None]("reason", reason),
                 param[str | None]("source", source),
                 param[str | None]("sourceId", source_id),
-                param[ActWebApiModelsOpportunitiesStage1 | ActWebApiModelsOpportunitiesStage1Dict | None](
-                    "stage", stage
-                ),
-                param[Status1OrStr | None]("status", status),
+                param[
+                    (
+                        ActWebApiModelsOpportunitiesStageVariantVthvwc
+                        | ActWebApiModelsOpportunitiesStageVariantVthvwcDict
+                        | None
+                    )
+                ]("stage", stage),
+                param[StatusOpenOrStr | None]("status", status),
                 param[str | None]("statusName", status_name),
                 param[RFC3339DateTime | None]("importDate", import_date),
                 param[float | None]("totalPerCompany", total_per_company),
@@ -4933,7 +4978,7 @@ class OpportunitiesWithRawResponse(BaseRawResponse[RawClient, Server]):
                 param[str | None]("quickbooksInvoiceId", quickbooks_invoice_id),
                 param[bool | None]("relatedEntitiesResolver", related_entities_resolver),
                 param[str | None]("recordManagerID", record_manager_id),
-                param[dict[str, Any] | None]("customFields", custom_fields),
+                param[dict[str, dict[str, Any]] | None]("customFields", custom_fields),
                 param[RFC3339DateTime | None]("created", created),
                 param[RFC3339DateTime | None]("edited", edited),
                 param[str | None]("editedBy", edited_by),
@@ -4948,7 +4993,7 @@ class OpportunitiesWithRawResponse(BaseRawResponse[RawClient, Server]):
         self,
         *,
         name: str | None = None,
-        status: Status1ActWebApiOpportunitiesApiOrStr | None = None,
+        status: StatusVariantHzilgyOrStr | None = None,
         description: str | None = None,
         stages: list[ActWebApiModelsOpportunitiesStageInfo | ActWebApiModelsOpportunitiesStageInfoDict] | None = None,
         request_options: RequestOptionsOrDict | None = None,
@@ -4971,7 +5016,7 @@ class OpportunitiesWithRawResponse(BaseRawResponse[RawClient, Server]):
             headers=[param[UUID]("Idempotency-Key", uuid4())],
             body=form_body(
                 param[str | None]("name", name),
-                param[Status1ActWebApiOpportunitiesApiOrStr | None]("status", status),
+                param[StatusVariantHzilgyOrStr | None]("status", status),
                 param[str | None]("description", description),
                 param[list[ActWebApiModelsOpportunitiesStageInfo | ActWebApiModelsOpportunitiesStageInfoDict] | None](
                     "stages", stages
@@ -5001,7 +5046,7 @@ class OpportunitiesWithRawResponse(BaseRawResponse[RawClient, Server]):
         type_: str | None = None,
         total: float | None = None,
         is_quickbooks_product: bool | None = None,
-        custom_fields: dict[str, Any] | None = None,
+        custom_fields: dict[str, dict[str, Any]] | None = None,
         created: RFC3339DateTime | None = None,
         edited: RFC3339DateTime | None = None,
         edited_by: str | None = None,
@@ -5060,7 +5105,7 @@ class OpportunitiesWithRawResponse(BaseRawResponse[RawClient, Server]):
                 param[str | None]("type", type_),
                 param[float | None]("total", total),
                 param[bool | None]("isQuickbooksProduct", is_quickbooks_product),
-                param[dict[str, Any] | None]("customFields", custom_fields),
+                param[dict[str, dict[str, Any]] | None]("customFields", custom_fields),
                 param[RFC3339DateTime | None]("created", created),
                 param[RFC3339DateTime | None]("edited", edited),
                 param[str | None]("editedBy", edited_by),
@@ -5142,8 +5187,10 @@ class OpportunitiesWithRawResponse(BaseRawResponse[RawClient, Server]):
         reason: str | None = None,
         source: str | None = None,
         source_id: str | None = None,
-        stage: ActWebApiModelsOpportunitiesStage1 | ActWebApiModelsOpportunitiesStage1Dict | None = None,
-        status: Status1OrStr | None = None,
+        stage: (
+            ActWebApiModelsOpportunitiesStageVariantVthvwc | ActWebApiModelsOpportunitiesStageVariantVthvwcDict | None
+        ) = None,
+        status: StatusOpenOrStr | None = None,
         status_name: str | None = None,
         import_date: RFC3339DateTime | None = None,
         total_per_company: float | None = None,
@@ -5153,7 +5200,7 @@ class OpportunitiesWithRawResponse(BaseRawResponse[RawClient, Server]):
         quickbooks_invoice_id: str | None = None,
         related_entities_resolver: bool | None = None,
         record_manager_id: str | None = None,
-        custom_fields: dict[str, Any] | None = None,
+        custom_fields: dict[str, dict[str, Any]] | None = None,
         created: RFC3339DateTime | None = None,
         edited: RFC3339DateTime | None = None,
         edited_by: str | None = None,
@@ -5243,10 +5290,14 @@ class OpportunitiesWithRawResponse(BaseRawResponse[RawClient, Server]):
                 param[str | None]("reason", reason),
                 param[str | None]("source", source),
                 param[str | None]("sourceId", source_id),
-                param[ActWebApiModelsOpportunitiesStage1 | ActWebApiModelsOpportunitiesStage1Dict | None](
-                    "stage", stage
-                ),
-                param[Status1OrStr | None]("status", status),
+                param[
+                    (
+                        ActWebApiModelsOpportunitiesStageVariantVthvwc
+                        | ActWebApiModelsOpportunitiesStageVariantVthvwcDict
+                        | None
+                    )
+                ]("stage", stage),
+                param[StatusOpenOrStr | None]("status", status),
                 param[str | None]("statusName", status_name),
                 param[RFC3339DateTime | None]("importDate", import_date),
                 param[float | None]("totalPerCompany", total_per_company),
@@ -5256,7 +5307,7 @@ class OpportunitiesWithRawResponse(BaseRawResponse[RawClient, Server]):
                 param[str | None]("quickbooksInvoiceId", quickbooks_invoice_id),
                 param[bool | None]("relatedEntitiesResolver", related_entities_resolver),
                 param[str | None]("recordManagerID", record_manager_id),
-                param[dict[str, Any] | None]("customFields", custom_fields),
+                param[dict[str, dict[str, Any]] | None]("customFields", custom_fields),
                 param[RFC3339DateTime | None]("created", created),
                 param[RFC3339DateTime | None]("edited", edited),
                 param[str | None]("editedBy", edited_by),
@@ -5565,7 +5616,7 @@ class OpportunitiesWithRawResponse(BaseRawResponse[RawClient, Server]):
         type_: str | None = None,
         total: float | None = None,
         is_quickbooks_product: bool | None = None,
-        custom_fields: dict[str, Any] | None = None,
+        custom_fields: dict[str, dict[str, Any]] | None = None,
         created: RFC3339DateTime | None = None,
         edited: RFC3339DateTime | None = None,
         edited_by: str | None = None,
@@ -5606,7 +5657,8 @@ class OpportunitiesWithRawResponse(BaseRawResponse[RawClient, Server]):
             http_method="PUT",
             url_template=self._server.default("/api/opportunities/{opportunityId}/products/{productId}"),
             path_params=[
-                param[str]("opportunityId", opportunity_id_template), param[str]("productId", product_id_template)
+                param[str]("opportunityId", opportunity_id_template),
+                param[str]("productId", product_id_template),
             ],
             headers=[param[UUID]("Idempotency-Key", uuid4())],
             body=form_body(
@@ -5625,7 +5677,7 @@ class OpportunitiesWithRawResponse(BaseRawResponse[RawClient, Server]):
                 param[str | None]("type", type_),
                 param[float | None]("total", total),
                 param[bool | None]("isQuickbooksProduct", is_quickbooks_product),
-                param[dict[str, Any] | None]("customFields", custom_fields),
+                param[dict[str, dict[str, Any]] | None]("customFields", custom_fields),
                 param[RFC3339DateTime | None]("created", created),
                 param[RFC3339DateTime | None]("edited", edited),
                 param[str | None]("editedBy", edited_by),
@@ -5645,7 +5697,11 @@ class OpportunitiesWithRawResponse(BaseRawResponse[RawClient, Server]):
         description: str | None = None,
         probability: int | None = None,
         number: int | None = None,
-        process: ActWebApiModelsOpportunitiesProcess1 | ActWebApiModelsOpportunitiesProcess1Dict | None = None,
+        process: (
+            ActWebApiModelsOpportunitiesProcessVariantAziqqt
+            | ActWebApiModelsOpportunitiesProcessVariantAziqqtDict
+            | None
+        ) = None,
         request_options: RequestOptionsOrDict | None = None,
     ) -> ApiResult[
         ActWebApiModelsOpportunitiesStageActWebApiOpportunitiesApi, OpportunitiesPutOpportunityStageC1A3196DErrorBody
@@ -5676,9 +5732,13 @@ class OpportunitiesWithRawResponse(BaseRawResponse[RawClient, Server]):
                 param[str | None]("description", description),
                 param[int | None]("probability", probability),
                 param[int | None]("number", number),
-                param[ActWebApiModelsOpportunitiesProcess1 | ActWebApiModelsOpportunitiesProcess1Dict | None](
-                    "process", process
-                ),
+                param[
+                    (
+                        ActWebApiModelsOpportunitiesProcessVariantAziqqt
+                        | ActWebApiModelsOpportunitiesProcessVariantAziqqtDict
+                        | None
+                    )
+                ]("process", process),
             ),
             decoder=json_decoder[ActWebApiModelsOpportunitiesStageActWebApiOpportunitiesApi],
             error_mapper=opportunities_put_opportunity_stage_c1_a3196_d_error_mapper,
@@ -5716,8 +5776,10 @@ class OpportunitiesWithRawResponse(BaseRawResponse[RawClient, Server]):
         reason: str | None = None,
         source: str | None = None,
         source_id: str | None = None,
-        stage: ActWebApiModelsOpportunitiesStage1 | ActWebApiModelsOpportunitiesStage1Dict | None = None,
-        status: Status1OrStr | None = None,
+        stage: (
+            ActWebApiModelsOpportunitiesStageVariantVthvwc | ActWebApiModelsOpportunitiesStageVariantVthvwcDict | None
+        ) = None,
+        status: StatusOpenOrStr | None = None,
         status_name: str | None = None,
         import_date: RFC3339DateTime | None = None,
         total_per_company: float | None = None,
@@ -5727,7 +5789,7 @@ class OpportunitiesWithRawResponse(BaseRawResponse[RawClient, Server]):
         quickbooks_invoice_id: str | None = None,
         related_entities_resolver: bool | None = None,
         record_manager_id: str | None = None,
-        custom_fields: dict[str, Any] | None = None,
+        custom_fields: dict[str, dict[str, Any]] | None = None,
         created: RFC3339DateTime | None = None,
         edited: RFC3339DateTime | None = None,
         edited_by: str | None = None,
@@ -5819,10 +5881,14 @@ class OpportunitiesWithRawResponse(BaseRawResponse[RawClient, Server]):
                 param[str | None]("reason", reason),
                 param[str | None]("source", source),
                 param[str | None]("sourceId", source_id),
-                param[ActWebApiModelsOpportunitiesStage1 | ActWebApiModelsOpportunitiesStage1Dict | None](
-                    "stage", stage
-                ),
-                param[Status1OrStr | None]("status", status),
+                param[
+                    (
+                        ActWebApiModelsOpportunitiesStageVariantVthvwc
+                        | ActWebApiModelsOpportunitiesStageVariantVthvwcDict
+                        | None
+                    )
+                ]("stage", stage),
+                param[StatusOpenOrStr | None]("status", status),
                 param[str | None]("statusName", status_name),
                 param[RFC3339DateTime | None]("importDate", import_date),
                 param[float | None]("totalPerCompany", total_per_company),
@@ -5832,7 +5898,7 @@ class OpportunitiesWithRawResponse(BaseRawResponse[RawClient, Server]):
                 param[str | None]("quickbooksInvoiceId", quickbooks_invoice_id),
                 param[bool | None]("relatedEntitiesResolver", related_entities_resolver),
                 param[str | None]("recordManagerID", record_manager_id),
-                param[dict[str, Any] | None]("customFields", custom_fields),
+                param[dict[str, dict[str, Any]] | None]("customFields", custom_fields),
                 param[RFC3339DateTime | None]("created", created),
                 param[RFC3339DateTime | None]("edited", edited),
                 param[str | None]("editedBy", edited_by),
@@ -5851,7 +5917,7 @@ class AsyncOpportunitiesWithRawResponse(BaseRawResponse[AsyncRawClient, Server])
         *,
         opportunities: list[str] | None = None,
         request_options: AsyncRequestOptionsOrDict | None = None,
-    ) -> ApiResult[Any, OpportunitiesDeleteAssociatedOpportunitiesFromCompany041429A2ErrorBody]:
+    ) -> ApiResult[dict[str, Any], OpportunitiesDeleteAssociatedOpportunitiesFromCompany041429A2ErrorBody]:
         """Send a ``DELETE`` request.
 
         Args:
@@ -5868,14 +5934,14 @@ class AsyncOpportunitiesWithRawResponse(BaseRawResponse[AsyncRawClient, Server])
             path_params=[param[str]("companyId", company_id)],
             headers=[param[UUID]("Idempotency-Key", uuid4())],
             body=form_body(param[list[str] | None]("opportunities", opportunities)),
-            decoder=async_json_decoder[Any],
+            decoder=async_json_decoder[dict[str, Any]],
             error_mapper=opportunities_delete_associated_opportunities_from_company041429_a2_error_mapper,
             request_options=request_options,
         )
 
     async def opportunities_delete_associated_opportunities_from_company_dbeae28_f(
         self, company_id: str, opportunity_id: str, *, request_options: AsyncRequestOptionsOrDict | None = None
-    ) -> ApiResult[Any, OpportunitiesDeleteAssociatedOpportunitiesFromCompanyDbeae28FErrorBody]:
+    ) -> ApiResult[dict[str, Any], OpportunitiesDeleteAssociatedOpportunitiesFromCompanyDbeae28FErrorBody]:
         """Send a ``DELETE`` request.
 
         Args:
@@ -5891,14 +5957,14 @@ class AsyncOpportunitiesWithRawResponse(BaseRawResponse[AsyncRawClient, Server])
             url_template=self._server.default("/api/companies/{companyId}/associated-opportunities/{opportunityId}"),
             path_params=[param[str]("companyId", company_id), param[str]("opportunityId", opportunity_id)],
             headers=[param[UUID]("Idempotency-Key", uuid4())],
-            decoder=async_json_decoder[Any],
+            decoder=async_json_decoder[dict[str, Any]],
             error_mapper=opportunities_delete_associated_opportunities_from_company_dbeae28_f_error_mapper,
             request_options=request_options,
         )
 
     async def opportunities_delete_associated_opportunities_from_contact_5_c2_f219_c(
         self, contact_id: str, opportunity_id: str, *, request_options: AsyncRequestOptionsOrDict | None = None
-    ) -> ApiResult[Any, OpportunitiesDeleteAssociatedOpportunitiesFromContact5C2F219CErrorBody]:
+    ) -> ApiResult[dict[str, Any], OpportunitiesDeleteAssociatedOpportunitiesFromContact5C2F219CErrorBody]:
         """Send a ``DELETE`` request.
 
         Args:
@@ -5914,7 +5980,7 @@ class AsyncOpportunitiesWithRawResponse(BaseRawResponse[AsyncRawClient, Server])
             url_template=self._server.default("/api/contacts/{contactId}/associated-opportunities/{opportunityId}"),
             path_params=[param[str]("contactId", contact_id), param[str]("opportunityId", opportunity_id)],
             headers=[param[UUID]("Idempotency-Key", uuid4())],
-            decoder=async_json_decoder[Any],
+            decoder=async_json_decoder[dict[str, Any]],
             error_mapper=opportunities_delete_associated_opportunities_from_contact5_c2_f219_c_error_mapper,
             request_options=request_options,
         )
@@ -5925,7 +5991,7 @@ class AsyncOpportunitiesWithRawResponse(BaseRawResponse[AsyncRawClient, Server])
         *,
         opportunities: list[str] | None = None,
         request_options: AsyncRequestOptionsOrDict | None = None,
-    ) -> ApiResult[Any, OpportunitiesDeleteAssociatedOpportunitiesFromContact73Bca205ErrorBody]:
+    ) -> ApiResult[dict[str, Any], OpportunitiesDeleteAssociatedOpportunitiesFromContact73Bca205ErrorBody]:
         """Send a ``DELETE`` request.
 
         Args:
@@ -5942,7 +6008,7 @@ class AsyncOpportunitiesWithRawResponse(BaseRawResponse[AsyncRawClient, Server])
             path_params=[param[str]("contactId", contact_id)],
             headers=[param[UUID]("Idempotency-Key", uuid4())],
             body=form_body(param[list[str] | None]("opportunities", opportunities)),
-            decoder=async_json_decoder[Any],
+            decoder=async_json_decoder[dict[str, Any]],
             error_mapper=opportunities_delete_associated_opportunities_from_contact73_bca205_error_mapper,
             request_options=request_options,
         )
@@ -6006,7 +6072,7 @@ class AsyncOpportunitiesWithRawResponse(BaseRawResponse[AsyncRawClient, Server])
 
     async def opportunities_delete_opportunity_process_97684_f2_c(
         self, process_id: str, *, request_options: AsyncRequestOptionsOrDict | None = None
-    ) -> ApiResult[Any, OpportunitiesDeleteOpportunityProcess97684F2CErrorBody]:
+    ) -> ApiResult[dict[str, Any], OpportunitiesDeleteOpportunityProcess97684F2CErrorBody]:
         """Send a ``DELETE`` request.
 
         Args:
@@ -6021,14 +6087,14 @@ class AsyncOpportunitiesWithRawResponse(BaseRawResponse[AsyncRawClient, Server])
             url_template=self._server.default("/api/opportunities/processes/{processId}"),
             path_params=[param[str]("processId", process_id)],
             headers=[param[UUID]("Idempotency-Key", uuid4())],
-            decoder=async_json_decoder[Any],
+            decoder=async_json_decoder[dict[str, Any]],
             error_mapper=opportunities_delete_opportunity_process97684_f2_c_error_mapper,
             request_options=request_options,
         )
 
     async def opportunities_delete_opportunity_product_82_b0765_d(
         self, opportunity_id: str, product_id: str, *, request_options: AsyncRequestOptionsOrDict | None = None
-    ) -> ApiResult[Any, OpportunitiesDeleteOpportunityProduct82B0765DErrorBody]:
+    ) -> ApiResult[dict[str, Any], OpportunitiesDeleteOpportunityProduct82B0765DErrorBody]:
         """Send a ``DELETE`` request.
 
         Args:
@@ -6044,14 +6110,14 @@ class AsyncOpportunitiesWithRawResponse(BaseRawResponse[AsyncRawClient, Server])
             url_template=self._server.default("/api/opportunities/{opportunityId}/products/{productId}"),
             path_params=[param[str]("opportunityId", opportunity_id), param[str]("productId", product_id)],
             headers=[param[UUID]("Idempotency-Key", uuid4())],
-            decoder=async_json_decoder[Any],
+            decoder=async_json_decoder[dict[str, Any]],
             error_mapper=opportunities_delete_opportunity_product82_b0765_d_error_mapper,
             request_options=request_options,
         )
 
     async def opportunities_delete_opportunity_stage_fbc359_ae(
         self, stage_id: str, *, request_options: AsyncRequestOptionsOrDict | None = None
-    ) -> ApiResult[Any, OpportunitiesDeleteOpportunityStageFbc359AeErrorBody]:
+    ) -> ApiResult[dict[str, Any], OpportunitiesDeleteOpportunityStageFbc359AeErrorBody]:
         """Send a ``DELETE`` request.
 
         Args:
@@ -6066,14 +6132,14 @@ class AsyncOpportunitiesWithRawResponse(BaseRawResponse[AsyncRawClient, Server])
             url_template=self._server.default("/api/opportunities/stages/{stageId}"),
             path_params=[param[str]("stageId", stage_id)],
             headers=[param[UUID]("Idempotency-Key", uuid4())],
-            decoder=async_json_decoder[Any],
+            decoder=async_json_decoder[dict[str, Any]],
             error_mapper=opportunities_delete_opportunity_stage_fbc359_ae_error_mapper,
             request_options=request_options,
         )
 
     async def opportunities_delete_opportunity_c205_c3_a0(
         self, opportunity_id: str, *, request_options: AsyncRequestOptionsOrDict | None = None
-    ) -> ApiResult[Any, OpportunitiesDeleteOpportunityC205C3A0ErrorBody]:
+    ) -> ApiResult[dict[str, Any], OpportunitiesDeleteOpportunityC205C3A0ErrorBody]:
         """Send a ``DELETE`` request.
 
         Args:
@@ -6088,7 +6154,7 @@ class AsyncOpportunitiesWithRawResponse(BaseRawResponse[AsyncRawClient, Server])
             url_template=self._server.default("/api/opportunities/{opportunityId}"),
             path_params=[param[str]("opportunityId", opportunity_id)],
             headers=[param[UUID]("Idempotency-Key", uuid4())],
-            decoder=async_json_decoder[Any],
+            decoder=async_json_decoder[dict[str, Any]],
             error_mapper=opportunities_delete_opportunity_c205_c3_a0_error_mapper,
             request_options=request_options,
         )
@@ -6192,7 +6258,7 @@ class AsyncOpportunitiesWithRawResponse(BaseRawResponse[AsyncRawClient, Server])
 
     async def opportunities_get_lookup_bee648_b9(
         self, *, request_options: AsyncRequestOptionsOrDict | None = None
-    ) -> ApiResult[Any, RawError]:
+    ) -> ApiResult[dict[str, Any], RawError]:
         """Send a ``GET`` request.
 
         Args:
@@ -6204,7 +6270,7 @@ class AsyncOpportunitiesWithRawResponse(BaseRawResponse[AsyncRawClient, Server])
         return await self._client.execute(
             http_method="GET",
             url_template=self._server.default("/api/opportunities/lookup"),
-            decoder=async_json_decoder[Any],
+            decoder=async_json_decoder[dict[str, Any]],
             error_mapper=raw_error_response,
             request_options=request_options,
         )
@@ -6545,7 +6611,7 @@ class AsyncOpportunitiesWithRawResponse(BaseRawResponse[AsyncRawClient, Server])
         type_: str | None = None,
         total: float | None = None,
         is_quickbooks_product: bool | None = None,
-        custom_fields: dict[str, Any] | None = None,
+        custom_fields: dict[str, dict[str, Any]] | None = None,
         created: RFC3339DateTime | None = None,
         edited: RFC3339DateTime | None = None,
         edited_by: str | None = None,
@@ -6588,7 +6654,8 @@ class AsyncOpportunitiesWithRawResponse(BaseRawResponse[AsyncRawClient, Server])
             http_method="PATCH",
             url_template=self._server.default("/api/opportunities/{opportunityId}/products/{productId}"),
             path_params=[
-                param[str]("opportunityId", opportunity_id_template), param[str]("productId", product_id_template)
+                param[str]("opportunityId", opportunity_id_template),
+                param[str]("productId", product_id_template),
             ],
             headers=[param[UUID]("Idempotency-Key", uuid4())],
             body=form_body(
@@ -6607,7 +6674,7 @@ class AsyncOpportunitiesWithRawResponse(BaseRawResponse[AsyncRawClient, Server])
                 param[str | None]("type", type_),
                 param[float | None]("total", total),
                 param[bool | None]("isQuickbooksProduct", is_quickbooks_product),
-                param[dict[str, Any] | None]("customFields", custom_fields),
+                param[dict[str, dict[str, Any]] | None]("customFields", custom_fields),
                 param[RFC3339DateTime | None]("created", created),
                 param[RFC3339DateTime | None]("edited", edited),
                 param[str | None]("editedBy", edited_by),
@@ -6627,7 +6694,11 @@ class AsyncOpportunitiesWithRawResponse(BaseRawResponse[AsyncRawClient, Server])
         description: str | None = None,
         probability: int | None = None,
         number: int | None = None,
-        process: ActWebApiModelsOpportunitiesProcess1 | ActWebApiModelsOpportunitiesProcess1Dict | None = None,
+        process: (
+            ActWebApiModelsOpportunitiesProcessVariantAziqqt
+            | ActWebApiModelsOpportunitiesProcessVariantAziqqtDict
+            | None
+        ) = None,
         request_options: AsyncRequestOptionsOrDict | None = None,
     ) -> ApiResult[
         ActWebApiModelsOpportunitiesStageActWebApiOpportunitiesApi, OpportunitiesPatchOpportunityStage33Fd1F55ErrorBody
@@ -6658,9 +6729,13 @@ class AsyncOpportunitiesWithRawResponse(BaseRawResponse[AsyncRawClient, Server])
                 param[str | None]("description", description),
                 param[int | None]("probability", probability),
                 param[int | None]("number", number),
-                param[ActWebApiModelsOpportunitiesProcess1 | ActWebApiModelsOpportunitiesProcess1Dict | None](
-                    "process", process
-                ),
+                param[
+                    (
+                        ActWebApiModelsOpportunitiesProcessVariantAziqqt
+                        | ActWebApiModelsOpportunitiesProcessVariantAziqqtDict
+                        | None
+                    )
+                ]("process", process),
             ),
             decoder=async_json_decoder[ActWebApiModelsOpportunitiesStageActWebApiOpportunitiesApi],
             error_mapper=opportunities_patch_opportunity_stage33_fd1_f55_error_mapper,
@@ -6698,8 +6773,10 @@ class AsyncOpportunitiesWithRawResponse(BaseRawResponse[AsyncRawClient, Server])
         reason: str | None = None,
         source: str | None = None,
         source_id: str | None = None,
-        stage: ActWebApiModelsOpportunitiesStage1 | ActWebApiModelsOpportunitiesStage1Dict | None = None,
-        status: Status1OrStr | None = None,
+        stage: (
+            ActWebApiModelsOpportunitiesStageVariantVthvwc | ActWebApiModelsOpportunitiesStageVariantVthvwcDict | None
+        ) = None,
+        status: StatusOpenOrStr | None = None,
         status_name: str | None = None,
         import_date: RFC3339DateTime | None = None,
         total_per_company: float | None = None,
@@ -6709,7 +6786,7 @@ class AsyncOpportunitiesWithRawResponse(BaseRawResponse[AsyncRawClient, Server])
         quickbooks_invoice_id: str | None = None,
         related_entities_resolver: bool | None = None,
         record_manager_id: str | None = None,
-        custom_fields: dict[str, Any] | None = None,
+        custom_fields: dict[str, dict[str, Any]] | None = None,
         created: RFC3339DateTime | None = None,
         edited: RFC3339DateTime | None = None,
         edited_by: str | None = None,
@@ -6801,10 +6878,14 @@ class AsyncOpportunitiesWithRawResponse(BaseRawResponse[AsyncRawClient, Server])
                 param[str | None]("reason", reason),
                 param[str | None]("source", source),
                 param[str | None]("sourceId", source_id),
-                param[ActWebApiModelsOpportunitiesStage1 | ActWebApiModelsOpportunitiesStage1Dict | None](
-                    "stage", stage
-                ),
-                param[Status1OrStr | None]("status", status),
+                param[
+                    (
+                        ActWebApiModelsOpportunitiesStageVariantVthvwc
+                        | ActWebApiModelsOpportunitiesStageVariantVthvwcDict
+                        | None
+                    )
+                ]("stage", stage),
+                param[StatusOpenOrStr | None]("status", status),
                 param[str | None]("statusName", status_name),
                 param[RFC3339DateTime | None]("importDate", import_date),
                 param[float | None]("totalPerCompany", total_per_company),
@@ -6814,7 +6895,7 @@ class AsyncOpportunitiesWithRawResponse(BaseRawResponse[AsyncRawClient, Server])
                 param[str | None]("quickbooksInvoiceId", quickbooks_invoice_id),
                 param[bool | None]("relatedEntitiesResolver", related_entities_resolver),
                 param[str | None]("recordManagerID", record_manager_id),
-                param[dict[str, Any] | None]("customFields", custom_fields),
+                param[dict[str, dict[str, Any]] | None]("customFields", custom_fields),
                 param[RFC3339DateTime | None]("created", created),
                 param[RFC3339DateTime | None]("edited", edited),
                 param[str | None]("editedBy", edited_by),
@@ -6829,7 +6910,7 @@ class AsyncOpportunitiesWithRawResponse(BaseRawResponse[AsyncRawClient, Server])
         self,
         *,
         name: str | None = None,
-        status: Status1ActWebApiOpportunitiesApiOrStr | None = None,
+        status: StatusVariantHzilgyOrStr | None = None,
         description: str | None = None,
         stages: list[ActWebApiModelsOpportunitiesStageInfo | ActWebApiModelsOpportunitiesStageInfoDict] | None = None,
         request_options: AsyncRequestOptionsOrDict | None = None,
@@ -6852,7 +6933,7 @@ class AsyncOpportunitiesWithRawResponse(BaseRawResponse[AsyncRawClient, Server])
             headers=[param[UUID]("Idempotency-Key", uuid4())],
             body=form_body(
                 param[str | None]("name", name),
-                param[Status1ActWebApiOpportunitiesApiOrStr | None]("status", status),
+                param[StatusVariantHzilgyOrStr | None]("status", status),
                 param[str | None]("description", description),
                 param[list[ActWebApiModelsOpportunitiesStageInfo | ActWebApiModelsOpportunitiesStageInfoDict] | None](
                     "stages", stages
@@ -6882,7 +6963,7 @@ class AsyncOpportunitiesWithRawResponse(BaseRawResponse[AsyncRawClient, Server])
         type_: str | None = None,
         total: float | None = None,
         is_quickbooks_product: bool | None = None,
-        custom_fields: dict[str, Any] | None = None,
+        custom_fields: dict[str, dict[str, Any]] | None = None,
         created: RFC3339DateTime | None = None,
         edited: RFC3339DateTime | None = None,
         edited_by: str | None = None,
@@ -6941,7 +7022,7 @@ class AsyncOpportunitiesWithRawResponse(BaseRawResponse[AsyncRawClient, Server])
                 param[str | None]("type", type_),
                 param[float | None]("total", total),
                 param[bool | None]("isQuickbooksProduct", is_quickbooks_product),
-                param[dict[str, Any] | None]("customFields", custom_fields),
+                param[dict[str, dict[str, Any]] | None]("customFields", custom_fields),
                 param[RFC3339DateTime | None]("created", created),
                 param[RFC3339DateTime | None]("edited", edited),
                 param[str | None]("editedBy", edited_by),
@@ -7023,8 +7104,10 @@ class AsyncOpportunitiesWithRawResponse(BaseRawResponse[AsyncRawClient, Server])
         reason: str | None = None,
         source: str | None = None,
         source_id: str | None = None,
-        stage: ActWebApiModelsOpportunitiesStage1 | ActWebApiModelsOpportunitiesStage1Dict | None = None,
-        status: Status1OrStr | None = None,
+        stage: (
+            ActWebApiModelsOpportunitiesStageVariantVthvwc | ActWebApiModelsOpportunitiesStageVariantVthvwcDict | None
+        ) = None,
+        status: StatusOpenOrStr | None = None,
         status_name: str | None = None,
         import_date: RFC3339DateTime | None = None,
         total_per_company: float | None = None,
@@ -7034,7 +7117,7 @@ class AsyncOpportunitiesWithRawResponse(BaseRawResponse[AsyncRawClient, Server])
         quickbooks_invoice_id: str | None = None,
         related_entities_resolver: bool | None = None,
         record_manager_id: str | None = None,
-        custom_fields: dict[str, Any] | None = None,
+        custom_fields: dict[str, dict[str, Any]] | None = None,
         created: RFC3339DateTime | None = None,
         edited: RFC3339DateTime | None = None,
         edited_by: str | None = None,
@@ -7124,10 +7207,14 @@ class AsyncOpportunitiesWithRawResponse(BaseRawResponse[AsyncRawClient, Server])
                 param[str | None]("reason", reason),
                 param[str | None]("source", source),
                 param[str | None]("sourceId", source_id),
-                param[ActWebApiModelsOpportunitiesStage1 | ActWebApiModelsOpportunitiesStage1Dict | None](
-                    "stage", stage
-                ),
-                param[Status1OrStr | None]("status", status),
+                param[
+                    (
+                        ActWebApiModelsOpportunitiesStageVariantVthvwc
+                        | ActWebApiModelsOpportunitiesStageVariantVthvwcDict
+                        | None
+                    )
+                ]("stage", stage),
+                param[StatusOpenOrStr | None]("status", status),
                 param[str | None]("statusName", status_name),
                 param[RFC3339DateTime | None]("importDate", import_date),
                 param[float | None]("totalPerCompany", total_per_company),
@@ -7137,7 +7224,7 @@ class AsyncOpportunitiesWithRawResponse(BaseRawResponse[AsyncRawClient, Server])
                 param[str | None]("quickbooksInvoiceId", quickbooks_invoice_id),
                 param[bool | None]("relatedEntitiesResolver", related_entities_resolver),
                 param[str | None]("recordManagerID", record_manager_id),
-                param[dict[str, Any] | None]("customFields", custom_fields),
+                param[dict[str, dict[str, Any]] | None]("customFields", custom_fields),
                 param[RFC3339DateTime | None]("created", created),
                 param[RFC3339DateTime | None]("edited", edited),
                 param[str | None]("editedBy", edited_by),
@@ -7446,7 +7533,7 @@ class AsyncOpportunitiesWithRawResponse(BaseRawResponse[AsyncRawClient, Server])
         type_: str | None = None,
         total: float | None = None,
         is_quickbooks_product: bool | None = None,
-        custom_fields: dict[str, Any] | None = None,
+        custom_fields: dict[str, dict[str, Any]] | None = None,
         created: RFC3339DateTime | None = None,
         edited: RFC3339DateTime | None = None,
         edited_by: str | None = None,
@@ -7487,7 +7574,8 @@ class AsyncOpportunitiesWithRawResponse(BaseRawResponse[AsyncRawClient, Server])
             http_method="PUT",
             url_template=self._server.default("/api/opportunities/{opportunityId}/products/{productId}"),
             path_params=[
-                param[str]("opportunityId", opportunity_id_template), param[str]("productId", product_id_template)
+                param[str]("opportunityId", opportunity_id_template),
+                param[str]("productId", product_id_template),
             ],
             headers=[param[UUID]("Idempotency-Key", uuid4())],
             body=form_body(
@@ -7506,7 +7594,7 @@ class AsyncOpportunitiesWithRawResponse(BaseRawResponse[AsyncRawClient, Server])
                 param[str | None]("type", type_),
                 param[float | None]("total", total),
                 param[bool | None]("isQuickbooksProduct", is_quickbooks_product),
-                param[dict[str, Any] | None]("customFields", custom_fields),
+                param[dict[str, dict[str, Any]] | None]("customFields", custom_fields),
                 param[RFC3339DateTime | None]("created", created),
                 param[RFC3339DateTime | None]("edited", edited),
                 param[str | None]("editedBy", edited_by),
@@ -7526,7 +7614,11 @@ class AsyncOpportunitiesWithRawResponse(BaseRawResponse[AsyncRawClient, Server])
         description: str | None = None,
         probability: int | None = None,
         number: int | None = None,
-        process: ActWebApiModelsOpportunitiesProcess1 | ActWebApiModelsOpportunitiesProcess1Dict | None = None,
+        process: (
+            ActWebApiModelsOpportunitiesProcessVariantAziqqt
+            | ActWebApiModelsOpportunitiesProcessVariantAziqqtDict
+            | None
+        ) = None,
         request_options: AsyncRequestOptionsOrDict | None = None,
     ) -> ApiResult[
         ActWebApiModelsOpportunitiesStageActWebApiOpportunitiesApi, OpportunitiesPutOpportunityStageC1A3196DErrorBody
@@ -7557,9 +7649,13 @@ class AsyncOpportunitiesWithRawResponse(BaseRawResponse[AsyncRawClient, Server])
                 param[str | None]("description", description),
                 param[int | None]("probability", probability),
                 param[int | None]("number", number),
-                param[ActWebApiModelsOpportunitiesProcess1 | ActWebApiModelsOpportunitiesProcess1Dict | None](
-                    "process", process
-                ),
+                param[
+                    (
+                        ActWebApiModelsOpportunitiesProcessVariantAziqqt
+                        | ActWebApiModelsOpportunitiesProcessVariantAziqqtDict
+                        | None
+                    )
+                ]("process", process),
             ),
             decoder=async_json_decoder[ActWebApiModelsOpportunitiesStageActWebApiOpportunitiesApi],
             error_mapper=opportunities_put_opportunity_stage_c1_a3196_d_error_mapper,
@@ -7597,8 +7693,10 @@ class AsyncOpportunitiesWithRawResponse(BaseRawResponse[AsyncRawClient, Server])
         reason: str | None = None,
         source: str | None = None,
         source_id: str | None = None,
-        stage: ActWebApiModelsOpportunitiesStage1 | ActWebApiModelsOpportunitiesStage1Dict | None = None,
-        status: Status1OrStr | None = None,
+        stage: (
+            ActWebApiModelsOpportunitiesStageVariantVthvwc | ActWebApiModelsOpportunitiesStageVariantVthvwcDict | None
+        ) = None,
+        status: StatusOpenOrStr | None = None,
         status_name: str | None = None,
         import_date: RFC3339DateTime | None = None,
         total_per_company: float | None = None,
@@ -7608,7 +7706,7 @@ class AsyncOpportunitiesWithRawResponse(BaseRawResponse[AsyncRawClient, Server])
         quickbooks_invoice_id: str | None = None,
         related_entities_resolver: bool | None = None,
         record_manager_id: str | None = None,
-        custom_fields: dict[str, Any] | None = None,
+        custom_fields: dict[str, dict[str, Any]] | None = None,
         created: RFC3339DateTime | None = None,
         edited: RFC3339DateTime | None = None,
         edited_by: str | None = None,
@@ -7700,10 +7798,14 @@ class AsyncOpportunitiesWithRawResponse(BaseRawResponse[AsyncRawClient, Server])
                 param[str | None]("reason", reason),
                 param[str | None]("source", source),
                 param[str | None]("sourceId", source_id),
-                param[ActWebApiModelsOpportunitiesStage1 | ActWebApiModelsOpportunitiesStage1Dict | None](
-                    "stage", stage
-                ),
-                param[Status1OrStr | None]("status", status),
+                param[
+                    (
+                        ActWebApiModelsOpportunitiesStageVariantVthvwc
+                        | ActWebApiModelsOpportunitiesStageVariantVthvwcDict
+                        | None
+                    )
+                ]("stage", stage),
+                param[StatusOpenOrStr | None]("status", status),
                 param[str | None]("statusName", status_name),
                 param[RFC3339DateTime | None]("importDate", import_date),
                 param[float | None]("totalPerCompany", total_per_company),
@@ -7713,7 +7815,7 @@ class AsyncOpportunitiesWithRawResponse(BaseRawResponse[AsyncRawClient, Server])
                 param[str | None]("quickbooksInvoiceId", quickbooks_invoice_id),
                 param[bool | None]("relatedEntitiesResolver", related_entities_resolver),
                 param[str | None]("recordManagerID", record_manager_id),
-                param[dict[str, Any] | None]("customFields", custom_fields),
+                param[dict[str, dict[str, Any]] | None]("customFields", custom_fields),
                 param[RFC3339DateTime | None]("created", created),
                 param[RFC3339DateTime | None]("edited", edited),
                 param[str | None]("editedBy", edited_by),

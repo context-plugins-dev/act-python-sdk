@@ -56,7 +56,7 @@ class ActWebApiModelsOpportunitiesOpportunityProduct(SdkBaseModel):
     is_quickbooks_product: Optional[bool] = Field(default=UNSET, alias="isQuickbooksProduct")
     """Define is product linked with Quickbooks Product"""
 
-    custom_fields: Optional[dict[str, Any]] = Field(default=UNSET, alias="customFields")
+    custom_fields: Optional[dict[str, dict[str, Any]]] = Field(default=UNSET, alias="customFields")
     created: Optional[RFC3339DateTime] = UNSET
     edited: Optional[RFC3339DateTime] = UNSET
     edited_by: Optional[str] = Field(default=UNSET, alias="editedBy")
@@ -79,7 +79,7 @@ class ActWebApiModelsOpportunitiesOpportunityProductDict(TypedDict):
     type_: NotRequired[str]
     total: NotRequired[float]
     is_quickbooks_product: NotRequired[bool]
-    custom_fields: NotRequired[dict[str, Any]]
+    custom_fields: NotRequired[dict[str, dict[str, Any]]]
     created: NotRequired[RFC3339DateTime]
     edited: NotRequired[RFC3339DateTime]
     edited_by: NotRequired[str]

@@ -6,13 +6,13 @@ from pydantic import Field
 from typing_extensions import NotRequired, TypedDict
 
 from ..core import UNSET, Optional, RFC3339DateTime, SdkBaseModel
-from .act_web_api_models_address2_act_web_api_groups_api import (
-    ActWebApiModelsAddress2ActWebApiGroupsApi,
-    ActWebApiModelsAddress2ActWebApiGroupsApiDict,
+from .act_web_api_models_address_act_web_api_models_contacts_contact_variant_bhwthg import (
+    ActWebApiModelsAddressActWebApiModelsContactsContactVariantBhwthg,
+    ActWebApiModelsAddressActWebApiModelsContactsContactVariantBhwthgDict,
 )
-from .act_web_api_models_address3_act_web_api_groups_api import (
-    ActWebApiModelsAddress3ActWebApiGroupsApi,
-    ActWebApiModelsAddress3ActWebApiGroupsApiDict,
+from .act_web_api_models_address_act_web_api_models_contacts_contact_variant_hnjfvw import (
+    ActWebApiModelsAddressActWebApiModelsContactsContactVariantHnjfvw,
+    ActWebApiModelsAddressActWebApiModelsContactsContactVariantHnjfvwDict,
 )
 
 
@@ -113,7 +113,7 @@ class ActWebApiModelsContactsContactActWebApiGroupsApi(SdkBaseModel):
     birthday: Optional[RFC3339DateTime] = UNSET
     """The anniversary of the day on which a person was born."""
 
-    business_address: Optional[ActWebApiModelsAddress2ActWebApiGroupsApi] = Field(
+    business_address: Optional[ActWebApiModelsAddressActWebApiModelsContactsContactVariantHnjfvw] = Field(
         default=UNSET, alias="businessAddress"
     )
     """The contact's business address."""
@@ -154,7 +154,9 @@ class ActWebApiModelsContactsContactActWebApiGroupsApi(SdkBaseModel):
     fax_mask_format: Optional[str] = Field(default=UNSET, alias="faxMaskFormat")
     """The contact's fax phone mask format."""
 
-    home_address: Optional[ActWebApiModelsAddress3ActWebApiGroupsApi] = Field(default=UNSET, alias="homeAddress")
+    home_address: Optional[ActWebApiModelsAddressActWebApiModelsContactsContactVariantBhwthg] = Field(
+        default=UNSET, alias="homeAddress"
+    )
     """The contact's home address."""
 
     home_phone: Optional[str] = Field(default=UNSET, alias="homePhone")
@@ -204,7 +206,7 @@ class ActWebApiModelsContactsContactActWebApiGroupsApi(SdkBaseModel):
     nylas_contact_id: Optional[str] = Field(default=UNSET, alias="nylasContactId")
     """Nylas contact Id to match record with a contact"""
 
-    custom_fields: Optional[dict[str, Any]] = Field(default=UNSET, alias="customFields")
+    custom_fields: Optional[dict[str, dict[str, Any]]] = Field(default=UNSET, alias="customFields")
     created: Optional[RFC3339DateTime] = UNSET
     edited: Optional[RFC3339DateTime] = UNSET
     edited_by: Optional[str] = Field(default=UNSET, alias="editedBy")
@@ -246,7 +248,7 @@ class ActWebApiModelsContactsContactActWebApiGroupsApiDict(TypedDict):
     personal_email_address: NotRequired[str]
     website: NotRequired[str]
     birthday: NotRequired[RFC3339DateTime]
-    business_address: NotRequired[ActWebApiModelsAddress2ActWebApiGroupsApiDict]
+    business_address: NotRequired[ActWebApiModelsAddressActWebApiModelsContactsContactVariantHnjfvwDict]
     business_phone: NotRequired[str]
     business_extension: NotRequired[str]
     business_country_code: NotRequired[int]
@@ -259,7 +261,7 @@ class ActWebApiModelsContactsContactActWebApiGroupsApiDict(TypedDict):
     fax_extension: NotRequired[str]
     fax_country_code: NotRequired[int]
     fax_mask_format: NotRequired[str]
-    home_address: NotRequired[ActWebApiModelsAddress3ActWebApiGroupsApiDict]
+    home_address: NotRequired[ActWebApiModelsAddressActWebApiModelsContactsContactVariantBhwthgDict]
     home_phone: NotRequired[str]
     home_extension: NotRequired[str]
     home_country_code: NotRequired[int]
@@ -277,7 +279,7 @@ class ActWebApiModelsContactsContactActWebApiGroupsApiDict(TypedDict):
     record_manager_id: NotRequired[str]
     quickbooks_id: NotRequired[str]
     nylas_contact_id: NotRequired[str]
-    custom_fields: NotRequired[dict[str, Any]]
+    custom_fields: NotRequired[dict[str, dict[str, Any]]]
     created: NotRequired[RFC3339DateTime]
     edited: NotRequired[RFC3339DateTime]
     edited_by: NotRequired[str]

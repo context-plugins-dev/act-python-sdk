@@ -92,7 +92,7 @@ class Users:
 
     def users_delete_analytic_configuration_view_definitions_bde9_ad07(
         self, id_: str, *, request_options: RequestOptionsOrDict | None = None
-    ) -> Any:
+    ) -> dict[str, Any]:
         """Send a ``DELETE`` request.
 
         Args:
@@ -117,7 +117,7 @@ class Users:
 
     def users_delete_and_contact_6643_f4_aa(
         self, id_: str, *, request_options: RequestOptionsOrDict | None = None
-    ) -> Any:
+    ) -> dict[str, Any]:
         """Send a ``DELETE`` request.
 
         Args:
@@ -144,7 +144,7 @@ class Users:
         reassign_to: str | None = None,
         remove_contact: bool | None = None,
         request_options: RequestOptionsOrDict | None = None,
-    ) -> Any:
+    ) -> dict[str, Any]:
         """Send a ``DELETE`` request.
 
         Args:
@@ -514,7 +514,7 @@ class Users:
         user_id: str | None = None,
         definition: str | None = None,
         request_options: RequestOptionsOrDict | None = None,
-    ) -> Any:
+    ) -> dict[str, Any]:
         """Send a ``PUT`` request.
 
         Args:
@@ -546,7 +546,7 @@ class Users:
         user_id: str | None = None,
         settings_definition: str | None = None,
         request_options: RequestOptionsOrDict | None = None,
-    ) -> Any:
+    ) -> dict[str, Any]:
         """Send a ``PUT`` request.
 
         Args:
@@ -585,7 +585,7 @@ class AsyncUsers:
 
     async def users_delete_analytic_configuration_view_definitions_bde9_ad07(
         self, id_: str, *, request_options: AsyncRequestOptionsOrDict | None = None
-    ) -> Any:
+    ) -> dict[str, Any]:
         """Send a ``DELETE`` request.
 
         Args:
@@ -610,7 +610,7 @@ class AsyncUsers:
 
     async def users_delete_and_contact_6643_f4_aa(
         self, id_: str, *, request_options: AsyncRequestOptionsOrDict | None = None
-    ) -> Any:
+    ) -> dict[str, Any]:
         """Send a ``DELETE`` request.
 
         Args:
@@ -639,7 +639,7 @@ class AsyncUsers:
         reassign_to: str | None = None,
         remove_contact: bool | None = None,
         request_options: AsyncRequestOptionsOrDict | None = None,
-    ) -> Any:
+    ) -> dict[str, Any]:
         """Send a ``DELETE`` request.
 
         Args:
@@ -1013,7 +1013,7 @@ class AsyncUsers:
         user_id: str | None = None,
         definition: str | None = None,
         request_options: AsyncRequestOptionsOrDict | None = None,
-    ) -> Any:
+    ) -> dict[str, Any]:
         """Send a ``PUT`` request.
 
         Args:
@@ -1045,7 +1045,7 @@ class AsyncUsers:
         user_id: str | None = None,
         settings_definition: str | None = None,
         request_options: AsyncRequestOptionsOrDict | None = None,
-    ) -> Any:
+    ) -> dict[str, Any]:
         """Send a ``PUT`` request.
 
         Args:
@@ -1081,7 +1081,7 @@ class AsyncUsers:
 class UsersWithRawResponse(BaseRawResponse[RawClient, Server]):
     def users_delete_analytic_configuration_view_definitions_bde9_ad07(
         self, id_: str, *, request_options: RequestOptionsOrDict | None = None
-    ) -> ApiResult[Any, UsersDeleteAnalyticConfigurationViewDefinitionsBde9Ad07ErrorBody]:
+    ) -> ApiResult[dict[str, Any], UsersDeleteAnalyticConfigurationViewDefinitionsBde9Ad07ErrorBody]:
         """Send a ``DELETE`` request.
 
         Args:
@@ -1096,14 +1096,14 @@ class UsersWithRawResponse(BaseRawResponse[RawClient, Server]):
             url_template=self._server.default("/api/users/analytics/configurations/view-definitions/{id}"),
             path_params=[param[str]("id", id_)],
             headers=[param[UUID]("Idempotency-Key", uuid4())],
-            decoder=json_decoder[Any],
+            decoder=json_decoder[dict[str, Any]],
             error_mapper=users_delete_analytic_configuration_view_definitions_bde9_ad07_error_mapper,
             request_options=request_options,
         )
 
     def users_delete_and_contact_6643_f4_aa(
         self, id_: str, *, request_options: RequestOptionsOrDict | None = None
-    ) -> ApiResult[Any, UsersDeleteAndContact6643F4AaErrorBody]:
+    ) -> ApiResult[dict[str, Any], UsersDeleteAndContact6643F4AaErrorBody]:
         """Send a ``DELETE`` request.
 
         Args:
@@ -1118,7 +1118,7 @@ class UsersWithRawResponse(BaseRawResponse[RawClient, Server]):
             url_template=self._server.default("/api/users/{id}/contact-info"),
             path_params=[param[str]("id", id_)],
             headers=[param[UUID]("Idempotency-Key", uuid4())],
-            decoder=json_decoder[Any],
+            decoder=json_decoder[dict[str, Any]],
             error_mapper=users_delete_and_contact6643_f4_aa_error_mapper,
             request_options=request_options,
         )
@@ -1130,7 +1130,7 @@ class UsersWithRawResponse(BaseRawResponse[RawClient, Server]):
         reassign_to: str | None = None,
         remove_contact: bool | None = None,
         request_options: RequestOptionsOrDict | None = None,
-    ) -> ApiResult[Any, UsersDelete3C7F08EdErrorBody]:
+    ) -> ApiResult[dict[str, Any], UsersDelete3C7F08EdErrorBody]:
         """Send a ``DELETE`` request.
 
         Args:
@@ -1148,10 +1148,11 @@ class UsersWithRawResponse(BaseRawResponse[RawClient, Server]):
             url_template=self._server.default("/api/users/{id}"),
             path_params=[param[str]("id", id_)],
             query_params=[
-                param[str | None]("reassignTo", reassign_to), param[bool | None]("removeContact", remove_contact)
+                param[str | None]("reassignTo", reassign_to),
+                param[bool | None]("removeContact", remove_contact),
             ],
             headers=[param[UUID]("Idempotency-Key", uuid4())],
-            decoder=json_decoder[Any],
+            decoder=json_decoder[dict[str, Any]],
             error_mapper=users_delete3_c7_f08_ed_error_mapper,
             request_options=request_options,
         )
@@ -1492,7 +1493,7 @@ class UsersWithRawResponse(BaseRawResponse[RawClient, Server]):
         user_id: str | None = None,
         definition: str | None = None,
         request_options: RequestOptionsOrDict | None = None,
-    ) -> ApiResult[Any, UsersPutAnalyticConfigurationViewDefinitions676A59FaErrorBody]:
+    ) -> ApiResult[dict[str, Any], UsersPutAnalyticConfigurationViewDefinitions676A59FaErrorBody]:
         """Send a ``PUT`` request.
 
         Args:
@@ -1510,7 +1511,7 @@ class UsersWithRawResponse(BaseRawResponse[RawClient, Server]):
             path_params=[param[str]("id", id_)],
             headers=[param[UUID]("Idempotency-Key", uuid4())],
             body=form_body(param[str | None]("userId", user_id), param[str | None]("definition", definition)),
-            decoder=json_decoder[Any],
+            decoder=json_decoder[dict[str, Any]],
             error_mapper=users_put_analytic_configuration_view_definitions676_a59_fa_error_mapper,
             request_options=request_options,
         )
@@ -1522,7 +1523,7 @@ class UsersWithRawResponse(BaseRawResponse[RawClient, Server]):
         user_id: str | None = None,
         settings_definition: str | None = None,
         request_options: RequestOptionsOrDict | None = None,
-    ) -> ApiResult[Any, UsersPutOpportunityPipelineViewSettingsCb26E079ErrorBody]:
+    ) -> ApiResult[dict[str, Any], UsersPutOpportunityPipelineViewSettingsCb26E079ErrorBody]:
         """Send a ``PUT`` request.
 
         Args:
@@ -1542,7 +1543,7 @@ class UsersWithRawResponse(BaseRawResponse[RawClient, Server]):
             body=form_body(
                 param[str | None]("userId", user_id), param[str | None]("settingsDefinition", settings_definition)
             ),
-            decoder=json_decoder[Any],
+            decoder=json_decoder[dict[str, Any]],
             error_mapper=users_put_opportunity_pipeline_view_settings_cb26_e079_error_mapper,
             request_options=request_options,
         )
@@ -1551,7 +1552,7 @@ class UsersWithRawResponse(BaseRawResponse[RawClient, Server]):
 class AsyncUsersWithRawResponse(BaseRawResponse[AsyncRawClient, Server]):
     async def users_delete_analytic_configuration_view_definitions_bde9_ad07(
         self, id_: str, *, request_options: AsyncRequestOptionsOrDict | None = None
-    ) -> ApiResult[Any, UsersDeleteAnalyticConfigurationViewDefinitionsBde9Ad07ErrorBody]:
+    ) -> ApiResult[dict[str, Any], UsersDeleteAnalyticConfigurationViewDefinitionsBde9Ad07ErrorBody]:
         """Send a ``DELETE`` request.
 
         Args:
@@ -1566,14 +1567,14 @@ class AsyncUsersWithRawResponse(BaseRawResponse[AsyncRawClient, Server]):
             url_template=self._server.default("/api/users/analytics/configurations/view-definitions/{id}"),
             path_params=[param[str]("id", id_)],
             headers=[param[UUID]("Idempotency-Key", uuid4())],
-            decoder=async_json_decoder[Any],
+            decoder=async_json_decoder[dict[str, Any]],
             error_mapper=users_delete_analytic_configuration_view_definitions_bde9_ad07_error_mapper,
             request_options=request_options,
         )
 
     async def users_delete_and_contact_6643_f4_aa(
         self, id_: str, *, request_options: AsyncRequestOptionsOrDict | None = None
-    ) -> ApiResult[Any, UsersDeleteAndContact6643F4AaErrorBody]:
+    ) -> ApiResult[dict[str, Any], UsersDeleteAndContact6643F4AaErrorBody]:
         """Send a ``DELETE`` request.
 
         Args:
@@ -1588,7 +1589,7 @@ class AsyncUsersWithRawResponse(BaseRawResponse[AsyncRawClient, Server]):
             url_template=self._server.default("/api/users/{id}/contact-info"),
             path_params=[param[str]("id", id_)],
             headers=[param[UUID]("Idempotency-Key", uuid4())],
-            decoder=async_json_decoder[Any],
+            decoder=async_json_decoder[dict[str, Any]],
             error_mapper=users_delete_and_contact6643_f4_aa_error_mapper,
             request_options=request_options,
         )
@@ -1600,7 +1601,7 @@ class AsyncUsersWithRawResponse(BaseRawResponse[AsyncRawClient, Server]):
         reassign_to: str | None = None,
         remove_contact: bool | None = None,
         request_options: AsyncRequestOptionsOrDict | None = None,
-    ) -> ApiResult[Any, UsersDelete3C7F08EdErrorBody]:
+    ) -> ApiResult[dict[str, Any], UsersDelete3C7F08EdErrorBody]:
         """Send a ``DELETE`` request.
 
         Args:
@@ -1618,10 +1619,11 @@ class AsyncUsersWithRawResponse(BaseRawResponse[AsyncRawClient, Server]):
             url_template=self._server.default("/api/users/{id}"),
             path_params=[param[str]("id", id_)],
             query_params=[
-                param[str | None]("reassignTo", reassign_to), param[bool | None]("removeContact", remove_contact)
+                param[str | None]("reassignTo", reassign_to),
+                param[bool | None]("removeContact", remove_contact),
             ],
             headers=[param[UUID]("Idempotency-Key", uuid4())],
-            decoder=async_json_decoder[Any],
+            decoder=async_json_decoder[dict[str, Any]],
             error_mapper=users_delete3_c7_f08_ed_error_mapper,
             request_options=request_options,
         )
@@ -1962,7 +1964,7 @@ class AsyncUsersWithRawResponse(BaseRawResponse[AsyncRawClient, Server]):
         user_id: str | None = None,
         definition: str | None = None,
         request_options: AsyncRequestOptionsOrDict | None = None,
-    ) -> ApiResult[Any, UsersPutAnalyticConfigurationViewDefinitions676A59FaErrorBody]:
+    ) -> ApiResult[dict[str, Any], UsersPutAnalyticConfigurationViewDefinitions676A59FaErrorBody]:
         """Send a ``PUT`` request.
 
         Args:
@@ -1980,7 +1982,7 @@ class AsyncUsersWithRawResponse(BaseRawResponse[AsyncRawClient, Server]):
             path_params=[param[str]("id", id_)],
             headers=[param[UUID]("Idempotency-Key", uuid4())],
             body=form_body(param[str | None]("userId", user_id), param[str | None]("definition", definition)),
-            decoder=async_json_decoder[Any],
+            decoder=async_json_decoder[dict[str, Any]],
             error_mapper=users_put_analytic_configuration_view_definitions676_a59_fa_error_mapper,
             request_options=request_options,
         )
@@ -1992,7 +1994,7 @@ class AsyncUsersWithRawResponse(BaseRawResponse[AsyncRawClient, Server]):
         user_id: str | None = None,
         settings_definition: str | None = None,
         request_options: AsyncRequestOptionsOrDict | None = None,
-    ) -> ApiResult[Any, UsersPutOpportunityPipelineViewSettingsCb26E079ErrorBody]:
+    ) -> ApiResult[dict[str, Any], UsersPutOpportunityPipelineViewSettingsCb26E079ErrorBody]:
         """Send a ``PUT`` request.
 
         Args:
@@ -2012,7 +2014,7 @@ class AsyncUsersWithRawResponse(BaseRawResponse[AsyncRawClient, Server]):
             body=form_body(
                 param[str | None]("userId", user_id), param[str | None]("settingsDefinition", settings_definition)
             ),
-            decoder=async_json_decoder[Any],
+            decoder=async_json_decoder[dict[str, Any]],
             error_mapper=users_put_opportunity_pipeline_view_settings_cb26_e079_error_mapper,
             request_options=request_options,
         )

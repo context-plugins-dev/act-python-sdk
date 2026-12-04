@@ -137,7 +137,7 @@ class ImportApi:
 
     def import_post_start_import_39_edcfd5(
         self, id_: str, *, request_options: RequestOptionsOrDict | None = None
-    ) -> Any:
+    ) -> dict[str, Any]:
         """Send a ``POST`` request.
 
         Args:
@@ -253,7 +253,7 @@ class AsyncImportApi:
 
     async def import_post_start_import_39_edcfd5(
         self, id_: str, *, request_options: AsyncRequestOptionsOrDict | None = None
-    ) -> Any:
+    ) -> dict[str, Any]:
         """Send a ``POST`` request.
 
         Args:
@@ -370,7 +370,7 @@ class ImportApiWithRawResponse(BaseRawResponse[RawClient, Server]):
 
     def import_post_start_import_39_edcfd5(
         self, id_: str, *, request_options: RequestOptionsOrDict | None = None
-    ) -> ApiResult[Any, ImportPostStartImport39Edcfd5ErrorBody]:
+    ) -> ApiResult[dict[str, Any], ImportPostStartImport39Edcfd5ErrorBody]:
         """Send a ``POST`` request.
 
         Args:
@@ -385,7 +385,7 @@ class ImportApiWithRawResponse(BaseRawResponse[RawClient, Server]):
             url_template=self._server.default("/api/s3-import/{id}"),
             path_params=[param[str]("id", id_)],
             headers=[param[UUID]("Idempotency-Key", uuid4())],
-            decoder=json_decoder[Any],
+            decoder=json_decoder[dict[str, Any]],
             error_mapper=import_post_start_import39_edcfd5_error_mapper,
             request_options=request_options,
         )
@@ -484,7 +484,7 @@ class AsyncImportApiWithRawResponse(BaseRawResponse[AsyncRawClient, Server]):
 
     async def import_post_start_import_39_edcfd5(
         self, id_: str, *, request_options: AsyncRequestOptionsOrDict | None = None
-    ) -> ApiResult[Any, ImportPostStartImport39Edcfd5ErrorBody]:
+    ) -> ApiResult[dict[str, Any], ImportPostStartImport39Edcfd5ErrorBody]:
         """Send a ``POST`` request.
 
         Args:
@@ -499,7 +499,7 @@ class AsyncImportApiWithRawResponse(BaseRawResponse[AsyncRawClient, Server]):
             url_template=self._server.default("/api/s3-import/{id}"),
             path_params=[param[str]("id", id_)],
             headers=[param[UUID]("Idempotency-Key", uuid4())],
-            decoder=async_json_decoder[Any],
+            decoder=async_json_decoder[dict[str, Any]],
             error_mapper=import_post_start_import39_edcfd5_error_mapper,
             request_options=request_options,
         )

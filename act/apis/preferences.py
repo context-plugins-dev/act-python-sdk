@@ -95,7 +95,7 @@ class Preferences:
 
     def preferences_delete_preferences_dac20_ccd(
         self, id_: str, *, request_options: RequestOptionsOrDict | None = None
-    ) -> Any:
+    ) -> dict[str, Any]:
         """Send a ``DELETE`` request.
 
         Args:
@@ -263,7 +263,7 @@ class Preferences:
         *,
         id_: str | None = None,
         name: str | None = None,
-        value: Any | None = None,
+        value: dict[str, Any] | None = None,
         is_admin: bool | None = None,
         request_options: RequestOptionsOrDict | None = None,
     ) -> ActWebApiModelsUsersPreference:
@@ -367,7 +367,7 @@ class Preferences:
         *,
         id_: str | None = None,
         name: str | None = None,
-        value: Any | None = None,
+        value: dict[str, Any] | None = None,
         is_admin: bool | None = None,
         request_options: RequestOptionsOrDict | None = None,
     ) -> ActWebApiModelsUsersPreference:
@@ -447,7 +447,7 @@ class AsyncPreferences:
 
     async def preferences_delete_preferences_dac20_ccd(
         self, id_: str, *, request_options: AsyncRequestOptionsOrDict | None = None
-    ) -> Any:
+    ) -> dict[str, Any]:
         """Send a ``DELETE`` request.
 
         Args:
@@ -617,7 +617,7 @@ class AsyncPreferences:
         *,
         id_: str | None = None,
         name: str | None = None,
-        value: Any | None = None,
+        value: dict[str, Any] | None = None,
         is_admin: bool | None = None,
         request_options: AsyncRequestOptionsOrDict | None = None,
     ) -> ActWebApiModelsUsersPreference:
@@ -721,7 +721,7 @@ class AsyncPreferences:
         *,
         id_: str | None = None,
         name: str | None = None,
-        value: Any | None = None,
+        value: dict[str, Any] | None = None,
         is_admin: bool | None = None,
         request_options: AsyncRequestOptionsOrDict | None = None,
     ) -> ActWebApiModelsUsersPreference:
@@ -798,7 +798,7 @@ class AsyncPreferences:
 class PreferencesWithRawResponse(BaseRawResponse[RawClient, Server]):
     def preferences_delete_preferences_dac20_ccd(
         self, id_: str, *, request_options: RequestOptionsOrDict | None = None
-    ) -> ApiResult[Any, PreferencesDeletePreferencesDac20CcdErrorBody]:
+    ) -> ApiResult[dict[str, Any], PreferencesDeletePreferencesDac20CcdErrorBody]:
         """Send a ``DELETE`` request.
 
         Args:
@@ -813,7 +813,7 @@ class PreferencesWithRawResponse(BaseRawResponse[RawClient, Server]):
             url_template=self._server.default("/api/preferences/{id}"),
             path_params=[param[str]("id", id_)],
             headers=[param[UUID]("Idempotency-Key", uuid4())],
-            decoder=json_decoder[Any],
+            decoder=json_decoder[dict[str, Any]],
             error_mapper=preferences_delete_preferences_dac20_ccd_error_mapper,
             request_options=request_options,
         )
@@ -953,7 +953,7 @@ class PreferencesWithRawResponse(BaseRawResponse[RawClient, Server]):
         *,
         id_: str | None = None,
         name: str | None = None,
-        value: Any | None = None,
+        value: dict[str, Any] | None = None,
         is_admin: bool | None = None,
         request_options: RequestOptionsOrDict | None = None,
     ) -> ApiResult[ActWebApiModelsUsersPreference, PreferencesPostPreferencesAc8Ae5E2ErrorBody]:
@@ -976,7 +976,7 @@ class PreferencesWithRawResponse(BaseRawResponse[RawClient, Server]):
             body=form_body(
                 param[str | None]("id", id_),
                 param[str | None]("name", name),
-                param[Any | None]("value", value),
+                param[dict[str, Any] | None]("value", value),
                 param[bool | None]("isAdmin", is_admin),
             ),
             decoder=json_decoder[ActWebApiModelsUsersPreference],
@@ -1076,7 +1076,7 @@ class PreferencesWithRawResponse(BaseRawResponse[RawClient, Server]):
         *,
         id_: str | None = None,
         name: str | None = None,
-        value: Any | None = None,
+        value: dict[str, Any] | None = None,
         is_admin: bool | None = None,
         request_options: RequestOptionsOrDict | None = None,
     ) -> ApiResult[ActWebApiModelsUsersPreference, PreferencesPutPreferences6Dbb04E0ErrorBody]:
@@ -1101,7 +1101,7 @@ class PreferencesWithRawResponse(BaseRawResponse[RawClient, Server]):
             body=form_body(
                 param[str | None]("id", id_),
                 param[str | None]("name", name),
-                param[Any | None]("value", value),
+                param[dict[str, Any] | None]("value", value),
                 param[bool | None]("isAdmin", is_admin),
             ),
             decoder=json_decoder[ActWebApiModelsUsersPreference],
@@ -1152,7 +1152,7 @@ class PreferencesWithRawResponse(BaseRawResponse[RawClient, Server]):
 class AsyncPreferencesWithRawResponse(BaseRawResponse[AsyncRawClient, Server]):
     async def preferences_delete_preferences_dac20_ccd(
         self, id_: str, *, request_options: AsyncRequestOptionsOrDict | None = None
-    ) -> ApiResult[Any, PreferencesDeletePreferencesDac20CcdErrorBody]:
+    ) -> ApiResult[dict[str, Any], PreferencesDeletePreferencesDac20CcdErrorBody]:
         """Send a ``DELETE`` request.
 
         Args:
@@ -1167,7 +1167,7 @@ class AsyncPreferencesWithRawResponse(BaseRawResponse[AsyncRawClient, Server]):
             url_template=self._server.default("/api/preferences/{id}"),
             path_params=[param[str]("id", id_)],
             headers=[param[UUID]("Idempotency-Key", uuid4())],
-            decoder=async_json_decoder[Any],
+            decoder=async_json_decoder[dict[str, Any]],
             error_mapper=preferences_delete_preferences_dac20_ccd_error_mapper,
             request_options=request_options,
         )
@@ -1307,7 +1307,7 @@ class AsyncPreferencesWithRawResponse(BaseRawResponse[AsyncRawClient, Server]):
         *,
         id_: str | None = None,
         name: str | None = None,
-        value: Any | None = None,
+        value: dict[str, Any] | None = None,
         is_admin: bool | None = None,
         request_options: AsyncRequestOptionsOrDict | None = None,
     ) -> ApiResult[ActWebApiModelsUsersPreference, PreferencesPostPreferencesAc8Ae5E2ErrorBody]:
@@ -1330,7 +1330,7 @@ class AsyncPreferencesWithRawResponse(BaseRawResponse[AsyncRawClient, Server]):
             body=form_body(
                 param[str | None]("id", id_),
                 param[str | None]("name", name),
-                param[Any | None]("value", value),
+                param[dict[str, Any] | None]("value", value),
                 param[bool | None]("isAdmin", is_admin),
             ),
             decoder=async_json_decoder[ActWebApiModelsUsersPreference],
@@ -1430,7 +1430,7 @@ class AsyncPreferencesWithRawResponse(BaseRawResponse[AsyncRawClient, Server]):
         *,
         id_: str | None = None,
         name: str | None = None,
-        value: Any | None = None,
+        value: dict[str, Any] | None = None,
         is_admin: bool | None = None,
         request_options: AsyncRequestOptionsOrDict | None = None,
     ) -> ApiResult[ActWebApiModelsUsersPreference, PreferencesPutPreferences6Dbb04E0ErrorBody]:
@@ -1455,7 +1455,7 @@ class AsyncPreferencesWithRawResponse(BaseRawResponse[AsyncRawClient, Server]):
             body=form_body(
                 param[str | None]("id", id_),
                 param[str | None]("name", name),
-                param[Any | None]("value", value),
+                param[dict[str, Any] | None]("value", value),
                 param[bool | None]("isAdmin", is_admin),
             ),
             decoder=async_json_decoder[ActWebApiModelsUsersPreference],

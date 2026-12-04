@@ -4,8 +4,12 @@ from pydantic import Field
 from typing_extensions import NotRequired, TypedDict
 
 from ..core import UNSET, Optional, RFC3339DateTime, SdkBaseModel
-from .enums.monitor1 import Monitor1OrStr
-from .enums.trigger_event1 import TriggerEvent1OrStr
+from .enums.monitor_act_web_api_models_web_hooks_registration_view_model import (
+    MonitorActWebApiModelsWebHooksRegistrationViewModelOrStr,
+)
+from .enums.trigger_event_act_web_api_models_web_hooks_registration_view_model import (
+    TriggerEventActWebApiModelsWebHooksRegistrationViewModelOrStr,
+)
 
 
 class ActWebApiModelsWebHooksRegistrationViewModel(SdkBaseModel):
@@ -17,10 +21,12 @@ class ActWebApiModelsWebHooksRegistrationViewModel(SdkBaseModel):
     name: Optional[str] = UNSET
     """Gets the name of the webhook."""
 
-    monitor: Optional[Monitor1OrStr] = UNSET
+    monitor: Optional[MonitorActWebApiModelsWebHooksRegistrationViewModelOrStr] = UNSET
     """The entity that the webhook will monitor and raise events for."""
 
-    trigger_event: Optional[TriggerEvent1OrStr] = Field(default=UNSET, alias="triggerEvent")
+    trigger_event: Optional[TriggerEventActWebApiModelsWebHooksRegistrationViewModelOrStr] = Field(
+        default=UNSET, alias="triggerEvent"
+    )
     """The action that will trigger the webhook."""
 
     monitor_name: Optional[str] = Field(default=UNSET, alias="monitorName")
@@ -79,8 +85,8 @@ class ActWebApiModelsWebHooksRegistrationViewModel(SdkBaseModel):
 class ActWebApiModelsWebHooksRegistrationViewModelDict(TypedDict):
     id: NotRequired[str]
     name: NotRequired[str]
-    monitor: NotRequired[Monitor1OrStr]
-    trigger_event: NotRequired[TriggerEvent1OrStr]
+    monitor: NotRequired[MonitorActWebApiModelsWebHooksRegistrationViewModelOrStr]
+    trigger_event: NotRequired[TriggerEventActWebApiModelsWebHooksRegistrationViewModelOrStr]
     monitor_name: NotRequired[str]
     query_option: NotRequired[str]
     user_id: NotRequired[str]

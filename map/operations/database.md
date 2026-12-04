@@ -12,8 +12,8 @@ Each `###` block is one operation and assumes `sdk-map.md` is loaded: blocks omi
 - **Signature**: `def database_delete_database_backup_13928_ffb(filename: str, *, request_options: RequestOptionsOrDict | None = None)`
   - required, positional: `filename`
 - **Params**: `filename` — path
-- **Returns (parsed)**: `Any`
-- **Returns (raw)**: `ApiResult[Any, DatabaseDeleteDatabaseBackup13928FfbErrorBody]`
+- **Returns (parsed)**: `dict[str, Any]`
+- **Returns (raw)**: `ApiResult[dict[str, Any], DatabaseDeleteDatabaseBackup13928FfbErrorBody]`
 - **Error**: `DatabaseDeleteDatabaseBackup13928FfbErrorBody` — **Case A (typed)**
 - **Error arms**: `RawError` [400, 401, 404, 500, anything unmapped]
 
@@ -25,8 +25,8 @@ Each `###` block is one operation and assumes `sdk-map.md` is loaded: blocks omi
 
 - **Route**: `DELETE /api/database/demo-data`
 - **Signature**: `def database_delete_demo_data_e0546_cc6(*, request_options: RequestOptionsOrDict | None = None)`
-- **Returns (parsed)**: `Any`
-- **Returns (raw)**: `ApiResult[Any, DatabaseDeleteDemoDataE0546Cc6ErrorBody]`
+- **Returns (parsed)**: `dict[str, Any]`
+- **Returns (raw)**: `ApiResult[dict[str, Any], DatabaseDeleteDemoDataE0546Cc6ErrorBody]`
 - **Error**: `DatabaseDeleteDemoDataE0546Cc6ErrorBody` — **Case A (typed)**
 - **Error arms**: `RawError` [400, 401, 500, anything unmapped]
 
@@ -68,8 +68,8 @@ Each `###` block is one operation and assumes `sdk-map.md` is loaded: blocks omi
 
 - **Route**: `GET /api/database/demo-data-status`
 - **Signature**: `def database_get_demo_data_status_d1_cd9_d1_f(*, request_options: RequestOptionsOrDict | None = None)`
-- **Returns (parsed)**: `Any`
-- **Returns (raw)**: `ApiResult[Any, DatabaseGetDemoDataStatusD1Cd9D1FErrorBody]`
+- **Returns (parsed)**: `dict[str, Any]`
+- **Returns (raw)**: `ApiResult[dict[str, Any], DatabaseGetDemoDataStatusD1Cd9D1FErrorBody]`
 - **Error**: `DatabaseGetDemoDataStatusD1Cd9D1FErrorBody` — **Case A (typed)**
 - **Error arms**: `RawError` [401, 500, anything unmapped]
 
@@ -81,8 +81,8 @@ Each `###` block is one operation and assumes `sdk-map.md` is loaded: blocks omi
 
 - **Route**: `GET /api/database/maintenance/lock`
 - **Signature**: `def database_get_lock_1_b68_f9_f3(*, request_options: RequestOptionsOrDict | None = None)`
-- **Returns (parsed)**: `Any`
-- **Returns (raw)**: `ApiResult[Any, DatabaseGetLock1B68F9F3ErrorBody]`
+- **Returns (parsed)**: `dict[str, Any]`
+- **Returns (raw)**: `ApiResult[dict[str, Any], DatabaseGetLock1B68F9F3ErrorBody]`
 - **Error**: `DatabaseGetLock1B68F9F3ErrorBody` — **Case A (typed)**
 - **Error arms**: `RawError` [401, 500, anything unmapped]
 
@@ -94,8 +94,8 @@ Each `###` block is one operation and assumes `sdk-map.md` is loaded: blocks omi
 
 - **Route**: `GET /api/opened/sessions`
 - **Signature**: `def database_get_open_sessions_e10_d6976(*, request_options: RequestOptionsOrDict | None = None)`
-- **Returns (parsed)**: `Any`
-- **Returns (raw)**: `ApiResult[Any, DatabaseGetOpenSessionsE10D6976ErrorBody]`
+- **Returns (parsed)**: `dict[str, Any]`
+- **Returns (raw)**: `ApiResult[dict[str, Any], DatabaseGetOpenSessionsE10D6976ErrorBody]`
 - **Error**: `DatabaseGetOpenSessionsE10D6976ErrorBody` — **Case A (typed)**
 - **Error arms**: `RawError` [401, 500, anything unmapped]
 
@@ -137,8 +137,8 @@ Each `###` block is one operation and assumes `sdk-map.md` is loaded: blocks omi
 
 - **Route**: `POST /api/database/demo-data`
 - **Signature**: `def database_post_demo_data_8_bc3_a811(*, request_options: RequestOptionsOrDict | None = None)`
-- **Returns (parsed)**: `Any`
-- **Returns (raw)**: `ApiResult[Any, DatabasePostDemoData8Bc3A811ErrorBody]`
+- **Returns (parsed)**: `dict[str, Any]`
+- **Returns (raw)**: `ApiResult[dict[str, Any], DatabasePostDemoData8Bc3A811ErrorBody]`
 - **Error**: `DatabasePostDemoData8Bc3A811ErrorBody` — **Case A (typed)**
 - **Error arms**: `RawError` [400, 401, 500, anything unmapped]
 
@@ -166,8 +166,8 @@ Each `###` block is one operation and assumes `sdk-map.md` is loaded: blocks omi
 
 - **Route**: `POST /api/database/maintenance/unlock`
 - **Signature**: `def database_post_unlock_2_cd3_dc88(*, request_options: RequestOptionsOrDict | None = None)`
-- **Returns (parsed)**: `Any`
-- **Returns (raw)**: `ApiResult[Any, DatabasePostUnlock2Cd3Dc88ErrorBody]`
+- **Returns (parsed)**: `dict[str, Any]`
+- **Returns (raw)**: `ApiResult[dict[str, Any], DatabasePostUnlock2Cd3Dc88ErrorBody]`
 - **Error**: `DatabasePostUnlock2Cd3Dc88ErrorBody` — **Case A (typed)**
 - **Error arms**: `RawError` [401, 500, anything unmapped]
 

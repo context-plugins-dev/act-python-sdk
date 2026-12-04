@@ -63,8 +63,8 @@ Each `###` block is one operation and assumes `sdk-map.md` is loaded: blocks omi
 - **Signature**: `def import_post_start_import_39_edcfd5(id_: str, *, request_options: RequestOptionsOrDict | None = None)`
   - required, positional: `id_`
 - **Params**: `id_` — path `id`
-- **Returns (parsed)**: `Any`
-- **Returns (raw)**: `ApiResult[Any, ImportPostStartImport39Edcfd5ErrorBody]`
+- **Returns (parsed)**: `dict[str, Any]`
+- **Returns (raw)**: `ApiResult[dict[str, Any], ImportPostStartImport39Edcfd5ErrorBody]`
 - **Error**: `ImportPostStartImport39Edcfd5ErrorBody` — **Case A (typed)**
 - **Error arms**: `RawError` [401, 500, anything unmapped]
 

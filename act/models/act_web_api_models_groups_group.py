@@ -6,9 +6,9 @@ from pydantic import Field
 from typing_extensions import NotRequired, TypedDict
 
 from ..core import UNSET, Optional, RFC3339DateTime, SdkBaseModel
-from .act_web_api_models_address1_act_web_api_groups_api import (
-    ActWebApiModelsAddress1ActWebApiGroupsApi,
-    ActWebApiModelsAddress1ActWebApiGroupsApiDict,
+from .act_web_api_models_address_variant_qsmirv import (
+    ActWebApiModelsAddressVariantQsmirv,
+    ActWebApiModelsAddressVariantQsmirvDict,
 )
 
 
@@ -46,13 +46,13 @@ class ActWebApiModelsGroupsGroup(SdkBaseModel):
     import_date: Optional[RFC3339DateTime] = Field(default=UNSET, alias="importDate")
     """This readonly property displays the date that the opportunity was imported into the system."""
 
-    address: Optional[ActWebApiModelsAddress1ActWebApiGroupsApi] = UNSET
+    address: Optional[ActWebApiModelsAddressVariantQsmirv] = UNSET
     """The group address."""
 
     record_manager_id: Optional[str] = Field(default=UNSET, alias="recordManagerID")
     """The record manager."""
 
-    custom_fields: Optional[dict[str, Any]] = Field(default=UNSET, alias="customFields")
+    custom_fields: Optional[dict[str, dict[str, Any]]] = Field(default=UNSET, alias="customFields")
     created: Optional[RFC3339DateTime] = UNSET
     edited: Optional[RFC3339DateTime] = UNSET
     edited_by: Optional[str] = Field(default=UNSET, alias="editedBy")
@@ -70,9 +70,9 @@ class ActWebApiModelsGroupsGroupDict(TypedDict):
     is_private: NotRequired[bool]
     acl: NotRequired[str]
     import_date: NotRequired[RFC3339DateTime]
-    address: NotRequired[ActWebApiModelsAddress1ActWebApiGroupsApiDict]
+    address: NotRequired[ActWebApiModelsAddressVariantQsmirvDict]
     record_manager_id: NotRequired[str]
-    custom_fields: NotRequired[dict[str, Any]]
+    custom_fields: NotRequired[dict[str, dict[str, Any]]]
     created: NotRequired[RFC3339DateTime]
     edited: NotRequired[RFC3339DateTime]
     edited_by: NotRequired[str]

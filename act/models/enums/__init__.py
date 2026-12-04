@@ -15,7 +15,10 @@ from .format import Format, FormatOrStr
 from .lock_type_id import LockTypeId, LockTypeIdOrStr
 from .logical_operator import LogicalOperator, LogicalOperatorOrStr
 from .monitor import Monitor, MonitorOrStr
-from .monitor1 import Monitor1, Monitor1OrStr
+from .monitor_act_web_api_models_web_hooks_registration_view_model import (
+    MonitorActWebApiModelsWebHooksRegistrationViewModel,
+    MonitorActWebApiModelsWebHooksRegistrationViewModelOrStr,
+)
 from .name import Name, NameOrStr
 from .operator import Operator, OperatorOrStr
 from .ordinal import Ordinal, OrdinalOrStr
@@ -30,22 +33,37 @@ from .record_type_act_web_api_preferences_api import (
 from .recur_type import RecurType, RecurTypeOrStr
 from .restriction import Restriction, RestrictionOrStr
 from .show_for import ShowFor, ShowForOrStr
-from .show_for1 import ShowFor1, ShowFor1OrStr
-from .status import Status, StatusOrStr
-from .status1 import Status1, Status1OrStr
-from .status1_act_web_api_opportunities_api import (
-    Status1ActWebApiOpportunitiesApi,
-    Status1ActWebApiOpportunitiesApiOrStr,
+from .show_for_documents_get_by_group_ee07_fd6_e import (
+    ShowForDocumentsGetByGroupEe07Fd6E,
+    ShowForDocumentsGetByGroupEe07Fd6EOrStr,
 )
+from .show_for_history_get_by_group_b093613_f import (
+    ShowForHistoryGetByGroupB093613F,
+    ShowForHistoryGetByGroupB093613FOrStr,
+)
+from .show_for_notes_get_by_group032215_ff import ShowForNotesGetByGroup032215Ff, ShowForNotesGetByGroup032215FfOrStr
+from .status import Status, StatusOrStr
 from .status_act_web_api_groups_api import StatusActWebApiGroupsApi, StatusActWebApiGroupsApiOrStr
+from .status_act_web_api_models_opportunities_opportunity import (
+    StatusActWebApiModelsOpportunitiesOpportunity,
+    StatusActWebApiModelsOpportunitiesOpportunityOrStr,
+)
 from .status_act_web_api_users_api import StatusActWebApiUsersApi, StatusActWebApiUsersApiOrStr
+from .status_open import StatusOpen, StatusOpenOrStr
+from .status_variant_hzilgy import StatusVariantHzilgy, StatusVariantHzilgyOrStr
 from .trigger_event import TriggerEvent, TriggerEventOrStr
-from .trigger_event1 import TriggerEvent1, TriggerEvent1OrStr
+from .trigger_event_act_web_api_models_web_hooks_registration_view_model import (
+    TriggerEventActWebApiModelsWebHooksRegistrationViewModel,
+    TriggerEventActWebApiModelsWebHooksRegistrationViewModelOrStr,
+)
 from .type import Type, TypeOrStr
-from .type1 import Type1, Type1OrStr
-from .type1_act_web_api_metadata_info_api import Type1ActWebApiMetadataInfoApi, Type1ActWebApiMetadataInfoApiOrStr
 from .type_act_web_api_metadata_info_api import TypeActWebApiMetadataInfoApi, TypeActWebApiMetadataInfoApiOrStr
+from .type_act_web_api_models_users_accessor import (
+    TypeActWebApiModelsUsersAccessor,
+    TypeActWebApiModelsUsersAccessorOrStr,
+)
 from .type_act_web_api_users_api import TypeActWebApiUsersApi, TypeActWebApiUsersApiOrStr
+from .type_yes_no import TypeYesNo, TypeYesNoOrStr
 from .typed_day import TypedDay, TypedDayOrStr
 
 __all__ = [
@@ -82,8 +100,8 @@ __all__ = [
     "LogicalOperator",
     "LogicalOperatorOrStr",
     "Monitor",
-    "Monitor1",
-    "Monitor1OrStr",
+    "MonitorActWebApiModelsWebHooksRegistrationViewModel",
+    "MonitorActWebApiModelsWebHooksRegistrationViewModelOrStr",
     "MonitorOrStr",
     "Name",
     "NameOrStr",
@@ -106,33 +124,39 @@ __all__ = [
     "Restriction",
     "RestrictionOrStr",
     "ShowFor",
-    "ShowFor1",
-    "ShowFor1OrStr",
+    "ShowForDocumentsGetByGroupEe07Fd6E",
+    "ShowForDocumentsGetByGroupEe07Fd6EOrStr",
+    "ShowForHistoryGetByGroupB093613F",
+    "ShowForHistoryGetByGroupB093613FOrStr",
+    "ShowForNotesGetByGroup032215Ff",
+    "ShowForNotesGetByGroup032215FfOrStr",
     "ShowForOrStr",
     "Status",
-    "Status1",
-    "Status1ActWebApiOpportunitiesApi",
-    "Status1ActWebApiOpportunitiesApiOrStr",
-    "Status1OrStr",
     "StatusActWebApiGroupsApi",
     "StatusActWebApiGroupsApiOrStr",
+    "StatusActWebApiModelsOpportunitiesOpportunity",
+    "StatusActWebApiModelsOpportunitiesOpportunityOrStr",
     "StatusActWebApiUsersApi",
     "StatusActWebApiUsersApiOrStr",
+    "StatusOpen",
+    "StatusOpenOrStr",
     "StatusOrStr",
+    "StatusVariantHzilgy",
+    "StatusVariantHzilgyOrStr",
     "TriggerEvent",
-    "TriggerEvent1",
-    "TriggerEvent1OrStr",
+    "TriggerEventActWebApiModelsWebHooksRegistrationViewModel",
+    "TriggerEventActWebApiModelsWebHooksRegistrationViewModelOrStr",
     "TriggerEventOrStr",
     "Type",
-    "Type1",
-    "Type1ActWebApiMetadataInfoApi",
-    "Type1ActWebApiMetadataInfoApiOrStr",
-    "Type1OrStr",
     "TypeActWebApiMetadataInfoApi",
     "TypeActWebApiMetadataInfoApiOrStr",
+    "TypeActWebApiModelsUsersAccessor",
+    "TypeActWebApiModelsUsersAccessorOrStr",
     "TypeActWebApiUsersApi",
     "TypeActWebApiUsersApiOrStr",
     "TypeOrStr",
+    "TypeYesNo",
+    "TypeYesNoOrStr",
     "TypedDay",
     "TypedDayOrStr",
 ]

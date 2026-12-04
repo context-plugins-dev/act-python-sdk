@@ -4,9 +4,9 @@ from pydantic import Field
 from typing_extensions import NotRequired, TypedDict
 
 from ..core import UNSET, Optional, SdkBaseModel
-from .act_web_api_models_lists_dynamic_list_dropdown2 import (
-    ActWebApiModelsListsDynamicListDropdown2,
-    ActWebApiModelsListsDynamicListDropdown2Dict,
+from .act_web_api_models_lists_dynamic_list_dropdown_act_web_api_models_lists_dynamic_list_metadata_fields import (
+    ActWebApiModelsListsDynamicListDropdownActWebApiModelsListsDynamicListMetadataFields,
+    ActWebApiModelsListsDynamicListDropdownActWebApiModelsListsDynamicListMetadataFieldsDict,
 )
 from .enums.data_type import DataTypeOrStr
 
@@ -24,7 +24,9 @@ class ActWebApiModelsListsDynamicListMetadataFields(SdkBaseModel):
     data_type: Optional[DataTypeOrStr] = Field(default=UNSET, alias="dataType")
     """The criteria value will be represented by this datatype."""
 
-    list_: Optional[ActWebApiModelsListsDynamicListDropdown2] = Field(default=UNSET, alias="list")
+    list_: Optional[ActWebApiModelsListsDynamicListDropdownActWebApiModelsListsDynamicListMetadataFields] = Field(
+        default=UNSET, alias="list"
+    )
     """The dropdown list that is assigned to the column."""
 
 
@@ -33,4 +35,4 @@ class ActWebApiModelsListsDynamicListMetadataFieldsDict(TypedDict):
     table: NotRequired[str]
     column: NotRequired[str]
     data_type: NotRequired[DataTypeOrStr]
-    list_: NotRequired[ActWebApiModelsListsDynamicListDropdown2Dict]
+    list_: NotRequired[ActWebApiModelsListsDynamicListDropdownActWebApiModelsListsDynamicListMetadataFieldsDict]

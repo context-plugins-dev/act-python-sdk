@@ -12,8 +12,8 @@ Each `###` block is one operation and assumes `sdk-map.md` is loaded: blocks omi
 - **Signature**: `def metadata_info_delete_drop_down_list_796_d9_b2_d(id_: str, *, request_options: RequestOptionsOrDict | None = None)`
   - required, positional: `id_`
 - **Params**: `id_` — path `id`
-- **Returns (parsed)**: `Any`
-- **Returns (raw)**: `ApiResult[Any, MetadataInfoDeleteDropDownList796D9B2DErrorBody]`
+- **Returns (parsed)**: `dict[str, Any]`
+- **Returns (raw)**: `ApiResult[dict[str, Any], MetadataInfoDeleteDropDownList796D9B2DErrorBody]`
 - **Error**: `MetadataInfoDeleteDropDownList796D9B2DErrorBody` — **Case A (typed)**
 - **Error arms**: `RawError` [400, 401, 404, 500, anything unmapped]
 
@@ -27,8 +27,8 @@ Each `###` block is one operation and assumes `sdk-map.md` is loaded: blocks omi
 - **Signature**: `def metadata_info_delete_field_96_acdbd0(record_type: str, id_: str, *, request_options: RequestOptionsOrDict | None = None)`
   - required, positional: `record_type`, `id_`
 - **Params**: `record_type` — path `recordType` · `id_` — path `id`
-- **Returns (parsed)**: `Any`
-- **Returns (raw)**: `ApiResult[Any, MetadataInfoDeleteField96Acdbd0ErrorBody]`
+- **Returns (parsed)**: `dict[str, Any]`
+- **Returns (raw)**: `ApiResult[dict[str, Any], MetadataInfoDeleteField96Acdbd0ErrorBody]`
 - **Error**: `MetadataInfoDeleteField96Acdbd0ErrorBody` — **Case A (typed)**
 - **Error arms**: `RawError` [400, 401, 404, 500, anything unmapped]
 
@@ -42,8 +42,8 @@ Each `###` block is one operation and assumes `sdk-map.md` is loaded: blocks omi
 - **Signature**: `def metadata_info_delete_table_98_a5268_e(record_type: str, *, request_options: RequestOptionsOrDict | None = None)`
   - required, positional: `record_type`
 - **Params**: `record_type` — path `recordType`
-- **Returns (parsed)**: `Any`
-- **Returns (raw)**: `ApiResult[Any, MetadataInfoDeleteTable98A5268EErrorBody]`
+- **Returns (parsed)**: `dict[str, Any]`
+- **Returns (raw)**: `ApiResult[dict[str, Any], MetadataInfoDeleteTable98A5268EErrorBody]`
 - **Error**: `MetadataInfoDeleteTable98A5268EErrorBody` — **Case A (typed)**
 - **Error arms**: `RawError` [400, 401, 404, 500, anything unmapped]
 
@@ -285,7 +285,7 @@ Each `###` block is one operation and assumes `sdk-map.md` is loaded: blocks omi
 ### client.metadata_info.metadata_info_post_field_ad1_fa9_c5
 
 - **Route**: `POST /api/metadata/{recordType}/fields`
-- **Signature**: `def metadata_info_post_field_ad1_fa9_c5(record_type: str, name: str, type_: Type1ActWebApiMetadataInfoApiOrStr, *, length: int | None = None, precision: int | None = None, scale: int | None = None, default_value: str | None = None, field_format: str | None = None, is_primary: bool | None = None, is_allow_blank: bool | None = None, is_tracked: bool | None = None, change_event: str | None = None, enter_event: str | None = None, leave_event: str | None = None, picklist: ActWebApiModelsMetaDataSchemaAssignPicklist1 | ActWebApiModelsMetaDataSchemaAssignPicklist1Dict | None = None, calculated: ActWebApiModelsMetaDataSchemaFieldBehavior2 | ActWebApiModelsMetaDataSchemaFieldBehavior2Dict | None = None, request_options: RequestOptionsOrDict | None = None)`
+- **Signature**: `def metadata_info_post_field_ad1_fa9_c5(record_type: str, name: str, type_: TypeYesNoOrStr, *, length: int | None = None, precision: int | None = None, scale: int | None = None, default_value: str | None = None, field_format: str | None = None, is_primary: bool | None = None, is_allow_blank: bool | None = None, is_tracked: bool | None = None, change_event: str | None = None, enter_event: str | None = None, leave_event: str | None = None, picklist: ActWebApiModelsMetaDataSchemaAssignPicklistVariantAtrbdf | ActWebApiModelsMetaDataSchemaAssignPicklistVariantAtrbdfDict | None = None, calculated: ActWebApiModelsMetaDataSchemaFieldBehaviorVariantQglvkw | ActWebApiModelsMetaDataSchemaFieldBehaviorVariantQglvkwDict | None = None, request_options: RequestOptionsOrDict | None = None)`
   - required, positional: `record_type`, `name`, `type_`
 - **Params**: `record_type` — path `recordType` · `name` — form field · `type_` — form field `type` · `length` — form field · `precision` — form field · `scale` — form field · `default_value` — form field `defaultValue` · `field_format` — form field `fieldFormat` · `is_primary` — form field `isPrimary` · `is_allow_blank` — form field `isAllowBlank` · `is_tracked` — form field `isTracked` · `change_event` — form field `changeEvent` · `enter_event` — form field `enterEvent` · `leave_event` — form field `leaveEvent` · `picklist` — form field · `calculated` — form field
 - **Returns (parsed)**: `ActWebApiModelsMetaDataSchemaNewColumn`
@@ -295,11 +295,11 @@ Each `###` block is one operation and assumes `sdk-map.md` is loaded: blocks omi
 
 | Type | Source |
 | --- | --- |
-| `Type1ActWebApiMetadataInfoApiOrStr` | `act/models/enums/type1_act_web_api_metadata_info_api.py` |
-| `ActWebApiModelsMetaDataSchemaAssignPicklist1` | `act/models/act_web_api_models_meta_data_schema_assign_picklist1.py` |
-| `ActWebApiModelsMetaDataSchemaAssignPicklist1Dict` | `act/models/act_web_api_models_meta_data_schema_assign_picklist1.py` |
-| `ActWebApiModelsMetaDataSchemaFieldBehavior2` | `act/models/act_web_api_models_meta_data_schema_field_behavior2.py` |
-| `ActWebApiModelsMetaDataSchemaFieldBehavior2Dict` | `act/models/act_web_api_models_meta_data_schema_field_behavior2.py` |
+| `TypeYesNoOrStr` | `act/models/enums/type_yes_no.py` |
+| `ActWebApiModelsMetaDataSchemaAssignPicklistVariantAtrbdf` | `act/models/act_web_api_models_meta_data_schema_assign_picklist_variant_atrbdf.py` |
+| `ActWebApiModelsMetaDataSchemaAssignPicklistVariantAtrbdfDict` | `act/models/act_web_api_models_meta_data_schema_assign_picklist_variant_atrbdf.py` |
+| `ActWebApiModelsMetaDataSchemaFieldBehaviorVariantQglvkw` | `act/models/act_web_api_models_meta_data_schema_field_behavior_variant_qglvkw.py` |
+| `ActWebApiModelsMetaDataSchemaFieldBehaviorVariantQglvkwDict` | `act/models/act_web_api_models_meta_data_schema_field_behavior_variant_qglvkw.py` |
 | `ActWebApiModelsMetaDataSchemaNewColumn` | `act/models/act_web_api_models_meta_data_schema_new_column.py` |
 | `MetadataInfoPostFieldAd1Fa9C5ErrorBody` | `act/errors/metadata_info_post_field_ad1_fa9_c5_error.py` |
 

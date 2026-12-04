@@ -109,9 +109,18 @@ from ..errors.companies_put_company_web_info3631_acf6_error import (
     CompaniesPutCompanyWebInfo3631Acf6ErrorBody,
     companies_put_company_web_info3631_acf6_error_mapper,
 )
-from ..models.act_web_api_models_address2 import ActWebApiModelsAddress2, ActWebApiModelsAddress2Dict
-from ..models.act_web_api_models_address3 import ActWebApiModelsAddress3, ActWebApiModelsAddress3Dict
-from ..models.act_web_api_models_address4 import ActWebApiModelsAddress4, ActWebApiModelsAddress4Dict
+from ..models.act_web_api_models_address_variant_suwimi import (
+    ActWebApiModelsAddressVariantSuwimi,
+    ActWebApiModelsAddressVariantSuwimiDict,
+)
+from ..models.act_web_api_models_address_variant_ubgfaa import (
+    ActWebApiModelsAddressVariantUbgfaa,
+    ActWebApiModelsAddressVariantUbgfaaDict,
+)
+from ..models.act_web_api_models_address_variant_wxdvxv import (
+    ActWebApiModelsAddressVariantWxdvxv,
+    ActWebApiModelsAddressVariantWxdvxvDict,
+)
 from ..models.act_web_api_models_companies_company import ActWebApiModelsCompaniesCompany
 from ..models.act_web_api_models_companies_sub_company import ActWebApiModelsCompaniesSubCompany
 from ..models.act_web_api_models_contacts_access_level import ActWebApiModelsContactsAccessLevel
@@ -132,7 +141,7 @@ class Companies:
         *,
         companies: list[str] | None = None,
         request_options: RequestOptionsOrDict | None = None,
-    ) -> Any:
+    ) -> dict[str, Any]:
         """Send a ``DELETE`` request.
 
         Args:
@@ -159,7 +168,7 @@ class Companies:
 
     def companies_delete_associated_companies_from_contact_f2_baec23(
         self, contact_id: str, company_id: str, *, request_options: RequestOptionsOrDict | None = None
-    ) -> Any:
+    ) -> dict[str, Any]:
         """Send a ``DELETE`` request.
 
         Args:
@@ -186,7 +195,7 @@ class Companies:
 
     def companies_delete_associated_companies_from_opportunity_5_a36_c037(
         self, opportunity_id: str, company_id: str, *, request_options: RequestOptionsOrDict | None = None
-    ) -> Any:
+    ) -> dict[str, Any]:
         """Send a ``DELETE`` request.
 
         Args:
@@ -216,7 +225,7 @@ class Companies:
         *,
         companies: list[str] | None = None,
         request_options: RequestOptionsOrDict | None = None,
-    ) -> Any:
+    ) -> dict[str, Any]:
         """Send a ``DELETE`` request.
 
         Args:
@@ -242,7 +251,7 @@ class Companies:
 
     def companies_delete_company_b5_d7_c6_b0(
         self, company_id: str, *, request_options: RequestOptionsOrDict | None = None
-    ) -> Any:
+    ) -> dict[str, Any]:
         """Send a ``DELETE`` request.
 
         Args:
@@ -478,8 +487,8 @@ class Companies:
         *,
         id_: str | None = None,
         name: str | None = None,
-        address: ActWebApiModelsAddress2 | ActWebApiModelsAddress2Dict | None = None,
-        billing_address: ActWebApiModelsAddress3 | ActWebApiModelsAddress3Dict | None = None,
+        address: ActWebApiModelsAddressVariantSuwimi | ActWebApiModelsAddressVariantSuwimiDict | None = None,
+        billing_address: ActWebApiModelsAddressVariantWxdvxv | ActWebApiModelsAddressVariantWxdvxvDict | None = None,
         description: str | None = None,
         division: str | None = None,
         fax: str | None = None,
@@ -499,7 +508,7 @@ class Companies:
         referred_by: str | None = None,
         region: str | None = None,
         revenue: float | None = None,
-        shipping_address: ActWebApiModelsAddress4 | ActWebApiModelsAddress4Dict | None = None,
+        shipping_address: ActWebApiModelsAddressVariantUbgfaa | ActWebApiModelsAddressVariantUbgfaaDict | None = None,
         sic_code: str | None = None,
         territory: str | None = None,
         ticker_symbol: str | None = None,
@@ -507,7 +516,7 @@ class Companies:
         toll_free_extension: str | None = None,
         website: str | None = None,
         record_manager_id: str | None = None,
-        custom_fields: dict[str, Any] | None = None,
+        custom_fields: dict[str, dict[str, Any]] | None = None,
         created: RFC3339DateTime | None = None,
         edited: RFC3339DateTime | None = None,
         edited_by: str | None = None,
@@ -619,8 +628,8 @@ class Companies:
         *,
         id_: str | None = None,
         name: str | None = None,
-        address: ActWebApiModelsAddress2 | ActWebApiModelsAddress2Dict | None = None,
-        billing_address: ActWebApiModelsAddress3 | ActWebApiModelsAddress3Dict | None = None,
+        address: ActWebApiModelsAddressVariantSuwimi | ActWebApiModelsAddressVariantSuwimiDict | None = None,
+        billing_address: ActWebApiModelsAddressVariantWxdvxv | ActWebApiModelsAddressVariantWxdvxvDict | None = None,
         description: str | None = None,
         division: str | None = None,
         fax: str | None = None,
@@ -640,7 +649,7 @@ class Companies:
         referred_by: str | None = None,
         region: str | None = None,
         revenue: float | None = None,
-        shipping_address: ActWebApiModelsAddress4 | ActWebApiModelsAddress4Dict | None = None,
+        shipping_address: ActWebApiModelsAddressVariantUbgfaa | ActWebApiModelsAddressVariantUbgfaaDict | None = None,
         sic_code: str | None = None,
         territory: str | None = None,
         ticker_symbol: str | None = None,
@@ -648,7 +657,7 @@ class Companies:
         toll_free_extension: str | None = None,
         website: str | None = None,
         record_manager_id: str | None = None,
-        custom_fields: dict[str, Any] | None = None,
+        custom_fields: dict[str, dict[str, Any]] | None = None,
         created: RFC3339DateTime | None = None,
         edited: RFC3339DateTime | None = None,
         edited_by: str | None = None,
@@ -939,8 +948,8 @@ class Companies:
         *,
         id_: str | None = None,
         name: str | None = None,
-        address: ActWebApiModelsAddress2 | ActWebApiModelsAddress2Dict | None = None,
-        billing_address: ActWebApiModelsAddress3 | ActWebApiModelsAddress3Dict | None = None,
+        address: ActWebApiModelsAddressVariantSuwimi | ActWebApiModelsAddressVariantSuwimiDict | None = None,
+        billing_address: ActWebApiModelsAddressVariantWxdvxv | ActWebApiModelsAddressVariantWxdvxvDict | None = None,
         description: str | None = None,
         division: str | None = None,
         fax: str | None = None,
@@ -960,7 +969,7 @@ class Companies:
         referred_by: str | None = None,
         region: str | None = None,
         revenue: float | None = None,
-        shipping_address: ActWebApiModelsAddress4 | ActWebApiModelsAddress4Dict | None = None,
+        shipping_address: ActWebApiModelsAddressVariantUbgfaa | ActWebApiModelsAddressVariantUbgfaaDict | None = None,
         sic_code: str | None = None,
         territory: str | None = None,
         ticker_symbol: str | None = None,
@@ -968,7 +977,7 @@ class Companies:
         toll_free_extension: str | None = None,
         website: str | None = None,
         record_manager_id: str | None = None,
-        custom_fields: dict[str, Any] | None = None,
+        custom_fields: dict[str, dict[str, Any]] | None = None,
         created: RFC3339DateTime | None = None,
         edited: RFC3339DateTime | None = None,
         edited_by: str | None = None,
@@ -1090,7 +1099,7 @@ class AsyncCompanies:
         *,
         companies: list[str] | None = None,
         request_options: AsyncRequestOptionsOrDict | None = None,
-    ) -> Any:
+    ) -> dict[str, Any]:
         """Send a ``DELETE`` request.
 
         Args:
@@ -1117,7 +1126,7 @@ class AsyncCompanies:
 
     async def companies_delete_associated_companies_from_contact_f2_baec23(
         self, contact_id: str, company_id: str, *, request_options: AsyncRequestOptionsOrDict | None = None
-    ) -> Any:
+    ) -> dict[str, Any]:
         """Send a ``DELETE`` request.
 
         Args:
@@ -1144,7 +1153,7 @@ class AsyncCompanies:
 
     async def companies_delete_associated_companies_from_opportunity_5_a36_c037(
         self, opportunity_id: str, company_id: str, *, request_options: AsyncRequestOptionsOrDict | None = None
-    ) -> Any:
+    ) -> dict[str, Any]:
         """Send a ``DELETE`` request.
 
         Args:
@@ -1174,7 +1183,7 @@ class AsyncCompanies:
         *,
         companies: list[str] | None = None,
         request_options: AsyncRequestOptionsOrDict | None = None,
-    ) -> Any:
+    ) -> dict[str, Any]:
         """Send a ``DELETE`` request.
 
         Args:
@@ -1200,7 +1209,7 @@ class AsyncCompanies:
 
     async def companies_delete_company_b5_d7_c6_b0(
         self, company_id: str, *, request_options: AsyncRequestOptionsOrDict | None = None
-    ) -> Any:
+    ) -> dict[str, Any]:
         """Send a ``DELETE`` request.
 
         Args:
@@ -1440,8 +1449,8 @@ class AsyncCompanies:
         *,
         id_: str | None = None,
         name: str | None = None,
-        address: ActWebApiModelsAddress2 | ActWebApiModelsAddress2Dict | None = None,
-        billing_address: ActWebApiModelsAddress3 | ActWebApiModelsAddress3Dict | None = None,
+        address: ActWebApiModelsAddressVariantSuwimi | ActWebApiModelsAddressVariantSuwimiDict | None = None,
+        billing_address: ActWebApiModelsAddressVariantWxdvxv | ActWebApiModelsAddressVariantWxdvxvDict | None = None,
         description: str | None = None,
         division: str | None = None,
         fax: str | None = None,
@@ -1461,7 +1470,7 @@ class AsyncCompanies:
         referred_by: str | None = None,
         region: str | None = None,
         revenue: float | None = None,
-        shipping_address: ActWebApiModelsAddress4 | ActWebApiModelsAddress4Dict | None = None,
+        shipping_address: ActWebApiModelsAddressVariantUbgfaa | ActWebApiModelsAddressVariantUbgfaaDict | None = None,
         sic_code: str | None = None,
         territory: str | None = None,
         ticker_symbol: str | None = None,
@@ -1469,7 +1478,7 @@ class AsyncCompanies:
         toll_free_extension: str | None = None,
         website: str | None = None,
         record_manager_id: str | None = None,
-        custom_fields: dict[str, Any] | None = None,
+        custom_fields: dict[str, dict[str, Any]] | None = None,
         created: RFC3339DateTime | None = None,
         edited: RFC3339DateTime | None = None,
         edited_by: str | None = None,
@@ -1581,8 +1590,8 @@ class AsyncCompanies:
         *,
         id_: str | None = None,
         name: str | None = None,
-        address: ActWebApiModelsAddress2 | ActWebApiModelsAddress2Dict | None = None,
-        billing_address: ActWebApiModelsAddress3 | ActWebApiModelsAddress3Dict | None = None,
+        address: ActWebApiModelsAddressVariantSuwimi | ActWebApiModelsAddressVariantSuwimiDict | None = None,
+        billing_address: ActWebApiModelsAddressVariantWxdvxv | ActWebApiModelsAddressVariantWxdvxvDict | None = None,
         description: str | None = None,
         division: str | None = None,
         fax: str | None = None,
@@ -1602,7 +1611,7 @@ class AsyncCompanies:
         referred_by: str | None = None,
         region: str | None = None,
         revenue: float | None = None,
-        shipping_address: ActWebApiModelsAddress4 | ActWebApiModelsAddress4Dict | None = None,
+        shipping_address: ActWebApiModelsAddressVariantUbgfaa | ActWebApiModelsAddressVariantUbgfaaDict | None = None,
         sic_code: str | None = None,
         territory: str | None = None,
         ticker_symbol: str | None = None,
@@ -1610,7 +1619,7 @@ class AsyncCompanies:
         toll_free_extension: str | None = None,
         website: str | None = None,
         record_manager_id: str | None = None,
-        custom_fields: dict[str, Any] | None = None,
+        custom_fields: dict[str, dict[str, Any]] | None = None,
         created: RFC3339DateTime | None = None,
         edited: RFC3339DateTime | None = None,
         edited_by: str | None = None,
@@ -1901,8 +1910,8 @@ class AsyncCompanies:
         *,
         id_: str | None = None,
         name: str | None = None,
-        address: ActWebApiModelsAddress2 | ActWebApiModelsAddress2Dict | None = None,
-        billing_address: ActWebApiModelsAddress3 | ActWebApiModelsAddress3Dict | None = None,
+        address: ActWebApiModelsAddressVariantSuwimi | ActWebApiModelsAddressVariantSuwimiDict | None = None,
+        billing_address: ActWebApiModelsAddressVariantWxdvxv | ActWebApiModelsAddressVariantWxdvxvDict | None = None,
         description: str | None = None,
         division: str | None = None,
         fax: str | None = None,
@@ -1922,7 +1931,7 @@ class AsyncCompanies:
         referred_by: str | None = None,
         region: str | None = None,
         revenue: float | None = None,
-        shipping_address: ActWebApiModelsAddress4 | ActWebApiModelsAddress4Dict | None = None,
+        shipping_address: ActWebApiModelsAddressVariantUbgfaa | ActWebApiModelsAddressVariantUbgfaaDict | None = None,
         sic_code: str | None = None,
         territory: str | None = None,
         ticker_symbol: str | None = None,
@@ -1930,7 +1939,7 @@ class AsyncCompanies:
         toll_free_extension: str | None = None,
         website: str | None = None,
         record_manager_id: str | None = None,
-        custom_fields: dict[str, Any] | None = None,
+        custom_fields: dict[str, dict[str, Any]] | None = None,
         created: RFC3339DateTime | None = None,
         edited: RFC3339DateTime | None = None,
         edited_by: str | None = None,
@@ -2049,7 +2058,7 @@ class CompaniesWithRawResponse(BaseRawResponse[RawClient, Server]):
         *,
         companies: list[str] | None = None,
         request_options: RequestOptionsOrDict | None = None,
-    ) -> ApiResult[Any, CompaniesDeleteAssociatedCompaniesFromContactE46F5427ErrorBody]:
+    ) -> ApiResult[dict[str, Any], CompaniesDeleteAssociatedCompaniesFromContactE46F5427ErrorBody]:
         """Send a ``DELETE`` request.
 
         Args:
@@ -2066,14 +2075,14 @@ class CompaniesWithRawResponse(BaseRawResponse[RawClient, Server]):
             path_params=[param[str]("contactId", contact_id)],
             headers=[param[UUID]("Idempotency-Key", uuid4())],
             body=form_body(param[list[str] | None]("companies", companies)),
-            decoder=json_decoder[Any],
+            decoder=json_decoder[dict[str, Any]],
             error_mapper=companies_delete_associated_companies_from_contact_e46_f5427_error_mapper,
             request_options=request_options,
         )
 
     def companies_delete_associated_companies_from_contact_f2_baec23(
         self, contact_id: str, company_id: str, *, request_options: RequestOptionsOrDict | None = None
-    ) -> ApiResult[Any, CompaniesDeleteAssociatedCompaniesFromContactF2Baec23ErrorBody]:
+    ) -> ApiResult[dict[str, Any], CompaniesDeleteAssociatedCompaniesFromContactF2Baec23ErrorBody]:
         """Send a ``DELETE`` request.
 
         Args:
@@ -2089,14 +2098,14 @@ class CompaniesWithRawResponse(BaseRawResponse[RawClient, Server]):
             url_template=self._server.default("/api/contacts/{contactId}/associated-companies/{companyId}"),
             path_params=[param[str]("contactId", contact_id), param[str]("companyId", company_id)],
             headers=[param[UUID]("Idempotency-Key", uuid4())],
-            decoder=json_decoder[Any],
+            decoder=json_decoder[dict[str, Any]],
             error_mapper=companies_delete_associated_companies_from_contact_f2_baec23_error_mapper,
             request_options=request_options,
         )
 
     def companies_delete_associated_companies_from_opportunity_5_a36_c037(
         self, opportunity_id: str, company_id: str, *, request_options: RequestOptionsOrDict | None = None
-    ) -> ApiResult[Any, CompaniesDeleteAssociatedCompaniesFromOpportunity5A36C037ErrorBody]:
+    ) -> ApiResult[dict[str, Any], CompaniesDeleteAssociatedCompaniesFromOpportunity5A36C037ErrorBody]:
         """Send a ``DELETE`` request.
 
         Args:
@@ -2112,7 +2121,7 @@ class CompaniesWithRawResponse(BaseRawResponse[RawClient, Server]):
             url_template=self._server.default("/api/opportunities/{opportunityId}/associated-companies/{companyId}"),
             path_params=[param[str]("opportunityId", opportunity_id), param[str]("companyId", company_id)],
             headers=[param[UUID]("Idempotency-Key", uuid4())],
-            decoder=json_decoder[Any],
+            decoder=json_decoder[dict[str, Any]],
             error_mapper=companies_delete_associated_companies_from_opportunity5_a36_c037_error_mapper,
             request_options=request_options,
         )
@@ -2123,7 +2132,7 @@ class CompaniesWithRawResponse(BaseRawResponse[RawClient, Server]):
         *,
         companies: list[str] | None = None,
         request_options: RequestOptionsOrDict | None = None,
-    ) -> ApiResult[Any, CompaniesDeleteAssociatedCompaniesFromOpportunityC7536000ErrorBody]:
+    ) -> ApiResult[dict[str, Any], CompaniesDeleteAssociatedCompaniesFromOpportunityC7536000ErrorBody]:
         """Send a ``DELETE`` request.
 
         Args:
@@ -2140,14 +2149,14 @@ class CompaniesWithRawResponse(BaseRawResponse[RawClient, Server]):
             path_params=[param[str]("opportunityId", opportunity_id)],
             headers=[param[UUID]("Idempotency-Key", uuid4())],
             body=form_body(param[list[str] | None]("companies", companies)),
-            decoder=json_decoder[Any],
+            decoder=json_decoder[dict[str, Any]],
             error_mapper=companies_delete_associated_companies_from_opportunity_c7536000_error_mapper,
             request_options=request_options,
         )
 
     def companies_delete_company_b5_d7_c6_b0(
         self, company_id: str, *, request_options: RequestOptionsOrDict | None = None
-    ) -> ApiResult[Any, CompaniesDeleteCompanyB5D7C6B0ErrorBody]:
+    ) -> ApiResult[dict[str, Any], CompaniesDeleteCompanyB5D7C6B0ErrorBody]:
         """Send a ``DELETE`` request.
 
         Args:
@@ -2162,7 +2171,7 @@ class CompaniesWithRawResponse(BaseRawResponse[RawClient, Server]):
             url_template=self._server.default("/api/companies/{companyId}"),
             path_params=[param[str]("companyId", company_id)],
             headers=[param[UUID]("Idempotency-Key", uuid4())],
-            decoder=json_decoder[Any],
+            decoder=json_decoder[dict[str, Any]],
             error_mapper=companies_delete_company_b5_d7_c6_b0_error_mapper,
             request_options=request_options,
         )
@@ -2363,8 +2372,8 @@ class CompaniesWithRawResponse(BaseRawResponse[RawClient, Server]):
         *,
         id_: str | None = None,
         name: str | None = None,
-        address: ActWebApiModelsAddress2 | ActWebApiModelsAddress2Dict | None = None,
-        billing_address: ActWebApiModelsAddress3 | ActWebApiModelsAddress3Dict | None = None,
+        address: ActWebApiModelsAddressVariantSuwimi | ActWebApiModelsAddressVariantSuwimiDict | None = None,
+        billing_address: ActWebApiModelsAddressVariantWxdvxv | ActWebApiModelsAddressVariantWxdvxvDict | None = None,
         description: str | None = None,
         division: str | None = None,
         fax: str | None = None,
@@ -2384,7 +2393,7 @@ class CompaniesWithRawResponse(BaseRawResponse[RawClient, Server]):
         referred_by: str | None = None,
         region: str | None = None,
         revenue: float | None = None,
-        shipping_address: ActWebApiModelsAddress4 | ActWebApiModelsAddress4Dict | None = None,
+        shipping_address: ActWebApiModelsAddressVariantUbgfaa | ActWebApiModelsAddressVariantUbgfaaDict | None = None,
         sic_code: str | None = None,
         territory: str | None = None,
         ticker_symbol: str | None = None,
@@ -2392,7 +2401,7 @@ class CompaniesWithRawResponse(BaseRawResponse[RawClient, Server]):
         toll_free_extension: str | None = None,
         website: str | None = None,
         record_manager_id: str | None = None,
-        custom_fields: dict[str, Any] | None = None,
+        custom_fields: dict[str, dict[str, Any]] | None = None,
         created: RFC3339DateTime | None = None,
         edited: RFC3339DateTime | None = None,
         edited_by: str | None = None,
@@ -2457,8 +2466,12 @@ class CompaniesWithRawResponse(BaseRawResponse[RawClient, Server]):
             body=form_body(
                 param[str | None]("id", id_),
                 param[str | None]("name", name),
-                param[ActWebApiModelsAddress2 | ActWebApiModelsAddress2Dict | None]("address", address),
-                param[ActWebApiModelsAddress3 | ActWebApiModelsAddress3Dict | None]("billingAddress", billing_address),
+                param[ActWebApiModelsAddressVariantSuwimi | ActWebApiModelsAddressVariantSuwimiDict | None](
+                    "address", address
+                ),
+                param[ActWebApiModelsAddressVariantWxdvxv | ActWebApiModelsAddressVariantWxdvxvDict | None](
+                    "billingAddress", billing_address
+                ),
                 param[str | None]("description", description),
                 param[str | None]("division", division),
                 param[str | None]("fax", fax),
@@ -2478,7 +2491,7 @@ class CompaniesWithRawResponse(BaseRawResponse[RawClient, Server]):
                 param[str | None]("referredBy", referred_by),
                 param[str | None]("region", region),
                 param[float | None]("revenue", revenue),
-                param[ActWebApiModelsAddress4 | ActWebApiModelsAddress4Dict | None](
+                param[ActWebApiModelsAddressVariantUbgfaa | ActWebApiModelsAddressVariantUbgfaaDict | None](
                     "shippingAddress", shipping_address
                 ),
                 param[str | None]("sicCode", sic_code),
@@ -2488,7 +2501,7 @@ class CompaniesWithRawResponse(BaseRawResponse[RawClient, Server]):
                 param[str | None]("tollFreeExtension", toll_free_extension),
                 param[str | None]("website", website),
                 param[str | None]("recordManagerID", record_manager_id),
-                param[dict[str, Any] | None]("customFields", custom_fields),
+                param[dict[str, dict[str, Any]] | None]("customFields", custom_fields),
                 param[RFC3339DateTime | None]("created", created),
                 param[RFC3339DateTime | None]("edited", edited),
                 param[str | None]("editedBy", edited_by),
@@ -2504,8 +2517,8 @@ class CompaniesWithRawResponse(BaseRawResponse[RawClient, Server]):
         *,
         id_: str | None = None,
         name: str | None = None,
-        address: ActWebApiModelsAddress2 | ActWebApiModelsAddress2Dict | None = None,
-        billing_address: ActWebApiModelsAddress3 | ActWebApiModelsAddress3Dict | None = None,
+        address: ActWebApiModelsAddressVariantSuwimi | ActWebApiModelsAddressVariantSuwimiDict | None = None,
+        billing_address: ActWebApiModelsAddressVariantWxdvxv | ActWebApiModelsAddressVariantWxdvxvDict | None = None,
         description: str | None = None,
         division: str | None = None,
         fax: str | None = None,
@@ -2525,7 +2538,7 @@ class CompaniesWithRawResponse(BaseRawResponse[RawClient, Server]):
         referred_by: str | None = None,
         region: str | None = None,
         revenue: float | None = None,
-        shipping_address: ActWebApiModelsAddress4 | ActWebApiModelsAddress4Dict | None = None,
+        shipping_address: ActWebApiModelsAddressVariantUbgfaa | ActWebApiModelsAddressVariantUbgfaaDict | None = None,
         sic_code: str | None = None,
         territory: str | None = None,
         ticker_symbol: str | None = None,
@@ -2533,7 +2546,7 @@ class CompaniesWithRawResponse(BaseRawResponse[RawClient, Server]):
         toll_free_extension: str | None = None,
         website: str | None = None,
         record_manager_id: str | None = None,
-        custom_fields: dict[str, Any] | None = None,
+        custom_fields: dict[str, dict[str, Any]] | None = None,
         created: RFC3339DateTime | None = None,
         edited: RFC3339DateTime | None = None,
         edited_by: str | None = None,
@@ -2596,8 +2609,12 @@ class CompaniesWithRawResponse(BaseRawResponse[RawClient, Server]):
             body=form_body(
                 param[str | None]("id", id_),
                 param[str | None]("name", name),
-                param[ActWebApiModelsAddress2 | ActWebApiModelsAddress2Dict | None]("address", address),
-                param[ActWebApiModelsAddress3 | ActWebApiModelsAddress3Dict | None]("billingAddress", billing_address),
+                param[ActWebApiModelsAddressVariantSuwimi | ActWebApiModelsAddressVariantSuwimiDict | None](
+                    "address", address
+                ),
+                param[ActWebApiModelsAddressVariantWxdvxv | ActWebApiModelsAddressVariantWxdvxvDict | None](
+                    "billingAddress", billing_address
+                ),
                 param[str | None]("description", description),
                 param[str | None]("division", division),
                 param[str | None]("fax", fax),
@@ -2617,7 +2634,7 @@ class CompaniesWithRawResponse(BaseRawResponse[RawClient, Server]):
                 param[str | None]("referredBy", referred_by),
                 param[str | None]("region", region),
                 param[float | None]("revenue", revenue),
-                param[ActWebApiModelsAddress4 | ActWebApiModelsAddress4Dict | None](
+                param[ActWebApiModelsAddressVariantUbgfaa | ActWebApiModelsAddressVariantUbgfaaDict | None](
                     "shippingAddress", shipping_address
                 ),
                 param[str | None]("sicCode", sic_code),
@@ -2627,7 +2644,7 @@ class CompaniesWithRawResponse(BaseRawResponse[RawClient, Server]):
                 param[str | None]("tollFreeExtension", toll_free_extension),
                 param[str | None]("website", website),
                 param[str | None]("recordManagerID", record_manager_id),
-                param[dict[str, Any] | None]("customFields", custom_fields),
+                param[dict[str, dict[str, Any]] | None]("customFields", custom_fields),
                 param[RFC3339DateTime | None]("created", created),
                 param[RFC3339DateTime | None]("edited", edited),
                 param[str | None]("editedBy", edited_by),
@@ -2817,8 +2834,8 @@ class CompaniesWithRawResponse(BaseRawResponse[RawClient, Server]):
         *,
         id_: str | None = None,
         name: str | None = None,
-        address: ActWebApiModelsAddress2 | ActWebApiModelsAddress2Dict | None = None,
-        billing_address: ActWebApiModelsAddress3 | ActWebApiModelsAddress3Dict | None = None,
+        address: ActWebApiModelsAddressVariantSuwimi | ActWebApiModelsAddressVariantSuwimiDict | None = None,
+        billing_address: ActWebApiModelsAddressVariantWxdvxv | ActWebApiModelsAddressVariantWxdvxvDict | None = None,
         description: str | None = None,
         division: str | None = None,
         fax: str | None = None,
@@ -2838,7 +2855,7 @@ class CompaniesWithRawResponse(BaseRawResponse[RawClient, Server]):
         referred_by: str | None = None,
         region: str | None = None,
         revenue: float | None = None,
-        shipping_address: ActWebApiModelsAddress4 | ActWebApiModelsAddress4Dict | None = None,
+        shipping_address: ActWebApiModelsAddressVariantUbgfaa | ActWebApiModelsAddressVariantUbgfaaDict | None = None,
         sic_code: str | None = None,
         territory: str | None = None,
         ticker_symbol: str | None = None,
@@ -2846,7 +2863,7 @@ class CompaniesWithRawResponse(BaseRawResponse[RawClient, Server]):
         toll_free_extension: str | None = None,
         website: str | None = None,
         record_manager_id: str | None = None,
-        custom_fields: dict[str, Any] | None = None,
+        custom_fields: dict[str, dict[str, Any]] | None = None,
         created: RFC3339DateTime | None = None,
         edited: RFC3339DateTime | None = None,
         edited_by: str | None = None,
@@ -2911,8 +2928,12 @@ class CompaniesWithRawResponse(BaseRawResponse[RawClient, Server]):
             body=form_body(
                 param[str | None]("id", id_),
                 param[str | None]("name", name),
-                param[ActWebApiModelsAddress2 | ActWebApiModelsAddress2Dict | None]("address", address),
-                param[ActWebApiModelsAddress3 | ActWebApiModelsAddress3Dict | None]("billingAddress", billing_address),
+                param[ActWebApiModelsAddressVariantSuwimi | ActWebApiModelsAddressVariantSuwimiDict | None](
+                    "address", address
+                ),
+                param[ActWebApiModelsAddressVariantWxdvxv | ActWebApiModelsAddressVariantWxdvxvDict | None](
+                    "billingAddress", billing_address
+                ),
                 param[str | None]("description", description),
                 param[str | None]("division", division),
                 param[str | None]("fax", fax),
@@ -2932,7 +2953,7 @@ class CompaniesWithRawResponse(BaseRawResponse[RawClient, Server]):
                 param[str | None]("referredBy", referred_by),
                 param[str | None]("region", region),
                 param[float | None]("revenue", revenue),
-                param[ActWebApiModelsAddress4 | ActWebApiModelsAddress4Dict | None](
+                param[ActWebApiModelsAddressVariantUbgfaa | ActWebApiModelsAddressVariantUbgfaaDict | None](
                     "shippingAddress", shipping_address
                 ),
                 param[str | None]("sicCode", sic_code),
@@ -2942,7 +2963,7 @@ class CompaniesWithRawResponse(BaseRawResponse[RawClient, Server]):
                 param[str | None]("tollFreeExtension", toll_free_extension),
                 param[str | None]("website", website),
                 param[str | None]("recordManagerID", record_manager_id),
-                param[dict[str, Any] | None]("customFields", custom_fields),
+                param[dict[str, dict[str, Any]] | None]("customFields", custom_fields),
                 param[RFC3339DateTime | None]("created", created),
                 param[RFC3339DateTime | None]("edited", edited),
                 param[str | None]("editedBy", edited_by),
@@ -2961,7 +2982,7 @@ class AsyncCompaniesWithRawResponse(BaseRawResponse[AsyncRawClient, Server]):
         *,
         companies: list[str] | None = None,
         request_options: AsyncRequestOptionsOrDict | None = None,
-    ) -> ApiResult[Any, CompaniesDeleteAssociatedCompaniesFromContactE46F5427ErrorBody]:
+    ) -> ApiResult[dict[str, Any], CompaniesDeleteAssociatedCompaniesFromContactE46F5427ErrorBody]:
         """Send a ``DELETE`` request.
 
         Args:
@@ -2978,14 +2999,14 @@ class AsyncCompaniesWithRawResponse(BaseRawResponse[AsyncRawClient, Server]):
             path_params=[param[str]("contactId", contact_id)],
             headers=[param[UUID]("Idempotency-Key", uuid4())],
             body=form_body(param[list[str] | None]("companies", companies)),
-            decoder=async_json_decoder[Any],
+            decoder=async_json_decoder[dict[str, Any]],
             error_mapper=companies_delete_associated_companies_from_contact_e46_f5427_error_mapper,
             request_options=request_options,
         )
 
     async def companies_delete_associated_companies_from_contact_f2_baec23(
         self, contact_id: str, company_id: str, *, request_options: AsyncRequestOptionsOrDict | None = None
-    ) -> ApiResult[Any, CompaniesDeleteAssociatedCompaniesFromContactF2Baec23ErrorBody]:
+    ) -> ApiResult[dict[str, Any], CompaniesDeleteAssociatedCompaniesFromContactF2Baec23ErrorBody]:
         """Send a ``DELETE`` request.
 
         Args:
@@ -3001,14 +3022,14 @@ class AsyncCompaniesWithRawResponse(BaseRawResponse[AsyncRawClient, Server]):
             url_template=self._server.default("/api/contacts/{contactId}/associated-companies/{companyId}"),
             path_params=[param[str]("contactId", contact_id), param[str]("companyId", company_id)],
             headers=[param[UUID]("Idempotency-Key", uuid4())],
-            decoder=async_json_decoder[Any],
+            decoder=async_json_decoder[dict[str, Any]],
             error_mapper=companies_delete_associated_companies_from_contact_f2_baec23_error_mapper,
             request_options=request_options,
         )
 
     async def companies_delete_associated_companies_from_opportunity_5_a36_c037(
         self, opportunity_id: str, company_id: str, *, request_options: AsyncRequestOptionsOrDict | None = None
-    ) -> ApiResult[Any, CompaniesDeleteAssociatedCompaniesFromOpportunity5A36C037ErrorBody]:
+    ) -> ApiResult[dict[str, Any], CompaniesDeleteAssociatedCompaniesFromOpportunity5A36C037ErrorBody]:
         """Send a ``DELETE`` request.
 
         Args:
@@ -3024,7 +3045,7 @@ class AsyncCompaniesWithRawResponse(BaseRawResponse[AsyncRawClient, Server]):
             url_template=self._server.default("/api/opportunities/{opportunityId}/associated-companies/{companyId}"),
             path_params=[param[str]("opportunityId", opportunity_id), param[str]("companyId", company_id)],
             headers=[param[UUID]("Idempotency-Key", uuid4())],
-            decoder=async_json_decoder[Any],
+            decoder=async_json_decoder[dict[str, Any]],
             error_mapper=companies_delete_associated_companies_from_opportunity5_a36_c037_error_mapper,
             request_options=request_options,
         )
@@ -3035,7 +3056,7 @@ class AsyncCompaniesWithRawResponse(BaseRawResponse[AsyncRawClient, Server]):
         *,
         companies: list[str] | None = None,
         request_options: AsyncRequestOptionsOrDict | None = None,
-    ) -> ApiResult[Any, CompaniesDeleteAssociatedCompaniesFromOpportunityC7536000ErrorBody]:
+    ) -> ApiResult[dict[str, Any], CompaniesDeleteAssociatedCompaniesFromOpportunityC7536000ErrorBody]:
         """Send a ``DELETE`` request.
 
         Args:
@@ -3052,14 +3073,14 @@ class AsyncCompaniesWithRawResponse(BaseRawResponse[AsyncRawClient, Server]):
             path_params=[param[str]("opportunityId", opportunity_id)],
             headers=[param[UUID]("Idempotency-Key", uuid4())],
             body=form_body(param[list[str] | None]("companies", companies)),
-            decoder=async_json_decoder[Any],
+            decoder=async_json_decoder[dict[str, Any]],
             error_mapper=companies_delete_associated_companies_from_opportunity_c7536000_error_mapper,
             request_options=request_options,
         )
 
     async def companies_delete_company_b5_d7_c6_b0(
         self, company_id: str, *, request_options: AsyncRequestOptionsOrDict | None = None
-    ) -> ApiResult[Any, CompaniesDeleteCompanyB5D7C6B0ErrorBody]:
+    ) -> ApiResult[dict[str, Any], CompaniesDeleteCompanyB5D7C6B0ErrorBody]:
         """Send a ``DELETE`` request.
 
         Args:
@@ -3074,7 +3095,7 @@ class AsyncCompaniesWithRawResponse(BaseRawResponse[AsyncRawClient, Server]):
             url_template=self._server.default("/api/companies/{companyId}"),
             path_params=[param[str]("companyId", company_id)],
             headers=[param[UUID]("Idempotency-Key", uuid4())],
-            decoder=async_json_decoder[Any],
+            decoder=async_json_decoder[dict[str, Any]],
             error_mapper=companies_delete_company_b5_d7_c6_b0_error_mapper,
             request_options=request_options,
         )
@@ -3275,8 +3296,8 @@ class AsyncCompaniesWithRawResponse(BaseRawResponse[AsyncRawClient, Server]):
         *,
         id_: str | None = None,
         name: str | None = None,
-        address: ActWebApiModelsAddress2 | ActWebApiModelsAddress2Dict | None = None,
-        billing_address: ActWebApiModelsAddress3 | ActWebApiModelsAddress3Dict | None = None,
+        address: ActWebApiModelsAddressVariantSuwimi | ActWebApiModelsAddressVariantSuwimiDict | None = None,
+        billing_address: ActWebApiModelsAddressVariantWxdvxv | ActWebApiModelsAddressVariantWxdvxvDict | None = None,
         description: str | None = None,
         division: str | None = None,
         fax: str | None = None,
@@ -3296,7 +3317,7 @@ class AsyncCompaniesWithRawResponse(BaseRawResponse[AsyncRawClient, Server]):
         referred_by: str | None = None,
         region: str | None = None,
         revenue: float | None = None,
-        shipping_address: ActWebApiModelsAddress4 | ActWebApiModelsAddress4Dict | None = None,
+        shipping_address: ActWebApiModelsAddressVariantUbgfaa | ActWebApiModelsAddressVariantUbgfaaDict | None = None,
         sic_code: str | None = None,
         territory: str | None = None,
         ticker_symbol: str | None = None,
@@ -3304,7 +3325,7 @@ class AsyncCompaniesWithRawResponse(BaseRawResponse[AsyncRawClient, Server]):
         toll_free_extension: str | None = None,
         website: str | None = None,
         record_manager_id: str | None = None,
-        custom_fields: dict[str, Any] | None = None,
+        custom_fields: dict[str, dict[str, Any]] | None = None,
         created: RFC3339DateTime | None = None,
         edited: RFC3339DateTime | None = None,
         edited_by: str | None = None,
@@ -3369,8 +3390,12 @@ class AsyncCompaniesWithRawResponse(BaseRawResponse[AsyncRawClient, Server]):
             body=form_body(
                 param[str | None]("id", id_),
                 param[str | None]("name", name),
-                param[ActWebApiModelsAddress2 | ActWebApiModelsAddress2Dict | None]("address", address),
-                param[ActWebApiModelsAddress3 | ActWebApiModelsAddress3Dict | None]("billingAddress", billing_address),
+                param[ActWebApiModelsAddressVariantSuwimi | ActWebApiModelsAddressVariantSuwimiDict | None](
+                    "address", address
+                ),
+                param[ActWebApiModelsAddressVariantWxdvxv | ActWebApiModelsAddressVariantWxdvxvDict | None](
+                    "billingAddress", billing_address
+                ),
                 param[str | None]("description", description),
                 param[str | None]("division", division),
                 param[str | None]("fax", fax),
@@ -3390,7 +3415,7 @@ class AsyncCompaniesWithRawResponse(BaseRawResponse[AsyncRawClient, Server]):
                 param[str | None]("referredBy", referred_by),
                 param[str | None]("region", region),
                 param[float | None]("revenue", revenue),
-                param[ActWebApiModelsAddress4 | ActWebApiModelsAddress4Dict | None](
+                param[ActWebApiModelsAddressVariantUbgfaa | ActWebApiModelsAddressVariantUbgfaaDict | None](
                     "shippingAddress", shipping_address
                 ),
                 param[str | None]("sicCode", sic_code),
@@ -3400,7 +3425,7 @@ class AsyncCompaniesWithRawResponse(BaseRawResponse[AsyncRawClient, Server]):
                 param[str | None]("tollFreeExtension", toll_free_extension),
                 param[str | None]("website", website),
                 param[str | None]("recordManagerID", record_manager_id),
-                param[dict[str, Any] | None]("customFields", custom_fields),
+                param[dict[str, dict[str, Any]] | None]("customFields", custom_fields),
                 param[RFC3339DateTime | None]("created", created),
                 param[RFC3339DateTime | None]("edited", edited),
                 param[str | None]("editedBy", edited_by),
@@ -3416,8 +3441,8 @@ class AsyncCompaniesWithRawResponse(BaseRawResponse[AsyncRawClient, Server]):
         *,
         id_: str | None = None,
         name: str | None = None,
-        address: ActWebApiModelsAddress2 | ActWebApiModelsAddress2Dict | None = None,
-        billing_address: ActWebApiModelsAddress3 | ActWebApiModelsAddress3Dict | None = None,
+        address: ActWebApiModelsAddressVariantSuwimi | ActWebApiModelsAddressVariantSuwimiDict | None = None,
+        billing_address: ActWebApiModelsAddressVariantWxdvxv | ActWebApiModelsAddressVariantWxdvxvDict | None = None,
         description: str | None = None,
         division: str | None = None,
         fax: str | None = None,
@@ -3437,7 +3462,7 @@ class AsyncCompaniesWithRawResponse(BaseRawResponse[AsyncRawClient, Server]):
         referred_by: str | None = None,
         region: str | None = None,
         revenue: float | None = None,
-        shipping_address: ActWebApiModelsAddress4 | ActWebApiModelsAddress4Dict | None = None,
+        shipping_address: ActWebApiModelsAddressVariantUbgfaa | ActWebApiModelsAddressVariantUbgfaaDict | None = None,
         sic_code: str | None = None,
         territory: str | None = None,
         ticker_symbol: str | None = None,
@@ -3445,7 +3470,7 @@ class AsyncCompaniesWithRawResponse(BaseRawResponse[AsyncRawClient, Server]):
         toll_free_extension: str | None = None,
         website: str | None = None,
         record_manager_id: str | None = None,
-        custom_fields: dict[str, Any] | None = None,
+        custom_fields: dict[str, dict[str, Any]] | None = None,
         created: RFC3339DateTime | None = None,
         edited: RFC3339DateTime | None = None,
         edited_by: str | None = None,
@@ -3508,8 +3533,12 @@ class AsyncCompaniesWithRawResponse(BaseRawResponse[AsyncRawClient, Server]):
             body=form_body(
                 param[str | None]("id", id_),
                 param[str | None]("name", name),
-                param[ActWebApiModelsAddress2 | ActWebApiModelsAddress2Dict | None]("address", address),
-                param[ActWebApiModelsAddress3 | ActWebApiModelsAddress3Dict | None]("billingAddress", billing_address),
+                param[ActWebApiModelsAddressVariantSuwimi | ActWebApiModelsAddressVariantSuwimiDict | None](
+                    "address", address
+                ),
+                param[ActWebApiModelsAddressVariantWxdvxv | ActWebApiModelsAddressVariantWxdvxvDict | None](
+                    "billingAddress", billing_address
+                ),
                 param[str | None]("description", description),
                 param[str | None]("division", division),
                 param[str | None]("fax", fax),
@@ -3529,7 +3558,7 @@ class AsyncCompaniesWithRawResponse(BaseRawResponse[AsyncRawClient, Server]):
                 param[str | None]("referredBy", referred_by),
                 param[str | None]("region", region),
                 param[float | None]("revenue", revenue),
-                param[ActWebApiModelsAddress4 | ActWebApiModelsAddress4Dict | None](
+                param[ActWebApiModelsAddressVariantUbgfaa | ActWebApiModelsAddressVariantUbgfaaDict | None](
                     "shippingAddress", shipping_address
                 ),
                 param[str | None]("sicCode", sic_code),
@@ -3539,7 +3568,7 @@ class AsyncCompaniesWithRawResponse(BaseRawResponse[AsyncRawClient, Server]):
                 param[str | None]("tollFreeExtension", toll_free_extension),
                 param[str | None]("website", website),
                 param[str | None]("recordManagerID", record_manager_id),
-                param[dict[str, Any] | None]("customFields", custom_fields),
+                param[dict[str, dict[str, Any]] | None]("customFields", custom_fields),
                 param[RFC3339DateTime | None]("created", created),
                 param[RFC3339DateTime | None]("edited", edited),
                 param[str | None]("editedBy", edited_by),
@@ -3729,8 +3758,8 @@ class AsyncCompaniesWithRawResponse(BaseRawResponse[AsyncRawClient, Server]):
         *,
         id_: str | None = None,
         name: str | None = None,
-        address: ActWebApiModelsAddress2 | ActWebApiModelsAddress2Dict | None = None,
-        billing_address: ActWebApiModelsAddress3 | ActWebApiModelsAddress3Dict | None = None,
+        address: ActWebApiModelsAddressVariantSuwimi | ActWebApiModelsAddressVariantSuwimiDict | None = None,
+        billing_address: ActWebApiModelsAddressVariantWxdvxv | ActWebApiModelsAddressVariantWxdvxvDict | None = None,
         description: str | None = None,
         division: str | None = None,
         fax: str | None = None,
@@ -3750,7 +3779,7 @@ class AsyncCompaniesWithRawResponse(BaseRawResponse[AsyncRawClient, Server]):
         referred_by: str | None = None,
         region: str | None = None,
         revenue: float | None = None,
-        shipping_address: ActWebApiModelsAddress4 | ActWebApiModelsAddress4Dict | None = None,
+        shipping_address: ActWebApiModelsAddressVariantUbgfaa | ActWebApiModelsAddressVariantUbgfaaDict | None = None,
         sic_code: str | None = None,
         territory: str | None = None,
         ticker_symbol: str | None = None,
@@ -3758,7 +3787,7 @@ class AsyncCompaniesWithRawResponse(BaseRawResponse[AsyncRawClient, Server]):
         toll_free_extension: str | None = None,
         website: str | None = None,
         record_manager_id: str | None = None,
-        custom_fields: dict[str, Any] | None = None,
+        custom_fields: dict[str, dict[str, Any]] | None = None,
         created: RFC3339DateTime | None = None,
         edited: RFC3339DateTime | None = None,
         edited_by: str | None = None,
@@ -3823,8 +3852,12 @@ class AsyncCompaniesWithRawResponse(BaseRawResponse[AsyncRawClient, Server]):
             body=form_body(
                 param[str | None]("id", id_),
                 param[str | None]("name", name),
-                param[ActWebApiModelsAddress2 | ActWebApiModelsAddress2Dict | None]("address", address),
-                param[ActWebApiModelsAddress3 | ActWebApiModelsAddress3Dict | None]("billingAddress", billing_address),
+                param[ActWebApiModelsAddressVariantSuwimi | ActWebApiModelsAddressVariantSuwimiDict | None](
+                    "address", address
+                ),
+                param[ActWebApiModelsAddressVariantWxdvxv | ActWebApiModelsAddressVariantWxdvxvDict | None](
+                    "billingAddress", billing_address
+                ),
                 param[str | None]("description", description),
                 param[str | None]("division", division),
                 param[str | None]("fax", fax),
@@ -3844,7 +3877,7 @@ class AsyncCompaniesWithRawResponse(BaseRawResponse[AsyncRawClient, Server]):
                 param[str | None]("referredBy", referred_by),
                 param[str | None]("region", region),
                 param[float | None]("revenue", revenue),
-                param[ActWebApiModelsAddress4 | ActWebApiModelsAddress4Dict | None](
+                param[ActWebApiModelsAddressVariantUbgfaa | ActWebApiModelsAddressVariantUbgfaaDict | None](
                     "shippingAddress", shipping_address
                 ),
                 param[str | None]("sicCode", sic_code),
@@ -3854,7 +3887,7 @@ class AsyncCompaniesWithRawResponse(BaseRawResponse[AsyncRawClient, Server]):
                 param[str | None]("tollFreeExtension", toll_free_extension),
                 param[str | None]("website", website),
                 param[str | None]("recordManagerID", record_manager_id),
-                param[dict[str, Any] | None]("customFields", custom_fields),
+                param[dict[str, dict[str, Any]] | None]("customFields", custom_fields),
                 param[RFC3339DateTime | None]("created", created),
                 param[RFC3339DateTime | None]("edited", edited),
                 param[str | None]("editedBy", edited_by),

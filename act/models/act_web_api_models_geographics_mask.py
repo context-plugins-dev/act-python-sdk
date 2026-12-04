@@ -4,9 +4,9 @@ from pydantic import Field
 from typing_extensions import NotRequired, TypedDict
 
 from ..core import UNSET, Optional, SdkBaseModel
-from .act_web_api_models_geographics_country1 import (
-    ActWebApiModelsGeographicsCountry1,
-    ActWebApiModelsGeographicsCountry1Dict,
+from .act_web_api_models_geographics_country_act_web_api_models_geographics_mask import (
+    ActWebApiModelsGeographicsCountryActWebApiModelsGeographicsMask,
+    ActWebApiModelsGeographicsCountryActWebApiModelsGeographicsMaskDict,
 )
 
 
@@ -14,7 +14,7 @@ class ActWebApiModelsGeographicsMask(SdkBaseModel):
     id: Optional[str] = UNSET
     """The unique identifier (id) for this phone format mask."""
 
-    country: Optional[ActWebApiModelsGeographicsCountry1] = UNSET
+    country: Optional[ActWebApiModelsGeographicsCountryActWebApiModelsGeographicsMask] = UNSET
     """A territory where this phone format mask is uses."""
 
     default: Optional[bool] = UNSET
@@ -29,7 +29,7 @@ class ActWebApiModelsGeographicsMask(SdkBaseModel):
 
 class ActWebApiModelsGeographicsMaskDict(TypedDict):
     id: NotRequired[str]
-    country: NotRequired[ActWebApiModelsGeographicsCountry1Dict]
+    country: NotRequired[ActWebApiModelsGeographicsCountryActWebApiModelsGeographicsMaskDict]
     default: NotRequired[bool]
     format: NotRequired[str]
     is_active: NotRequired[bool]

@@ -12,8 +12,8 @@ Each `###` block is one operation and assumes `sdk-map.md` is loaded: blocks omi
 - **Signature**: `def task_types_delete_aa10_e002(id_: int, *, request_options: RequestOptionsOrDict | None = None)`
   - required, positional: `id_`
 - **Params**: `id_` — path `id`
-- **Returns (parsed)**: `Any`
-- **Returns (raw)**: `ApiResult[Any, TaskTypesDeleteAa10E002ErrorBody]`
+- **Returns (parsed)**: `dict[str, Any]`
+- **Returns (raw)**: `ApiResult[dict[str, Any], TaskTypesDeleteAa10E002ErrorBody]`
 - **Error**: `TaskTypesDeleteAa10E002ErrorBody` — **Case A (typed)**
 - **Error arms**: `RawError` [400, 401, 404, 500, anything unmapped]
 

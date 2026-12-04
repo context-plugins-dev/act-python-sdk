@@ -45,16 +45,16 @@ from ..errors.secondary_contacts_put_promote_baf24408_error import (
     SecondaryContactsPutPromoteBaf24408ErrorBody,
     secondary_contacts_put_promote_baf24408_error_mapper,
 )
-from ..models.act_web_api_models_address1_act_web_api_secondary_contacts_api import (
-    ActWebApiModelsAddress1ActWebApiSecondaryContactsApi,
-    ActWebApiModelsAddress1ActWebApiSecondaryContactsApiDict,
+from ..models.act_web_api_models_address_variant_bhwthg import (
+    ActWebApiModelsAddressVariantBhwthg,
+    ActWebApiModelsAddressVariantBhwthgDict,
 )
-from ..models.act_web_api_models_address2_act_web_api_secondary_contacts_api import (
-    ActWebApiModelsAddress2ActWebApiSecondaryContactsApi,
-    ActWebApiModelsAddress2ActWebApiSecondaryContactsApiDict,
+from ..models.act_web_api_models_address_variant_hnjfvw import (
+    ActWebApiModelsAddressVariantHnjfvw,
+    ActWebApiModelsAddressVariantHnjfvwDict,
 )
-from ..models.act_web_api_models_contacts_contact_act_web_api_secondary_contacts_api import (
-    ActWebApiModelsContactsContactActWebApiSecondaryContactsApi,
+from ..models.act_web_api_models_contacts_contact_act_web_api_contacts_api import (
+    ActWebApiModelsContactsContactActWebApiContactsApi,
 )
 from ..models.enums.phone_format import PhoneFormatOrStr
 from ..server.server import Server
@@ -66,7 +66,7 @@ class SecondaryContacts:
 
     def secondary_contacts_delete_33369209(
         self, contact_id: str, id_: str, *, request_options: RequestOptionsOrDict | None = None
-    ) -> Any:
+    ) -> dict[str, Any]:
         """Send a ``DELETE`` request.
 
         Args:
@@ -96,7 +96,7 @@ class SecondaryContacts:
         *,
         phone_format: PhoneFormatOrStr | None = None,
         request_options: RequestOptionsOrDict | None = None,
-    ) -> ActWebApiModelsContactsContactActWebApiSecondaryContactsApi:
+    ) -> ActWebApiModelsContactsContactActWebApiContactsApi:
         """Send a ``GET`` request.
 
         Args:
@@ -127,7 +127,7 @@ class SecondaryContacts:
         *,
         phone_format: PhoneFormatOrStr | None = None,
         request_options: RequestOptionsOrDict | None = None,
-    ) -> list[ActWebApiModelsContactsContactActWebApiSecondaryContactsApi]:
+    ) -> list[ActWebApiModelsContactsContactActWebApiContactsApi]:
         """Send a ``GET`` request.
 
         Args:
@@ -189,11 +189,7 @@ class SecondaryContacts:
         personal_email_address: str | None = None,
         website: str | None = None,
         birthday: RFC3339DateTime | None = None,
-        business_address: (
-            ActWebApiModelsAddress1ActWebApiSecondaryContactsApi
-            | ActWebApiModelsAddress1ActWebApiSecondaryContactsApiDict
-            | None
-        ) = None,
+        business_address: ActWebApiModelsAddressVariantHnjfvw | ActWebApiModelsAddressVariantHnjfvwDict | None = None,
         business_phone: str | None = None,
         business_extension: str | None = None,
         business_country_code: int | None = None,
@@ -206,11 +202,7 @@ class SecondaryContacts:
         fax_extension: str | None = None,
         fax_country_code: int | None = None,
         fax_mask_format: str | None = None,
-        home_address: (
-            ActWebApiModelsAddress2ActWebApiSecondaryContactsApi
-            | ActWebApiModelsAddress2ActWebApiSecondaryContactsApiDict
-            | None
-        ) = None,
+        home_address: ActWebApiModelsAddressVariantBhwthg | ActWebApiModelsAddressVariantBhwthgDict | None = None,
         home_phone: str | None = None,
         home_extension: str | None = None,
         home_country_code: int | None = None,
@@ -228,13 +220,13 @@ class SecondaryContacts:
         record_manager_id: str | None = None,
         quickbooks_id: str | None = None,
         nylas_contact_id: str | None = None,
-        custom_fields: dict[str, Any] | None = None,
+        custom_fields: dict[str, dict[str, Any]] | None = None,
         created: RFC3339DateTime | None = None,
         edited: RFC3339DateTime | None = None,
         edited_by: str | None = None,
         record_manager: str | None = None,
         request_options: RequestOptionsOrDict | None = None,
-    ) -> ActWebApiModelsContactsContactActWebApiSecondaryContactsApi:
+    ) -> ActWebApiModelsContactsContactActWebApiContactsApi:
         """Send a ``PATCH`` request.
 
         Args:
@@ -443,11 +435,7 @@ class SecondaryContacts:
         personal_email_address: str | None = None,
         website: str | None = None,
         birthday: RFC3339DateTime | None = None,
-        business_address: (
-            ActWebApiModelsAddress1ActWebApiSecondaryContactsApi
-            | ActWebApiModelsAddress1ActWebApiSecondaryContactsApiDict
-            | None
-        ) = None,
+        business_address: ActWebApiModelsAddressVariantHnjfvw | ActWebApiModelsAddressVariantHnjfvwDict | None = None,
         business_phone: str | None = None,
         business_extension: str | None = None,
         business_country_code: int | None = None,
@@ -460,11 +448,7 @@ class SecondaryContacts:
         fax_extension: str | None = None,
         fax_country_code: int | None = None,
         fax_mask_format: str | None = None,
-        home_address: (
-            ActWebApiModelsAddress2ActWebApiSecondaryContactsApi
-            | ActWebApiModelsAddress2ActWebApiSecondaryContactsApiDict
-            | None
-        ) = None,
+        home_address: ActWebApiModelsAddressVariantBhwthg | ActWebApiModelsAddressVariantBhwthgDict | None = None,
         home_phone: str | None = None,
         home_extension: str | None = None,
         home_country_code: int | None = None,
@@ -482,13 +466,13 @@ class SecondaryContacts:
         record_manager_id: str | None = None,
         quickbooks_id: str | None = None,
         nylas_contact_id: str | None = None,
-        custom_fields: dict[str, Any] | None = None,
+        custom_fields: dict[str, dict[str, Any]] | None = None,
         created: RFC3339DateTime | None = None,
         edited: RFC3339DateTime | None = None,
         edited_by: str | None = None,
         record_manager: str | None = None,
         request_options: RequestOptionsOrDict | None = None,
-    ) -> ActWebApiModelsContactsContactActWebApiSecondaryContactsApi:
+    ) -> ActWebApiModelsContactsContactActWebApiContactsApi:
         """Send a ``POST`` request.
 
         Args:
@@ -658,7 +642,7 @@ class SecondaryContacts:
 
     def secondary_contacts_put_promote_baf24408(
         self, contact_id: str, id_: str, *, request_options: RequestOptionsOrDict | None = None
-    ) -> Any:
+    ) -> dict[str, Any]:
         """Send a ``PUT`` request.
 
         Args:
@@ -722,11 +706,7 @@ class SecondaryContacts:
         personal_email_address: str | None = None,
         website: str | None = None,
         birthday: RFC3339DateTime | None = None,
-        business_address: (
-            ActWebApiModelsAddress1ActWebApiSecondaryContactsApi
-            | ActWebApiModelsAddress1ActWebApiSecondaryContactsApiDict
-            | None
-        ) = None,
+        business_address: ActWebApiModelsAddressVariantHnjfvw | ActWebApiModelsAddressVariantHnjfvwDict | None = None,
         business_phone: str | None = None,
         business_extension: str | None = None,
         business_country_code: int | None = None,
@@ -739,11 +719,7 @@ class SecondaryContacts:
         fax_extension: str | None = None,
         fax_country_code: int | None = None,
         fax_mask_format: str | None = None,
-        home_address: (
-            ActWebApiModelsAddress2ActWebApiSecondaryContactsApi
-            | ActWebApiModelsAddress2ActWebApiSecondaryContactsApiDict
-            | None
-        ) = None,
+        home_address: ActWebApiModelsAddressVariantBhwthg | ActWebApiModelsAddressVariantBhwthgDict | None = None,
         home_phone: str | None = None,
         home_extension: str | None = None,
         home_country_code: int | None = None,
@@ -761,13 +737,13 @@ class SecondaryContacts:
         record_manager_id: str | None = None,
         quickbooks_id: str | None = None,
         nylas_contact_id: str | None = None,
-        custom_fields: dict[str, Any] | None = None,
+        custom_fields: dict[str, dict[str, Any]] | None = None,
         created: RFC3339DateTime | None = None,
         edited: RFC3339DateTime | None = None,
         edited_by: str | None = None,
         record_manager: str | None = None,
         request_options: RequestOptionsOrDict | None = None,
-    ) -> ActWebApiModelsContactsContactActWebApiSecondaryContactsApi:
+    ) -> ActWebApiModelsContactsContactActWebApiContactsApi:
         """Send a ``PUT`` request.
 
         Args:
@@ -948,7 +924,7 @@ class AsyncSecondaryContacts:
 
     async def secondary_contacts_delete_33369209(
         self, contact_id: str, id_: str, *, request_options: AsyncRequestOptionsOrDict | None = None
-    ) -> Any:
+    ) -> dict[str, Any]:
         """Send a ``DELETE`` request.
 
         Args:
@@ -980,7 +956,7 @@ class AsyncSecondaryContacts:
         *,
         phone_format: PhoneFormatOrStr | None = None,
         request_options: AsyncRequestOptionsOrDict | None = None,
-    ) -> ActWebApiModelsContactsContactActWebApiSecondaryContactsApi:
+    ) -> ActWebApiModelsContactsContactActWebApiContactsApi:
         """Send a ``GET`` request.
 
         Args:
@@ -1011,7 +987,7 @@ class AsyncSecondaryContacts:
         *,
         phone_format: PhoneFormatOrStr | None = None,
         request_options: AsyncRequestOptionsOrDict | None = None,
-    ) -> list[ActWebApiModelsContactsContactActWebApiSecondaryContactsApi]:
+    ) -> list[ActWebApiModelsContactsContactActWebApiContactsApi]:
         """Send a ``GET`` request.
 
         Args:
@@ -1073,11 +1049,7 @@ class AsyncSecondaryContacts:
         personal_email_address: str | None = None,
         website: str | None = None,
         birthday: RFC3339DateTime | None = None,
-        business_address: (
-            ActWebApiModelsAddress1ActWebApiSecondaryContactsApi
-            | ActWebApiModelsAddress1ActWebApiSecondaryContactsApiDict
-            | None
-        ) = None,
+        business_address: ActWebApiModelsAddressVariantHnjfvw | ActWebApiModelsAddressVariantHnjfvwDict | None = None,
         business_phone: str | None = None,
         business_extension: str | None = None,
         business_country_code: int | None = None,
@@ -1090,11 +1062,7 @@ class AsyncSecondaryContacts:
         fax_extension: str | None = None,
         fax_country_code: int | None = None,
         fax_mask_format: str | None = None,
-        home_address: (
-            ActWebApiModelsAddress2ActWebApiSecondaryContactsApi
-            | ActWebApiModelsAddress2ActWebApiSecondaryContactsApiDict
-            | None
-        ) = None,
+        home_address: ActWebApiModelsAddressVariantBhwthg | ActWebApiModelsAddressVariantBhwthgDict | None = None,
         home_phone: str | None = None,
         home_extension: str | None = None,
         home_country_code: int | None = None,
@@ -1112,13 +1080,13 @@ class AsyncSecondaryContacts:
         record_manager_id: str | None = None,
         quickbooks_id: str | None = None,
         nylas_contact_id: str | None = None,
-        custom_fields: dict[str, Any] | None = None,
+        custom_fields: dict[str, dict[str, Any]] | None = None,
         created: RFC3339DateTime | None = None,
         edited: RFC3339DateTime | None = None,
         edited_by: str | None = None,
         record_manager: str | None = None,
         request_options: AsyncRequestOptionsOrDict | None = None,
-    ) -> ActWebApiModelsContactsContactActWebApiSecondaryContactsApi:
+    ) -> ActWebApiModelsContactsContactActWebApiContactsApi:
         """Send a ``PATCH`` request.
 
         Args:
@@ -1327,11 +1295,7 @@ class AsyncSecondaryContacts:
         personal_email_address: str | None = None,
         website: str | None = None,
         birthday: RFC3339DateTime | None = None,
-        business_address: (
-            ActWebApiModelsAddress1ActWebApiSecondaryContactsApi
-            | ActWebApiModelsAddress1ActWebApiSecondaryContactsApiDict
-            | None
-        ) = None,
+        business_address: ActWebApiModelsAddressVariantHnjfvw | ActWebApiModelsAddressVariantHnjfvwDict | None = None,
         business_phone: str | None = None,
         business_extension: str | None = None,
         business_country_code: int | None = None,
@@ -1344,11 +1308,7 @@ class AsyncSecondaryContacts:
         fax_extension: str | None = None,
         fax_country_code: int | None = None,
         fax_mask_format: str | None = None,
-        home_address: (
-            ActWebApiModelsAddress2ActWebApiSecondaryContactsApi
-            | ActWebApiModelsAddress2ActWebApiSecondaryContactsApiDict
-            | None
-        ) = None,
+        home_address: ActWebApiModelsAddressVariantBhwthg | ActWebApiModelsAddressVariantBhwthgDict | None = None,
         home_phone: str | None = None,
         home_extension: str | None = None,
         home_country_code: int | None = None,
@@ -1366,13 +1326,13 @@ class AsyncSecondaryContacts:
         record_manager_id: str | None = None,
         quickbooks_id: str | None = None,
         nylas_contact_id: str | None = None,
-        custom_fields: dict[str, Any] | None = None,
+        custom_fields: dict[str, dict[str, Any]] | None = None,
         created: RFC3339DateTime | None = None,
         edited: RFC3339DateTime | None = None,
         edited_by: str | None = None,
         record_manager: str | None = None,
         request_options: AsyncRequestOptionsOrDict | None = None,
-    ) -> ActWebApiModelsContactsContactActWebApiSecondaryContactsApi:
+    ) -> ActWebApiModelsContactsContactActWebApiContactsApi:
         """Send a ``POST`` request.
 
         Args:
@@ -1542,7 +1502,7 @@ class AsyncSecondaryContacts:
 
     async def secondary_contacts_put_promote_baf24408(
         self, contact_id: str, id_: str, *, request_options: AsyncRequestOptionsOrDict | None = None
-    ) -> Any:
+    ) -> dict[str, Any]:
         """Send a ``PUT`` request.
 
         Args:
@@ -1606,11 +1566,7 @@ class AsyncSecondaryContacts:
         personal_email_address: str | None = None,
         website: str | None = None,
         birthday: RFC3339DateTime | None = None,
-        business_address: (
-            ActWebApiModelsAddress1ActWebApiSecondaryContactsApi
-            | ActWebApiModelsAddress1ActWebApiSecondaryContactsApiDict
-            | None
-        ) = None,
+        business_address: ActWebApiModelsAddressVariantHnjfvw | ActWebApiModelsAddressVariantHnjfvwDict | None = None,
         business_phone: str | None = None,
         business_extension: str | None = None,
         business_country_code: int | None = None,
@@ -1623,11 +1579,7 @@ class AsyncSecondaryContacts:
         fax_extension: str | None = None,
         fax_country_code: int | None = None,
         fax_mask_format: str | None = None,
-        home_address: (
-            ActWebApiModelsAddress2ActWebApiSecondaryContactsApi
-            | ActWebApiModelsAddress2ActWebApiSecondaryContactsApiDict
-            | None
-        ) = None,
+        home_address: ActWebApiModelsAddressVariantBhwthg | ActWebApiModelsAddressVariantBhwthgDict | None = None,
         home_phone: str | None = None,
         home_extension: str | None = None,
         home_country_code: int | None = None,
@@ -1645,13 +1597,13 @@ class AsyncSecondaryContacts:
         record_manager_id: str | None = None,
         quickbooks_id: str | None = None,
         nylas_contact_id: str | None = None,
-        custom_fields: dict[str, Any] | None = None,
+        custom_fields: dict[str, dict[str, Any]] | None = None,
         created: RFC3339DateTime | None = None,
         edited: RFC3339DateTime | None = None,
         edited_by: str | None = None,
         record_manager: str | None = None,
         request_options: AsyncRequestOptionsOrDict | None = None,
-    ) -> ActWebApiModelsContactsContactActWebApiSecondaryContactsApi:
+    ) -> ActWebApiModelsContactsContactActWebApiContactsApi:
         """Send a ``PUT`` request.
 
         Args:
@@ -1829,7 +1781,7 @@ class AsyncSecondaryContacts:
 class SecondaryContactsWithRawResponse(BaseRawResponse[RawClient, Server]):
     def secondary_contacts_delete_33369209(
         self, contact_id: str, id_: str, *, request_options: RequestOptionsOrDict | None = None
-    ) -> ApiResult[Any, SecondaryContactsDelete33369209ErrorBody]:
+    ) -> ApiResult[dict[str, Any], SecondaryContactsDelete33369209ErrorBody]:
         """Send a ``DELETE`` request.
 
         Args:
@@ -1845,7 +1797,7 @@ class SecondaryContactsWithRawResponse(BaseRawResponse[RawClient, Server]):
             url_template=self._server.default("/api/contacts/{contactId}/secondary-contacts/{id}"),
             path_params=[param[str]("contactId", contact_id), param[str]("id", id_)],
             headers=[param[UUID]("Idempotency-Key", uuid4())],
-            decoder=json_decoder[Any],
+            decoder=json_decoder[dict[str, Any]],
             error_mapper=secondary_contacts_delete33369209_error_mapper,
             request_options=request_options,
         )
@@ -1857,7 +1809,7 @@ class SecondaryContactsWithRawResponse(BaseRawResponse[RawClient, Server]):
         *,
         phone_format: PhoneFormatOrStr | None = None,
         request_options: RequestOptionsOrDict | None = None,
-    ) -> ApiResult[ActWebApiModelsContactsContactActWebApiSecondaryContactsApi, SecondaryContactsGet5Ae7C09DErrorBody]:
+    ) -> ApiResult[ActWebApiModelsContactsContactActWebApiContactsApi, SecondaryContactsGet5Ae7C09DErrorBody]:
         """Send a ``GET`` request.
 
         Args:
@@ -1874,7 +1826,7 @@ class SecondaryContactsWithRawResponse(BaseRawResponse[RawClient, Server]):
             url_template=self._server.default("/api/contacts/{contactId}/secondary-contacts/{id}"),
             path_params=[param[str]("contactId", contact_id), param[str]("id", id_)],
             query_params=[param[PhoneFormatOrStr | None]("phoneFormat", phone_format)],
-            decoder=json_decoder[ActWebApiModelsContactsContactActWebApiSecondaryContactsApi],
+            decoder=json_decoder[ActWebApiModelsContactsContactActWebApiContactsApi],
             error_mapper=secondary_contacts_get5_ae7_c09_d_error_mapper,
             request_options=request_options,
         )
@@ -1885,9 +1837,7 @@ class SecondaryContactsWithRawResponse(BaseRawResponse[RawClient, Server]):
         *,
         phone_format: PhoneFormatOrStr | None = None,
         request_options: RequestOptionsOrDict | None = None,
-    ) -> ApiResult[
-        list[ActWebApiModelsContactsContactActWebApiSecondaryContactsApi], SecondaryContactsGetCd9Bb980ErrorBody
-    ]:
+    ) -> ApiResult[list[ActWebApiModelsContactsContactActWebApiContactsApi], SecondaryContactsGetCd9Bb980ErrorBody]:
         """Send a ``GET`` request.
 
         Args:
@@ -1903,7 +1853,7 @@ class SecondaryContactsWithRawResponse(BaseRawResponse[RawClient, Server]):
             url_template=self._server.default("/api/contacts/{contactId}/secondary-contacts"),
             path_params=[param[str]("contactId", contact_id)],
             query_params=[param[PhoneFormatOrStr | None]("phoneFormat", phone_format)],
-            decoder=json_decoder[list[ActWebApiModelsContactsContactActWebApiSecondaryContactsApi]],
+            decoder=json_decoder[list[ActWebApiModelsContactsContactActWebApiContactsApi]],
             error_mapper=secondary_contacts_get_cd9_bb980_error_mapper,
             request_options=request_options,
         )
@@ -1948,11 +1898,7 @@ class SecondaryContactsWithRawResponse(BaseRawResponse[RawClient, Server]):
         personal_email_address: str | None = None,
         website: str | None = None,
         birthday: RFC3339DateTime | None = None,
-        business_address: (
-            ActWebApiModelsAddress1ActWebApiSecondaryContactsApi
-            | ActWebApiModelsAddress1ActWebApiSecondaryContactsApiDict
-            | None
-        ) = None,
+        business_address: ActWebApiModelsAddressVariantHnjfvw | ActWebApiModelsAddressVariantHnjfvwDict | None = None,
         business_phone: str | None = None,
         business_extension: str | None = None,
         business_country_code: int | None = None,
@@ -1965,11 +1911,7 @@ class SecondaryContactsWithRawResponse(BaseRawResponse[RawClient, Server]):
         fax_extension: str | None = None,
         fax_country_code: int | None = None,
         fax_mask_format: str | None = None,
-        home_address: (
-            ActWebApiModelsAddress2ActWebApiSecondaryContactsApi
-            | ActWebApiModelsAddress2ActWebApiSecondaryContactsApiDict
-            | None
-        ) = None,
+        home_address: ActWebApiModelsAddressVariantBhwthg | ActWebApiModelsAddressVariantBhwthgDict | None = None,
         home_phone: str | None = None,
         home_extension: str | None = None,
         home_country_code: int | None = None,
@@ -1987,15 +1929,13 @@ class SecondaryContactsWithRawResponse(BaseRawResponse[RawClient, Server]):
         record_manager_id: str | None = None,
         quickbooks_id: str | None = None,
         nylas_contact_id: str | None = None,
-        custom_fields: dict[str, Any] | None = None,
+        custom_fields: dict[str, dict[str, Any]] | None = None,
         created: RFC3339DateTime | None = None,
         edited: RFC3339DateTime | None = None,
         edited_by: str | None = None,
         record_manager: str | None = None,
         request_options: RequestOptionsOrDict | None = None,
-    ) -> ApiResult[
-        ActWebApiModelsContactsContactActWebApiSecondaryContactsApi, SecondaryContactsPatch29Cc2E85ErrorBody
-    ]:
+    ) -> ApiResult[ActWebApiModelsContactsContactActWebApiContactsApi, SecondaryContactsPatch29Cc2E85ErrorBody]:
         """Send a ``PATCH`` request.
 
         Args:
@@ -2120,13 +2060,9 @@ class SecondaryContactsWithRawResponse(BaseRawResponse[RawClient, Server]):
                 param[str | None]("personalEmailAddress", personal_email_address),
                 param[str | None]("website", website),
                 param[RFC3339DateTime | None]("birthday", birthday),
-                param[
-                    (
-                        ActWebApiModelsAddress1ActWebApiSecondaryContactsApi
-                        | ActWebApiModelsAddress1ActWebApiSecondaryContactsApiDict
-                        | None
-                    )
-                ]("businessAddress", business_address),
+                param[ActWebApiModelsAddressVariantHnjfvw | ActWebApiModelsAddressVariantHnjfvwDict | None](
+                    "businessAddress", business_address
+                ),
                 param[str | None]("businessPhone", business_phone),
                 param[str | None]("businessExtension", business_extension),
                 param[int | None]("businessCountryCode", business_country_code),
@@ -2139,13 +2075,9 @@ class SecondaryContactsWithRawResponse(BaseRawResponse[RawClient, Server]):
                 param[str | None]("faxExtension", fax_extension),
                 param[int | None]("faxCountryCode", fax_country_code),
                 param[str | None]("faxMaskFormat", fax_mask_format),
-                param[
-                    (
-                        ActWebApiModelsAddress2ActWebApiSecondaryContactsApi
-                        | ActWebApiModelsAddress2ActWebApiSecondaryContactsApiDict
-                        | None
-                    )
-                ]("homeAddress", home_address),
+                param[ActWebApiModelsAddressVariantBhwthg | ActWebApiModelsAddressVariantBhwthgDict | None](
+                    "homeAddress", home_address
+                ),
                 param[str | None]("homePhone", home_phone),
                 param[str | None]("homeExtension", home_extension),
                 param[int | None]("homeCountryCode", home_country_code),
@@ -2163,13 +2095,13 @@ class SecondaryContactsWithRawResponse(BaseRawResponse[RawClient, Server]):
                 param[str | None]("recordManagerID", record_manager_id),
                 param[str | None]("quickbooksId", quickbooks_id),
                 param[str | None]("nylasContactId", nylas_contact_id),
-                param[dict[str, Any] | None]("customFields", custom_fields),
+                param[dict[str, dict[str, Any]] | None]("customFields", custom_fields),
                 param[RFC3339DateTime | None]("created", created),
                 param[RFC3339DateTime | None]("edited", edited),
                 param[str | None]("editedBy", edited_by),
                 param[str | None]("recordManager", record_manager),
             ),
-            decoder=json_decoder[ActWebApiModelsContactsContactActWebApiSecondaryContactsApi],
+            decoder=json_decoder[ActWebApiModelsContactsContactActWebApiContactsApi],
             error_mapper=secondary_contacts_patch29_cc2_e85_error_mapper,
             request_options=request_options,
         )
@@ -2213,11 +2145,7 @@ class SecondaryContactsWithRawResponse(BaseRawResponse[RawClient, Server]):
         personal_email_address: str | None = None,
         website: str | None = None,
         birthday: RFC3339DateTime | None = None,
-        business_address: (
-            ActWebApiModelsAddress1ActWebApiSecondaryContactsApi
-            | ActWebApiModelsAddress1ActWebApiSecondaryContactsApiDict
-            | None
-        ) = None,
+        business_address: ActWebApiModelsAddressVariantHnjfvw | ActWebApiModelsAddressVariantHnjfvwDict | None = None,
         business_phone: str | None = None,
         business_extension: str | None = None,
         business_country_code: int | None = None,
@@ -2230,11 +2158,7 @@ class SecondaryContactsWithRawResponse(BaseRawResponse[RawClient, Server]):
         fax_extension: str | None = None,
         fax_country_code: int | None = None,
         fax_mask_format: str | None = None,
-        home_address: (
-            ActWebApiModelsAddress2ActWebApiSecondaryContactsApi
-            | ActWebApiModelsAddress2ActWebApiSecondaryContactsApiDict
-            | None
-        ) = None,
+        home_address: ActWebApiModelsAddressVariantBhwthg | ActWebApiModelsAddressVariantBhwthgDict | None = None,
         home_phone: str | None = None,
         home_extension: str | None = None,
         home_country_code: int | None = None,
@@ -2252,13 +2176,13 @@ class SecondaryContactsWithRawResponse(BaseRawResponse[RawClient, Server]):
         record_manager_id: str | None = None,
         quickbooks_id: str | None = None,
         nylas_contact_id: str | None = None,
-        custom_fields: dict[str, Any] | None = None,
+        custom_fields: dict[str, dict[str, Any]] | None = None,
         created: RFC3339DateTime | None = None,
         edited: RFC3339DateTime | None = None,
         edited_by: str | None = None,
         record_manager: str | None = None,
         request_options: RequestOptionsOrDict | None = None,
-    ) -> ApiResult[ActWebApiModelsContactsContactActWebApiSecondaryContactsApi, SecondaryContactsPostC7Cbe102ErrorBody]:
+    ) -> ApiResult[ActWebApiModelsContactsContactActWebApiContactsApi, SecondaryContactsPostC7Cbe102ErrorBody]:
         """Send a ``POST`` request.
 
         Args:
@@ -2382,13 +2306,9 @@ class SecondaryContactsWithRawResponse(BaseRawResponse[RawClient, Server]):
                 param[str | None]("personalEmailAddress", personal_email_address),
                 param[str | None]("website", website),
                 param[RFC3339DateTime | None]("birthday", birthday),
-                param[
-                    (
-                        ActWebApiModelsAddress1ActWebApiSecondaryContactsApi
-                        | ActWebApiModelsAddress1ActWebApiSecondaryContactsApiDict
-                        | None
-                    )
-                ]("businessAddress", business_address),
+                param[ActWebApiModelsAddressVariantHnjfvw | ActWebApiModelsAddressVariantHnjfvwDict | None](
+                    "businessAddress", business_address
+                ),
                 param[str | None]("businessPhone", business_phone),
                 param[str | None]("businessExtension", business_extension),
                 param[int | None]("businessCountryCode", business_country_code),
@@ -2401,13 +2321,9 @@ class SecondaryContactsWithRawResponse(BaseRawResponse[RawClient, Server]):
                 param[str | None]("faxExtension", fax_extension),
                 param[int | None]("faxCountryCode", fax_country_code),
                 param[str | None]("faxMaskFormat", fax_mask_format),
-                param[
-                    (
-                        ActWebApiModelsAddress2ActWebApiSecondaryContactsApi
-                        | ActWebApiModelsAddress2ActWebApiSecondaryContactsApiDict
-                        | None
-                    )
-                ]("homeAddress", home_address),
+                param[ActWebApiModelsAddressVariantBhwthg | ActWebApiModelsAddressVariantBhwthgDict | None](
+                    "homeAddress", home_address
+                ),
                 param[str | None]("homePhone", home_phone),
                 param[str | None]("homeExtension", home_extension),
                 param[int | None]("homeCountryCode", home_country_code),
@@ -2425,20 +2341,20 @@ class SecondaryContactsWithRawResponse(BaseRawResponse[RawClient, Server]):
                 param[str | None]("recordManagerID", record_manager_id),
                 param[str | None]("quickbooksId", quickbooks_id),
                 param[str | None]("nylasContactId", nylas_contact_id),
-                param[dict[str, Any] | None]("customFields", custom_fields),
+                param[dict[str, dict[str, Any]] | None]("customFields", custom_fields),
                 param[RFC3339DateTime | None]("created", created),
                 param[RFC3339DateTime | None]("edited", edited),
                 param[str | None]("editedBy", edited_by),
                 param[str | None]("recordManager", record_manager),
             ),
-            decoder=json_decoder[ActWebApiModelsContactsContactActWebApiSecondaryContactsApi],
+            decoder=json_decoder[ActWebApiModelsContactsContactActWebApiContactsApi],
             error_mapper=secondary_contacts_post_c7_cbe102_error_mapper,
             request_options=request_options,
         )
 
     def secondary_contacts_put_promote_baf24408(
         self, contact_id: str, id_: str, *, request_options: RequestOptionsOrDict | None = None
-    ) -> ApiResult[Any, SecondaryContactsPutPromoteBaf24408ErrorBody]:
+    ) -> ApiResult[dict[str, Any], SecondaryContactsPutPromoteBaf24408ErrorBody]:
         """Send a ``PUT`` request.
 
         Args:
@@ -2454,7 +2370,7 @@ class SecondaryContactsWithRawResponse(BaseRawResponse[RawClient, Server]):
             url_template=self._server.default("/api/contacts/{contactId}/secondary-contacts/{id}/promote"),
             path_params=[param[str]("contactId", contact_id), param[str]("id", id_)],
             headers=[param[UUID]("Idempotency-Key", uuid4())],
-            decoder=json_decoder[Any],
+            decoder=json_decoder[dict[str, Any]],
             error_mapper=secondary_contacts_put_promote_baf24408_error_mapper,
             request_options=request_options,
         )
@@ -2499,11 +2415,7 @@ class SecondaryContactsWithRawResponse(BaseRawResponse[RawClient, Server]):
         personal_email_address: str | None = None,
         website: str | None = None,
         birthday: RFC3339DateTime | None = None,
-        business_address: (
-            ActWebApiModelsAddress1ActWebApiSecondaryContactsApi
-            | ActWebApiModelsAddress1ActWebApiSecondaryContactsApiDict
-            | None
-        ) = None,
+        business_address: ActWebApiModelsAddressVariantHnjfvw | ActWebApiModelsAddressVariantHnjfvwDict | None = None,
         business_phone: str | None = None,
         business_extension: str | None = None,
         business_country_code: int | None = None,
@@ -2516,11 +2428,7 @@ class SecondaryContactsWithRawResponse(BaseRawResponse[RawClient, Server]):
         fax_extension: str | None = None,
         fax_country_code: int | None = None,
         fax_mask_format: str | None = None,
-        home_address: (
-            ActWebApiModelsAddress2ActWebApiSecondaryContactsApi
-            | ActWebApiModelsAddress2ActWebApiSecondaryContactsApiDict
-            | None
-        ) = None,
+        home_address: ActWebApiModelsAddressVariantBhwthg | ActWebApiModelsAddressVariantBhwthgDict | None = None,
         home_phone: str | None = None,
         home_extension: str | None = None,
         home_country_code: int | None = None,
@@ -2538,13 +2446,13 @@ class SecondaryContactsWithRawResponse(BaseRawResponse[RawClient, Server]):
         record_manager_id: str | None = None,
         quickbooks_id: str | None = None,
         nylas_contact_id: str | None = None,
-        custom_fields: dict[str, Any] | None = None,
+        custom_fields: dict[str, dict[str, Any]] | None = None,
         created: RFC3339DateTime | None = None,
         edited: RFC3339DateTime | None = None,
         edited_by: str | None = None,
         record_manager: str | None = None,
         request_options: RequestOptionsOrDict | None = None,
-    ) -> ApiResult[ActWebApiModelsContactsContactActWebApiSecondaryContactsApi, SecondaryContactsPut5975Aaf3ErrorBody]:
+    ) -> ApiResult[ActWebApiModelsContactsContactActWebApiContactsApi, SecondaryContactsPut5975Aaf3ErrorBody]:
         """Send a ``PUT`` request.
 
         Args:
@@ -2669,13 +2577,9 @@ class SecondaryContactsWithRawResponse(BaseRawResponse[RawClient, Server]):
                 param[str | None]("personalEmailAddress", personal_email_address),
                 param[str | None]("website", website),
                 param[RFC3339DateTime | None]("birthday", birthday),
-                param[
-                    (
-                        ActWebApiModelsAddress1ActWebApiSecondaryContactsApi
-                        | ActWebApiModelsAddress1ActWebApiSecondaryContactsApiDict
-                        | None
-                    )
-                ]("businessAddress", business_address),
+                param[ActWebApiModelsAddressVariantHnjfvw | ActWebApiModelsAddressVariantHnjfvwDict | None](
+                    "businessAddress", business_address
+                ),
                 param[str | None]("businessPhone", business_phone),
                 param[str | None]("businessExtension", business_extension),
                 param[int | None]("businessCountryCode", business_country_code),
@@ -2688,13 +2592,9 @@ class SecondaryContactsWithRawResponse(BaseRawResponse[RawClient, Server]):
                 param[str | None]("faxExtension", fax_extension),
                 param[int | None]("faxCountryCode", fax_country_code),
                 param[str | None]("faxMaskFormat", fax_mask_format),
-                param[
-                    (
-                        ActWebApiModelsAddress2ActWebApiSecondaryContactsApi
-                        | ActWebApiModelsAddress2ActWebApiSecondaryContactsApiDict
-                        | None
-                    )
-                ]("homeAddress", home_address),
+                param[ActWebApiModelsAddressVariantBhwthg | ActWebApiModelsAddressVariantBhwthgDict | None](
+                    "homeAddress", home_address
+                ),
                 param[str | None]("homePhone", home_phone),
                 param[str | None]("homeExtension", home_extension),
                 param[int | None]("homeCountryCode", home_country_code),
@@ -2712,13 +2612,13 @@ class SecondaryContactsWithRawResponse(BaseRawResponse[RawClient, Server]):
                 param[str | None]("recordManagerID", record_manager_id),
                 param[str | None]("quickbooksId", quickbooks_id),
                 param[str | None]("nylasContactId", nylas_contact_id),
-                param[dict[str, Any] | None]("customFields", custom_fields),
+                param[dict[str, dict[str, Any]] | None]("customFields", custom_fields),
                 param[RFC3339DateTime | None]("created", created),
                 param[RFC3339DateTime | None]("edited", edited),
                 param[str | None]("editedBy", edited_by),
                 param[str | None]("recordManager", record_manager),
             ),
-            decoder=json_decoder[ActWebApiModelsContactsContactActWebApiSecondaryContactsApi],
+            decoder=json_decoder[ActWebApiModelsContactsContactActWebApiContactsApi],
             error_mapper=secondary_contacts_put5975_aaf3_error_mapper,
             request_options=request_options,
         )
@@ -2727,7 +2627,7 @@ class SecondaryContactsWithRawResponse(BaseRawResponse[RawClient, Server]):
 class AsyncSecondaryContactsWithRawResponse(BaseRawResponse[AsyncRawClient, Server]):
     async def secondary_contacts_delete_33369209(
         self, contact_id: str, id_: str, *, request_options: AsyncRequestOptionsOrDict | None = None
-    ) -> ApiResult[Any, SecondaryContactsDelete33369209ErrorBody]:
+    ) -> ApiResult[dict[str, Any], SecondaryContactsDelete33369209ErrorBody]:
         """Send a ``DELETE`` request.
 
         Args:
@@ -2743,7 +2643,7 @@ class AsyncSecondaryContactsWithRawResponse(BaseRawResponse[AsyncRawClient, Serv
             url_template=self._server.default("/api/contacts/{contactId}/secondary-contacts/{id}"),
             path_params=[param[str]("contactId", contact_id), param[str]("id", id_)],
             headers=[param[UUID]("Idempotency-Key", uuid4())],
-            decoder=async_json_decoder[Any],
+            decoder=async_json_decoder[dict[str, Any]],
             error_mapper=secondary_contacts_delete33369209_error_mapper,
             request_options=request_options,
         )
@@ -2755,7 +2655,7 @@ class AsyncSecondaryContactsWithRawResponse(BaseRawResponse[AsyncRawClient, Serv
         *,
         phone_format: PhoneFormatOrStr | None = None,
         request_options: AsyncRequestOptionsOrDict | None = None,
-    ) -> ApiResult[ActWebApiModelsContactsContactActWebApiSecondaryContactsApi, SecondaryContactsGet5Ae7C09DErrorBody]:
+    ) -> ApiResult[ActWebApiModelsContactsContactActWebApiContactsApi, SecondaryContactsGet5Ae7C09DErrorBody]:
         """Send a ``GET`` request.
 
         Args:
@@ -2772,7 +2672,7 @@ class AsyncSecondaryContactsWithRawResponse(BaseRawResponse[AsyncRawClient, Serv
             url_template=self._server.default("/api/contacts/{contactId}/secondary-contacts/{id}"),
             path_params=[param[str]("contactId", contact_id), param[str]("id", id_)],
             query_params=[param[PhoneFormatOrStr | None]("phoneFormat", phone_format)],
-            decoder=async_json_decoder[ActWebApiModelsContactsContactActWebApiSecondaryContactsApi],
+            decoder=async_json_decoder[ActWebApiModelsContactsContactActWebApiContactsApi],
             error_mapper=secondary_contacts_get5_ae7_c09_d_error_mapper,
             request_options=request_options,
         )
@@ -2783,9 +2683,7 @@ class AsyncSecondaryContactsWithRawResponse(BaseRawResponse[AsyncRawClient, Serv
         *,
         phone_format: PhoneFormatOrStr | None = None,
         request_options: AsyncRequestOptionsOrDict | None = None,
-    ) -> ApiResult[
-        list[ActWebApiModelsContactsContactActWebApiSecondaryContactsApi], SecondaryContactsGetCd9Bb980ErrorBody
-    ]:
+    ) -> ApiResult[list[ActWebApiModelsContactsContactActWebApiContactsApi], SecondaryContactsGetCd9Bb980ErrorBody]:
         """Send a ``GET`` request.
 
         Args:
@@ -2801,7 +2699,7 @@ class AsyncSecondaryContactsWithRawResponse(BaseRawResponse[AsyncRawClient, Serv
             url_template=self._server.default("/api/contacts/{contactId}/secondary-contacts"),
             path_params=[param[str]("contactId", contact_id)],
             query_params=[param[PhoneFormatOrStr | None]("phoneFormat", phone_format)],
-            decoder=async_json_decoder[list[ActWebApiModelsContactsContactActWebApiSecondaryContactsApi]],
+            decoder=async_json_decoder[list[ActWebApiModelsContactsContactActWebApiContactsApi]],
             error_mapper=secondary_contacts_get_cd9_bb980_error_mapper,
             request_options=request_options,
         )
@@ -2846,11 +2744,7 @@ class AsyncSecondaryContactsWithRawResponse(BaseRawResponse[AsyncRawClient, Serv
         personal_email_address: str | None = None,
         website: str | None = None,
         birthday: RFC3339DateTime | None = None,
-        business_address: (
-            ActWebApiModelsAddress1ActWebApiSecondaryContactsApi
-            | ActWebApiModelsAddress1ActWebApiSecondaryContactsApiDict
-            | None
-        ) = None,
+        business_address: ActWebApiModelsAddressVariantHnjfvw | ActWebApiModelsAddressVariantHnjfvwDict | None = None,
         business_phone: str | None = None,
         business_extension: str | None = None,
         business_country_code: int | None = None,
@@ -2863,11 +2757,7 @@ class AsyncSecondaryContactsWithRawResponse(BaseRawResponse[AsyncRawClient, Serv
         fax_extension: str | None = None,
         fax_country_code: int | None = None,
         fax_mask_format: str | None = None,
-        home_address: (
-            ActWebApiModelsAddress2ActWebApiSecondaryContactsApi
-            | ActWebApiModelsAddress2ActWebApiSecondaryContactsApiDict
-            | None
-        ) = None,
+        home_address: ActWebApiModelsAddressVariantBhwthg | ActWebApiModelsAddressVariantBhwthgDict | None = None,
         home_phone: str | None = None,
         home_extension: str | None = None,
         home_country_code: int | None = None,
@@ -2885,15 +2775,13 @@ class AsyncSecondaryContactsWithRawResponse(BaseRawResponse[AsyncRawClient, Serv
         record_manager_id: str | None = None,
         quickbooks_id: str | None = None,
         nylas_contact_id: str | None = None,
-        custom_fields: dict[str, Any] | None = None,
+        custom_fields: dict[str, dict[str, Any]] | None = None,
         created: RFC3339DateTime | None = None,
         edited: RFC3339DateTime | None = None,
         edited_by: str | None = None,
         record_manager: str | None = None,
         request_options: AsyncRequestOptionsOrDict | None = None,
-    ) -> ApiResult[
-        ActWebApiModelsContactsContactActWebApiSecondaryContactsApi, SecondaryContactsPatch29Cc2E85ErrorBody
-    ]:
+    ) -> ApiResult[ActWebApiModelsContactsContactActWebApiContactsApi, SecondaryContactsPatch29Cc2E85ErrorBody]:
         """Send a ``PATCH`` request.
 
         Args:
@@ -3018,13 +2906,9 @@ class AsyncSecondaryContactsWithRawResponse(BaseRawResponse[AsyncRawClient, Serv
                 param[str | None]("personalEmailAddress", personal_email_address),
                 param[str | None]("website", website),
                 param[RFC3339DateTime | None]("birthday", birthday),
-                param[
-                    (
-                        ActWebApiModelsAddress1ActWebApiSecondaryContactsApi
-                        | ActWebApiModelsAddress1ActWebApiSecondaryContactsApiDict
-                        | None
-                    )
-                ]("businessAddress", business_address),
+                param[ActWebApiModelsAddressVariantHnjfvw | ActWebApiModelsAddressVariantHnjfvwDict | None](
+                    "businessAddress", business_address
+                ),
                 param[str | None]("businessPhone", business_phone),
                 param[str | None]("businessExtension", business_extension),
                 param[int | None]("businessCountryCode", business_country_code),
@@ -3037,13 +2921,9 @@ class AsyncSecondaryContactsWithRawResponse(BaseRawResponse[AsyncRawClient, Serv
                 param[str | None]("faxExtension", fax_extension),
                 param[int | None]("faxCountryCode", fax_country_code),
                 param[str | None]("faxMaskFormat", fax_mask_format),
-                param[
-                    (
-                        ActWebApiModelsAddress2ActWebApiSecondaryContactsApi
-                        | ActWebApiModelsAddress2ActWebApiSecondaryContactsApiDict
-                        | None
-                    )
-                ]("homeAddress", home_address),
+                param[ActWebApiModelsAddressVariantBhwthg | ActWebApiModelsAddressVariantBhwthgDict | None](
+                    "homeAddress", home_address
+                ),
                 param[str | None]("homePhone", home_phone),
                 param[str | None]("homeExtension", home_extension),
                 param[int | None]("homeCountryCode", home_country_code),
@@ -3061,13 +2941,13 @@ class AsyncSecondaryContactsWithRawResponse(BaseRawResponse[AsyncRawClient, Serv
                 param[str | None]("recordManagerID", record_manager_id),
                 param[str | None]("quickbooksId", quickbooks_id),
                 param[str | None]("nylasContactId", nylas_contact_id),
-                param[dict[str, Any] | None]("customFields", custom_fields),
+                param[dict[str, dict[str, Any]] | None]("customFields", custom_fields),
                 param[RFC3339DateTime | None]("created", created),
                 param[RFC3339DateTime | None]("edited", edited),
                 param[str | None]("editedBy", edited_by),
                 param[str | None]("recordManager", record_manager),
             ),
-            decoder=async_json_decoder[ActWebApiModelsContactsContactActWebApiSecondaryContactsApi],
+            decoder=async_json_decoder[ActWebApiModelsContactsContactActWebApiContactsApi],
             error_mapper=secondary_contacts_patch29_cc2_e85_error_mapper,
             request_options=request_options,
         )
@@ -3111,11 +2991,7 @@ class AsyncSecondaryContactsWithRawResponse(BaseRawResponse[AsyncRawClient, Serv
         personal_email_address: str | None = None,
         website: str | None = None,
         birthday: RFC3339DateTime | None = None,
-        business_address: (
-            ActWebApiModelsAddress1ActWebApiSecondaryContactsApi
-            | ActWebApiModelsAddress1ActWebApiSecondaryContactsApiDict
-            | None
-        ) = None,
+        business_address: ActWebApiModelsAddressVariantHnjfvw | ActWebApiModelsAddressVariantHnjfvwDict | None = None,
         business_phone: str | None = None,
         business_extension: str | None = None,
         business_country_code: int | None = None,
@@ -3128,11 +3004,7 @@ class AsyncSecondaryContactsWithRawResponse(BaseRawResponse[AsyncRawClient, Serv
         fax_extension: str | None = None,
         fax_country_code: int | None = None,
         fax_mask_format: str | None = None,
-        home_address: (
-            ActWebApiModelsAddress2ActWebApiSecondaryContactsApi
-            | ActWebApiModelsAddress2ActWebApiSecondaryContactsApiDict
-            | None
-        ) = None,
+        home_address: ActWebApiModelsAddressVariantBhwthg | ActWebApiModelsAddressVariantBhwthgDict | None = None,
         home_phone: str | None = None,
         home_extension: str | None = None,
         home_country_code: int | None = None,
@@ -3150,13 +3022,13 @@ class AsyncSecondaryContactsWithRawResponse(BaseRawResponse[AsyncRawClient, Serv
         record_manager_id: str | None = None,
         quickbooks_id: str | None = None,
         nylas_contact_id: str | None = None,
-        custom_fields: dict[str, Any] | None = None,
+        custom_fields: dict[str, dict[str, Any]] | None = None,
         created: RFC3339DateTime | None = None,
         edited: RFC3339DateTime | None = None,
         edited_by: str | None = None,
         record_manager: str | None = None,
         request_options: AsyncRequestOptionsOrDict | None = None,
-    ) -> ApiResult[ActWebApiModelsContactsContactActWebApiSecondaryContactsApi, SecondaryContactsPostC7Cbe102ErrorBody]:
+    ) -> ApiResult[ActWebApiModelsContactsContactActWebApiContactsApi, SecondaryContactsPostC7Cbe102ErrorBody]:
         """Send a ``POST`` request.
 
         Args:
@@ -3280,13 +3152,9 @@ class AsyncSecondaryContactsWithRawResponse(BaseRawResponse[AsyncRawClient, Serv
                 param[str | None]("personalEmailAddress", personal_email_address),
                 param[str | None]("website", website),
                 param[RFC3339DateTime | None]("birthday", birthday),
-                param[
-                    (
-                        ActWebApiModelsAddress1ActWebApiSecondaryContactsApi
-                        | ActWebApiModelsAddress1ActWebApiSecondaryContactsApiDict
-                        | None
-                    )
-                ]("businessAddress", business_address),
+                param[ActWebApiModelsAddressVariantHnjfvw | ActWebApiModelsAddressVariantHnjfvwDict | None](
+                    "businessAddress", business_address
+                ),
                 param[str | None]("businessPhone", business_phone),
                 param[str | None]("businessExtension", business_extension),
                 param[int | None]("businessCountryCode", business_country_code),
@@ -3299,13 +3167,9 @@ class AsyncSecondaryContactsWithRawResponse(BaseRawResponse[AsyncRawClient, Serv
                 param[str | None]("faxExtension", fax_extension),
                 param[int | None]("faxCountryCode", fax_country_code),
                 param[str | None]("faxMaskFormat", fax_mask_format),
-                param[
-                    (
-                        ActWebApiModelsAddress2ActWebApiSecondaryContactsApi
-                        | ActWebApiModelsAddress2ActWebApiSecondaryContactsApiDict
-                        | None
-                    )
-                ]("homeAddress", home_address),
+                param[ActWebApiModelsAddressVariantBhwthg | ActWebApiModelsAddressVariantBhwthgDict | None](
+                    "homeAddress", home_address
+                ),
                 param[str | None]("homePhone", home_phone),
                 param[str | None]("homeExtension", home_extension),
                 param[int | None]("homeCountryCode", home_country_code),
@@ -3323,20 +3187,20 @@ class AsyncSecondaryContactsWithRawResponse(BaseRawResponse[AsyncRawClient, Serv
                 param[str | None]("recordManagerID", record_manager_id),
                 param[str | None]("quickbooksId", quickbooks_id),
                 param[str | None]("nylasContactId", nylas_contact_id),
-                param[dict[str, Any] | None]("customFields", custom_fields),
+                param[dict[str, dict[str, Any]] | None]("customFields", custom_fields),
                 param[RFC3339DateTime | None]("created", created),
                 param[RFC3339DateTime | None]("edited", edited),
                 param[str | None]("editedBy", edited_by),
                 param[str | None]("recordManager", record_manager),
             ),
-            decoder=async_json_decoder[ActWebApiModelsContactsContactActWebApiSecondaryContactsApi],
+            decoder=async_json_decoder[ActWebApiModelsContactsContactActWebApiContactsApi],
             error_mapper=secondary_contacts_post_c7_cbe102_error_mapper,
             request_options=request_options,
         )
 
     async def secondary_contacts_put_promote_baf24408(
         self, contact_id: str, id_: str, *, request_options: AsyncRequestOptionsOrDict | None = None
-    ) -> ApiResult[Any, SecondaryContactsPutPromoteBaf24408ErrorBody]:
+    ) -> ApiResult[dict[str, Any], SecondaryContactsPutPromoteBaf24408ErrorBody]:
         """Send a ``PUT`` request.
 
         Args:
@@ -3352,7 +3216,7 @@ class AsyncSecondaryContactsWithRawResponse(BaseRawResponse[AsyncRawClient, Serv
             url_template=self._server.default("/api/contacts/{contactId}/secondary-contacts/{id}/promote"),
             path_params=[param[str]("contactId", contact_id), param[str]("id", id_)],
             headers=[param[UUID]("Idempotency-Key", uuid4())],
-            decoder=async_json_decoder[Any],
+            decoder=async_json_decoder[dict[str, Any]],
             error_mapper=secondary_contacts_put_promote_baf24408_error_mapper,
             request_options=request_options,
         )
@@ -3397,11 +3261,7 @@ class AsyncSecondaryContactsWithRawResponse(BaseRawResponse[AsyncRawClient, Serv
         personal_email_address: str | None = None,
         website: str | None = None,
         birthday: RFC3339DateTime | None = None,
-        business_address: (
-            ActWebApiModelsAddress1ActWebApiSecondaryContactsApi
-            | ActWebApiModelsAddress1ActWebApiSecondaryContactsApiDict
-            | None
-        ) = None,
+        business_address: ActWebApiModelsAddressVariantHnjfvw | ActWebApiModelsAddressVariantHnjfvwDict | None = None,
         business_phone: str | None = None,
         business_extension: str | None = None,
         business_country_code: int | None = None,
@@ -3414,11 +3274,7 @@ class AsyncSecondaryContactsWithRawResponse(BaseRawResponse[AsyncRawClient, Serv
         fax_extension: str | None = None,
         fax_country_code: int | None = None,
         fax_mask_format: str | None = None,
-        home_address: (
-            ActWebApiModelsAddress2ActWebApiSecondaryContactsApi
-            | ActWebApiModelsAddress2ActWebApiSecondaryContactsApiDict
-            | None
-        ) = None,
+        home_address: ActWebApiModelsAddressVariantBhwthg | ActWebApiModelsAddressVariantBhwthgDict | None = None,
         home_phone: str | None = None,
         home_extension: str | None = None,
         home_country_code: int | None = None,
@@ -3436,13 +3292,13 @@ class AsyncSecondaryContactsWithRawResponse(BaseRawResponse[AsyncRawClient, Serv
         record_manager_id: str | None = None,
         quickbooks_id: str | None = None,
         nylas_contact_id: str | None = None,
-        custom_fields: dict[str, Any] | None = None,
+        custom_fields: dict[str, dict[str, Any]] | None = None,
         created: RFC3339DateTime | None = None,
         edited: RFC3339DateTime | None = None,
         edited_by: str | None = None,
         record_manager: str | None = None,
         request_options: AsyncRequestOptionsOrDict | None = None,
-    ) -> ApiResult[ActWebApiModelsContactsContactActWebApiSecondaryContactsApi, SecondaryContactsPut5975Aaf3ErrorBody]:
+    ) -> ApiResult[ActWebApiModelsContactsContactActWebApiContactsApi, SecondaryContactsPut5975Aaf3ErrorBody]:
         """Send a ``PUT`` request.
 
         Args:
@@ -3567,13 +3423,9 @@ class AsyncSecondaryContactsWithRawResponse(BaseRawResponse[AsyncRawClient, Serv
                 param[str | None]("personalEmailAddress", personal_email_address),
                 param[str | None]("website", website),
                 param[RFC3339DateTime | None]("birthday", birthday),
-                param[
-                    (
-                        ActWebApiModelsAddress1ActWebApiSecondaryContactsApi
-                        | ActWebApiModelsAddress1ActWebApiSecondaryContactsApiDict
-                        | None
-                    )
-                ]("businessAddress", business_address),
+                param[ActWebApiModelsAddressVariantHnjfvw | ActWebApiModelsAddressVariantHnjfvwDict | None](
+                    "businessAddress", business_address
+                ),
                 param[str | None]("businessPhone", business_phone),
                 param[str | None]("businessExtension", business_extension),
                 param[int | None]("businessCountryCode", business_country_code),
@@ -3586,13 +3438,9 @@ class AsyncSecondaryContactsWithRawResponse(BaseRawResponse[AsyncRawClient, Serv
                 param[str | None]("faxExtension", fax_extension),
                 param[int | None]("faxCountryCode", fax_country_code),
                 param[str | None]("faxMaskFormat", fax_mask_format),
-                param[
-                    (
-                        ActWebApiModelsAddress2ActWebApiSecondaryContactsApi
-                        | ActWebApiModelsAddress2ActWebApiSecondaryContactsApiDict
-                        | None
-                    )
-                ]("homeAddress", home_address),
+                param[ActWebApiModelsAddressVariantBhwthg | ActWebApiModelsAddressVariantBhwthgDict | None](
+                    "homeAddress", home_address
+                ),
                 param[str | None]("homePhone", home_phone),
                 param[str | None]("homeExtension", home_extension),
                 param[int | None]("homeCountryCode", home_country_code),
@@ -3610,13 +3458,13 @@ class AsyncSecondaryContactsWithRawResponse(BaseRawResponse[AsyncRawClient, Serv
                 param[str | None]("recordManagerID", record_manager_id),
                 param[str | None]("quickbooksId", quickbooks_id),
                 param[str | None]("nylasContactId", nylas_contact_id),
-                param[dict[str, Any] | None]("customFields", custom_fields),
+                param[dict[str, dict[str, Any]] | None]("customFields", custom_fields),
                 param[RFC3339DateTime | None]("created", created),
                 param[RFC3339DateTime | None]("edited", edited),
                 param[str | None]("editedBy", edited_by),
                 param[str | None]("recordManager", record_manager),
             ),
-            decoder=async_json_decoder[ActWebApiModelsContactsContactActWebApiSecondaryContactsApi],
+            decoder=async_json_decoder[ActWebApiModelsContactsContactActWebApiContactsApi],
             error_mapper=secondary_contacts_put5975_aaf3_error_mapper,
             request_options=request_options,
         )

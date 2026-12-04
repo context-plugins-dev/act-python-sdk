@@ -17,7 +17,7 @@ class ActWebApiModelsUsersPreference(SdkBaseModel):
     name: Optional[str] = UNSET
     """A unique identifier (key) for this preference."""
 
-    value: Optional[Any] = UNSET
+    value: Optional[dict[str, Any]] = UNSET
     """The preference setting."""
 
     is_admin: Optional[bool] = Field(default=UNSET, alias="isAdmin")
@@ -26,5 +26,5 @@ class ActWebApiModelsUsersPreference(SdkBaseModel):
 class ActWebApiModelsUsersPreferenceDict(TypedDict):
     id: NotRequired[str]
     name: NotRequired[str]
-    value: NotRequired[Any]
+    value: NotRequired[dict[str, Any]]
     is_admin: NotRequired[bool]

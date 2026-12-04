@@ -12,8 +12,8 @@ Each `###` block is one operation and assumes `sdk-map.md` is loaded: blocks omi
 - **Signature**: `def supplemental_files_delete_by_activity_6_e842025(id_: str, *, request_options: RequestOptionsOrDict | None = None)`
   - required, positional: `id_`
 - **Params**: `id_` — path `id`
-- **Returns (parsed)**: `Any`
-- **Returns (raw)**: `ApiResult[Any, SupplementalFilesDeleteByActivity6E842025ErrorBody]`
+- **Returns (parsed)**: `dict[str, Any]`
+- **Returns (raw)**: `ApiResult[dict[str, Any], SupplementalFilesDeleteByActivity6E842025ErrorBody]`
 - **Error**: `SupplementalFilesDeleteByActivity6E842025ErrorBody` — **Case A (typed)**
 - **Error arms**: `RawError` [400, 401, 404, 423, 500, anything unmapped]
 
@@ -27,8 +27,8 @@ Each `###` block is one operation and assumes `sdk-map.md` is loaded: blocks omi
 - **Signature**: `def supplemental_files_delete_by_document_d3_d6_ec90(id_: str, *, request_options: RequestOptionsOrDict | None = None)`
   - required, positional: `id_`
 - **Params**: `id_` — path `id`
-- **Returns (parsed)**: `Any`
-- **Returns (raw)**: `ApiResult[Any, SupplementalFilesDeleteByDocumentD3D6Ec90ErrorBody]`
+- **Returns (parsed)**: `dict[str, Any]`
+- **Returns (raw)**: `ApiResult[dict[str, Any], SupplementalFilesDeleteByDocumentD3D6Ec90ErrorBody]`
 - **Error**: `SupplementalFilesDeleteByDocumentD3D6Ec90ErrorBody` — **Case A (typed)**
 - **Error arms**: `RawError` [400, 401, 404, 423, 500, anything unmapped]
 
@@ -42,8 +42,8 @@ Each `###` block is one operation and assumes `sdk-map.md` is loaded: blocks omi
 - **Signature**: `def supplemental_files_delete_by_history_a660565_d(id_: str, *, request_options: RequestOptionsOrDict | None = None)`
   - required, positional: `id_`
 - **Params**: `id_` — path `id`
-- **Returns (parsed)**: `Any`
-- **Returns (raw)**: `ApiResult[Any, SupplementalFilesDeleteByHistoryA660565DErrorBody]`
+- **Returns (parsed)**: `dict[str, Any]`
+- **Returns (raw)**: `ApiResult[dict[str, Any], SupplementalFilesDeleteByHistoryA660565DErrorBody]`
 - **Error**: `SupplementalFilesDeleteByHistoryA660565DErrorBody` — **Case A (typed)**
 - **Error arms**: `RawError` [400, 401, 404, 500, anything unmapped]
 
@@ -57,8 +57,8 @@ Each `###` block is one operation and assumes `sdk-map.md` is loaded: blocks omi
 - **Signature**: `def supplemental_files_delete_by_note_6_c96060_f(id_: str, *, request_options: RequestOptionsOrDict | None = None)`
   - required, positional: `id_`
 - **Params**: `id_` — path `id`
-- **Returns (parsed)**: `Any`
-- **Returns (raw)**: `ApiResult[Any, SupplementalFilesDeleteByNote6C96060FErrorBody]`
+- **Returns (parsed)**: `dict[str, Any]`
+- **Returns (raw)**: `ApiResult[dict[str, Any], SupplementalFilesDeleteByNote6C96060FErrorBody]`
 - **Error**: `SupplementalFilesDeleteByNote6C96060FErrorBody` — **Case A (typed)**
 - **Error arms**: `RawError` [400, 401, 404, 423, 500, anything unmapped]
 
@@ -72,8 +72,8 @@ Each `###` block is one operation and assumes `sdk-map.md` is loaded: blocks omi
 - **Signature**: `def supplemental_files_get_by_activity_cf24_b225(id_: str, *, request_options: RequestOptionsOrDict | None = None)`
   - required, positional: `id_`
 - **Params**: `id_` — path `id`
-- **Returns (parsed)**: `Any`
-- **Returns (raw)**: `ApiResult[Any, SupplementalFilesGetByActivityCf24B225ErrorBody]`
+- **Returns (parsed)**: `dict[str, Any]`
+- **Returns (raw)**: `ApiResult[dict[str, Any], SupplementalFilesGetByActivityCf24B225ErrorBody]`
 - **Error**: `SupplementalFilesGetByActivityCf24B225ErrorBody` — **Case A (typed)**
 - **Error arms**: `RawError` [400, 401, 404, 500, anything unmapped]
 
@@ -87,8 +87,8 @@ Each `###` block is one operation and assumes `sdk-map.md` is loaded: blocks omi
 - **Signature**: `def supplemental_files_get_by_document_969374_c4(id_: str, *, request_options: RequestOptionsOrDict | None = None)`
   - required, positional: `id_`
 - **Params**: `id_` — path `id`
-- **Returns (parsed)**: `Any`
-- **Returns (raw)**: `ApiResult[Any, SupplementalFilesGetByDocument969374C4ErrorBody]`
+- **Returns (parsed)**: `dict[str, Any]`
+- **Returns (raw)**: `ApiResult[dict[str, Any], SupplementalFilesGetByDocument969374C4ErrorBody]`
 - **Error**: `SupplementalFilesGetByDocument969374C4ErrorBody` — **Case A (typed)**
 - **Error arms**: `RawError` [400, 401, 500, anything unmapped]
 
@@ -102,8 +102,8 @@ Each `###` block is one operation and assumes `sdk-map.md` is loaded: blocks omi
 - **Signature**: `def supplemental_files_get_by_history_c6_fd6_d97(id_: str, *, request_options: RequestOptionsOrDict | None = None)`
   - required, positional: `id_`
 - **Params**: `id_` — path `id`
-- **Returns (parsed)**: `Any`
-- **Returns (raw)**: `ApiResult[Any, SupplementalFilesGetByHistoryC6Fd6D97ErrorBody]`
+- **Returns (parsed)**: `dict[str, Any]`
+- **Returns (raw)**: `ApiResult[dict[str, Any], SupplementalFilesGetByHistoryC6Fd6D97ErrorBody]`
 - **Error**: `SupplementalFilesGetByHistoryC6Fd6D97ErrorBody` — **Case A (typed)**
 - **Error arms**: `RawError` [400, 401, 500, anything unmapped]
 
@@ -117,8 +117,8 @@ Each `###` block is one operation and assumes `sdk-map.md` is loaded: blocks omi
 - **Signature**: `def supplemental_files_get_by_note_e6495_e1_b(id_: str, *, request_options: RequestOptionsOrDict | None = None)`
   - required, positional: `id_`
 - **Params**: `id_` — path `id`
-- **Returns (parsed)**: `Any`
-- **Returns (raw)**: `ApiResult[Any, SupplementalFilesGetByNoteE6495E1BErrorBody]`
+- **Returns (parsed)**: `dict[str, Any]`
+- **Returns (raw)**: `ApiResult[dict[str, Any], SupplementalFilesGetByNoteE6495E1BErrorBody]`
 - **Error**: `SupplementalFilesGetByNoteE6495E1BErrorBody` — **Case A (typed)**
 - **Error arms**: `RawError` [400, 401, 500, anything unmapped]
 
@@ -132,8 +132,8 @@ Each `###` block is one operation and assumes `sdk-map.md` is loaded: blocks omi
 - **Signature**: `def supplemental_files_get_layout_definition_b202_bfc9(filename: str, *, request_options: RequestOptionsOrDict | None = None)`
   - required, positional: `filename`
 - **Params**: `filename` — path
-- **Returns (parsed)**: `Any`
-- **Returns (raw)**: `ApiResult[Any, SupplementalFilesGetLayoutDefinitionB202Bfc9ErrorBody]`
+- **Returns (parsed)**: `dict[str, Any]`
+- **Returns (raw)**: `ApiResult[dict[str, Any], SupplementalFilesGetLayoutDefinitionB202Bfc9ErrorBody]`
 - **Error**: `SupplementalFilesGetLayoutDefinitionB202Bfc9ErrorBody` — **Case A (typed)**
 - **Error arms**: `RawError` [400, 401, 404, 500, anything unmapped]
 
@@ -161,8 +161,8 @@ Each `###` block is one operation and assumes `sdk-map.md` is loaded: blocks omi
 - **Signature**: `def supplemental_files_get_upload_status_a24_af9_d4(id_: str, *, request_options: RequestOptionsOrDict | None = None)`
   - required, positional: `id_`
 - **Params**: `id_` — path `id`
-- **Returns (parsed)**: `Any`
-- **Returns (raw)**: `ApiResult[Any, SupplementalFilesGetUploadStatusA24Af9D4ErrorBody]`
+- **Returns (parsed)**: `dict[str, Any]`
+- **Returns (raw)**: `ApiResult[dict[str, Any], SupplementalFilesGetUploadStatusA24Af9D4ErrorBody]`
 - **Error**: `SupplementalFilesGetUploadStatusA24Af9D4ErrorBody` — **Case A (typed)**
 - **Error arms**: `RawError` [400, 401, anything unmapped]
 

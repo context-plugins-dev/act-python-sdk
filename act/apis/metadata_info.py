@@ -113,15 +113,15 @@ from ..models.act_web_api_models_meta_data_picklists_drop_down_pick_list_item im
     ActWebApiModelsMetaDataPicklistsDropDownPickListItemDict,
 )
 from ..models.act_web_api_models_meta_data_picklists_pick_list import ActWebApiModelsMetaDataPicklistsPickList
-from ..models.act_web_api_models_meta_data_schema_assign_picklist1 import (
-    ActWebApiModelsMetaDataSchemaAssignPicklist1,
-    ActWebApiModelsMetaDataSchemaAssignPicklist1Dict,
+from ..models.act_web_api_models_meta_data_schema_assign_picklist_variant_atrbdf import (
+    ActWebApiModelsMetaDataSchemaAssignPicklistVariantAtrbdf,
+    ActWebApiModelsMetaDataSchemaAssignPicklistVariantAtrbdfDict,
 )
 from ..models.act_web_api_models_meta_data_schema_column import ActWebApiModelsMetaDataSchemaColumn
 from ..models.act_web_api_models_meta_data_schema_entity import ActWebApiModelsMetaDataSchemaEntity
-from ..models.act_web_api_models_meta_data_schema_field_behavior2 import (
-    ActWebApiModelsMetaDataSchemaFieldBehavior2,
-    ActWebApiModelsMetaDataSchemaFieldBehavior2Dict,
+from ..models.act_web_api_models_meta_data_schema_field_behavior_variant_qglvkw import (
+    ActWebApiModelsMetaDataSchemaFieldBehaviorVariantQglvkw,
+    ActWebApiModelsMetaDataSchemaFieldBehaviorVariantQglvkwDict,
 )
 from ..models.act_web_api_models_meta_data_schema_new_column import ActWebApiModelsMetaDataSchemaNewColumn
 from ..models.act_web_api_models_meta_data_schema_pick_list_info import (
@@ -129,8 +129,8 @@ from ..models.act_web_api_models_meta_data_schema_pick_list_info import (
     ActWebApiModelsMetaDataSchemaPickListInfoDict,
 )
 from ..models.act_web_api_models_meta_data_type_codes_enum_types import ActWebApiModelsMetaDataTypeCodesEnumTypes
-from ..models.enums.type1_act_web_api_metadata_info_api import Type1ActWebApiMetadataInfoApiOrStr
 from ..models.enums.type_act_web_api_metadata_info_api import TypeActWebApiMetadataInfoApiOrStr
+from ..models.enums.type_yes_no import TypeYesNoOrStr
 from ..server.server import Server
 
 
@@ -140,7 +140,7 @@ class MetadataInfo:
 
     def metadata_info_delete_drop_down_list_796_d9_b2_d(
         self, id_: str, *, request_options: RequestOptionsOrDict | None = None
-    ) -> Any:
+    ) -> dict[str, Any]:
         """Send a ``DELETE`` request.
 
         Args:
@@ -166,7 +166,7 @@ class MetadataInfo:
 
     def metadata_info_delete_field_96_acdbd0(
         self, record_type: str, id_: str, *, request_options: RequestOptionsOrDict | None = None
-    ) -> Any:
+    ) -> dict[str, Any]:
         """Send a ``DELETE`` request.
 
         Args:
@@ -194,7 +194,7 @@ class MetadataInfo:
 
     def metadata_info_delete_table_98_a5268_e(
         self, record_type: str, *, request_options: RequestOptionsOrDict | None = None
-    ) -> Any:
+    ) -> dict[str, Any]:
         """Send a ``DELETE`` request.
 
         Args:
@@ -596,7 +596,7 @@ class MetadataInfo:
         self,
         record_type: str,
         name: str,
-        type_: Type1ActWebApiMetadataInfoApiOrStr,
+        type_: TypeYesNoOrStr,
         *,
         length: int | None = None,
         precision: int | None = None,
@@ -610,10 +610,14 @@ class MetadataInfo:
         enter_event: str | None = None,
         leave_event: str | None = None,
         picklist: (
-            ActWebApiModelsMetaDataSchemaAssignPicklist1 | ActWebApiModelsMetaDataSchemaAssignPicklist1Dict | None
+            ActWebApiModelsMetaDataSchemaAssignPicklistVariantAtrbdf
+            | ActWebApiModelsMetaDataSchemaAssignPicklistVariantAtrbdfDict
+            | None
         ) = None,
         calculated: (
-            ActWebApiModelsMetaDataSchemaFieldBehavior2 | ActWebApiModelsMetaDataSchemaFieldBehavior2Dict | None
+            ActWebApiModelsMetaDataSchemaFieldBehaviorVariantQglvkw
+            | ActWebApiModelsMetaDataSchemaFieldBehaviorVariantQglvkwDict
+            | None
         ) = None,
         request_options: RequestOptionsOrDict | None = None,
     ) -> ActWebApiModelsMetaDataSchemaNewColumn:
@@ -946,7 +950,7 @@ class AsyncMetadataInfo:
 
     async def metadata_info_delete_drop_down_list_796_d9_b2_d(
         self, id_: str, *, request_options: AsyncRequestOptionsOrDict | None = None
-    ) -> Any:
+    ) -> dict[str, Any]:
         """Send a ``DELETE`` request.
 
         Args:
@@ -972,7 +976,7 @@ class AsyncMetadataInfo:
 
     async def metadata_info_delete_field_96_acdbd0(
         self, record_type: str, id_: str, *, request_options: AsyncRequestOptionsOrDict | None = None
-    ) -> Any:
+    ) -> dict[str, Any]:
         """Send a ``DELETE`` request.
 
         Args:
@@ -1000,7 +1004,7 @@ class AsyncMetadataInfo:
 
     async def metadata_info_delete_table_98_a5268_e(
         self, record_type: str, *, request_options: AsyncRequestOptionsOrDict | None = None
-    ) -> Any:
+    ) -> dict[str, Any]:
         """Send a ``DELETE`` request.
 
         Args:
@@ -1420,7 +1424,7 @@ class AsyncMetadataInfo:
         self,
         record_type: str,
         name: str,
-        type_: Type1ActWebApiMetadataInfoApiOrStr,
+        type_: TypeYesNoOrStr,
         *,
         length: int | None = None,
         precision: int | None = None,
@@ -1434,10 +1438,14 @@ class AsyncMetadataInfo:
         enter_event: str | None = None,
         leave_event: str | None = None,
         picklist: (
-            ActWebApiModelsMetaDataSchemaAssignPicklist1 | ActWebApiModelsMetaDataSchemaAssignPicklist1Dict | None
+            ActWebApiModelsMetaDataSchemaAssignPicklistVariantAtrbdf
+            | ActWebApiModelsMetaDataSchemaAssignPicklistVariantAtrbdfDict
+            | None
         ) = None,
         calculated: (
-            ActWebApiModelsMetaDataSchemaFieldBehavior2 | ActWebApiModelsMetaDataSchemaFieldBehavior2Dict | None
+            ActWebApiModelsMetaDataSchemaFieldBehaviorVariantQglvkw
+            | ActWebApiModelsMetaDataSchemaFieldBehaviorVariantQglvkwDict
+            | None
         ) = None,
         request_options: AsyncRequestOptionsOrDict | None = None,
     ) -> ActWebApiModelsMetaDataSchemaNewColumn:
@@ -1767,7 +1775,7 @@ class AsyncMetadataInfo:
 class MetadataInfoWithRawResponse(BaseRawResponse[RawClient, Server]):
     def metadata_info_delete_drop_down_list_796_d9_b2_d(
         self, id_: str, *, request_options: RequestOptionsOrDict | None = None
-    ) -> ApiResult[Any, MetadataInfoDeleteDropDownList796D9B2DErrorBody]:
+    ) -> ApiResult[dict[str, Any], MetadataInfoDeleteDropDownList796D9B2DErrorBody]:
         """Send a ``DELETE`` request.
 
         Args:
@@ -1782,14 +1790,14 @@ class MetadataInfoWithRawResponse(BaseRawResponse[RawClient, Server]):
             url_template=self._server.default("/api/metadata/drop-down/lists/{id}"),
             path_params=[param[str]("id", id_)],
             headers=[param[UUID]("Idempotency-Key", uuid4())],
-            decoder=json_decoder[Any],
+            decoder=json_decoder[dict[str, Any]],
             error_mapper=metadata_info_delete_drop_down_list796_d9_b2_d_error_mapper,
             request_options=request_options,
         )
 
     def metadata_info_delete_field_96_acdbd0(
         self, record_type: str, id_: str, *, request_options: RequestOptionsOrDict | None = None
-    ) -> ApiResult[Any, MetadataInfoDeleteField96Acdbd0ErrorBody]:
+    ) -> ApiResult[dict[str, Any], MetadataInfoDeleteField96Acdbd0ErrorBody]:
         """Send a ``DELETE`` request.
 
         Args:
@@ -1806,14 +1814,14 @@ class MetadataInfoWithRawResponse(BaseRawResponse[RawClient, Server]):
             url_template=self._server.default("/api/metadata/{recordType}/fields/{id}"),
             path_params=[param[str]("recordType", record_type), param[str]("id", id_)],
             headers=[param[UUID]("Idempotency-Key", uuid4())],
-            decoder=json_decoder[Any],
+            decoder=json_decoder[dict[str, Any]],
             error_mapper=metadata_info_delete_field96_acdbd0_error_mapper,
             request_options=request_options,
         )
 
     def metadata_info_delete_table_98_a5268_e(
         self, record_type: str, *, request_options: RequestOptionsOrDict | None = None
-    ) -> ApiResult[Any, MetadataInfoDeleteTable98A5268EErrorBody]:
+    ) -> ApiResult[dict[str, Any], MetadataInfoDeleteTable98A5268EErrorBody]:
         """Send a ``DELETE`` request.
 
         Args:
@@ -1828,7 +1836,7 @@ class MetadataInfoWithRawResponse(BaseRawResponse[RawClient, Server]):
             url_template=self._server.default("/api/metadata/entities/{recordType}"),
             path_params=[param[str]("recordType", record_type)],
             headers=[param[UUID]("Idempotency-Key", uuid4())],
-            decoder=json_decoder[Any],
+            decoder=json_decoder[dict[str, Any]],
             error_mapper=metadata_info_delete_table98_a5268_e_error_mapper,
             request_options=request_options,
         )
@@ -2208,7 +2216,7 @@ class MetadataInfoWithRawResponse(BaseRawResponse[RawClient, Server]):
         self,
         record_type: str,
         name: str,
-        type_: Type1ActWebApiMetadataInfoApiOrStr,
+        type_: TypeYesNoOrStr,
         *,
         length: int | None = None,
         precision: int | None = None,
@@ -2222,10 +2230,14 @@ class MetadataInfoWithRawResponse(BaseRawResponse[RawClient, Server]):
         enter_event: str | None = None,
         leave_event: str | None = None,
         picklist: (
-            ActWebApiModelsMetaDataSchemaAssignPicklist1 | ActWebApiModelsMetaDataSchemaAssignPicklist1Dict | None
+            ActWebApiModelsMetaDataSchemaAssignPicklistVariantAtrbdf
+            | ActWebApiModelsMetaDataSchemaAssignPicklistVariantAtrbdfDict
+            | None
         ) = None,
         calculated: (
-            ActWebApiModelsMetaDataSchemaFieldBehavior2 | ActWebApiModelsMetaDataSchemaFieldBehavior2Dict | None
+            ActWebApiModelsMetaDataSchemaFieldBehaviorVariantQglvkw
+            | ActWebApiModelsMetaDataSchemaFieldBehaviorVariantQglvkwDict
+            | None
         ) = None,
         request_options: RequestOptionsOrDict | None = None,
     ) -> ApiResult[ActWebApiModelsMetaDataSchemaNewColumn, MetadataInfoPostFieldAd1Fa9C5ErrorBody]:
@@ -2261,7 +2273,7 @@ class MetadataInfoWithRawResponse(BaseRawResponse[RawClient, Server]):
             headers=[param[UUID]("Idempotency-Key", uuid4())],
             body=form_body(
                 param[str]("name", name),
-                param[Type1ActWebApiMetadataInfoApiOrStr]("type", type_),
+                param[TypeYesNoOrStr]("type", type_),
                 param[int | None]("length", length),
                 param[int | None]("precision", precision),
                 param[int | None]("scale", scale),
@@ -2275,13 +2287,17 @@ class MetadataInfoWithRawResponse(BaseRawResponse[RawClient, Server]):
                 param[str | None]("leaveEvent", leave_event),
                 param[
                     (
-                        ActWebApiModelsMetaDataSchemaAssignPicklist1
-                        | ActWebApiModelsMetaDataSchemaAssignPicklist1Dict
+                        ActWebApiModelsMetaDataSchemaAssignPicklistVariantAtrbdf
+                        | ActWebApiModelsMetaDataSchemaAssignPicklistVariantAtrbdfDict
                         | None
                     )
                 ]("picklist", picklist),
                 param[
-                    ActWebApiModelsMetaDataSchemaFieldBehavior2 | ActWebApiModelsMetaDataSchemaFieldBehavior2Dict | None
+                    (
+                        ActWebApiModelsMetaDataSchemaFieldBehaviorVariantQglvkw
+                        | ActWebApiModelsMetaDataSchemaFieldBehaviorVariantQglvkwDict
+                        | None
+                    )
                 ]("calculated", calculated),
             ),
             decoder=json_decoder[ActWebApiModelsMetaDataSchemaNewColumn],
@@ -2562,7 +2578,7 @@ class MetadataInfoWithRawResponse(BaseRawResponse[RawClient, Server]):
 class AsyncMetadataInfoWithRawResponse(BaseRawResponse[AsyncRawClient, Server]):
     async def metadata_info_delete_drop_down_list_796_d9_b2_d(
         self, id_: str, *, request_options: AsyncRequestOptionsOrDict | None = None
-    ) -> ApiResult[Any, MetadataInfoDeleteDropDownList796D9B2DErrorBody]:
+    ) -> ApiResult[dict[str, Any], MetadataInfoDeleteDropDownList796D9B2DErrorBody]:
         """Send a ``DELETE`` request.
 
         Args:
@@ -2577,14 +2593,14 @@ class AsyncMetadataInfoWithRawResponse(BaseRawResponse[AsyncRawClient, Server]):
             url_template=self._server.default("/api/metadata/drop-down/lists/{id}"),
             path_params=[param[str]("id", id_)],
             headers=[param[UUID]("Idempotency-Key", uuid4())],
-            decoder=async_json_decoder[Any],
+            decoder=async_json_decoder[dict[str, Any]],
             error_mapper=metadata_info_delete_drop_down_list796_d9_b2_d_error_mapper,
             request_options=request_options,
         )
 
     async def metadata_info_delete_field_96_acdbd0(
         self, record_type: str, id_: str, *, request_options: AsyncRequestOptionsOrDict | None = None
-    ) -> ApiResult[Any, MetadataInfoDeleteField96Acdbd0ErrorBody]:
+    ) -> ApiResult[dict[str, Any], MetadataInfoDeleteField96Acdbd0ErrorBody]:
         """Send a ``DELETE`` request.
 
         Args:
@@ -2601,14 +2617,14 @@ class AsyncMetadataInfoWithRawResponse(BaseRawResponse[AsyncRawClient, Server]):
             url_template=self._server.default("/api/metadata/{recordType}/fields/{id}"),
             path_params=[param[str]("recordType", record_type), param[str]("id", id_)],
             headers=[param[UUID]("Idempotency-Key", uuid4())],
-            decoder=async_json_decoder[Any],
+            decoder=async_json_decoder[dict[str, Any]],
             error_mapper=metadata_info_delete_field96_acdbd0_error_mapper,
             request_options=request_options,
         )
 
     async def metadata_info_delete_table_98_a5268_e(
         self, record_type: str, *, request_options: AsyncRequestOptionsOrDict | None = None
-    ) -> ApiResult[Any, MetadataInfoDeleteTable98A5268EErrorBody]:
+    ) -> ApiResult[dict[str, Any], MetadataInfoDeleteTable98A5268EErrorBody]:
         """Send a ``DELETE`` request.
 
         Args:
@@ -2623,7 +2639,7 @@ class AsyncMetadataInfoWithRawResponse(BaseRawResponse[AsyncRawClient, Server]):
             url_template=self._server.default("/api/metadata/entities/{recordType}"),
             path_params=[param[str]("recordType", record_type)],
             headers=[param[UUID]("Idempotency-Key", uuid4())],
-            decoder=async_json_decoder[Any],
+            decoder=async_json_decoder[dict[str, Any]],
             error_mapper=metadata_info_delete_table98_a5268_e_error_mapper,
             request_options=request_options,
         )
@@ -3011,7 +3027,7 @@ class AsyncMetadataInfoWithRawResponse(BaseRawResponse[AsyncRawClient, Server]):
         self,
         record_type: str,
         name: str,
-        type_: Type1ActWebApiMetadataInfoApiOrStr,
+        type_: TypeYesNoOrStr,
         *,
         length: int | None = None,
         precision: int | None = None,
@@ -3025,10 +3041,14 @@ class AsyncMetadataInfoWithRawResponse(BaseRawResponse[AsyncRawClient, Server]):
         enter_event: str | None = None,
         leave_event: str | None = None,
         picklist: (
-            ActWebApiModelsMetaDataSchemaAssignPicklist1 | ActWebApiModelsMetaDataSchemaAssignPicklist1Dict | None
+            ActWebApiModelsMetaDataSchemaAssignPicklistVariantAtrbdf
+            | ActWebApiModelsMetaDataSchemaAssignPicklistVariantAtrbdfDict
+            | None
         ) = None,
         calculated: (
-            ActWebApiModelsMetaDataSchemaFieldBehavior2 | ActWebApiModelsMetaDataSchemaFieldBehavior2Dict | None
+            ActWebApiModelsMetaDataSchemaFieldBehaviorVariantQglvkw
+            | ActWebApiModelsMetaDataSchemaFieldBehaviorVariantQglvkwDict
+            | None
         ) = None,
         request_options: AsyncRequestOptionsOrDict | None = None,
     ) -> ApiResult[ActWebApiModelsMetaDataSchemaNewColumn, MetadataInfoPostFieldAd1Fa9C5ErrorBody]:
@@ -3064,7 +3084,7 @@ class AsyncMetadataInfoWithRawResponse(BaseRawResponse[AsyncRawClient, Server]):
             headers=[param[UUID]("Idempotency-Key", uuid4())],
             body=form_body(
                 param[str]("name", name),
-                param[Type1ActWebApiMetadataInfoApiOrStr]("type", type_),
+                param[TypeYesNoOrStr]("type", type_),
                 param[int | None]("length", length),
                 param[int | None]("precision", precision),
                 param[int | None]("scale", scale),
@@ -3078,13 +3098,17 @@ class AsyncMetadataInfoWithRawResponse(BaseRawResponse[AsyncRawClient, Server]):
                 param[str | None]("leaveEvent", leave_event),
                 param[
                     (
-                        ActWebApiModelsMetaDataSchemaAssignPicklist1
-                        | ActWebApiModelsMetaDataSchemaAssignPicklist1Dict
+                        ActWebApiModelsMetaDataSchemaAssignPicklistVariantAtrbdf
+                        | ActWebApiModelsMetaDataSchemaAssignPicklistVariantAtrbdfDict
                         | None
                     )
                 ]("picklist", picklist),
                 param[
-                    ActWebApiModelsMetaDataSchemaFieldBehavior2 | ActWebApiModelsMetaDataSchemaFieldBehavior2Dict | None
+                    (
+                        ActWebApiModelsMetaDataSchemaFieldBehaviorVariantQglvkw
+                        | ActWebApiModelsMetaDataSchemaFieldBehaviorVariantQglvkwDict
+                        | None
+                    )
                 ]("calculated", calculated),
             ),
             decoder=async_json_decoder[ActWebApiModelsMetaDataSchemaNewColumn],

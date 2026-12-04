@@ -54,9 +54,9 @@ from ..errors.history_put_contact_in_history59_f6_f097_error import (
     HistoryPutContactInHistory59F6F097ErrorBody,
     history_put_contact_in_history59_f6_f097_error_mapper,
 )
-from ..models.act_web_api_models_attachments_attachment1 import (
-    ActWebApiModelsAttachmentsAttachment1,
-    ActWebApiModelsAttachmentsAttachment1Dict,
+from ..models.act_web_api_models_attachments_attachment_variant_czfkdr import (
+    ActWebApiModelsAttachmentsAttachmentVariantCzfkdr,
+    ActWebApiModelsAttachmentsAttachmentVariantCzfkdrDict,
 )
 from ..models.act_web_api_models_companies_embedded_company import (
     ActWebApiModelsCompaniesEmbeddedCompany,
@@ -81,7 +81,7 @@ from ..models.act_web_api_models_opportunities_embedded_opportunity import (
 )
 from ..models.enums.format import FormatOrStr
 from ..models.enums.show_for import ShowForOrStr
-from ..models.enums.show_for1 import ShowFor1OrStr
+from ..models.enums.show_for_history_get_by_group_b093613_f import ShowForHistoryGetByGroupB093613FOrStr
 from ..server.server import Server
 
 
@@ -91,7 +91,7 @@ class History:
 
     def history_delete_contact_20_f52_d44(
         self, id_: str, contact_id: str, *, request_options: RequestOptionsOrDict | None = None
-    ) -> Any:
+    ) -> dict[str, Any]:
         """Send a ``DELETE`` request.
 
         Args:
@@ -114,7 +114,9 @@ class History:
             self._with_raw_response.history_delete_contact_20_f52_d44(id_, contact_id, request_options=request_options)
         )
 
-    def history_delete_bd3_b55_a2(self, id_: str, *, request_options: RequestOptionsOrDict | None = None) -> Any:
+    def history_delete_bd3_b55_a2(
+        self, id_: str, *, request_options: RequestOptionsOrDict | None = None
+    ) -> dict[str, Any]:
         """Send a ``DELETE`` request.
 
         Args:
@@ -226,7 +228,7 @@ class History:
         self,
         id_: str,
         *,
-        show_for: ShowFor1OrStr | None = None,
+        show_for: ShowForHistoryGetByGroupB093613FOrStr | None = None,
         format_: FormatOrStr | None = None,
         request_options: RequestOptionsOrDict | None = None,
     ) -> list[ActWebApiModelsHistoriesHistory]:
@@ -366,7 +368,11 @@ class History:
             list[ActWebApiModelsOpportunitiesEmbeddedOpportunity | ActWebApiModelsOpportunitiesEmbeddedOpportunityDict]
             | None
         ) = None,
-        attachment: ActWebApiModelsAttachmentsAttachment1 | ActWebApiModelsAttachmentsAttachment1Dict | None = None,
+        attachment: (
+            ActWebApiModelsAttachmentsAttachmentVariantCzfkdr
+            | ActWebApiModelsAttachmentsAttachmentVariantCzfkdrDict
+            | None
+        ) = None,
         request_options: RequestOptionsOrDict | None = None,
     ) -> ActWebApiModelsHistoriesHistory:
         """Send a ``PATCH`` request.
@@ -486,7 +492,11 @@ class History:
             list[ActWebApiModelsOpportunitiesEmbeddedOpportunity | ActWebApiModelsOpportunitiesEmbeddedOpportunityDict]
             | None
         ) = None,
-        attachment: ActWebApiModelsAttachmentsAttachment1 | ActWebApiModelsAttachmentsAttachment1Dict | None = None,
+        attachment: (
+            ActWebApiModelsAttachmentsAttachmentVariantCzfkdr
+            | ActWebApiModelsAttachmentsAttachmentVariantCzfkdrDict
+            | None
+        ) = None,
         request_options: RequestOptionsOrDict | None = None,
     ) -> ActWebApiModelsHistoriesHistory:
         """Send a ``POST`` request.
@@ -631,7 +641,11 @@ class History:
             list[ActWebApiModelsOpportunitiesEmbeddedOpportunity | ActWebApiModelsOpportunitiesEmbeddedOpportunityDict]
             | None
         ) = None,
-        attachment: ActWebApiModelsAttachmentsAttachment1 | ActWebApiModelsAttachmentsAttachment1Dict | None = None,
+        attachment: (
+            ActWebApiModelsAttachmentsAttachmentVariantCzfkdr
+            | ActWebApiModelsAttachmentsAttachmentVariantCzfkdrDict
+            | None
+        ) = None,
         request_options: RequestOptionsOrDict | None = None,
     ) -> ActWebApiModelsHistoriesHistory:
         """Send a ``PUT`` request.
@@ -725,7 +739,7 @@ class AsyncHistory:
 
     async def history_delete_contact_20_f52_d44(
         self, id_: str, contact_id: str, *, request_options: AsyncRequestOptionsOrDict | None = None
-    ) -> Any:
+    ) -> dict[str, Any]:
         """Send a ``DELETE`` request.
 
         Args:
@@ -752,7 +766,7 @@ class AsyncHistory:
 
     async def history_delete_bd3_b55_a2(
         self, id_: str, *, request_options: AsyncRequestOptionsOrDict | None = None
-    ) -> Any:
+    ) -> dict[str, Any]:
         """Send a ``DELETE`` request.
 
         Args:
@@ -864,7 +878,7 @@ class AsyncHistory:
         self,
         id_: str,
         *,
-        show_for: ShowFor1OrStr | None = None,
+        show_for: ShowForHistoryGetByGroupB093613FOrStr | None = None,
         format_: FormatOrStr | None = None,
         request_options: AsyncRequestOptionsOrDict | None = None,
     ) -> list[ActWebApiModelsHistoriesHistory]:
@@ -1006,7 +1020,11 @@ class AsyncHistory:
             list[ActWebApiModelsOpportunitiesEmbeddedOpportunity | ActWebApiModelsOpportunitiesEmbeddedOpportunityDict]
             | None
         ) = None,
-        attachment: ActWebApiModelsAttachmentsAttachment1 | ActWebApiModelsAttachmentsAttachment1Dict | None = None,
+        attachment: (
+            ActWebApiModelsAttachmentsAttachmentVariantCzfkdr
+            | ActWebApiModelsAttachmentsAttachmentVariantCzfkdrDict
+            | None
+        ) = None,
         request_options: AsyncRequestOptionsOrDict | None = None,
     ) -> ActWebApiModelsHistoriesHistory:
         """Send a ``PATCH`` request.
@@ -1126,7 +1144,11 @@ class AsyncHistory:
             list[ActWebApiModelsOpportunitiesEmbeddedOpportunity | ActWebApiModelsOpportunitiesEmbeddedOpportunityDict]
             | None
         ) = None,
-        attachment: ActWebApiModelsAttachmentsAttachment1 | ActWebApiModelsAttachmentsAttachment1Dict | None = None,
+        attachment: (
+            ActWebApiModelsAttachmentsAttachmentVariantCzfkdr
+            | ActWebApiModelsAttachmentsAttachmentVariantCzfkdrDict
+            | None
+        ) = None,
         request_options: AsyncRequestOptionsOrDict | None = None,
     ) -> ActWebApiModelsHistoriesHistory:
         """Send a ``POST`` request.
@@ -1271,7 +1293,11 @@ class AsyncHistory:
             list[ActWebApiModelsOpportunitiesEmbeddedOpportunity | ActWebApiModelsOpportunitiesEmbeddedOpportunityDict]
             | None
         ) = None,
-        attachment: ActWebApiModelsAttachmentsAttachment1 | ActWebApiModelsAttachmentsAttachment1Dict | None = None,
+        attachment: (
+            ActWebApiModelsAttachmentsAttachmentVariantCzfkdr
+            | ActWebApiModelsAttachmentsAttachmentVariantCzfkdrDict
+            | None
+        ) = None,
         request_options: AsyncRequestOptionsOrDict | None = None,
     ) -> ActWebApiModelsHistoriesHistory:
         """Send a ``PUT`` request.
@@ -1362,7 +1388,7 @@ class AsyncHistory:
 class HistoryWithRawResponse(BaseRawResponse[RawClient, Server]):
     def history_delete_contact_20_f52_d44(
         self, id_: str, contact_id: str, *, request_options: RequestOptionsOrDict | None = None
-    ) -> ApiResult[Any, HistoryDeleteContact20F52D44ErrorBody]:
+    ) -> ApiResult[dict[str, Any], HistoryDeleteContact20F52D44ErrorBody]:
         """Send a ``DELETE`` request.
 
         Args:
@@ -1378,14 +1404,14 @@ class HistoryWithRawResponse(BaseRawResponse[RawClient, Server]):
             url_template=self._server.default("/api/history/{id}/contacts/{contactId}"),
             path_params=[param[str]("id", id_), param[str]("contactId", contact_id)],
             headers=[param[UUID]("Idempotency-Key", uuid4())],
-            decoder=json_decoder[Any],
+            decoder=json_decoder[dict[str, Any]],
             error_mapper=history_delete_contact20_f52_d44_error_mapper,
             request_options=request_options,
         )
 
     def history_delete_bd3_b55_a2(
         self, id_: str, *, request_options: RequestOptionsOrDict | None = None
-    ) -> ApiResult[Any, HistoryDeleteBd3B55A2ErrorBody]:
+    ) -> ApiResult[dict[str, Any], HistoryDeleteBd3B55A2ErrorBody]:
         """Send a ``DELETE`` request.
 
         Args:
@@ -1400,7 +1426,7 @@ class HistoryWithRawResponse(BaseRawResponse[RawClient, Server]):
             url_template=self._server.default("/api/History/{id}"),
             path_params=[param[str]("id", id_)],
             headers=[param[UUID]("Idempotency-Key", uuid4())],
-            decoder=json_decoder[Any],
+            decoder=json_decoder[dict[str, Any]],
             error_mapper=history_delete_bd3_b55_a2_error_mapper,
             request_options=request_options,
         )
@@ -1455,7 +1481,8 @@ class HistoryWithRawResponse(BaseRawResponse[RawClient, Server]):
             url_template=self._server.default("/api/companies/{id}/history"),
             path_params=[param[str]("id", id_)],
             query_params=[
-                param[ShowForOrStr | None]("showFor", show_for), param[FormatOrStr | None]("format", format_)
+                param[ShowForOrStr | None]("showFor", show_for),
+                param[FormatOrStr | None]("format", format_),
             ],
             decoder=json_decoder[list[ActWebApiModelsHistoriesHistory]],
             error_mapper=history_get_by_company_d8603_d38_error_mapper,
@@ -1490,7 +1517,7 @@ class HistoryWithRawResponse(BaseRawResponse[RawClient, Server]):
         self,
         id_: str,
         *,
-        show_for: ShowFor1OrStr | None = None,
+        show_for: ShowForHistoryGetByGroupB093613FOrStr | None = None,
         format_: FormatOrStr | None = None,
         request_options: RequestOptionsOrDict | None = None,
     ) -> ApiResult[list[ActWebApiModelsHistoriesHistory], HistoryGetByGroupB093613FErrorBody]:
@@ -1512,7 +1539,8 @@ class HistoryWithRawResponse(BaseRawResponse[RawClient, Server]):
             url_template=self._server.default("/api/groups/{id}/history"),
             path_params=[param[str]("id", id_)],
             query_params=[
-                param[ShowFor1OrStr | None]("showFor", show_for), param[FormatOrStr | None]("format", format_)
+                param[ShowForHistoryGetByGroupB093613FOrStr | None]("showFor", show_for),
+                param[FormatOrStr | None]("format", format_),
             ],
             decoder=json_decoder[list[ActWebApiModelsHistoriesHistory]],
             error_mapper=history_get_by_group_b093613_f_error_mapper,
@@ -1627,7 +1655,11 @@ class HistoryWithRawResponse(BaseRawResponse[RawClient, Server]):
             list[ActWebApiModelsOpportunitiesEmbeddedOpportunity | ActWebApiModelsOpportunitiesEmbeddedOpportunityDict]
             | None
         ) = None,
-        attachment: ActWebApiModelsAttachmentsAttachment1 | ActWebApiModelsAttachmentsAttachment1Dict | None = None,
+        attachment: (
+            ActWebApiModelsAttachmentsAttachmentVariantCzfkdr
+            | ActWebApiModelsAttachmentsAttachmentVariantCzfkdrDict
+            | None
+        ) = None,
         request_options: RequestOptionsOrDict | None = None,
     ) -> ApiResult[ActWebApiModelsHistoriesHistory, HistoryPatchB2B2Dd81ErrorBody]:
         """Send a ``PATCH`` request.
@@ -1719,9 +1751,13 @@ class HistoryWithRawResponse(BaseRawResponse[RawClient, Server]):
                         | None
                     )
                 ]("opportunities", opportunities),
-                param[ActWebApiModelsAttachmentsAttachment1 | ActWebApiModelsAttachmentsAttachment1Dict | None](
-                    "attachment", attachment
-                ),
+                param[
+                    (
+                        ActWebApiModelsAttachmentsAttachmentVariantCzfkdr
+                        | ActWebApiModelsAttachmentsAttachmentVariantCzfkdrDict
+                        | None
+                    )
+                ]("attachment", attachment),
             ),
             decoder=json_decoder[ActWebApiModelsHistoriesHistory],
             error_mapper=history_patch_b2_b2_dd81_error_mapper,
@@ -1765,7 +1801,11 @@ class HistoryWithRawResponse(BaseRawResponse[RawClient, Server]):
             list[ActWebApiModelsOpportunitiesEmbeddedOpportunity | ActWebApiModelsOpportunitiesEmbeddedOpportunityDict]
             | None
         ) = None,
-        attachment: ActWebApiModelsAttachmentsAttachment1 | ActWebApiModelsAttachmentsAttachment1Dict | None = None,
+        attachment: (
+            ActWebApiModelsAttachmentsAttachmentVariantCzfkdr
+            | ActWebApiModelsAttachmentsAttachmentVariantCzfkdrDict
+            | None
+        ) = None,
         request_options: RequestOptionsOrDict | None = None,
     ) -> ApiResult[ActWebApiModelsHistoriesHistory, HistoryPostE2B6CabdErrorBody]:
         """Send a ``POST`` request.
@@ -1855,9 +1895,13 @@ class HistoryWithRawResponse(BaseRawResponse[RawClient, Server]):
                         | None
                     )
                 ]("opportunities", opportunities),
-                param[ActWebApiModelsAttachmentsAttachment1 | ActWebApiModelsAttachmentsAttachment1Dict | None](
-                    "attachment", attachment
-                ),
+                param[
+                    (
+                        ActWebApiModelsAttachmentsAttachmentVariantCzfkdr
+                        | ActWebApiModelsAttachmentsAttachmentVariantCzfkdrDict
+                        | None
+                    )
+                ]("attachment", attachment),
             ),
             decoder=json_decoder[ActWebApiModelsHistoriesHistory],
             error_mapper=history_post_e2_b6_cabd_error_mapper,
@@ -1925,7 +1969,11 @@ class HistoryWithRawResponse(BaseRawResponse[RawClient, Server]):
             list[ActWebApiModelsOpportunitiesEmbeddedOpportunity | ActWebApiModelsOpportunitiesEmbeddedOpportunityDict]
             | None
         ) = None,
-        attachment: ActWebApiModelsAttachmentsAttachment1 | ActWebApiModelsAttachmentsAttachment1Dict | None = None,
+        attachment: (
+            ActWebApiModelsAttachmentsAttachmentVariantCzfkdr
+            | ActWebApiModelsAttachmentsAttachmentVariantCzfkdrDict
+            | None
+        ) = None,
         request_options: RequestOptionsOrDict | None = None,
     ) -> ApiResult[ActWebApiModelsHistoriesHistory, HistoryPut5Ef99B3DErrorBody]:
         """Send a ``PUT`` request.
@@ -2017,9 +2065,13 @@ class HistoryWithRawResponse(BaseRawResponse[RawClient, Server]):
                         | None
                     )
                 ]("opportunities", opportunities),
-                param[ActWebApiModelsAttachmentsAttachment1 | ActWebApiModelsAttachmentsAttachment1Dict | None](
-                    "attachment", attachment
-                ),
+                param[
+                    (
+                        ActWebApiModelsAttachmentsAttachmentVariantCzfkdr
+                        | ActWebApiModelsAttachmentsAttachmentVariantCzfkdrDict
+                        | None
+                    )
+                ]("attachment", attachment),
             ),
             decoder=json_decoder[ActWebApiModelsHistoriesHistory],
             error_mapper=history_put5_ef99_b3_d_error_mapper,
@@ -2030,7 +2082,7 @@ class HistoryWithRawResponse(BaseRawResponse[RawClient, Server]):
 class AsyncHistoryWithRawResponse(BaseRawResponse[AsyncRawClient, Server]):
     async def history_delete_contact_20_f52_d44(
         self, id_: str, contact_id: str, *, request_options: AsyncRequestOptionsOrDict | None = None
-    ) -> ApiResult[Any, HistoryDeleteContact20F52D44ErrorBody]:
+    ) -> ApiResult[dict[str, Any], HistoryDeleteContact20F52D44ErrorBody]:
         """Send a ``DELETE`` request.
 
         Args:
@@ -2046,14 +2098,14 @@ class AsyncHistoryWithRawResponse(BaseRawResponse[AsyncRawClient, Server]):
             url_template=self._server.default("/api/history/{id}/contacts/{contactId}"),
             path_params=[param[str]("id", id_), param[str]("contactId", contact_id)],
             headers=[param[UUID]("Idempotency-Key", uuid4())],
-            decoder=async_json_decoder[Any],
+            decoder=async_json_decoder[dict[str, Any]],
             error_mapper=history_delete_contact20_f52_d44_error_mapper,
             request_options=request_options,
         )
 
     async def history_delete_bd3_b55_a2(
         self, id_: str, *, request_options: AsyncRequestOptionsOrDict | None = None
-    ) -> ApiResult[Any, HistoryDeleteBd3B55A2ErrorBody]:
+    ) -> ApiResult[dict[str, Any], HistoryDeleteBd3B55A2ErrorBody]:
         """Send a ``DELETE`` request.
 
         Args:
@@ -2068,7 +2120,7 @@ class AsyncHistoryWithRawResponse(BaseRawResponse[AsyncRawClient, Server]):
             url_template=self._server.default("/api/History/{id}"),
             path_params=[param[str]("id", id_)],
             headers=[param[UUID]("Idempotency-Key", uuid4())],
-            decoder=async_json_decoder[Any],
+            decoder=async_json_decoder[dict[str, Any]],
             error_mapper=history_delete_bd3_b55_a2_error_mapper,
             request_options=request_options,
         )
@@ -2123,7 +2175,8 @@ class AsyncHistoryWithRawResponse(BaseRawResponse[AsyncRawClient, Server]):
             url_template=self._server.default("/api/companies/{id}/history"),
             path_params=[param[str]("id", id_)],
             query_params=[
-                param[ShowForOrStr | None]("showFor", show_for), param[FormatOrStr | None]("format", format_)
+                param[ShowForOrStr | None]("showFor", show_for),
+                param[FormatOrStr | None]("format", format_),
             ],
             decoder=async_json_decoder[list[ActWebApiModelsHistoriesHistory]],
             error_mapper=history_get_by_company_d8603_d38_error_mapper,
@@ -2158,7 +2211,7 @@ class AsyncHistoryWithRawResponse(BaseRawResponse[AsyncRawClient, Server]):
         self,
         id_: str,
         *,
-        show_for: ShowFor1OrStr | None = None,
+        show_for: ShowForHistoryGetByGroupB093613FOrStr | None = None,
         format_: FormatOrStr | None = None,
         request_options: AsyncRequestOptionsOrDict | None = None,
     ) -> ApiResult[list[ActWebApiModelsHistoriesHistory], HistoryGetByGroupB093613FErrorBody]:
@@ -2180,7 +2233,8 @@ class AsyncHistoryWithRawResponse(BaseRawResponse[AsyncRawClient, Server]):
             url_template=self._server.default("/api/groups/{id}/history"),
             path_params=[param[str]("id", id_)],
             query_params=[
-                param[ShowFor1OrStr | None]("showFor", show_for), param[FormatOrStr | None]("format", format_)
+                param[ShowForHistoryGetByGroupB093613FOrStr | None]("showFor", show_for),
+                param[FormatOrStr | None]("format", format_),
             ],
             decoder=async_json_decoder[list[ActWebApiModelsHistoriesHistory]],
             error_mapper=history_get_by_group_b093613_f_error_mapper,
@@ -2295,7 +2349,11 @@ class AsyncHistoryWithRawResponse(BaseRawResponse[AsyncRawClient, Server]):
             list[ActWebApiModelsOpportunitiesEmbeddedOpportunity | ActWebApiModelsOpportunitiesEmbeddedOpportunityDict]
             | None
         ) = None,
-        attachment: ActWebApiModelsAttachmentsAttachment1 | ActWebApiModelsAttachmentsAttachment1Dict | None = None,
+        attachment: (
+            ActWebApiModelsAttachmentsAttachmentVariantCzfkdr
+            | ActWebApiModelsAttachmentsAttachmentVariantCzfkdrDict
+            | None
+        ) = None,
         request_options: AsyncRequestOptionsOrDict | None = None,
     ) -> ApiResult[ActWebApiModelsHistoriesHistory, HistoryPatchB2B2Dd81ErrorBody]:
         """Send a ``PATCH`` request.
@@ -2387,9 +2445,13 @@ class AsyncHistoryWithRawResponse(BaseRawResponse[AsyncRawClient, Server]):
                         | None
                     )
                 ]("opportunities", opportunities),
-                param[ActWebApiModelsAttachmentsAttachment1 | ActWebApiModelsAttachmentsAttachment1Dict | None](
-                    "attachment", attachment
-                ),
+                param[
+                    (
+                        ActWebApiModelsAttachmentsAttachmentVariantCzfkdr
+                        | ActWebApiModelsAttachmentsAttachmentVariantCzfkdrDict
+                        | None
+                    )
+                ]("attachment", attachment),
             ),
             decoder=async_json_decoder[ActWebApiModelsHistoriesHistory],
             error_mapper=history_patch_b2_b2_dd81_error_mapper,
@@ -2433,7 +2495,11 @@ class AsyncHistoryWithRawResponse(BaseRawResponse[AsyncRawClient, Server]):
             list[ActWebApiModelsOpportunitiesEmbeddedOpportunity | ActWebApiModelsOpportunitiesEmbeddedOpportunityDict]
             | None
         ) = None,
-        attachment: ActWebApiModelsAttachmentsAttachment1 | ActWebApiModelsAttachmentsAttachment1Dict | None = None,
+        attachment: (
+            ActWebApiModelsAttachmentsAttachmentVariantCzfkdr
+            | ActWebApiModelsAttachmentsAttachmentVariantCzfkdrDict
+            | None
+        ) = None,
         request_options: AsyncRequestOptionsOrDict | None = None,
     ) -> ApiResult[ActWebApiModelsHistoriesHistory, HistoryPostE2B6CabdErrorBody]:
         """Send a ``POST`` request.
@@ -2523,9 +2589,13 @@ class AsyncHistoryWithRawResponse(BaseRawResponse[AsyncRawClient, Server]):
                         | None
                     )
                 ]("opportunities", opportunities),
-                param[ActWebApiModelsAttachmentsAttachment1 | ActWebApiModelsAttachmentsAttachment1Dict | None](
-                    "attachment", attachment
-                ),
+                param[
+                    (
+                        ActWebApiModelsAttachmentsAttachmentVariantCzfkdr
+                        | ActWebApiModelsAttachmentsAttachmentVariantCzfkdrDict
+                        | None
+                    )
+                ]("attachment", attachment),
             ),
             decoder=async_json_decoder[ActWebApiModelsHistoriesHistory],
             error_mapper=history_post_e2_b6_cabd_error_mapper,
@@ -2593,7 +2663,11 @@ class AsyncHistoryWithRawResponse(BaseRawResponse[AsyncRawClient, Server]):
             list[ActWebApiModelsOpportunitiesEmbeddedOpportunity | ActWebApiModelsOpportunitiesEmbeddedOpportunityDict]
             | None
         ) = None,
-        attachment: ActWebApiModelsAttachmentsAttachment1 | ActWebApiModelsAttachmentsAttachment1Dict | None = None,
+        attachment: (
+            ActWebApiModelsAttachmentsAttachmentVariantCzfkdr
+            | ActWebApiModelsAttachmentsAttachmentVariantCzfkdrDict
+            | None
+        ) = None,
         request_options: AsyncRequestOptionsOrDict | None = None,
     ) -> ApiResult[ActWebApiModelsHistoriesHistory, HistoryPut5Ef99B3DErrorBody]:
         """Send a ``PUT`` request.
@@ -2685,9 +2759,13 @@ class AsyncHistoryWithRawResponse(BaseRawResponse[AsyncRawClient, Server]):
                         | None
                     )
                 ]("opportunities", opportunities),
-                param[ActWebApiModelsAttachmentsAttachment1 | ActWebApiModelsAttachmentsAttachment1Dict | None](
-                    "attachment", attachment
-                ),
+                param[
+                    (
+                        ActWebApiModelsAttachmentsAttachmentVariantCzfkdr
+                        | ActWebApiModelsAttachmentsAttachmentVariantCzfkdrDict
+                        | None
+                    )
+                ]("attachment", attachment),
             ),
             decoder=async_json_decoder[ActWebApiModelsHistoriesHistory],
             error_mapper=history_put5_ef99_b3_d_error_mapper,

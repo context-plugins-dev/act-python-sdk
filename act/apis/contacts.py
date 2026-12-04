@@ -149,10 +149,13 @@ from ..errors.contacts_put_web_info802_ba403_error import (
     ContactsPutWebInfo802Ba403ErrorBody,
     contacts_put_web_info802_ba403_error_mapper,
 )
-from ..models.act_web_api_models_address1 import ActWebApiModelsAddress1, ActWebApiModelsAddress1Dict
-from ..models.act_web_api_models_address3_act_web_api_contacts_api import (
-    ActWebApiModelsAddress3ActWebApiContactsApi,
-    ActWebApiModelsAddress3ActWebApiContactsApiDict,
+from ..models.act_web_api_models_address_variant_bhwthg import (
+    ActWebApiModelsAddressVariantBhwthg,
+    ActWebApiModelsAddressVariantBhwthgDict,
+)
+from ..models.act_web_api_models_address_variant_hnjfvw import (
+    ActWebApiModelsAddressVariantHnjfvw,
+    ActWebApiModelsAddressVariantHnjfvwDict,
 )
 from ..models.act_web_api_models_contacts_access_level import ActWebApiModelsContactsAccessLevel
 from ..models.act_web_api_models_contacts_contact_act_web_api_contacts_api import (
@@ -171,7 +174,7 @@ class Contacts:
 
     def contacts_delete_associated_contacts_from_company_01636144(
         self, company_id: str, *, contacts: list[str] | None = None, request_options: RequestOptionsOrDict | None = None
-    ) -> Any:
+    ) -> dict[str, Any]:
         """Send a ``DELETE`` request.
 
         Args:
@@ -198,7 +201,7 @@ class Contacts:
 
     def contacts_delete_associated_contacts_from_company_bf82_bc0_f(
         self, company_id: str, contact_id: str, *, request_options: RequestOptionsOrDict | None = None
-    ) -> Any:
+    ) -> dict[str, Any]:
         """Send a ``DELETE`` request.
 
         Args:
@@ -225,7 +228,7 @@ class Contacts:
 
     def contacts_delete_associated_contacts_from_group_62_f8_f0_fa(
         self, group_id: str, contact_id: str, *, request_options: RequestOptionsOrDict | None = None
-    ) -> Any:
+    ) -> dict[str, Any]:
         """Send a ``DELETE`` request.
 
         Args:
@@ -252,7 +255,7 @@ class Contacts:
 
     def contacts_delete_associated_contacts_from_group_acb6_d180(
         self, group_id: str, *, contacts: list[str] | None = None, request_options: RequestOptionsOrDict | None = None
-    ) -> Any:
+    ) -> dict[str, Any]:
         """Send a ``DELETE`` request.
 
         Args:
@@ -335,7 +338,7 @@ class Contacts:
 
     def contacts_delete_contact_59870332(
         self, contact_id: str, *, request_options: RequestOptionsOrDict | None = None
-    ) -> Any:
+    ) -> dict[str, Any]:
         """Send a ``DELETE`` request.
 
         Args:
@@ -735,9 +738,7 @@ class Contacts:
         personal_email_address: str | None = None,
         website: str | None = None,
         birthday: RFC3339DateTime | None = None,
-        business_address: (
-            ActWebApiModelsAddress3ActWebApiContactsApi | ActWebApiModelsAddress3ActWebApiContactsApiDict | None
-        ) = None,
+        business_address: ActWebApiModelsAddressVariantHnjfvw | ActWebApiModelsAddressVariantHnjfvwDict | None = None,
         business_phone: str | None = None,
         business_extension: str | None = None,
         business_country_code: int | None = None,
@@ -750,7 +751,7 @@ class Contacts:
         fax_extension: str | None = None,
         fax_country_code: int | None = None,
         fax_mask_format: str | None = None,
-        home_address: ActWebApiModelsAddress1 | ActWebApiModelsAddress1Dict | None = None,
+        home_address: ActWebApiModelsAddressVariantBhwthg | ActWebApiModelsAddressVariantBhwthgDict | None = None,
         home_phone: str | None = None,
         home_extension: str | None = None,
         home_country_code: int | None = None,
@@ -768,7 +769,7 @@ class Contacts:
         record_manager_id: str | None = None,
         quickbooks_id: str | None = None,
         nylas_contact_id: str | None = None,
-        custom_fields: dict[str, Any] | None = None,
+        custom_fields: dict[str, dict[str, Any]] | None = None,
         created: RFC3339DateTime | None = None,
         edited: RFC3339DateTime | None = None,
         edited_by: str | None = None,
@@ -980,9 +981,7 @@ class Contacts:
         personal_email_address: str | None = None,
         website: str | None = None,
         birthday: RFC3339DateTime | None = None,
-        business_address: (
-            ActWebApiModelsAddress3ActWebApiContactsApi | ActWebApiModelsAddress3ActWebApiContactsApiDict | None
-        ) = None,
+        business_address: ActWebApiModelsAddressVariantHnjfvw | ActWebApiModelsAddressVariantHnjfvwDict | None = None,
         business_phone: str | None = None,
         business_extension: str | None = None,
         business_country_code: int | None = None,
@@ -995,7 +994,7 @@ class Contacts:
         fax_extension: str | None = None,
         fax_country_code: int | None = None,
         fax_mask_format: str | None = None,
-        home_address: ActWebApiModelsAddress1 | ActWebApiModelsAddress1Dict | None = None,
+        home_address: ActWebApiModelsAddressVariantBhwthg | ActWebApiModelsAddressVariantBhwthgDict | None = None,
         home_phone: str | None = None,
         home_extension: str | None = None,
         home_country_code: int | None = None,
@@ -1013,7 +1012,7 @@ class Contacts:
         record_manager_id: str | None = None,
         quickbooks_id: str | None = None,
         nylas_contact_id: str | None = None,
-        custom_fields: dict[str, Any] | None = None,
+        custom_fields: dict[str, dict[str, Any]] | None = None,
         created: RFC3339DateTime | None = None,
         edited: RFC3339DateTime | None = None,
         edited_by: str | None = None,
@@ -1430,9 +1429,7 @@ class Contacts:
         personal_email_address: str | None = None,
         website: str | None = None,
         birthday: RFC3339DateTime | None = None,
-        business_address: (
-            ActWebApiModelsAddress3ActWebApiContactsApi | ActWebApiModelsAddress3ActWebApiContactsApiDict | None
-        ) = None,
+        business_address: ActWebApiModelsAddressVariantHnjfvw | ActWebApiModelsAddressVariantHnjfvwDict | None = None,
         business_phone: str | None = None,
         business_extension: str | None = None,
         business_country_code: int | None = None,
@@ -1445,7 +1442,7 @@ class Contacts:
         fax_extension: str | None = None,
         fax_country_code: int | None = None,
         fax_mask_format: str | None = None,
-        home_address: ActWebApiModelsAddress1 | ActWebApiModelsAddress1Dict | None = None,
+        home_address: ActWebApiModelsAddressVariantBhwthg | ActWebApiModelsAddressVariantBhwthgDict | None = None,
         home_phone: str | None = None,
         home_extension: str | None = None,
         home_country_code: int | None = None,
@@ -1463,7 +1460,7 @@ class Contacts:
         record_manager_id: str | None = None,
         quickbooks_id: str | None = None,
         nylas_contact_id: str | None = None,
-        custom_fields: dict[str, Any] | None = None,
+        custom_fields: dict[str, dict[str, Any]] | None = None,
         created: RFC3339DateTime | None = None,
         edited: RFC3339DateTime | None = None,
         edited_by: str | None = None,
@@ -1774,7 +1771,7 @@ class AsyncContacts:
         *,
         contacts: list[str] | None = None,
         request_options: AsyncRequestOptionsOrDict | None = None,
-    ) -> Any:
+    ) -> dict[str, Any]:
         """Send a ``DELETE`` request.
 
         Args:
@@ -1801,7 +1798,7 @@ class AsyncContacts:
 
     async def contacts_delete_associated_contacts_from_company_bf82_bc0_f(
         self, company_id: str, contact_id: str, *, request_options: AsyncRequestOptionsOrDict | None = None
-    ) -> Any:
+    ) -> dict[str, Any]:
         """Send a ``DELETE`` request.
 
         Args:
@@ -1828,7 +1825,7 @@ class AsyncContacts:
 
     async def contacts_delete_associated_contacts_from_group_62_f8_f0_fa(
         self, group_id: str, contact_id: str, *, request_options: AsyncRequestOptionsOrDict | None = None
-    ) -> Any:
+    ) -> dict[str, Any]:
         """Send a ``DELETE`` request.
 
         Args:
@@ -1859,7 +1856,7 @@ class AsyncContacts:
         *,
         contacts: list[str] | None = None,
         request_options: AsyncRequestOptionsOrDict | None = None,
-    ) -> Any:
+    ) -> dict[str, Any]:
         """Send a ``DELETE`` request.
 
         Args:
@@ -1942,7 +1939,7 @@ class AsyncContacts:
 
     async def contacts_delete_contact_59870332(
         self, contact_id: str, *, request_options: AsyncRequestOptionsOrDict | None = None
-    ) -> Any:
+    ) -> dict[str, Any]:
         """Send a ``DELETE`` request.
 
         Args:
@@ -2344,9 +2341,7 @@ class AsyncContacts:
         personal_email_address: str | None = None,
         website: str | None = None,
         birthday: RFC3339DateTime | None = None,
-        business_address: (
-            ActWebApiModelsAddress3ActWebApiContactsApi | ActWebApiModelsAddress3ActWebApiContactsApiDict | None
-        ) = None,
+        business_address: ActWebApiModelsAddressVariantHnjfvw | ActWebApiModelsAddressVariantHnjfvwDict | None = None,
         business_phone: str | None = None,
         business_extension: str | None = None,
         business_country_code: int | None = None,
@@ -2359,7 +2354,7 @@ class AsyncContacts:
         fax_extension: str | None = None,
         fax_country_code: int | None = None,
         fax_mask_format: str | None = None,
-        home_address: ActWebApiModelsAddress1 | ActWebApiModelsAddress1Dict | None = None,
+        home_address: ActWebApiModelsAddressVariantBhwthg | ActWebApiModelsAddressVariantBhwthgDict | None = None,
         home_phone: str | None = None,
         home_extension: str | None = None,
         home_country_code: int | None = None,
@@ -2377,7 +2372,7 @@ class AsyncContacts:
         record_manager_id: str | None = None,
         quickbooks_id: str | None = None,
         nylas_contact_id: str | None = None,
-        custom_fields: dict[str, Any] | None = None,
+        custom_fields: dict[str, dict[str, Any]] | None = None,
         created: RFC3339DateTime | None = None,
         edited: RFC3339DateTime | None = None,
         edited_by: str | None = None,
@@ -2589,9 +2584,7 @@ class AsyncContacts:
         personal_email_address: str | None = None,
         website: str | None = None,
         birthday: RFC3339DateTime | None = None,
-        business_address: (
-            ActWebApiModelsAddress3ActWebApiContactsApi | ActWebApiModelsAddress3ActWebApiContactsApiDict | None
-        ) = None,
+        business_address: ActWebApiModelsAddressVariantHnjfvw | ActWebApiModelsAddressVariantHnjfvwDict | None = None,
         business_phone: str | None = None,
         business_extension: str | None = None,
         business_country_code: int | None = None,
@@ -2604,7 +2597,7 @@ class AsyncContacts:
         fax_extension: str | None = None,
         fax_country_code: int | None = None,
         fax_mask_format: str | None = None,
-        home_address: ActWebApiModelsAddress1 | ActWebApiModelsAddress1Dict | None = None,
+        home_address: ActWebApiModelsAddressVariantBhwthg | ActWebApiModelsAddressVariantBhwthgDict | None = None,
         home_phone: str | None = None,
         home_extension: str | None = None,
         home_country_code: int | None = None,
@@ -2622,7 +2615,7 @@ class AsyncContacts:
         record_manager_id: str | None = None,
         quickbooks_id: str | None = None,
         nylas_contact_id: str | None = None,
-        custom_fields: dict[str, Any] | None = None,
+        custom_fields: dict[str, dict[str, Any]] | None = None,
         created: RFC3339DateTime | None = None,
         edited: RFC3339DateTime | None = None,
         edited_by: str | None = None,
@@ -3039,9 +3032,7 @@ class AsyncContacts:
         personal_email_address: str | None = None,
         website: str | None = None,
         birthday: RFC3339DateTime | None = None,
-        business_address: (
-            ActWebApiModelsAddress3ActWebApiContactsApi | ActWebApiModelsAddress3ActWebApiContactsApiDict | None
-        ) = None,
+        business_address: ActWebApiModelsAddressVariantHnjfvw | ActWebApiModelsAddressVariantHnjfvwDict | None = None,
         business_phone: str | None = None,
         business_extension: str | None = None,
         business_country_code: int | None = None,
@@ -3054,7 +3045,7 @@ class AsyncContacts:
         fax_extension: str | None = None,
         fax_country_code: int | None = None,
         fax_mask_format: str | None = None,
-        home_address: ActWebApiModelsAddress1 | ActWebApiModelsAddress1Dict | None = None,
+        home_address: ActWebApiModelsAddressVariantBhwthg | ActWebApiModelsAddressVariantBhwthgDict | None = None,
         home_phone: str | None = None,
         home_extension: str | None = None,
         home_country_code: int | None = None,
@@ -3072,7 +3063,7 @@ class AsyncContacts:
         record_manager_id: str | None = None,
         quickbooks_id: str | None = None,
         nylas_contact_id: str | None = None,
-        custom_fields: dict[str, Any] | None = None,
+        custom_fields: dict[str, dict[str, Any]] | None = None,
         created: RFC3339DateTime | None = None,
         edited: RFC3339DateTime | None = None,
         edited_by: str | None = None,
@@ -3376,7 +3367,7 @@ class AsyncContacts:
 class ContactsWithRawResponse(BaseRawResponse[RawClient, Server]):
     def contacts_delete_associated_contacts_from_company_01636144(
         self, company_id: str, *, contacts: list[str] | None = None, request_options: RequestOptionsOrDict | None = None
-    ) -> ApiResult[Any, ContactsDeleteAssociatedContactsFromCompany01636144ErrorBody]:
+    ) -> ApiResult[dict[str, Any], ContactsDeleteAssociatedContactsFromCompany01636144ErrorBody]:
         """Send a ``DELETE`` request.
 
         Args:
@@ -3393,14 +3384,14 @@ class ContactsWithRawResponse(BaseRawResponse[RawClient, Server]):
             path_params=[param[str]("companyId", company_id)],
             headers=[param[UUID]("Idempotency-Key", uuid4())],
             body=form_body(param[list[str] | None]("contacts", contacts)),
-            decoder=json_decoder[Any],
+            decoder=json_decoder[dict[str, Any]],
             error_mapper=contacts_delete_associated_contacts_from_company01636144_error_mapper,
             request_options=request_options,
         )
 
     def contacts_delete_associated_contacts_from_company_bf82_bc0_f(
         self, company_id: str, contact_id: str, *, request_options: RequestOptionsOrDict | None = None
-    ) -> ApiResult[Any, ContactsDeleteAssociatedContactsFromCompanyBf82Bc0FErrorBody]:
+    ) -> ApiResult[dict[str, Any], ContactsDeleteAssociatedContactsFromCompanyBf82Bc0FErrorBody]:
         """Send a ``DELETE`` request.
 
         Args:
@@ -3416,14 +3407,14 @@ class ContactsWithRawResponse(BaseRawResponse[RawClient, Server]):
             url_template=self._server.default("/api/companies/{companyId}/associated-contacts/{contactId}"),
             path_params=[param[str]("companyId", company_id), param[str]("contactId", contact_id)],
             headers=[param[UUID]("Idempotency-Key", uuid4())],
-            decoder=json_decoder[Any],
+            decoder=json_decoder[dict[str, Any]],
             error_mapper=contacts_delete_associated_contacts_from_company_bf82_bc0_f_error_mapper,
             request_options=request_options,
         )
 
     def contacts_delete_associated_contacts_from_group_62_f8_f0_fa(
         self, group_id: str, contact_id: str, *, request_options: RequestOptionsOrDict | None = None
-    ) -> ApiResult[Any, ContactsDeleteAssociatedContactsFromGroup62F8F0FaErrorBody]:
+    ) -> ApiResult[dict[str, Any], ContactsDeleteAssociatedContactsFromGroup62F8F0FaErrorBody]:
         """Send a ``DELETE`` request.
 
         Args:
@@ -3439,14 +3430,14 @@ class ContactsWithRawResponse(BaseRawResponse[RawClient, Server]):
             url_template=self._server.default("/api/groups/{groupId}/associated-contacts/{contactId}"),
             path_params=[param[str]("groupId", group_id), param[str]("contactId", contact_id)],
             headers=[param[UUID]("Idempotency-Key", uuid4())],
-            decoder=json_decoder[Any],
+            decoder=json_decoder[dict[str, Any]],
             error_mapper=contacts_delete_associated_contacts_from_group62_f8_f0_fa_error_mapper,
             request_options=request_options,
         )
 
     def contacts_delete_associated_contacts_from_group_acb6_d180(
         self, group_id: str, *, contacts: list[str] | None = None, request_options: RequestOptionsOrDict | None = None
-    ) -> ApiResult[Any, ContactsDeleteAssociatedContactsFromGroupAcb6D180ErrorBody]:
+    ) -> ApiResult[dict[str, Any], ContactsDeleteAssociatedContactsFromGroupAcb6D180ErrorBody]:
         """Send a ``DELETE`` request.
 
         Args:
@@ -3463,7 +3454,7 @@ class ContactsWithRawResponse(BaseRawResponse[RawClient, Server]):
             path_params=[param[str]("groupId", group_id)],
             headers=[param[UUID]("Idempotency-Key", uuid4())],
             body=form_body(param[list[str] | None]("contacts", contacts)),
-            decoder=json_decoder[Any],
+            decoder=json_decoder[dict[str, Any]],
             error_mapper=contacts_delete_associated_contacts_from_group_acb6_d180_error_mapper,
             request_options=request_options,
         )
@@ -3527,7 +3518,7 @@ class ContactsWithRawResponse(BaseRawResponse[RawClient, Server]):
 
     def contacts_delete_contact_59870332(
         self, contact_id: str, *, request_options: RequestOptionsOrDict | None = None
-    ) -> ApiResult[Any, ContactsDeleteContact59870332ErrorBody]:
+    ) -> ApiResult[dict[str, Any], ContactsDeleteContact59870332ErrorBody]:
         """Send a ``DELETE`` request.
 
         Args:
@@ -3542,7 +3533,7 @@ class ContactsWithRawResponse(BaseRawResponse[RawClient, Server]):
             url_template=self._server.default("/api/contacts/{contactId}"),
             path_params=[param[str]("contactId", contact_id)],
             headers=[param[UUID]("Idempotency-Key", uuid4())],
-            decoder=json_decoder[Any],
+            decoder=json_decoder[dict[str, Any]],
             error_mapper=contacts_delete_contact59870332_error_mapper,
             request_options=request_options,
         )
@@ -3759,7 +3750,8 @@ class ContactsWithRawResponse(BaseRawResponse[RawClient, Server]):
             http_method="GET",
             url_template=self._server.default("/api/group-contacts"),
             query_params=[
-                param[list[str] | None]("ids", ids), param[PhoneFormatOrStr | None]("phoneFormat", phone_format)
+                param[list[str] | None]("ids", ids),
+                param[PhoneFormatOrStr | None]("phoneFormat", phone_format),
             ],
             decoder=json_decoder[list[ActWebApiModelsContactsContactActWebApiContactsApi]],
             error_mapper=contacts_get_contacts_by_group_array1477_f23_b_error_mapper,
@@ -3912,9 +3904,7 @@ class ContactsWithRawResponse(BaseRawResponse[RawClient, Server]):
         personal_email_address: str | None = None,
         website: str | None = None,
         birthday: RFC3339DateTime | None = None,
-        business_address: (
-            ActWebApiModelsAddress3ActWebApiContactsApi | ActWebApiModelsAddress3ActWebApiContactsApiDict | None
-        ) = None,
+        business_address: ActWebApiModelsAddressVariantHnjfvw | ActWebApiModelsAddressVariantHnjfvwDict | None = None,
         business_phone: str | None = None,
         business_extension: str | None = None,
         business_country_code: int | None = None,
@@ -3927,7 +3917,7 @@ class ContactsWithRawResponse(BaseRawResponse[RawClient, Server]):
         fax_extension: str | None = None,
         fax_country_code: int | None = None,
         fax_mask_format: str | None = None,
-        home_address: ActWebApiModelsAddress1 | ActWebApiModelsAddress1Dict | None = None,
+        home_address: ActWebApiModelsAddressVariantBhwthg | ActWebApiModelsAddressVariantBhwthgDict | None = None,
         home_phone: str | None = None,
         home_extension: str | None = None,
         home_country_code: int | None = None,
@@ -3945,7 +3935,7 @@ class ContactsWithRawResponse(BaseRawResponse[RawClient, Server]):
         record_manager_id: str | None = None,
         quickbooks_id: str | None = None,
         nylas_contact_id: str | None = None,
-        custom_fields: dict[str, Any] | None = None,
+        custom_fields: dict[str, dict[str, Any]] | None = None,
         created: RFC3339DateTime | None = None,
         edited: RFC3339DateTime | None = None,
         edited_by: str | None = None,
@@ -4075,9 +4065,9 @@ class ContactsWithRawResponse(BaseRawResponse[RawClient, Server]):
                 param[str | None]("personalEmailAddress", personal_email_address),
                 param[str | None]("website", website),
                 param[RFC3339DateTime | None]("birthday", birthday),
-                param[
-                    ActWebApiModelsAddress3ActWebApiContactsApi | ActWebApiModelsAddress3ActWebApiContactsApiDict | None
-                ]("businessAddress", business_address),
+                param[ActWebApiModelsAddressVariantHnjfvw | ActWebApiModelsAddressVariantHnjfvwDict | None](
+                    "businessAddress", business_address
+                ),
                 param[str | None]("businessPhone", business_phone),
                 param[str | None]("businessExtension", business_extension),
                 param[int | None]("businessCountryCode", business_country_code),
@@ -4090,7 +4080,9 @@ class ContactsWithRawResponse(BaseRawResponse[RawClient, Server]):
                 param[str | None]("faxExtension", fax_extension),
                 param[int | None]("faxCountryCode", fax_country_code),
                 param[str | None]("faxMaskFormat", fax_mask_format),
-                param[ActWebApiModelsAddress1 | ActWebApiModelsAddress1Dict | None]("homeAddress", home_address),
+                param[ActWebApiModelsAddressVariantBhwthg | ActWebApiModelsAddressVariantBhwthgDict | None](
+                    "homeAddress", home_address
+                ),
                 param[str | None]("homePhone", home_phone),
                 param[str | None]("homeExtension", home_extension),
                 param[int | None]("homeCountryCode", home_country_code),
@@ -4108,7 +4100,7 @@ class ContactsWithRawResponse(BaseRawResponse[RawClient, Server]):
                 param[str | None]("recordManagerID", record_manager_id),
                 param[str | None]("quickbooksId", quickbooks_id),
                 param[str | None]("nylasContactId", nylas_contact_id),
-                param[dict[str, Any] | None]("customFields", custom_fields),
+                param[dict[str, dict[str, Any]] | None]("customFields", custom_fields),
                 param[RFC3339DateTime | None]("created", created),
                 param[RFC3339DateTime | None]("edited", edited),
                 param[str | None]("editedBy", edited_by),
@@ -4157,9 +4149,7 @@ class ContactsWithRawResponse(BaseRawResponse[RawClient, Server]):
         personal_email_address: str | None = None,
         website: str | None = None,
         birthday: RFC3339DateTime | None = None,
-        business_address: (
-            ActWebApiModelsAddress3ActWebApiContactsApi | ActWebApiModelsAddress3ActWebApiContactsApiDict | None
-        ) = None,
+        business_address: ActWebApiModelsAddressVariantHnjfvw | ActWebApiModelsAddressVariantHnjfvwDict | None = None,
         business_phone: str | None = None,
         business_extension: str | None = None,
         business_country_code: int | None = None,
@@ -4172,7 +4162,7 @@ class ContactsWithRawResponse(BaseRawResponse[RawClient, Server]):
         fax_extension: str | None = None,
         fax_country_code: int | None = None,
         fax_mask_format: str | None = None,
-        home_address: ActWebApiModelsAddress1 | ActWebApiModelsAddress1Dict | None = None,
+        home_address: ActWebApiModelsAddressVariantBhwthg | ActWebApiModelsAddressVariantBhwthgDict | None = None,
         home_phone: str | None = None,
         home_extension: str | None = None,
         home_country_code: int | None = None,
@@ -4190,7 +4180,7 @@ class ContactsWithRawResponse(BaseRawResponse[RawClient, Server]):
         record_manager_id: str | None = None,
         quickbooks_id: str | None = None,
         nylas_contact_id: str | None = None,
-        custom_fields: dict[str, Any] | None = None,
+        custom_fields: dict[str, dict[str, Any]] | None = None,
         created: RFC3339DateTime | None = None,
         edited: RFC3339DateTime | None = None,
         edited_by: str | None = None,
@@ -4318,9 +4308,9 @@ class ContactsWithRawResponse(BaseRawResponse[RawClient, Server]):
                 param[str | None]("personalEmailAddress", personal_email_address),
                 param[str | None]("website", website),
                 param[RFC3339DateTime | None]("birthday", birthday),
-                param[
-                    ActWebApiModelsAddress3ActWebApiContactsApi | ActWebApiModelsAddress3ActWebApiContactsApiDict | None
-                ]("businessAddress", business_address),
+                param[ActWebApiModelsAddressVariantHnjfvw | ActWebApiModelsAddressVariantHnjfvwDict | None](
+                    "businessAddress", business_address
+                ),
                 param[str | None]("businessPhone", business_phone),
                 param[str | None]("businessExtension", business_extension),
                 param[int | None]("businessCountryCode", business_country_code),
@@ -4333,7 +4323,9 @@ class ContactsWithRawResponse(BaseRawResponse[RawClient, Server]):
                 param[str | None]("faxExtension", fax_extension),
                 param[int | None]("faxCountryCode", fax_country_code),
                 param[str | None]("faxMaskFormat", fax_mask_format),
-                param[ActWebApiModelsAddress1 | ActWebApiModelsAddress1Dict | None]("homeAddress", home_address),
+                param[ActWebApiModelsAddressVariantBhwthg | ActWebApiModelsAddressVariantBhwthgDict | None](
+                    "homeAddress", home_address
+                ),
                 param[str | None]("homePhone", home_phone),
                 param[str | None]("homeExtension", home_extension),
                 param[int | None]("homeCountryCode", home_country_code),
@@ -4351,7 +4343,7 @@ class ContactsWithRawResponse(BaseRawResponse[RawClient, Server]):
                 param[str | None]("recordManagerID", record_manager_id),
                 param[str | None]("quickbooksId", quickbooks_id),
                 param[str | None]("nylasContactId", nylas_contact_id),
-                param[dict[str, Any] | None]("customFields", custom_fields),
+                param[dict[str, dict[str, Any]] | None]("customFields", custom_fields),
                 param[RFC3339DateTime | None]("created", created),
                 param[RFC3339DateTime | None]("edited", edited),
                 param[str | None]("editedBy", edited_by),
@@ -4611,9 +4603,7 @@ class ContactsWithRawResponse(BaseRawResponse[RawClient, Server]):
         personal_email_address: str | None = None,
         website: str | None = None,
         birthday: RFC3339DateTime | None = None,
-        business_address: (
-            ActWebApiModelsAddress3ActWebApiContactsApi | ActWebApiModelsAddress3ActWebApiContactsApiDict | None
-        ) = None,
+        business_address: ActWebApiModelsAddressVariantHnjfvw | ActWebApiModelsAddressVariantHnjfvwDict | None = None,
         business_phone: str | None = None,
         business_extension: str | None = None,
         business_country_code: int | None = None,
@@ -4626,7 +4616,7 @@ class ContactsWithRawResponse(BaseRawResponse[RawClient, Server]):
         fax_extension: str | None = None,
         fax_country_code: int | None = None,
         fax_mask_format: str | None = None,
-        home_address: ActWebApiModelsAddress1 | ActWebApiModelsAddress1Dict | None = None,
+        home_address: ActWebApiModelsAddressVariantBhwthg | ActWebApiModelsAddressVariantBhwthgDict | None = None,
         home_phone: str | None = None,
         home_extension: str | None = None,
         home_country_code: int | None = None,
@@ -4644,7 +4634,7 @@ class ContactsWithRawResponse(BaseRawResponse[RawClient, Server]):
         record_manager_id: str | None = None,
         quickbooks_id: str | None = None,
         nylas_contact_id: str | None = None,
-        custom_fields: dict[str, Any] | None = None,
+        custom_fields: dict[str, dict[str, Any]] | None = None,
         created: RFC3339DateTime | None = None,
         edited: RFC3339DateTime | None = None,
         edited_by: str | None = None,
@@ -4774,9 +4764,9 @@ class ContactsWithRawResponse(BaseRawResponse[RawClient, Server]):
                 param[str | None]("personalEmailAddress", personal_email_address),
                 param[str | None]("website", website),
                 param[RFC3339DateTime | None]("birthday", birthday),
-                param[
-                    ActWebApiModelsAddress3ActWebApiContactsApi | ActWebApiModelsAddress3ActWebApiContactsApiDict | None
-                ]("businessAddress", business_address),
+                param[ActWebApiModelsAddressVariantHnjfvw | ActWebApiModelsAddressVariantHnjfvwDict | None](
+                    "businessAddress", business_address
+                ),
                 param[str | None]("businessPhone", business_phone),
                 param[str | None]("businessExtension", business_extension),
                 param[int | None]("businessCountryCode", business_country_code),
@@ -4789,7 +4779,9 @@ class ContactsWithRawResponse(BaseRawResponse[RawClient, Server]):
                 param[str | None]("faxExtension", fax_extension),
                 param[int | None]("faxCountryCode", fax_country_code),
                 param[str | None]("faxMaskFormat", fax_mask_format),
-                param[ActWebApiModelsAddress1 | ActWebApiModelsAddress1Dict | None]("homeAddress", home_address),
+                param[ActWebApiModelsAddressVariantBhwthg | ActWebApiModelsAddressVariantBhwthgDict | None](
+                    "homeAddress", home_address
+                ),
                 param[str | None]("homePhone", home_phone),
                 param[str | None]("homeExtension", home_extension),
                 param[int | None]("homeCountryCode", home_country_code),
@@ -4807,7 +4799,7 @@ class ContactsWithRawResponse(BaseRawResponse[RawClient, Server]):
                 param[str | None]("recordManagerID", record_manager_id),
                 param[str | None]("quickbooksId", quickbooks_id),
                 param[str | None]("nylasContactId", nylas_contact_id),
-                param[dict[str, Any] | None]("customFields", custom_fields),
+                param[dict[str, dict[str, Any]] | None]("customFields", custom_fields),
                 param[RFC3339DateTime | None]("created", created),
                 param[RFC3339DateTime | None]("edited", edited),
                 param[str | None]("editedBy", edited_by),
@@ -4946,7 +4938,7 @@ class AsyncContactsWithRawResponse(BaseRawResponse[AsyncRawClient, Server]):
         *,
         contacts: list[str] | None = None,
         request_options: AsyncRequestOptionsOrDict | None = None,
-    ) -> ApiResult[Any, ContactsDeleteAssociatedContactsFromCompany01636144ErrorBody]:
+    ) -> ApiResult[dict[str, Any], ContactsDeleteAssociatedContactsFromCompany01636144ErrorBody]:
         """Send a ``DELETE`` request.
 
         Args:
@@ -4963,14 +4955,14 @@ class AsyncContactsWithRawResponse(BaseRawResponse[AsyncRawClient, Server]):
             path_params=[param[str]("companyId", company_id)],
             headers=[param[UUID]("Idempotency-Key", uuid4())],
             body=form_body(param[list[str] | None]("contacts", contacts)),
-            decoder=async_json_decoder[Any],
+            decoder=async_json_decoder[dict[str, Any]],
             error_mapper=contacts_delete_associated_contacts_from_company01636144_error_mapper,
             request_options=request_options,
         )
 
     async def contacts_delete_associated_contacts_from_company_bf82_bc0_f(
         self, company_id: str, contact_id: str, *, request_options: AsyncRequestOptionsOrDict | None = None
-    ) -> ApiResult[Any, ContactsDeleteAssociatedContactsFromCompanyBf82Bc0FErrorBody]:
+    ) -> ApiResult[dict[str, Any], ContactsDeleteAssociatedContactsFromCompanyBf82Bc0FErrorBody]:
         """Send a ``DELETE`` request.
 
         Args:
@@ -4986,14 +4978,14 @@ class AsyncContactsWithRawResponse(BaseRawResponse[AsyncRawClient, Server]):
             url_template=self._server.default("/api/companies/{companyId}/associated-contacts/{contactId}"),
             path_params=[param[str]("companyId", company_id), param[str]("contactId", contact_id)],
             headers=[param[UUID]("Idempotency-Key", uuid4())],
-            decoder=async_json_decoder[Any],
+            decoder=async_json_decoder[dict[str, Any]],
             error_mapper=contacts_delete_associated_contacts_from_company_bf82_bc0_f_error_mapper,
             request_options=request_options,
         )
 
     async def contacts_delete_associated_contacts_from_group_62_f8_f0_fa(
         self, group_id: str, contact_id: str, *, request_options: AsyncRequestOptionsOrDict | None = None
-    ) -> ApiResult[Any, ContactsDeleteAssociatedContactsFromGroup62F8F0FaErrorBody]:
+    ) -> ApiResult[dict[str, Any], ContactsDeleteAssociatedContactsFromGroup62F8F0FaErrorBody]:
         """Send a ``DELETE`` request.
 
         Args:
@@ -5009,7 +5001,7 @@ class AsyncContactsWithRawResponse(BaseRawResponse[AsyncRawClient, Server]):
             url_template=self._server.default("/api/groups/{groupId}/associated-contacts/{contactId}"),
             path_params=[param[str]("groupId", group_id), param[str]("contactId", contact_id)],
             headers=[param[UUID]("Idempotency-Key", uuid4())],
-            decoder=async_json_decoder[Any],
+            decoder=async_json_decoder[dict[str, Any]],
             error_mapper=contacts_delete_associated_contacts_from_group62_f8_f0_fa_error_mapper,
             request_options=request_options,
         )
@@ -5020,7 +5012,7 @@ class AsyncContactsWithRawResponse(BaseRawResponse[AsyncRawClient, Server]):
         *,
         contacts: list[str] | None = None,
         request_options: AsyncRequestOptionsOrDict | None = None,
-    ) -> ApiResult[Any, ContactsDeleteAssociatedContactsFromGroupAcb6D180ErrorBody]:
+    ) -> ApiResult[dict[str, Any], ContactsDeleteAssociatedContactsFromGroupAcb6D180ErrorBody]:
         """Send a ``DELETE`` request.
 
         Args:
@@ -5037,7 +5029,7 @@ class AsyncContactsWithRawResponse(BaseRawResponse[AsyncRawClient, Server]):
             path_params=[param[str]("groupId", group_id)],
             headers=[param[UUID]("Idempotency-Key", uuid4())],
             body=form_body(param[list[str] | None]("contacts", contacts)),
-            decoder=async_json_decoder[Any],
+            decoder=async_json_decoder[dict[str, Any]],
             error_mapper=contacts_delete_associated_contacts_from_group_acb6_d180_error_mapper,
             request_options=request_options,
         )
@@ -5101,7 +5093,7 @@ class AsyncContactsWithRawResponse(BaseRawResponse[AsyncRawClient, Server]):
 
     async def contacts_delete_contact_59870332(
         self, contact_id: str, *, request_options: AsyncRequestOptionsOrDict | None = None
-    ) -> ApiResult[Any, ContactsDeleteContact59870332ErrorBody]:
+    ) -> ApiResult[dict[str, Any], ContactsDeleteContact59870332ErrorBody]:
         """Send a ``DELETE`` request.
 
         Args:
@@ -5116,7 +5108,7 @@ class AsyncContactsWithRawResponse(BaseRawResponse[AsyncRawClient, Server]):
             url_template=self._server.default("/api/contacts/{contactId}"),
             path_params=[param[str]("contactId", contact_id)],
             headers=[param[UUID]("Idempotency-Key", uuid4())],
-            decoder=async_json_decoder[Any],
+            decoder=async_json_decoder[dict[str, Any]],
             error_mapper=contacts_delete_contact59870332_error_mapper,
             request_options=request_options,
         )
@@ -5333,7 +5325,8 @@ class AsyncContactsWithRawResponse(BaseRawResponse[AsyncRawClient, Server]):
             http_method="GET",
             url_template=self._server.default("/api/group-contacts"),
             query_params=[
-                param[list[str] | None]("ids", ids), param[PhoneFormatOrStr | None]("phoneFormat", phone_format)
+                param[list[str] | None]("ids", ids),
+                param[PhoneFormatOrStr | None]("phoneFormat", phone_format),
             ],
             decoder=async_json_decoder[list[ActWebApiModelsContactsContactActWebApiContactsApi]],
             error_mapper=contacts_get_contacts_by_group_array1477_f23_b_error_mapper,
@@ -5486,9 +5479,7 @@ class AsyncContactsWithRawResponse(BaseRawResponse[AsyncRawClient, Server]):
         personal_email_address: str | None = None,
         website: str | None = None,
         birthday: RFC3339DateTime | None = None,
-        business_address: (
-            ActWebApiModelsAddress3ActWebApiContactsApi | ActWebApiModelsAddress3ActWebApiContactsApiDict | None
-        ) = None,
+        business_address: ActWebApiModelsAddressVariantHnjfvw | ActWebApiModelsAddressVariantHnjfvwDict | None = None,
         business_phone: str | None = None,
         business_extension: str | None = None,
         business_country_code: int | None = None,
@@ -5501,7 +5492,7 @@ class AsyncContactsWithRawResponse(BaseRawResponse[AsyncRawClient, Server]):
         fax_extension: str | None = None,
         fax_country_code: int | None = None,
         fax_mask_format: str | None = None,
-        home_address: ActWebApiModelsAddress1 | ActWebApiModelsAddress1Dict | None = None,
+        home_address: ActWebApiModelsAddressVariantBhwthg | ActWebApiModelsAddressVariantBhwthgDict | None = None,
         home_phone: str | None = None,
         home_extension: str | None = None,
         home_country_code: int | None = None,
@@ -5519,7 +5510,7 @@ class AsyncContactsWithRawResponse(BaseRawResponse[AsyncRawClient, Server]):
         record_manager_id: str | None = None,
         quickbooks_id: str | None = None,
         nylas_contact_id: str | None = None,
-        custom_fields: dict[str, Any] | None = None,
+        custom_fields: dict[str, dict[str, Any]] | None = None,
         created: RFC3339DateTime | None = None,
         edited: RFC3339DateTime | None = None,
         edited_by: str | None = None,
@@ -5649,9 +5640,9 @@ class AsyncContactsWithRawResponse(BaseRawResponse[AsyncRawClient, Server]):
                 param[str | None]("personalEmailAddress", personal_email_address),
                 param[str | None]("website", website),
                 param[RFC3339DateTime | None]("birthday", birthday),
-                param[
-                    ActWebApiModelsAddress3ActWebApiContactsApi | ActWebApiModelsAddress3ActWebApiContactsApiDict | None
-                ]("businessAddress", business_address),
+                param[ActWebApiModelsAddressVariantHnjfvw | ActWebApiModelsAddressVariantHnjfvwDict | None](
+                    "businessAddress", business_address
+                ),
                 param[str | None]("businessPhone", business_phone),
                 param[str | None]("businessExtension", business_extension),
                 param[int | None]("businessCountryCode", business_country_code),
@@ -5664,7 +5655,9 @@ class AsyncContactsWithRawResponse(BaseRawResponse[AsyncRawClient, Server]):
                 param[str | None]("faxExtension", fax_extension),
                 param[int | None]("faxCountryCode", fax_country_code),
                 param[str | None]("faxMaskFormat", fax_mask_format),
-                param[ActWebApiModelsAddress1 | ActWebApiModelsAddress1Dict | None]("homeAddress", home_address),
+                param[ActWebApiModelsAddressVariantBhwthg | ActWebApiModelsAddressVariantBhwthgDict | None](
+                    "homeAddress", home_address
+                ),
                 param[str | None]("homePhone", home_phone),
                 param[str | None]("homeExtension", home_extension),
                 param[int | None]("homeCountryCode", home_country_code),
@@ -5682,7 +5675,7 @@ class AsyncContactsWithRawResponse(BaseRawResponse[AsyncRawClient, Server]):
                 param[str | None]("recordManagerID", record_manager_id),
                 param[str | None]("quickbooksId", quickbooks_id),
                 param[str | None]("nylasContactId", nylas_contact_id),
-                param[dict[str, Any] | None]("customFields", custom_fields),
+                param[dict[str, dict[str, Any]] | None]("customFields", custom_fields),
                 param[RFC3339DateTime | None]("created", created),
                 param[RFC3339DateTime | None]("edited", edited),
                 param[str | None]("editedBy", edited_by),
@@ -5731,9 +5724,7 @@ class AsyncContactsWithRawResponse(BaseRawResponse[AsyncRawClient, Server]):
         personal_email_address: str | None = None,
         website: str | None = None,
         birthday: RFC3339DateTime | None = None,
-        business_address: (
-            ActWebApiModelsAddress3ActWebApiContactsApi | ActWebApiModelsAddress3ActWebApiContactsApiDict | None
-        ) = None,
+        business_address: ActWebApiModelsAddressVariantHnjfvw | ActWebApiModelsAddressVariantHnjfvwDict | None = None,
         business_phone: str | None = None,
         business_extension: str | None = None,
         business_country_code: int | None = None,
@@ -5746,7 +5737,7 @@ class AsyncContactsWithRawResponse(BaseRawResponse[AsyncRawClient, Server]):
         fax_extension: str | None = None,
         fax_country_code: int | None = None,
         fax_mask_format: str | None = None,
-        home_address: ActWebApiModelsAddress1 | ActWebApiModelsAddress1Dict | None = None,
+        home_address: ActWebApiModelsAddressVariantBhwthg | ActWebApiModelsAddressVariantBhwthgDict | None = None,
         home_phone: str | None = None,
         home_extension: str | None = None,
         home_country_code: int | None = None,
@@ -5764,7 +5755,7 @@ class AsyncContactsWithRawResponse(BaseRawResponse[AsyncRawClient, Server]):
         record_manager_id: str | None = None,
         quickbooks_id: str | None = None,
         nylas_contact_id: str | None = None,
-        custom_fields: dict[str, Any] | None = None,
+        custom_fields: dict[str, dict[str, Any]] | None = None,
         created: RFC3339DateTime | None = None,
         edited: RFC3339DateTime | None = None,
         edited_by: str | None = None,
@@ -5892,9 +5883,9 @@ class AsyncContactsWithRawResponse(BaseRawResponse[AsyncRawClient, Server]):
                 param[str | None]("personalEmailAddress", personal_email_address),
                 param[str | None]("website", website),
                 param[RFC3339DateTime | None]("birthday", birthday),
-                param[
-                    ActWebApiModelsAddress3ActWebApiContactsApi | ActWebApiModelsAddress3ActWebApiContactsApiDict | None
-                ]("businessAddress", business_address),
+                param[ActWebApiModelsAddressVariantHnjfvw | ActWebApiModelsAddressVariantHnjfvwDict | None](
+                    "businessAddress", business_address
+                ),
                 param[str | None]("businessPhone", business_phone),
                 param[str | None]("businessExtension", business_extension),
                 param[int | None]("businessCountryCode", business_country_code),
@@ -5907,7 +5898,9 @@ class AsyncContactsWithRawResponse(BaseRawResponse[AsyncRawClient, Server]):
                 param[str | None]("faxExtension", fax_extension),
                 param[int | None]("faxCountryCode", fax_country_code),
                 param[str | None]("faxMaskFormat", fax_mask_format),
-                param[ActWebApiModelsAddress1 | ActWebApiModelsAddress1Dict | None]("homeAddress", home_address),
+                param[ActWebApiModelsAddressVariantBhwthg | ActWebApiModelsAddressVariantBhwthgDict | None](
+                    "homeAddress", home_address
+                ),
                 param[str | None]("homePhone", home_phone),
                 param[str | None]("homeExtension", home_extension),
                 param[int | None]("homeCountryCode", home_country_code),
@@ -5925,7 +5918,7 @@ class AsyncContactsWithRawResponse(BaseRawResponse[AsyncRawClient, Server]):
                 param[str | None]("recordManagerID", record_manager_id),
                 param[str | None]("quickbooksId", quickbooks_id),
                 param[str | None]("nylasContactId", nylas_contact_id),
-                param[dict[str, Any] | None]("customFields", custom_fields),
+                param[dict[str, dict[str, Any]] | None]("customFields", custom_fields),
                 param[RFC3339DateTime | None]("created", created),
                 param[RFC3339DateTime | None]("edited", edited),
                 param[str | None]("editedBy", edited_by),
@@ -6185,9 +6178,7 @@ class AsyncContactsWithRawResponse(BaseRawResponse[AsyncRawClient, Server]):
         personal_email_address: str | None = None,
         website: str | None = None,
         birthday: RFC3339DateTime | None = None,
-        business_address: (
-            ActWebApiModelsAddress3ActWebApiContactsApi | ActWebApiModelsAddress3ActWebApiContactsApiDict | None
-        ) = None,
+        business_address: ActWebApiModelsAddressVariantHnjfvw | ActWebApiModelsAddressVariantHnjfvwDict | None = None,
         business_phone: str | None = None,
         business_extension: str | None = None,
         business_country_code: int | None = None,
@@ -6200,7 +6191,7 @@ class AsyncContactsWithRawResponse(BaseRawResponse[AsyncRawClient, Server]):
         fax_extension: str | None = None,
         fax_country_code: int | None = None,
         fax_mask_format: str | None = None,
-        home_address: ActWebApiModelsAddress1 | ActWebApiModelsAddress1Dict | None = None,
+        home_address: ActWebApiModelsAddressVariantBhwthg | ActWebApiModelsAddressVariantBhwthgDict | None = None,
         home_phone: str | None = None,
         home_extension: str | None = None,
         home_country_code: int | None = None,
@@ -6218,7 +6209,7 @@ class AsyncContactsWithRawResponse(BaseRawResponse[AsyncRawClient, Server]):
         record_manager_id: str | None = None,
         quickbooks_id: str | None = None,
         nylas_contact_id: str | None = None,
-        custom_fields: dict[str, Any] | None = None,
+        custom_fields: dict[str, dict[str, Any]] | None = None,
         created: RFC3339DateTime | None = None,
         edited: RFC3339DateTime | None = None,
         edited_by: str | None = None,
@@ -6348,9 +6339,9 @@ class AsyncContactsWithRawResponse(BaseRawResponse[AsyncRawClient, Server]):
                 param[str | None]("personalEmailAddress", personal_email_address),
                 param[str | None]("website", website),
                 param[RFC3339DateTime | None]("birthday", birthday),
-                param[
-                    ActWebApiModelsAddress3ActWebApiContactsApi | ActWebApiModelsAddress3ActWebApiContactsApiDict | None
-                ]("businessAddress", business_address),
+                param[ActWebApiModelsAddressVariantHnjfvw | ActWebApiModelsAddressVariantHnjfvwDict | None](
+                    "businessAddress", business_address
+                ),
                 param[str | None]("businessPhone", business_phone),
                 param[str | None]("businessExtension", business_extension),
                 param[int | None]("businessCountryCode", business_country_code),
@@ -6363,7 +6354,9 @@ class AsyncContactsWithRawResponse(BaseRawResponse[AsyncRawClient, Server]):
                 param[str | None]("faxExtension", fax_extension),
                 param[int | None]("faxCountryCode", fax_country_code),
                 param[str | None]("faxMaskFormat", fax_mask_format),
-                param[ActWebApiModelsAddress1 | ActWebApiModelsAddress1Dict | None]("homeAddress", home_address),
+                param[ActWebApiModelsAddressVariantBhwthg | ActWebApiModelsAddressVariantBhwthgDict | None](
+                    "homeAddress", home_address
+                ),
                 param[str | None]("homePhone", home_phone),
                 param[str | None]("homeExtension", home_extension),
                 param[int | None]("homeCountryCode", home_country_code),
@@ -6381,7 +6374,7 @@ class AsyncContactsWithRawResponse(BaseRawResponse[AsyncRawClient, Server]):
                 param[str | None]("recordManagerID", record_manager_id),
                 param[str | None]("quickbooksId", quickbooks_id),
                 param[str | None]("nylasContactId", nylas_contact_id),
-                param[dict[str, Any] | None]("customFields", custom_fields),
+                param[dict[str, dict[str, Any]] | None]("customFields", custom_fields),
                 param[RFC3339DateTime | None]("created", created),
                 param[RFC3339DateTime | None]("edited", edited),
                 param[str | None]("editedBy", edited_by),

@@ -12,8 +12,8 @@ Each `###` block is one operation and assumes `sdk-map.md` is loaded: blocks omi
 - **Signature**: `def products_delete_8_eb4_a086(id_: str, *, request_options: RequestOptionsOrDict | None = None)`
   - required, positional: `id_`
 - **Params**: `id_` — path `id`
-- **Returns (parsed)**: `Any`
-- **Returns (raw)**: `ApiResult[Any, ProductsDelete8Eb4A086ErrorBody]`
+- **Returns (parsed)**: `dict[str, Any]`
+- **Returns (raw)**: `ApiResult[dict[str, Any], ProductsDelete8Eb4A086ErrorBody]`
 - **Error**: `ProductsDelete8Eb4A086ErrorBody` — **Case A (typed)**
 - **Error arms**: `RawError` [400, 401, 404, 500, anything unmapped]
 

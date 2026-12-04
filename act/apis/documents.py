@@ -44,9 +44,9 @@ from ..errors.documents_post_eff22_da1_error import (
     documents_post_eff22_da1_error_mapper,
 )
 from ..errors.documents_put33_a1_cd5_b_error import DocumentsPut33A1Cd5BErrorBody, documents_put33_a1_cd5_b_error_mapper
-from ..models.act_web_api_models_attachments_attachment1 import (
-    ActWebApiModelsAttachmentsAttachment1,
-    ActWebApiModelsAttachmentsAttachment1Dict,
+from ..models.act_web_api_models_attachments_attachment_variant_czfkdr import (
+    ActWebApiModelsAttachmentsAttachmentVariantCzfkdr,
+    ActWebApiModelsAttachmentsAttachmentVariantCzfkdrDict,
 )
 from ..models.act_web_api_models_companies_embedded_company import (
     ActWebApiModelsCompaniesEmbeddedCompany,
@@ -71,7 +71,7 @@ from ..models.act_web_api_models_opportunities_embedded_opportunity import (
 )
 from ..models.enums.format import FormatOrStr
 from ..models.enums.show_for import ShowForOrStr
-from ..models.enums.show_for1 import ShowFor1OrStr
+from ..models.enums.show_for_documents_get_by_group_ee07_fd6_e import ShowForDocumentsGetByGroupEe07Fd6EOrStr
 from ..server.server import Server
 
 
@@ -79,7 +79,9 @@ class Documents:
     def __init__(self, client: RawClient, server: Server) -> None:
         self._with_raw_response = DocumentsWithRawResponse(client, server)
 
-    def documents_delete_279427_f5(self, id_: str, *, request_options: RequestOptionsOrDict | None = None) -> Any:
+    def documents_delete_279427_f5(
+        self, id_: str, *, request_options: RequestOptionsOrDict | None = None
+    ) -> dict[str, Any]:
         """Send a ``DELETE`` request.
 
         Args:
@@ -161,7 +163,7 @@ class Documents:
         self,
         id_: str,
         *,
-        show_for: ShowFor1OrStr | None = None,
+        show_for: ShowForDocumentsGetByGroupEe07Fd6EOrStr | None = None,
         format_: FormatOrStr | None = None,
         request_options: RequestOptionsOrDict | None = None,
     ) -> list[ActWebApiModelsHistoriesHistory]:
@@ -298,7 +300,11 @@ class Documents:
             list[ActWebApiModelsOpportunitiesEmbeddedOpportunity | ActWebApiModelsOpportunitiesEmbeddedOpportunityDict]
             | None
         ) = None,
-        attachment: ActWebApiModelsAttachmentsAttachment1 | ActWebApiModelsAttachmentsAttachment1Dict | None = None,
+        attachment: (
+            ActWebApiModelsAttachmentsAttachmentVariantCzfkdr
+            | ActWebApiModelsAttachmentsAttachmentVariantCzfkdrDict
+            | None
+        ) = None,
         request_options: RequestOptionsOrDict | None = None,
     ) -> ActWebApiModelsHistoriesHistory:
         """Send a ``POST`` request.
@@ -417,7 +423,11 @@ class Documents:
             list[ActWebApiModelsOpportunitiesEmbeddedOpportunity | ActWebApiModelsOpportunitiesEmbeddedOpportunityDict]
             | None
         ) = None,
-        attachment: ActWebApiModelsAttachmentsAttachment1 | ActWebApiModelsAttachmentsAttachment1Dict | None = None,
+        attachment: (
+            ActWebApiModelsAttachmentsAttachmentVariantCzfkdr
+            | ActWebApiModelsAttachmentsAttachmentVariantCzfkdrDict
+            | None
+        ) = None,
         request_options: RequestOptionsOrDict | None = None,
     ) -> ActWebApiModelsHistoriesHistory:
         """Send a ``PUT`` request.
@@ -511,7 +521,7 @@ class AsyncDocuments:
 
     async def documents_delete_279427_f5(
         self, id_: str, *, request_options: AsyncRequestOptionsOrDict | None = None
-    ) -> Any:
+    ) -> dict[str, Any]:
         """Send a ``DELETE`` request.
 
         Args:
@@ -593,7 +603,7 @@ class AsyncDocuments:
         self,
         id_: str,
         *,
-        show_for: ShowFor1OrStr | None = None,
+        show_for: ShowForDocumentsGetByGroupEe07Fd6EOrStr | None = None,
         format_: FormatOrStr | None = None,
         request_options: AsyncRequestOptionsOrDict | None = None,
     ) -> list[ActWebApiModelsHistoriesHistory]:
@@ -732,7 +742,11 @@ class AsyncDocuments:
             list[ActWebApiModelsOpportunitiesEmbeddedOpportunity | ActWebApiModelsOpportunitiesEmbeddedOpportunityDict]
             | None
         ) = None,
-        attachment: ActWebApiModelsAttachmentsAttachment1 | ActWebApiModelsAttachmentsAttachment1Dict | None = None,
+        attachment: (
+            ActWebApiModelsAttachmentsAttachmentVariantCzfkdr
+            | ActWebApiModelsAttachmentsAttachmentVariantCzfkdrDict
+            | None
+        ) = None,
         request_options: AsyncRequestOptionsOrDict | None = None,
     ) -> ActWebApiModelsHistoriesHistory:
         """Send a ``POST`` request.
@@ -851,7 +865,11 @@ class AsyncDocuments:
             list[ActWebApiModelsOpportunitiesEmbeddedOpportunity | ActWebApiModelsOpportunitiesEmbeddedOpportunityDict]
             | None
         ) = None,
-        attachment: ActWebApiModelsAttachmentsAttachment1 | ActWebApiModelsAttachmentsAttachment1Dict | None = None,
+        attachment: (
+            ActWebApiModelsAttachmentsAttachmentVariantCzfkdr
+            | ActWebApiModelsAttachmentsAttachmentVariantCzfkdrDict
+            | None
+        ) = None,
         request_options: AsyncRequestOptionsOrDict | None = None,
     ) -> ActWebApiModelsHistoriesHistory:
         """Send a ``PUT`` request.
@@ -942,7 +960,7 @@ class AsyncDocuments:
 class DocumentsWithRawResponse(BaseRawResponse[RawClient, Server]):
     def documents_delete_279427_f5(
         self, id_: str, *, request_options: RequestOptionsOrDict | None = None
-    ) -> ApiResult[Any, DocumentsDelete279427F5ErrorBody]:
+    ) -> ApiResult[dict[str, Any], DocumentsDelete279427F5ErrorBody]:
         """Send a ``DELETE`` request.
 
         Args:
@@ -957,7 +975,7 @@ class DocumentsWithRawResponse(BaseRawResponse[RawClient, Server]):
             url_template=self._server.default("/api/Documents/{id}"),
             path_params=[param[str]("id", id_)],
             headers=[param[UUID]("Idempotency-Key", uuid4())],
-            decoder=json_decoder[Any],
+            decoder=json_decoder[dict[str, Any]],
             error_mapper=documents_delete279427_f5_error_mapper,
             request_options=request_options,
         )
@@ -988,7 +1006,8 @@ class DocumentsWithRawResponse(BaseRawResponse[RawClient, Server]):
             url_template=self._server.default("/api/companies/{id}/documents"),
             path_params=[param[str]("id", id_)],
             query_params=[
-                param[ShowForOrStr | None]("showFor", show_for), param[FormatOrStr | None]("format", format_)
+                param[ShowForOrStr | None]("showFor", show_for),
+                param[FormatOrStr | None]("format", format_),
             ],
             decoder=json_decoder[list[ActWebApiModelsHistoriesHistory]],
             error_mapper=documents_get_by_company_c720909_d_error_mapper,
@@ -1023,7 +1042,7 @@ class DocumentsWithRawResponse(BaseRawResponse[RawClient, Server]):
         self,
         id_: str,
         *,
-        show_for: ShowFor1OrStr | None = None,
+        show_for: ShowForDocumentsGetByGroupEe07Fd6EOrStr | None = None,
         format_: FormatOrStr | None = None,
         request_options: RequestOptionsOrDict | None = None,
     ) -> ApiResult[list[ActWebApiModelsHistoriesHistory], DocumentsGetByGroupEe07Fd6EErrorBody]:
@@ -1045,7 +1064,8 @@ class DocumentsWithRawResponse(BaseRawResponse[RawClient, Server]):
             url_template=self._server.default("/api/groups/{id}/documents"),
             path_params=[param[str]("id", id_)],
             query_params=[
-                param[ShowFor1OrStr | None]("showFor", show_for), param[FormatOrStr | None]("format", format_)
+                param[ShowForDocumentsGetByGroupEe07Fd6EOrStr | None]("showFor", show_for),
+                param[FormatOrStr | None]("format", format_),
             ],
             decoder=json_decoder[list[ActWebApiModelsHistoriesHistory]],
             error_mapper=documents_get_by_group_ee07_fd6_e_error_mapper,
@@ -1159,7 +1179,11 @@ class DocumentsWithRawResponse(BaseRawResponse[RawClient, Server]):
             list[ActWebApiModelsOpportunitiesEmbeddedOpportunity | ActWebApiModelsOpportunitiesEmbeddedOpportunityDict]
             | None
         ) = None,
-        attachment: ActWebApiModelsAttachmentsAttachment1 | ActWebApiModelsAttachmentsAttachment1Dict | None = None,
+        attachment: (
+            ActWebApiModelsAttachmentsAttachmentVariantCzfkdr
+            | ActWebApiModelsAttachmentsAttachmentVariantCzfkdrDict
+            | None
+        ) = None,
         request_options: RequestOptionsOrDict | None = None,
     ) -> ApiResult[ActWebApiModelsHistoriesHistory, DocumentsPostEff22Da1ErrorBody]:
         """Send a ``POST`` request.
@@ -1249,9 +1273,13 @@ class DocumentsWithRawResponse(BaseRawResponse[RawClient, Server]):
                         | None
                     )
                 ]("opportunities", opportunities),
-                param[ActWebApiModelsAttachmentsAttachment1 | ActWebApiModelsAttachmentsAttachment1Dict | None](
-                    "attachment", attachment
-                ),
+                param[
+                    (
+                        ActWebApiModelsAttachmentsAttachmentVariantCzfkdr
+                        | ActWebApiModelsAttachmentsAttachmentVariantCzfkdrDict
+                        | None
+                    )
+                ]("attachment", attachment),
             ),
             decoder=json_decoder[ActWebApiModelsHistoriesHistory],
             error_mapper=documents_post_eff22_da1_error_mapper,
@@ -1296,7 +1324,11 @@ class DocumentsWithRawResponse(BaseRawResponse[RawClient, Server]):
             list[ActWebApiModelsOpportunitiesEmbeddedOpportunity | ActWebApiModelsOpportunitiesEmbeddedOpportunityDict]
             | None
         ) = None,
-        attachment: ActWebApiModelsAttachmentsAttachment1 | ActWebApiModelsAttachmentsAttachment1Dict | None = None,
+        attachment: (
+            ActWebApiModelsAttachmentsAttachmentVariantCzfkdr
+            | ActWebApiModelsAttachmentsAttachmentVariantCzfkdrDict
+            | None
+        ) = None,
         request_options: RequestOptionsOrDict | None = None,
     ) -> ApiResult[ActWebApiModelsHistoriesHistory, DocumentsPut33A1Cd5BErrorBody]:
         """Send a ``PUT`` request.
@@ -1388,9 +1420,13 @@ class DocumentsWithRawResponse(BaseRawResponse[RawClient, Server]):
                         | None
                     )
                 ]("opportunities", opportunities),
-                param[ActWebApiModelsAttachmentsAttachment1 | ActWebApiModelsAttachmentsAttachment1Dict | None](
-                    "attachment", attachment
-                ),
+                param[
+                    (
+                        ActWebApiModelsAttachmentsAttachmentVariantCzfkdr
+                        | ActWebApiModelsAttachmentsAttachmentVariantCzfkdrDict
+                        | None
+                    )
+                ]("attachment", attachment),
             ),
             decoder=json_decoder[ActWebApiModelsHistoriesHistory],
             error_mapper=documents_put33_a1_cd5_b_error_mapper,
@@ -1401,7 +1437,7 @@ class DocumentsWithRawResponse(BaseRawResponse[RawClient, Server]):
 class AsyncDocumentsWithRawResponse(BaseRawResponse[AsyncRawClient, Server]):
     async def documents_delete_279427_f5(
         self, id_: str, *, request_options: AsyncRequestOptionsOrDict | None = None
-    ) -> ApiResult[Any, DocumentsDelete279427F5ErrorBody]:
+    ) -> ApiResult[dict[str, Any], DocumentsDelete279427F5ErrorBody]:
         """Send a ``DELETE`` request.
 
         Args:
@@ -1416,7 +1452,7 @@ class AsyncDocumentsWithRawResponse(BaseRawResponse[AsyncRawClient, Server]):
             url_template=self._server.default("/api/Documents/{id}"),
             path_params=[param[str]("id", id_)],
             headers=[param[UUID]("Idempotency-Key", uuid4())],
-            decoder=async_json_decoder[Any],
+            decoder=async_json_decoder[dict[str, Any]],
             error_mapper=documents_delete279427_f5_error_mapper,
             request_options=request_options,
         )
@@ -1447,7 +1483,8 @@ class AsyncDocumentsWithRawResponse(BaseRawResponse[AsyncRawClient, Server]):
             url_template=self._server.default("/api/companies/{id}/documents"),
             path_params=[param[str]("id", id_)],
             query_params=[
-                param[ShowForOrStr | None]("showFor", show_for), param[FormatOrStr | None]("format", format_)
+                param[ShowForOrStr | None]("showFor", show_for),
+                param[FormatOrStr | None]("format", format_),
             ],
             decoder=async_json_decoder[list[ActWebApiModelsHistoriesHistory]],
             error_mapper=documents_get_by_company_c720909_d_error_mapper,
@@ -1482,7 +1519,7 @@ class AsyncDocumentsWithRawResponse(BaseRawResponse[AsyncRawClient, Server]):
         self,
         id_: str,
         *,
-        show_for: ShowFor1OrStr | None = None,
+        show_for: ShowForDocumentsGetByGroupEe07Fd6EOrStr | None = None,
         format_: FormatOrStr | None = None,
         request_options: AsyncRequestOptionsOrDict | None = None,
     ) -> ApiResult[list[ActWebApiModelsHistoriesHistory], DocumentsGetByGroupEe07Fd6EErrorBody]:
@@ -1504,7 +1541,8 @@ class AsyncDocumentsWithRawResponse(BaseRawResponse[AsyncRawClient, Server]):
             url_template=self._server.default("/api/groups/{id}/documents"),
             path_params=[param[str]("id", id_)],
             query_params=[
-                param[ShowFor1OrStr | None]("showFor", show_for), param[FormatOrStr | None]("format", format_)
+                param[ShowForDocumentsGetByGroupEe07Fd6EOrStr | None]("showFor", show_for),
+                param[FormatOrStr | None]("format", format_),
             ],
             decoder=async_json_decoder[list[ActWebApiModelsHistoriesHistory]],
             error_mapper=documents_get_by_group_ee07_fd6_e_error_mapper,
@@ -1618,7 +1656,11 @@ class AsyncDocumentsWithRawResponse(BaseRawResponse[AsyncRawClient, Server]):
             list[ActWebApiModelsOpportunitiesEmbeddedOpportunity | ActWebApiModelsOpportunitiesEmbeddedOpportunityDict]
             | None
         ) = None,
-        attachment: ActWebApiModelsAttachmentsAttachment1 | ActWebApiModelsAttachmentsAttachment1Dict | None = None,
+        attachment: (
+            ActWebApiModelsAttachmentsAttachmentVariantCzfkdr
+            | ActWebApiModelsAttachmentsAttachmentVariantCzfkdrDict
+            | None
+        ) = None,
         request_options: AsyncRequestOptionsOrDict | None = None,
     ) -> ApiResult[ActWebApiModelsHistoriesHistory, DocumentsPostEff22Da1ErrorBody]:
         """Send a ``POST`` request.
@@ -1708,9 +1750,13 @@ class AsyncDocumentsWithRawResponse(BaseRawResponse[AsyncRawClient, Server]):
                         | None
                     )
                 ]("opportunities", opportunities),
-                param[ActWebApiModelsAttachmentsAttachment1 | ActWebApiModelsAttachmentsAttachment1Dict | None](
-                    "attachment", attachment
-                ),
+                param[
+                    (
+                        ActWebApiModelsAttachmentsAttachmentVariantCzfkdr
+                        | ActWebApiModelsAttachmentsAttachmentVariantCzfkdrDict
+                        | None
+                    )
+                ]("attachment", attachment),
             ),
             decoder=async_json_decoder[ActWebApiModelsHistoriesHistory],
             error_mapper=documents_post_eff22_da1_error_mapper,
@@ -1755,7 +1801,11 @@ class AsyncDocumentsWithRawResponse(BaseRawResponse[AsyncRawClient, Server]):
             list[ActWebApiModelsOpportunitiesEmbeddedOpportunity | ActWebApiModelsOpportunitiesEmbeddedOpportunityDict]
             | None
         ) = None,
-        attachment: ActWebApiModelsAttachmentsAttachment1 | ActWebApiModelsAttachmentsAttachment1Dict | None = None,
+        attachment: (
+            ActWebApiModelsAttachmentsAttachmentVariantCzfkdr
+            | ActWebApiModelsAttachmentsAttachmentVariantCzfkdrDict
+            | None
+        ) = None,
         request_options: AsyncRequestOptionsOrDict | None = None,
     ) -> ApiResult[ActWebApiModelsHistoriesHistory, DocumentsPut33A1Cd5BErrorBody]:
         """Send a ``PUT`` request.
@@ -1847,9 +1897,13 @@ class AsyncDocumentsWithRawResponse(BaseRawResponse[AsyncRawClient, Server]):
                         | None
                     )
                 ]("opportunities", opportunities),
-                param[ActWebApiModelsAttachmentsAttachment1 | ActWebApiModelsAttachmentsAttachment1Dict | None](
-                    "attachment", attachment
-                ),
+                param[
+                    (
+                        ActWebApiModelsAttachmentsAttachmentVariantCzfkdr
+                        | ActWebApiModelsAttachmentsAttachmentVariantCzfkdrDict
+                        | None
+                    )
+                ]("attachment", attachment),
             ),
             decoder=async_json_decoder[ActWebApiModelsHistoriesHistory],
             error_mapper=documents_put33_a1_cd5_b_error_mapper,

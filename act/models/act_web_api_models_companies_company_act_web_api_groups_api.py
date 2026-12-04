@@ -6,14 +6,17 @@ from pydantic import Field
 from typing_extensions import NotRequired, TypedDict
 
 from ..core import UNSET, Optional, RFC3339DateTime, SdkBaseModel
-from .act_web_api_models_address3 import ActWebApiModelsAddress3, ActWebApiModelsAddress3Dict
-from .act_web_api_models_address4_act_web_api_groups_api import (
-    ActWebApiModelsAddress4ActWebApiGroupsApi,
-    ActWebApiModelsAddress4ActWebApiGroupsApiDict,
+from .act_web_api_models_address_act_web_api_models_companies_company import (
+    ActWebApiModelsAddressActWebApiModelsCompaniesCompany,
+    ActWebApiModelsAddressActWebApiModelsCompaniesCompanyDict,
 )
-from .act_web_api_models_address6_act_web_api_groups_api import (
-    ActWebApiModelsAddress6ActWebApiGroupsApi,
-    ActWebApiModelsAddress6ActWebApiGroupsApiDict,
+from .act_web_api_models_address_act_web_api_models_companies_company_variant_ubgfaa import (
+    ActWebApiModelsAddressActWebApiModelsCompaniesCompanyVariantUbgfaa,
+    ActWebApiModelsAddressActWebApiModelsCompaniesCompanyVariantUbgfaaDict,
+)
+from .act_web_api_models_address_act_web_api_models_companies_company_variant_wxdvxv import (
+    ActWebApiModelsAddressActWebApiModelsCompaniesCompanyVariantWxdvxv,
+    ActWebApiModelsAddressActWebApiModelsCompaniesCompanyVariantWxdvxvDict,
 )
 
 
@@ -26,10 +29,12 @@ class ActWebApiModelsCompaniesCompanyActWebApiGroupsApi(SdkBaseModel):
     name: Optional[str] = UNSET
     """The company's given name."""
 
-    address: Optional[ActWebApiModelsAddress4ActWebApiGroupsApi] = UNSET
+    address: Optional[ActWebApiModelsAddressActWebApiModelsCompaniesCompany] = UNSET
     """The company's business address."""
 
-    billing_address: Optional[ActWebApiModelsAddress3] = Field(default=UNSET, alias="billingAddress")
+    billing_address: Optional[ActWebApiModelsAddressActWebApiModelsCompaniesCompanyVariantWxdvxv] = Field(
+        default=UNSET, alias="billingAddress"
+    )
     """The company's billing address."""
 
     description: Optional[str] = UNSET
@@ -91,7 +96,7 @@ class ActWebApiModelsCompaniesCompanyActWebApiGroupsApi(SdkBaseModel):
     """The amount of money that this company actually receives during a specific period, including discounts and
     deductions for returned merchandise."""
 
-    shipping_address: Optional[ActWebApiModelsAddress6ActWebApiGroupsApi] = Field(
+    shipping_address: Optional[ActWebApiModelsAddressActWebApiModelsCompaniesCompanyVariantUbgfaa] = Field(
         default=UNSET, alias="shippingAddress"
     )
     """The company's shipping address."""
@@ -119,7 +124,7 @@ class ActWebApiModelsCompaniesCompanyActWebApiGroupsApi(SdkBaseModel):
     record_manager_id: Optional[str] = Field(default=UNSET, alias="recordManagerID")
     """The record manager."""
 
-    custom_fields: Optional[dict[str, Any]] = Field(default=UNSET, alias="customFields")
+    custom_fields: Optional[dict[str, dict[str, Any]]] = Field(default=UNSET, alias="customFields")
     created: Optional[RFC3339DateTime] = UNSET
     edited: Optional[RFC3339DateTime] = UNSET
     edited_by: Optional[str] = Field(default=UNSET, alias="editedBy")
@@ -129,8 +134,8 @@ class ActWebApiModelsCompaniesCompanyActWebApiGroupsApi(SdkBaseModel):
 class ActWebApiModelsCompaniesCompanyActWebApiGroupsApiDict(TypedDict):
     id: NotRequired[str]
     name: NotRequired[str]
-    address: NotRequired[ActWebApiModelsAddress4ActWebApiGroupsApiDict]
-    billing_address: NotRequired[ActWebApiModelsAddress3Dict]
+    address: NotRequired[ActWebApiModelsAddressActWebApiModelsCompaniesCompanyDict]
+    billing_address: NotRequired[ActWebApiModelsAddressActWebApiModelsCompaniesCompanyVariantWxdvxvDict]
     description: NotRequired[str]
     division: NotRequired[str]
     fax: NotRequired[str]
@@ -150,7 +155,7 @@ class ActWebApiModelsCompaniesCompanyActWebApiGroupsApiDict(TypedDict):
     referred_by: NotRequired[str]
     region: NotRequired[str]
     revenue: NotRequired[float]
-    shipping_address: NotRequired[ActWebApiModelsAddress6ActWebApiGroupsApiDict]
+    shipping_address: NotRequired[ActWebApiModelsAddressActWebApiModelsCompaniesCompanyVariantUbgfaaDict]
     sic_code: NotRequired[str]
     territory: NotRequired[str]
     ticker_symbol: NotRequired[str]
@@ -158,7 +163,7 @@ class ActWebApiModelsCompaniesCompanyActWebApiGroupsApiDict(TypedDict):
     toll_free_extension: NotRequired[str]
     website: NotRequired[str]
     record_manager_id: NotRequired[str]
-    custom_fields: NotRequired[dict[str, Any]]
+    custom_fields: NotRequired[dict[str, dict[str, Any]]]
     created: NotRequired[RFC3339DateTime]
     edited: NotRequired[RFC3339DateTime]
     edited_by: NotRequired[str]

@@ -46,13 +46,13 @@ from ..models.act_web_api_models_activities_embeded_activity_contact import (
     ActWebApiModelsActivitiesEmbededActivityContact,
     ActWebApiModelsActivitiesEmbededActivityContactDict,
 )
-from ..models.act_web_api_models_activities_recur_spec2 import (
-    ActWebApiModelsActivitiesRecurSpec2,
-    ActWebApiModelsActivitiesRecurSpec2Dict,
+from ..models.act_web_api_models_activities_recur_spec_variant_vdwzqe import (
+    ActWebApiModelsActivitiesRecurSpecVariantVdwzqe,
+    ActWebApiModelsActivitiesRecurSpecVariantVdwzqeDict,
 )
-from ..models.act_web_api_models_attachments_attachment2 import (
-    ActWebApiModelsAttachmentsAttachment2,
-    ActWebApiModelsAttachmentsAttachment2Dict,
+from ..models.act_web_api_models_attachments_attachment_variant_evjgva import (
+    ActWebApiModelsAttachmentsAttachmentVariantEvjgva,
+    ActWebApiModelsAttachmentsAttachmentVariantEvjgvaDict,
 )
 from ..models.act_web_api_models_companies_embedded_company import (
     ActWebApiModelsCompaniesEmbeddedCompany,
@@ -77,7 +77,7 @@ class ActivitySeries:
 
     def activity_series_delete_deprecated_fbe2_ffcb(
         self, id_: str, *, request_options: RequestOptionsOrDict | None = None
-    ) -> Any:
+    ) -> dict[str, Any]:
         """This will not remove activities that were part of the series and were rescheduled.
 
         Args:
@@ -182,11 +182,17 @@ class ActivitySeries:
         activity_priority_name: str | None = None,
         activity_type_id: int | None = None,
         activity_type_name: str | None = None,
-        attachment: ActWebApiModelsAttachmentsAttachment2 | ActWebApiModelsAttachmentsAttachment2Dict | None = None,
+        attachment: (
+            ActWebApiModelsAttachmentsAttachmentVariantEvjgva
+            | ActWebApiModelsAttachmentsAttachmentVariantEvjgvaDict
+            | None
+        ) = None,
         banner_color: str | None = None,
         details: str | None = None,
         subject: str | None = None,
-        recur_spec: ActWebApiModelsActivitiesRecurSpec2 | ActWebApiModelsActivitiesRecurSpec2Dict | None = None,
+        recur_spec: (
+            ActWebApiModelsActivitiesRecurSpecVariantVdwzqe | ActWebApiModelsActivitiesRecurSpecVariantVdwzqeDict | None
+        ) = None,
         created: RFC3339DateTime | None = None,
         edited: RFC3339DateTime | None = None,
         scheduled_by_id: str | None = None,
@@ -350,11 +356,17 @@ class ActivitySeries:
         activity_priority_name: str | None = None,
         activity_type_id: int | None = None,
         activity_type_name: str | None = None,
-        attachment: ActWebApiModelsAttachmentsAttachment2 | ActWebApiModelsAttachmentsAttachment2Dict | None = None,
+        attachment: (
+            ActWebApiModelsAttachmentsAttachmentVariantEvjgva
+            | ActWebApiModelsAttachmentsAttachmentVariantEvjgvaDict
+            | None
+        ) = None,
         banner_color: str | None = None,
         details: str | None = None,
         subject: str | None = None,
-        recur_spec: ActWebApiModelsActivitiesRecurSpec2 | ActWebApiModelsActivitiesRecurSpec2Dict | None = None,
+        recur_spec: (
+            ActWebApiModelsActivitiesRecurSpecVariantVdwzqe | ActWebApiModelsActivitiesRecurSpecVariantVdwzqeDict | None
+        ) = None,
         created: RFC3339DateTime | None = None,
         edited: RFC3339DateTime | None = None,
         scheduled_by_id: str | None = None,
@@ -517,11 +529,17 @@ class ActivitySeries:
         activity_priority_name: str | None = None,
         activity_type_id: int | None = None,
         activity_type_name: str | None = None,
-        attachment: ActWebApiModelsAttachmentsAttachment2 | ActWebApiModelsAttachmentsAttachment2Dict | None = None,
+        attachment: (
+            ActWebApiModelsAttachmentsAttachmentVariantEvjgva
+            | ActWebApiModelsAttachmentsAttachmentVariantEvjgvaDict
+            | None
+        ) = None,
         banner_color: str | None = None,
         details: str | None = None,
         subject: str | None = None,
-        recur_spec: ActWebApiModelsActivitiesRecurSpec2 | ActWebApiModelsActivitiesRecurSpec2Dict | None = None,
+        recur_spec: (
+            ActWebApiModelsActivitiesRecurSpecVariantVdwzqe | ActWebApiModelsActivitiesRecurSpecVariantVdwzqeDict | None
+        ) = None,
         created: RFC3339DateTime | None = None,
         edited: RFC3339DateTime | None = None,
         scheduled_by_id: str | None = None,
@@ -670,7 +688,7 @@ class AsyncActivitySeries:
 
     async def activity_series_delete_deprecated_fbe2_ffcb(
         self, id_: str, *, request_options: AsyncRequestOptionsOrDict | None = None
-    ) -> Any:
+    ) -> dict[str, Any]:
         """This will not remove activities that were part of the series and were rescheduled.
 
         Args:
@@ -777,11 +795,17 @@ class AsyncActivitySeries:
         activity_priority_name: str | None = None,
         activity_type_id: int | None = None,
         activity_type_name: str | None = None,
-        attachment: ActWebApiModelsAttachmentsAttachment2 | ActWebApiModelsAttachmentsAttachment2Dict | None = None,
+        attachment: (
+            ActWebApiModelsAttachmentsAttachmentVariantEvjgva
+            | ActWebApiModelsAttachmentsAttachmentVariantEvjgvaDict
+            | None
+        ) = None,
         banner_color: str | None = None,
         details: str | None = None,
         subject: str | None = None,
-        recur_spec: ActWebApiModelsActivitiesRecurSpec2 | ActWebApiModelsActivitiesRecurSpec2Dict | None = None,
+        recur_spec: (
+            ActWebApiModelsActivitiesRecurSpecVariantVdwzqe | ActWebApiModelsActivitiesRecurSpecVariantVdwzqeDict | None
+        ) = None,
         created: RFC3339DateTime | None = None,
         edited: RFC3339DateTime | None = None,
         scheduled_by_id: str | None = None,
@@ -945,11 +969,17 @@ class AsyncActivitySeries:
         activity_priority_name: str | None = None,
         activity_type_id: int | None = None,
         activity_type_name: str | None = None,
-        attachment: ActWebApiModelsAttachmentsAttachment2 | ActWebApiModelsAttachmentsAttachment2Dict | None = None,
+        attachment: (
+            ActWebApiModelsAttachmentsAttachmentVariantEvjgva
+            | ActWebApiModelsAttachmentsAttachmentVariantEvjgvaDict
+            | None
+        ) = None,
         banner_color: str | None = None,
         details: str | None = None,
         subject: str | None = None,
-        recur_spec: ActWebApiModelsActivitiesRecurSpec2 | ActWebApiModelsActivitiesRecurSpec2Dict | None = None,
+        recur_spec: (
+            ActWebApiModelsActivitiesRecurSpecVariantVdwzqe | ActWebApiModelsActivitiesRecurSpecVariantVdwzqeDict | None
+        ) = None,
         created: RFC3339DateTime | None = None,
         edited: RFC3339DateTime | None = None,
         scheduled_by_id: str | None = None,
@@ -1112,11 +1142,17 @@ class AsyncActivitySeries:
         activity_priority_name: str | None = None,
         activity_type_id: int | None = None,
         activity_type_name: str | None = None,
-        attachment: ActWebApiModelsAttachmentsAttachment2 | ActWebApiModelsAttachmentsAttachment2Dict | None = None,
+        attachment: (
+            ActWebApiModelsAttachmentsAttachmentVariantEvjgva
+            | ActWebApiModelsAttachmentsAttachmentVariantEvjgvaDict
+            | None
+        ) = None,
         banner_color: str | None = None,
         details: str | None = None,
         subject: str | None = None,
-        recur_spec: ActWebApiModelsActivitiesRecurSpec2 | ActWebApiModelsActivitiesRecurSpec2Dict | None = None,
+        recur_spec: (
+            ActWebApiModelsActivitiesRecurSpecVariantVdwzqe | ActWebApiModelsActivitiesRecurSpecVariantVdwzqeDict | None
+        ) = None,
         created: RFC3339DateTime | None = None,
         edited: RFC3339DateTime | None = None,
         scheduled_by_id: str | None = None,
@@ -1262,7 +1298,7 @@ class AsyncActivitySeries:
 class ActivitySeriesWithRawResponse(BaseRawResponse[RawClient, Server]):
     def activity_series_delete_deprecated_fbe2_ffcb(
         self, id_: str, *, request_options: RequestOptionsOrDict | None = None
-    ) -> ApiResult[Any, ActivitySeriesDeleteDeprecatedFbe2FfcbErrorBody]:
+    ) -> ApiResult[dict[str, Any], ActivitySeriesDeleteDeprecatedFbe2FfcbErrorBody]:
         """This will not remove activities that were part of the series and were rescheduled.
 
         Args:
@@ -1277,7 +1313,7 @@ class ActivitySeriesWithRawResponse(BaseRawResponse[RawClient, Server]):
             url_template=self._server.default("/api/ActivitySeries/{id}"),
             path_params=[param[str]("id", id_)],
             headers=[param[UUID]("Idempotency-Key", uuid4())],
-            decoder=json_decoder[Any],
+            decoder=json_decoder[dict[str, Any]],
             error_mapper=activity_series_delete_deprecated_fbe2_ffcb_error_mapper,
             request_options=request_options,
         )
@@ -1328,7 +1364,8 @@ class ActivitySeriesWithRawResponse(BaseRawResponse[RawClient, Server]):
             http_method="GET",
             url_template=self._server.default("/api/ActivitySeries"),
             query_params=[
-                param[FormatOrStr | None]("format", format_), param[FilterByOrStr | None]("filterBy", filter_by)
+                param[FormatOrStr | None]("format", format_),
+                param[FilterByOrStr | None]("filterBy", filter_by),
             ],
             decoder=json_decoder[list[ActWebApiModelsActivitiesActivitySeries]],
             error_mapper=activity_series_get_deprecated_fe2_f02_d8_error_mapper,
@@ -1362,11 +1399,17 @@ class ActivitySeriesWithRawResponse(BaseRawResponse[RawClient, Server]):
         activity_priority_name: str | None = None,
         activity_type_id: int | None = None,
         activity_type_name: str | None = None,
-        attachment: ActWebApiModelsAttachmentsAttachment2 | ActWebApiModelsAttachmentsAttachment2Dict | None = None,
+        attachment: (
+            ActWebApiModelsAttachmentsAttachmentVariantEvjgva
+            | ActWebApiModelsAttachmentsAttachmentVariantEvjgvaDict
+            | None
+        ) = None,
         banner_color: str | None = None,
         details: str | None = None,
         subject: str | None = None,
-        recur_spec: ActWebApiModelsActivitiesRecurSpec2 | ActWebApiModelsActivitiesRecurSpec2Dict | None = None,
+        recur_spec: (
+            ActWebApiModelsActivitiesRecurSpecVariantVdwzqe | ActWebApiModelsActivitiesRecurSpecVariantVdwzqeDict | None
+        ) = None,
         created: RFC3339DateTime | None = None,
         edited: RFC3339DateTime | None = None,
         scheduled_by_id: str | None = None,
@@ -1477,15 +1520,23 @@ class ActivitySeriesWithRawResponse(BaseRawResponse[RawClient, Server]):
                 param[str | None]("activityPriorityName", activity_priority_name),
                 param[int | None]("activityTypeId", activity_type_id),
                 param[str | None]("activityTypeName", activity_type_name),
-                param[ActWebApiModelsAttachmentsAttachment2 | ActWebApiModelsAttachmentsAttachment2Dict | None](
-                    "attachment", attachment
-                ),
+                param[
+                    (
+                        ActWebApiModelsAttachmentsAttachmentVariantEvjgva
+                        | ActWebApiModelsAttachmentsAttachmentVariantEvjgvaDict
+                        | None
+                    )
+                ]("attachment", attachment),
                 param[str | None]("bannerColor", banner_color),
                 param[str | None]("details", details),
                 param[str | None]("subject", subject),
-                param[ActWebApiModelsActivitiesRecurSpec2 | ActWebApiModelsActivitiesRecurSpec2Dict | None](
-                    "recurSpec", recur_spec
-                ),
+                param[
+                    (
+                        ActWebApiModelsActivitiesRecurSpecVariantVdwzqe
+                        | ActWebApiModelsActivitiesRecurSpecVariantVdwzqeDict
+                        | None
+                    )
+                ]("recurSpec", recur_spec),
                 param[RFC3339DateTime | None]("created", created),
                 param[RFC3339DateTime | None]("edited", edited),
                 param[str | None]("scheduledById", scheduled_by_id),
@@ -1556,11 +1607,17 @@ class ActivitySeriesWithRawResponse(BaseRawResponse[RawClient, Server]):
         activity_priority_name: str | None = None,
         activity_type_id: int | None = None,
         activity_type_name: str | None = None,
-        attachment: ActWebApiModelsAttachmentsAttachment2 | ActWebApiModelsAttachmentsAttachment2Dict | None = None,
+        attachment: (
+            ActWebApiModelsAttachmentsAttachmentVariantEvjgva
+            | ActWebApiModelsAttachmentsAttachmentVariantEvjgvaDict
+            | None
+        ) = None,
         banner_color: str | None = None,
         details: str | None = None,
         subject: str | None = None,
-        recur_spec: ActWebApiModelsActivitiesRecurSpec2 | ActWebApiModelsActivitiesRecurSpec2Dict | None = None,
+        recur_spec: (
+            ActWebApiModelsActivitiesRecurSpecVariantVdwzqe | ActWebApiModelsActivitiesRecurSpecVariantVdwzqeDict | None
+        ) = None,
         created: RFC3339DateTime | None = None,
         edited: RFC3339DateTime | None = None,
         scheduled_by_id: str | None = None,
@@ -1669,15 +1726,23 @@ class ActivitySeriesWithRawResponse(BaseRawResponse[RawClient, Server]):
                 param[str | None]("activityPriorityName", activity_priority_name),
                 param[int | None]("activityTypeId", activity_type_id),
                 param[str | None]("activityTypeName", activity_type_name),
-                param[ActWebApiModelsAttachmentsAttachment2 | ActWebApiModelsAttachmentsAttachment2Dict | None](
-                    "attachment", attachment
-                ),
+                param[
+                    (
+                        ActWebApiModelsAttachmentsAttachmentVariantEvjgva
+                        | ActWebApiModelsAttachmentsAttachmentVariantEvjgvaDict
+                        | None
+                    )
+                ]("attachment", attachment),
                 param[str | None]("bannerColor", banner_color),
                 param[str | None]("details", details),
                 param[str | None]("subject", subject),
-                param[ActWebApiModelsActivitiesRecurSpec2 | ActWebApiModelsActivitiesRecurSpec2Dict | None](
-                    "recurSpec", recur_spec
-                ),
+                param[
+                    (
+                        ActWebApiModelsActivitiesRecurSpecVariantVdwzqe
+                        | ActWebApiModelsActivitiesRecurSpecVariantVdwzqeDict
+                        | None
+                    )
+                ]("recurSpec", recur_spec),
                 param[RFC3339DateTime | None]("created", created),
                 param[RFC3339DateTime | None]("edited", edited),
                 param[str | None]("scheduledById", scheduled_by_id),
@@ -1749,11 +1814,17 @@ class ActivitySeriesWithRawResponse(BaseRawResponse[RawClient, Server]):
         activity_priority_name: str | None = None,
         activity_type_id: int | None = None,
         activity_type_name: str | None = None,
-        attachment: ActWebApiModelsAttachmentsAttachment2 | ActWebApiModelsAttachmentsAttachment2Dict | None = None,
+        attachment: (
+            ActWebApiModelsAttachmentsAttachmentVariantEvjgva
+            | ActWebApiModelsAttachmentsAttachmentVariantEvjgvaDict
+            | None
+        ) = None,
         banner_color: str | None = None,
         details: str | None = None,
         subject: str | None = None,
-        recur_spec: ActWebApiModelsActivitiesRecurSpec2 | ActWebApiModelsActivitiesRecurSpec2Dict | None = None,
+        recur_spec: (
+            ActWebApiModelsActivitiesRecurSpecVariantVdwzqe | ActWebApiModelsActivitiesRecurSpecVariantVdwzqeDict | None
+        ) = None,
         created: RFC3339DateTime | None = None,
         edited: RFC3339DateTime | None = None,
         scheduled_by_id: str | None = None,
@@ -1864,15 +1935,23 @@ class ActivitySeriesWithRawResponse(BaseRawResponse[RawClient, Server]):
                 param[str | None]("activityPriorityName", activity_priority_name),
                 param[int | None]("activityTypeId", activity_type_id),
                 param[str | None]("activityTypeName", activity_type_name),
-                param[ActWebApiModelsAttachmentsAttachment2 | ActWebApiModelsAttachmentsAttachment2Dict | None](
-                    "attachment", attachment
-                ),
+                param[
+                    (
+                        ActWebApiModelsAttachmentsAttachmentVariantEvjgva
+                        | ActWebApiModelsAttachmentsAttachmentVariantEvjgvaDict
+                        | None
+                    )
+                ]("attachment", attachment),
                 param[str | None]("bannerColor", banner_color),
                 param[str | None]("details", details),
                 param[str | None]("subject", subject),
-                param[ActWebApiModelsActivitiesRecurSpec2 | ActWebApiModelsActivitiesRecurSpec2Dict | None](
-                    "recurSpec", recur_spec
-                ),
+                param[
+                    (
+                        ActWebApiModelsActivitiesRecurSpecVariantVdwzqe
+                        | ActWebApiModelsActivitiesRecurSpecVariantVdwzqeDict
+                        | None
+                    )
+                ]("recurSpec", recur_spec),
                 param[RFC3339DateTime | None]("created", created),
                 param[RFC3339DateTime | None]("edited", edited),
                 param[str | None]("scheduledById", scheduled_by_id),
@@ -1921,7 +2000,7 @@ class ActivitySeriesWithRawResponse(BaseRawResponse[RawClient, Server]):
 class AsyncActivitySeriesWithRawResponse(BaseRawResponse[AsyncRawClient, Server]):
     async def activity_series_delete_deprecated_fbe2_ffcb(
         self, id_: str, *, request_options: AsyncRequestOptionsOrDict | None = None
-    ) -> ApiResult[Any, ActivitySeriesDeleteDeprecatedFbe2FfcbErrorBody]:
+    ) -> ApiResult[dict[str, Any], ActivitySeriesDeleteDeprecatedFbe2FfcbErrorBody]:
         """This will not remove activities that were part of the series and were rescheduled.
 
         Args:
@@ -1936,7 +2015,7 @@ class AsyncActivitySeriesWithRawResponse(BaseRawResponse[AsyncRawClient, Server]
             url_template=self._server.default("/api/ActivitySeries/{id}"),
             path_params=[param[str]("id", id_)],
             headers=[param[UUID]("Idempotency-Key", uuid4())],
-            decoder=async_json_decoder[Any],
+            decoder=async_json_decoder[dict[str, Any]],
             error_mapper=activity_series_delete_deprecated_fbe2_ffcb_error_mapper,
             request_options=request_options,
         )
@@ -1987,7 +2066,8 @@ class AsyncActivitySeriesWithRawResponse(BaseRawResponse[AsyncRawClient, Server]
             http_method="GET",
             url_template=self._server.default("/api/ActivitySeries"),
             query_params=[
-                param[FormatOrStr | None]("format", format_), param[FilterByOrStr | None]("filterBy", filter_by)
+                param[FormatOrStr | None]("format", format_),
+                param[FilterByOrStr | None]("filterBy", filter_by),
             ],
             decoder=async_json_decoder[list[ActWebApiModelsActivitiesActivitySeries]],
             error_mapper=activity_series_get_deprecated_fe2_f02_d8_error_mapper,
@@ -2021,11 +2101,17 @@ class AsyncActivitySeriesWithRawResponse(BaseRawResponse[AsyncRawClient, Server]
         activity_priority_name: str | None = None,
         activity_type_id: int | None = None,
         activity_type_name: str | None = None,
-        attachment: ActWebApiModelsAttachmentsAttachment2 | ActWebApiModelsAttachmentsAttachment2Dict | None = None,
+        attachment: (
+            ActWebApiModelsAttachmentsAttachmentVariantEvjgva
+            | ActWebApiModelsAttachmentsAttachmentVariantEvjgvaDict
+            | None
+        ) = None,
         banner_color: str | None = None,
         details: str | None = None,
         subject: str | None = None,
-        recur_spec: ActWebApiModelsActivitiesRecurSpec2 | ActWebApiModelsActivitiesRecurSpec2Dict | None = None,
+        recur_spec: (
+            ActWebApiModelsActivitiesRecurSpecVariantVdwzqe | ActWebApiModelsActivitiesRecurSpecVariantVdwzqeDict | None
+        ) = None,
         created: RFC3339DateTime | None = None,
         edited: RFC3339DateTime | None = None,
         scheduled_by_id: str | None = None,
@@ -2136,15 +2222,23 @@ class AsyncActivitySeriesWithRawResponse(BaseRawResponse[AsyncRawClient, Server]
                 param[str | None]("activityPriorityName", activity_priority_name),
                 param[int | None]("activityTypeId", activity_type_id),
                 param[str | None]("activityTypeName", activity_type_name),
-                param[ActWebApiModelsAttachmentsAttachment2 | ActWebApiModelsAttachmentsAttachment2Dict | None](
-                    "attachment", attachment
-                ),
+                param[
+                    (
+                        ActWebApiModelsAttachmentsAttachmentVariantEvjgva
+                        | ActWebApiModelsAttachmentsAttachmentVariantEvjgvaDict
+                        | None
+                    )
+                ]("attachment", attachment),
                 param[str | None]("bannerColor", banner_color),
                 param[str | None]("details", details),
                 param[str | None]("subject", subject),
-                param[ActWebApiModelsActivitiesRecurSpec2 | ActWebApiModelsActivitiesRecurSpec2Dict | None](
-                    "recurSpec", recur_spec
-                ),
+                param[
+                    (
+                        ActWebApiModelsActivitiesRecurSpecVariantVdwzqe
+                        | ActWebApiModelsActivitiesRecurSpecVariantVdwzqeDict
+                        | None
+                    )
+                ]("recurSpec", recur_spec),
                 param[RFC3339DateTime | None]("created", created),
                 param[RFC3339DateTime | None]("edited", edited),
                 param[str | None]("scheduledById", scheduled_by_id),
@@ -2215,11 +2309,17 @@ class AsyncActivitySeriesWithRawResponse(BaseRawResponse[AsyncRawClient, Server]
         activity_priority_name: str | None = None,
         activity_type_id: int | None = None,
         activity_type_name: str | None = None,
-        attachment: ActWebApiModelsAttachmentsAttachment2 | ActWebApiModelsAttachmentsAttachment2Dict | None = None,
+        attachment: (
+            ActWebApiModelsAttachmentsAttachmentVariantEvjgva
+            | ActWebApiModelsAttachmentsAttachmentVariantEvjgvaDict
+            | None
+        ) = None,
         banner_color: str | None = None,
         details: str | None = None,
         subject: str | None = None,
-        recur_spec: ActWebApiModelsActivitiesRecurSpec2 | ActWebApiModelsActivitiesRecurSpec2Dict | None = None,
+        recur_spec: (
+            ActWebApiModelsActivitiesRecurSpecVariantVdwzqe | ActWebApiModelsActivitiesRecurSpecVariantVdwzqeDict | None
+        ) = None,
         created: RFC3339DateTime | None = None,
         edited: RFC3339DateTime | None = None,
         scheduled_by_id: str | None = None,
@@ -2328,15 +2428,23 @@ class AsyncActivitySeriesWithRawResponse(BaseRawResponse[AsyncRawClient, Server]
                 param[str | None]("activityPriorityName", activity_priority_name),
                 param[int | None]("activityTypeId", activity_type_id),
                 param[str | None]("activityTypeName", activity_type_name),
-                param[ActWebApiModelsAttachmentsAttachment2 | ActWebApiModelsAttachmentsAttachment2Dict | None](
-                    "attachment", attachment
-                ),
+                param[
+                    (
+                        ActWebApiModelsAttachmentsAttachmentVariantEvjgva
+                        | ActWebApiModelsAttachmentsAttachmentVariantEvjgvaDict
+                        | None
+                    )
+                ]("attachment", attachment),
                 param[str | None]("bannerColor", banner_color),
                 param[str | None]("details", details),
                 param[str | None]("subject", subject),
-                param[ActWebApiModelsActivitiesRecurSpec2 | ActWebApiModelsActivitiesRecurSpec2Dict | None](
-                    "recurSpec", recur_spec
-                ),
+                param[
+                    (
+                        ActWebApiModelsActivitiesRecurSpecVariantVdwzqe
+                        | ActWebApiModelsActivitiesRecurSpecVariantVdwzqeDict
+                        | None
+                    )
+                ]("recurSpec", recur_spec),
                 param[RFC3339DateTime | None]("created", created),
                 param[RFC3339DateTime | None]("edited", edited),
                 param[str | None]("scheduledById", scheduled_by_id),
@@ -2408,11 +2516,17 @@ class AsyncActivitySeriesWithRawResponse(BaseRawResponse[AsyncRawClient, Server]
         activity_priority_name: str | None = None,
         activity_type_id: int | None = None,
         activity_type_name: str | None = None,
-        attachment: ActWebApiModelsAttachmentsAttachment2 | ActWebApiModelsAttachmentsAttachment2Dict | None = None,
+        attachment: (
+            ActWebApiModelsAttachmentsAttachmentVariantEvjgva
+            | ActWebApiModelsAttachmentsAttachmentVariantEvjgvaDict
+            | None
+        ) = None,
         banner_color: str | None = None,
         details: str | None = None,
         subject: str | None = None,
-        recur_spec: ActWebApiModelsActivitiesRecurSpec2 | ActWebApiModelsActivitiesRecurSpec2Dict | None = None,
+        recur_spec: (
+            ActWebApiModelsActivitiesRecurSpecVariantVdwzqe | ActWebApiModelsActivitiesRecurSpecVariantVdwzqeDict | None
+        ) = None,
         created: RFC3339DateTime | None = None,
         edited: RFC3339DateTime | None = None,
         scheduled_by_id: str | None = None,
@@ -2523,15 +2637,23 @@ class AsyncActivitySeriesWithRawResponse(BaseRawResponse[AsyncRawClient, Server]
                 param[str | None]("activityPriorityName", activity_priority_name),
                 param[int | None]("activityTypeId", activity_type_id),
                 param[str | None]("activityTypeName", activity_type_name),
-                param[ActWebApiModelsAttachmentsAttachment2 | ActWebApiModelsAttachmentsAttachment2Dict | None](
-                    "attachment", attachment
-                ),
+                param[
+                    (
+                        ActWebApiModelsAttachmentsAttachmentVariantEvjgva
+                        | ActWebApiModelsAttachmentsAttachmentVariantEvjgvaDict
+                        | None
+                    )
+                ]("attachment", attachment),
                 param[str | None]("bannerColor", banner_color),
                 param[str | None]("details", details),
                 param[str | None]("subject", subject),
-                param[ActWebApiModelsActivitiesRecurSpec2 | ActWebApiModelsActivitiesRecurSpec2Dict | None](
-                    "recurSpec", recur_spec
-                ),
+                param[
+                    (
+                        ActWebApiModelsActivitiesRecurSpecVariantVdwzqe
+                        | ActWebApiModelsActivitiesRecurSpecVariantVdwzqeDict
+                        | None
+                    )
+                ]("recurSpec", recur_spec),
                 param[RFC3339DateTime | None]("created", created),
                 param[RFC3339DateTime | None]("edited", edited),
                 param[str | None]("scheduledById", scheduled_by_id),

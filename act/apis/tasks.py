@@ -164,9 +164,7 @@ from ..errors.tasks_put_tasks_f1_b2_c288_error import (
 )
 from ..models.act_web_api_models_activities_activity_occurrence import ActWebApiModelsActivitiesActivityOccurrence
 from ..models.act_web_api_models_activities_activity_priority import ActWebApiModelsActivitiesActivityPriority
-from ..models.act_web_api_models_activities_activity_series_act_web_api_tasks_api import (
-    ActWebApiModelsActivitiesActivitySeriesActWebApiTasksApi,
-)
+from ..models.act_web_api_models_activities_activity_series import ActWebApiModelsActivitiesActivitySeries
 from ..models.act_web_api_models_activities_alarmed_activity import ActWebApiModelsActivitiesAlarmedActivity
 from ..models.act_web_api_models_activities_alarmed_activity_changes import (
     ActWebApiModelsActivitiesAlarmedActivityChanges,
@@ -176,13 +174,13 @@ from ..models.act_web_api_models_activities_embeded_activity_contact import (
     ActWebApiModelsActivitiesEmbededActivityContact,
     ActWebApiModelsActivitiesEmbededActivityContactDict,
 )
-from ..models.act_web_api_models_activities_recur_spec2 import (
-    ActWebApiModelsActivitiesRecurSpec2,
-    ActWebApiModelsActivitiesRecurSpec2Dict,
+from ..models.act_web_api_models_activities_recur_spec_variant_vdwzqe import (
+    ActWebApiModelsActivitiesRecurSpecVariantVdwzqe,
+    ActWebApiModelsActivitiesRecurSpecVariantVdwzqeDict,
 )
-from ..models.act_web_api_models_attachments_attachment1_act_web_api_tasks_api import (
-    ActWebApiModelsAttachmentsAttachment1ActWebApiTasksApi,
-    ActWebApiModelsAttachmentsAttachment1ActWebApiTasksApiDict,
+from ..models.act_web_api_models_attachments_attachment_variant_evjgva import (
+    ActWebApiModelsAttachmentsAttachmentVariantEvjgva,
+    ActWebApiModelsAttachmentsAttachmentVariantEvjgvaDict,
 )
 from ..models.act_web_api_models_companies_embedded_company import (
     ActWebApiModelsCompaniesEmbeddedCompany,
@@ -217,7 +215,7 @@ class Tasks:
 
     def tasks_delete_associated_tasks_from_contact_b922_c336(
         self, contact_id: str, task_id: str, *, request_options: RequestOptionsOrDict | None = None
-    ) -> Any:
+    ) -> dict[str, Any]:
         """Send a ``DELETE`` request.
 
         Args:
@@ -244,7 +242,7 @@ class Tasks:
 
     def tasks_delete_clear_task_3_dc85_a04(
         self, task_id: str, *, request_options: RequestOptionsOrDict | None = None
-    ) -> Any:
+    ) -> dict[str, Any]:
         """Send a ``DELETE`` request.
 
         Args:
@@ -268,7 +266,7 @@ class Tasks:
 
     def tasks_delete_clear_task_e382_b558(
         self, *, tasks: list[str] | None = None, request_options: RequestOptionsOrDict | None = None
-    ) -> Any:
+    ) -> dict[str, Any]:
         """Send a ``DELETE`` request.
 
         Args:
@@ -292,7 +290,7 @@ class Tasks:
 
     def tasks_delete_recurring_tasks_82_deae6_f(
         self, recurring_id: str, *, request_options: RequestOptionsOrDict | None = None
-    ) -> Any:
+    ) -> dict[str, Any]:
         """This will not remove activities that were part of the series and were rescheduled.
 
         Args:
@@ -318,7 +316,7 @@ class Tasks:
 
     def tasks_delete_task_79_c0_b39_f(
         self, task_id: str, *, request_options: RequestOptionsOrDict | None = None
-    ) -> Any:
+    ) -> dict[str, Any]:
         """Send a ``DELETE`` request.
 
         Args:
@@ -340,7 +338,7 @@ class Tasks:
 
     def tasks_delete_tasks_1_fef77_b8(
         self, *, tasks: list[str] | None = None, request_options: RequestOptionsOrDict | None = None
-    ) -> Any:
+    ) -> dict[str, Any]:
         """Send a ``DELETE`` request.
 
         Args:
@@ -492,7 +490,7 @@ class Tasks:
         restriction: RestrictionOrStr | None = None,
         filter_by: FilterByOrStr | None = None,
         request_options: RequestOptionsOrDict | None = None,
-    ) -> list[ActWebApiModelsActivitiesActivitySeriesActWebApiTasksApi]:
+    ) -> list[ActWebApiModelsActivitiesActivitySeries]:
         """Send a ``GET`` request.
 
         Args:
@@ -530,7 +528,7 @@ class Tasks:
         *,
         format_: FormatOrStr | None = None,
         request_options: RequestOptionsOrDict | None = None,
-    ) -> ActWebApiModelsActivitiesActivitySeriesActWebApiTasksApi:
+    ) -> ActWebApiModelsActivitiesActivitySeries:
         """Send a ``GET`` request.
 
         Args:
@@ -722,14 +720,16 @@ class Tasks:
         activity_type_id: int | None = None,
         activity_type_name: str | None = None,
         attachment: (
-            ActWebApiModelsAttachmentsAttachment1ActWebApiTasksApi
-            | ActWebApiModelsAttachmentsAttachment1ActWebApiTasksApiDict
+            ActWebApiModelsAttachmentsAttachmentVariantEvjgva
+            | ActWebApiModelsAttachmentsAttachmentVariantEvjgvaDict
             | None
         ) = None,
         banner_color: str | None = None,
         details: str | None = None,
         subject: str | None = None,
-        recur_spec: ActWebApiModelsActivitiesRecurSpec2 | ActWebApiModelsActivitiesRecurSpec2Dict | None = None,
+        recur_spec: (
+            ActWebApiModelsActivitiesRecurSpecVariantVdwzqe | ActWebApiModelsActivitiesRecurSpecVariantVdwzqeDict | None
+        ) = None,
         created: RFC3339DateTime | None = None,
         edited: RFC3339DateTime | None = None,
         scheduled_by_id: str | None = None,
@@ -753,7 +753,7 @@ class Tasks:
             | None
         ) = None,
         request_options: RequestOptionsOrDict | None = None,
-    ) -> ActWebApiModelsActivitiesActivitySeriesActWebApiTasksApi:
+    ) -> ActWebApiModelsActivitiesActivitySeries:
         """Send a ``PATCH`` request.
 
         Args:
@@ -896,14 +896,16 @@ class Tasks:
         activity_type_id: int | None = None,
         activity_type_name: str | None = None,
         attachment: (
-            ActWebApiModelsAttachmentsAttachment1ActWebApiTasksApi
-            | ActWebApiModelsAttachmentsAttachment1ActWebApiTasksApiDict
+            ActWebApiModelsAttachmentsAttachmentVariantEvjgva
+            | ActWebApiModelsAttachmentsAttachmentVariantEvjgvaDict
             | None
         ) = None,
         banner_color: str | None = None,
         details: str | None = None,
         subject: str | None = None,
-        recur_spec: ActWebApiModelsActivitiesRecurSpec2 | ActWebApiModelsActivitiesRecurSpec2Dict | None = None,
+        recur_spec: (
+            ActWebApiModelsActivitiesRecurSpecVariantVdwzqe | ActWebApiModelsActivitiesRecurSpecVariantVdwzqeDict | None
+        ) = None,
         created: RFC3339DateTime | None = None,
         edited: RFC3339DateTime | None = None,
         scheduled_by_id: str | None = None,
@@ -1072,14 +1074,16 @@ class Tasks:
         activity_type_id: int | None = None,
         activity_type_name: str | None = None,
         attachment: (
-            ActWebApiModelsAttachmentsAttachment1ActWebApiTasksApi
-            | ActWebApiModelsAttachmentsAttachment1ActWebApiTasksApiDict
+            ActWebApiModelsAttachmentsAttachmentVariantEvjgva
+            | ActWebApiModelsAttachmentsAttachmentVariantEvjgvaDict
             | None
         ) = None,
         banner_color: str | None = None,
         details: str | None = None,
         subject: str | None = None,
-        recur_spec: ActWebApiModelsActivitiesRecurSpec2 | ActWebApiModelsActivitiesRecurSpec2Dict | None = None,
+        recur_spec: (
+            ActWebApiModelsActivitiesRecurSpecVariantVdwzqe | ActWebApiModelsActivitiesRecurSpecVariantVdwzqeDict | None
+        ) = None,
         created: RFC3339DateTime | None = None,
         edited: RFC3339DateTime | None = None,
         scheduled_by_id: str | None = None,
@@ -1103,7 +1107,7 @@ class Tasks:
             | None
         ) = None,
         request_options: RequestOptionsOrDict | None = None,
-    ) -> ActWebApiModelsActivitiesActivitySeriesActWebApiTasksApi:
+    ) -> ActWebApiModelsActivitiesActivitySeries:
         """Send a ``POST`` request.
 
         Args:
@@ -1244,14 +1248,16 @@ class Tasks:
         activity_type_id: int | None = None,
         activity_type_name: str | None = None,
         attachment: (
-            ActWebApiModelsAttachmentsAttachment1ActWebApiTasksApi
-            | ActWebApiModelsAttachmentsAttachment1ActWebApiTasksApiDict
+            ActWebApiModelsAttachmentsAttachmentVariantEvjgva
+            | ActWebApiModelsAttachmentsAttachmentVariantEvjgvaDict
             | None
         ) = None,
         banner_color: str | None = None,
         details: str | None = None,
         subject: str | None = None,
-        recur_spec: ActWebApiModelsActivitiesRecurSpec2 | ActWebApiModelsActivitiesRecurSpec2Dict | None = None,
+        recur_spec: (
+            ActWebApiModelsActivitiesRecurSpecVariantVdwzqe | ActWebApiModelsActivitiesRecurSpecVariantVdwzqeDict | None
+        ) = None,
         created: RFC3339DateTime | None = None,
         edited: RFC3339DateTime | None = None,
         scheduled_by_id: str | None = None,
@@ -1421,14 +1427,16 @@ class Tasks:
         activity_type_id: int | None = None,
         activity_type_name: str | None = None,
         attachment: (
-            ActWebApiModelsAttachmentsAttachment1ActWebApiTasksApi
-            | ActWebApiModelsAttachmentsAttachment1ActWebApiTasksApiDict
+            ActWebApiModelsAttachmentsAttachmentVariantEvjgva
+            | ActWebApiModelsAttachmentsAttachmentVariantEvjgvaDict
             | None
         ) = None,
         banner_color: str | None = None,
         details: str | None = None,
         subject: str | None = None,
-        recur_spec: ActWebApiModelsActivitiesRecurSpec2 | ActWebApiModelsActivitiesRecurSpec2Dict | None = None,
+        recur_spec: (
+            ActWebApiModelsActivitiesRecurSpecVariantVdwzqe | ActWebApiModelsActivitiesRecurSpecVariantVdwzqeDict | None
+        ) = None,
         created: RFC3339DateTime | None = None,
         edited: RFC3339DateTime | None = None,
         scheduled_by_id: str | None = None,
@@ -1594,7 +1602,9 @@ class Tasks:
             ),
         )
 
-    def tasks_put_clear_all_task_alarms_bfab9_d20(self, *, request_options: RequestOptionsOrDict | None = None) -> Any:
+    def tasks_put_clear_all_task_alarms_bfab9_d20(
+        self, *, request_options: RequestOptionsOrDict | None = None
+    ) -> dict[str, Any]:
         """Send a ``PUT`` request.
 
         Args:
@@ -1615,7 +1625,7 @@ class Tasks:
 
     def tasks_put_clear_task_alarms_multi_6_d1600_dd(
         self, *, ids: list[str] | None = None, request_options: RequestOptionsOrDict | None = None
-    ) -> Any:
+    ) -> dict[str, Any]:
         """Send a ``PUT`` request.
 
         Args:
@@ -1777,7 +1787,7 @@ class Tasks:
 
     def tasks_put_mark_all_task_snooze_alarms_read_25_db106_b(
         self, *, request_options: RequestOptionsOrDict | None = None
-    ) -> Any:
+    ) -> dict[str, Any]:
         """Send a ``PUT`` request.
 
         Args:
@@ -1800,7 +1810,7 @@ class Tasks:
 
     def tasks_put_mark_task_snooze_alarms_read_3_a2_bcc86(
         self, *, activity_ids: list[str] | None = None, request_options: RequestOptionsOrDict | None = None
-    ) -> Any:
+    ) -> dict[str, Any]:
         """Send a ``PUT`` request.
 
         Args:
@@ -1853,14 +1863,16 @@ class Tasks:
         activity_type_id: int | None = None,
         activity_type_name: str | None = None,
         attachment: (
-            ActWebApiModelsAttachmentsAttachment1ActWebApiTasksApi
-            | ActWebApiModelsAttachmentsAttachment1ActWebApiTasksApiDict
+            ActWebApiModelsAttachmentsAttachmentVariantEvjgva
+            | ActWebApiModelsAttachmentsAttachmentVariantEvjgvaDict
             | None
         ) = None,
         banner_color: str | None = None,
         details: str | None = None,
         subject: str | None = None,
-        recur_spec: ActWebApiModelsActivitiesRecurSpec2 | ActWebApiModelsActivitiesRecurSpec2Dict | None = None,
+        recur_spec: (
+            ActWebApiModelsActivitiesRecurSpecVariantVdwzqe | ActWebApiModelsActivitiesRecurSpecVariantVdwzqeDict | None
+        ) = None,
         created: RFC3339DateTime | None = None,
         edited: RFC3339DateTime | None = None,
         scheduled_by_id: str | None = None,
@@ -1884,7 +1896,7 @@ class Tasks:
             | None
         ) = None,
         request_options: RequestOptionsOrDict | None = None,
-    ) -> ActWebApiModelsActivitiesActivitySeriesActWebApiTasksApi:
+    ) -> ActWebApiModelsActivitiesActivitySeries:
         """Send a ``PUT`` request.
 
         Args:
@@ -2000,7 +2012,7 @@ class Tasks:
 
     def tasks_put_scheduled_for_activity_625_fbbdc(
         self, task_id: str, user_id: str, *, request_options: RequestOptionsOrDict | None = None
-    ) -> Any:
+    ) -> dict[str, Any]:
         """Send a ``PUT`` request.
 
         Args:
@@ -2031,7 +2043,7 @@ class Tasks:
         activity_ids: list[str] | None = None,
         snooze_minutes: int | None = None,
         request_options: RequestOptionsOrDict | None = None,
-    ) -> Any:
+    ) -> dict[str, Any]:
         """Send a ``PUT`` request.
 
         Args:
@@ -2086,14 +2098,16 @@ class Tasks:
         activity_type_id: int | None = None,
         activity_type_name: str | None = None,
         attachment: (
-            ActWebApiModelsAttachmentsAttachment1ActWebApiTasksApi
-            | ActWebApiModelsAttachmentsAttachment1ActWebApiTasksApiDict
+            ActWebApiModelsAttachmentsAttachmentVariantEvjgva
+            | ActWebApiModelsAttachmentsAttachmentVariantEvjgvaDict
             | None
         ) = None,
         banner_color: str | None = None,
         details: str | None = None,
         subject: str | None = None,
-        recur_spec: ActWebApiModelsActivitiesRecurSpec2 | ActWebApiModelsActivitiesRecurSpec2Dict | None = None,
+        recur_spec: (
+            ActWebApiModelsActivitiesRecurSpecVariantVdwzqe | ActWebApiModelsActivitiesRecurSpecVariantVdwzqeDict | None
+        ) = None,
         created: RFC3339DateTime | None = None,
         edited: RFC3339DateTime | None = None,
         scheduled_by_id: str | None = None,
@@ -2246,7 +2260,7 @@ class AsyncTasks:
 
     async def tasks_delete_associated_tasks_from_contact_b922_c336(
         self, contact_id: str, task_id: str, *, request_options: AsyncRequestOptionsOrDict | None = None
-    ) -> Any:
+    ) -> dict[str, Any]:
         """Send a ``DELETE`` request.
 
         Args:
@@ -2273,7 +2287,7 @@ class AsyncTasks:
 
     async def tasks_delete_clear_task_3_dc85_a04(
         self, task_id: str, *, request_options: AsyncRequestOptionsOrDict | None = None
-    ) -> Any:
+    ) -> dict[str, Any]:
         """Send a ``DELETE`` request.
 
         Args:
@@ -2297,7 +2311,7 @@ class AsyncTasks:
 
     async def tasks_delete_clear_task_e382_b558(
         self, *, tasks: list[str] | None = None, request_options: AsyncRequestOptionsOrDict | None = None
-    ) -> Any:
+    ) -> dict[str, Any]:
         """Send a ``DELETE`` request.
 
         Args:
@@ -2323,7 +2337,7 @@ class AsyncTasks:
 
     async def tasks_delete_recurring_tasks_82_deae6_f(
         self, recurring_id: str, *, request_options: AsyncRequestOptionsOrDict | None = None
-    ) -> Any:
+    ) -> dict[str, Any]:
         """This will not remove activities that were part of the series and were rescheduled.
 
         Args:
@@ -2349,7 +2363,7 @@ class AsyncTasks:
 
     async def tasks_delete_task_79_c0_b39_f(
         self, task_id: str, *, request_options: AsyncRequestOptionsOrDict | None = None
-    ) -> Any:
+    ) -> dict[str, Any]:
         """Send a ``DELETE`` request.
 
         Args:
@@ -2373,7 +2387,7 @@ class AsyncTasks:
 
     async def tasks_delete_tasks_1_fef77_b8(
         self, *, tasks: list[str] | None = None, request_options: AsyncRequestOptionsOrDict | None = None
-    ) -> Any:
+    ) -> dict[str, Any]:
         """Send a ``DELETE`` request.
 
         Args:
@@ -2529,7 +2543,7 @@ class AsyncTasks:
         restriction: RestrictionOrStr | None = None,
         filter_by: FilterByOrStr | None = None,
         request_options: AsyncRequestOptionsOrDict | None = None,
-    ) -> list[ActWebApiModelsActivitiesActivitySeriesActWebApiTasksApi]:
+    ) -> list[ActWebApiModelsActivitiesActivitySeries]:
         """Send a ``GET`` request.
 
         Args:
@@ -2567,7 +2581,7 @@ class AsyncTasks:
         *,
         format_: FormatOrStr | None = None,
         request_options: AsyncRequestOptionsOrDict | None = None,
-    ) -> ActWebApiModelsActivitiesActivitySeriesActWebApiTasksApi:
+    ) -> ActWebApiModelsActivitiesActivitySeries:
         """Send a ``GET`` request.
 
         Args:
@@ -2767,14 +2781,16 @@ class AsyncTasks:
         activity_type_id: int | None = None,
         activity_type_name: str | None = None,
         attachment: (
-            ActWebApiModelsAttachmentsAttachment1ActWebApiTasksApi
-            | ActWebApiModelsAttachmentsAttachment1ActWebApiTasksApiDict
+            ActWebApiModelsAttachmentsAttachmentVariantEvjgva
+            | ActWebApiModelsAttachmentsAttachmentVariantEvjgvaDict
             | None
         ) = None,
         banner_color: str | None = None,
         details: str | None = None,
         subject: str | None = None,
-        recur_spec: ActWebApiModelsActivitiesRecurSpec2 | ActWebApiModelsActivitiesRecurSpec2Dict | None = None,
+        recur_spec: (
+            ActWebApiModelsActivitiesRecurSpecVariantVdwzqe | ActWebApiModelsActivitiesRecurSpecVariantVdwzqeDict | None
+        ) = None,
         created: RFC3339DateTime | None = None,
         edited: RFC3339DateTime | None = None,
         scheduled_by_id: str | None = None,
@@ -2798,7 +2814,7 @@ class AsyncTasks:
             | None
         ) = None,
         request_options: AsyncRequestOptionsOrDict | None = None,
-    ) -> ActWebApiModelsActivitiesActivitySeriesActWebApiTasksApi:
+    ) -> ActWebApiModelsActivitiesActivitySeries:
         """Send a ``PATCH`` request.
 
         Args:
@@ -2941,14 +2957,16 @@ class AsyncTasks:
         activity_type_id: int | None = None,
         activity_type_name: str | None = None,
         attachment: (
-            ActWebApiModelsAttachmentsAttachment1ActWebApiTasksApi
-            | ActWebApiModelsAttachmentsAttachment1ActWebApiTasksApiDict
+            ActWebApiModelsAttachmentsAttachmentVariantEvjgva
+            | ActWebApiModelsAttachmentsAttachmentVariantEvjgvaDict
             | None
         ) = None,
         banner_color: str | None = None,
         details: str | None = None,
         subject: str | None = None,
-        recur_spec: ActWebApiModelsActivitiesRecurSpec2 | ActWebApiModelsActivitiesRecurSpec2Dict | None = None,
+        recur_spec: (
+            ActWebApiModelsActivitiesRecurSpecVariantVdwzqe | ActWebApiModelsActivitiesRecurSpecVariantVdwzqeDict | None
+        ) = None,
         created: RFC3339DateTime | None = None,
         edited: RFC3339DateTime | None = None,
         scheduled_by_id: str | None = None,
@@ -3117,14 +3135,16 @@ class AsyncTasks:
         activity_type_id: int | None = None,
         activity_type_name: str | None = None,
         attachment: (
-            ActWebApiModelsAttachmentsAttachment1ActWebApiTasksApi
-            | ActWebApiModelsAttachmentsAttachment1ActWebApiTasksApiDict
+            ActWebApiModelsAttachmentsAttachmentVariantEvjgva
+            | ActWebApiModelsAttachmentsAttachmentVariantEvjgvaDict
             | None
         ) = None,
         banner_color: str | None = None,
         details: str | None = None,
         subject: str | None = None,
-        recur_spec: ActWebApiModelsActivitiesRecurSpec2 | ActWebApiModelsActivitiesRecurSpec2Dict | None = None,
+        recur_spec: (
+            ActWebApiModelsActivitiesRecurSpecVariantVdwzqe | ActWebApiModelsActivitiesRecurSpecVariantVdwzqeDict | None
+        ) = None,
         created: RFC3339DateTime | None = None,
         edited: RFC3339DateTime | None = None,
         scheduled_by_id: str | None = None,
@@ -3148,7 +3168,7 @@ class AsyncTasks:
             | None
         ) = None,
         request_options: AsyncRequestOptionsOrDict | None = None,
-    ) -> ActWebApiModelsActivitiesActivitySeriesActWebApiTasksApi:
+    ) -> ActWebApiModelsActivitiesActivitySeries:
         """Send a ``POST`` request.
 
         Args:
@@ -3289,14 +3309,16 @@ class AsyncTasks:
         activity_type_id: int | None = None,
         activity_type_name: str | None = None,
         attachment: (
-            ActWebApiModelsAttachmentsAttachment1ActWebApiTasksApi
-            | ActWebApiModelsAttachmentsAttachment1ActWebApiTasksApiDict
+            ActWebApiModelsAttachmentsAttachmentVariantEvjgva
+            | ActWebApiModelsAttachmentsAttachmentVariantEvjgvaDict
             | None
         ) = None,
         banner_color: str | None = None,
         details: str | None = None,
         subject: str | None = None,
-        recur_spec: ActWebApiModelsActivitiesRecurSpec2 | ActWebApiModelsActivitiesRecurSpec2Dict | None = None,
+        recur_spec: (
+            ActWebApiModelsActivitiesRecurSpecVariantVdwzqe | ActWebApiModelsActivitiesRecurSpecVariantVdwzqeDict | None
+        ) = None,
         created: RFC3339DateTime | None = None,
         edited: RFC3339DateTime | None = None,
         scheduled_by_id: str | None = None,
@@ -3466,14 +3488,16 @@ class AsyncTasks:
         activity_type_id: int | None = None,
         activity_type_name: str | None = None,
         attachment: (
-            ActWebApiModelsAttachmentsAttachment1ActWebApiTasksApi
-            | ActWebApiModelsAttachmentsAttachment1ActWebApiTasksApiDict
+            ActWebApiModelsAttachmentsAttachmentVariantEvjgva
+            | ActWebApiModelsAttachmentsAttachmentVariantEvjgvaDict
             | None
         ) = None,
         banner_color: str | None = None,
         details: str | None = None,
         subject: str | None = None,
-        recur_spec: ActWebApiModelsActivitiesRecurSpec2 | ActWebApiModelsActivitiesRecurSpec2Dict | None = None,
+        recur_spec: (
+            ActWebApiModelsActivitiesRecurSpecVariantVdwzqe | ActWebApiModelsActivitiesRecurSpecVariantVdwzqeDict | None
+        ) = None,
         created: RFC3339DateTime | None = None,
         edited: RFC3339DateTime | None = None,
         scheduled_by_id: str | None = None,
@@ -3641,7 +3665,7 @@ class AsyncTasks:
 
     async def tasks_put_clear_all_task_alarms_bfab9_d20(
         self, *, request_options: AsyncRequestOptionsOrDict | None = None
-    ) -> Any:
+    ) -> dict[str, Any]:
         """Send a ``PUT`` request.
 
         Args:
@@ -3662,7 +3686,7 @@ class AsyncTasks:
 
     async def tasks_put_clear_task_alarms_multi_6_d1600_dd(
         self, *, ids: list[str] | None = None, request_options: AsyncRequestOptionsOrDict | None = None
-    ) -> Any:
+    ) -> dict[str, Any]:
         """Send a ``PUT`` request.
 
         Args:
@@ -3826,7 +3850,7 @@ class AsyncTasks:
 
     async def tasks_put_mark_all_task_snooze_alarms_read_25_db106_b(
         self, *, request_options: AsyncRequestOptionsOrDict | None = None
-    ) -> Any:
+    ) -> dict[str, Any]:
         """Send a ``PUT`` request.
 
         Args:
@@ -3849,7 +3873,7 @@ class AsyncTasks:
 
     async def tasks_put_mark_task_snooze_alarms_read_3_a2_bcc86(
         self, *, activity_ids: list[str] | None = None, request_options: AsyncRequestOptionsOrDict | None = None
-    ) -> Any:
+    ) -> dict[str, Any]:
         """Send a ``PUT`` request.
 
         Args:
@@ -3902,14 +3926,16 @@ class AsyncTasks:
         activity_type_id: int | None = None,
         activity_type_name: str | None = None,
         attachment: (
-            ActWebApiModelsAttachmentsAttachment1ActWebApiTasksApi
-            | ActWebApiModelsAttachmentsAttachment1ActWebApiTasksApiDict
+            ActWebApiModelsAttachmentsAttachmentVariantEvjgva
+            | ActWebApiModelsAttachmentsAttachmentVariantEvjgvaDict
             | None
         ) = None,
         banner_color: str | None = None,
         details: str | None = None,
         subject: str | None = None,
-        recur_spec: ActWebApiModelsActivitiesRecurSpec2 | ActWebApiModelsActivitiesRecurSpec2Dict | None = None,
+        recur_spec: (
+            ActWebApiModelsActivitiesRecurSpecVariantVdwzqe | ActWebApiModelsActivitiesRecurSpecVariantVdwzqeDict | None
+        ) = None,
         created: RFC3339DateTime | None = None,
         edited: RFC3339DateTime | None = None,
         scheduled_by_id: str | None = None,
@@ -3933,7 +3959,7 @@ class AsyncTasks:
             | None
         ) = None,
         request_options: AsyncRequestOptionsOrDict | None = None,
-    ) -> ActWebApiModelsActivitiesActivitySeriesActWebApiTasksApi:
+    ) -> ActWebApiModelsActivitiesActivitySeries:
         """Send a ``PUT`` request.
 
         Args:
@@ -4049,7 +4075,7 @@ class AsyncTasks:
 
     async def tasks_put_scheduled_for_activity_625_fbbdc(
         self, task_id: str, user_id: str, *, request_options: AsyncRequestOptionsOrDict | None = None
-    ) -> Any:
+    ) -> dict[str, Any]:
         """Send a ``PUT`` request.
 
         Args:
@@ -4080,7 +4106,7 @@ class AsyncTasks:
         activity_ids: list[str] | None = None,
         snooze_minutes: int | None = None,
         request_options: AsyncRequestOptionsOrDict | None = None,
-    ) -> Any:
+    ) -> dict[str, Any]:
         """Send a ``PUT`` request.
 
         Args:
@@ -4135,14 +4161,16 @@ class AsyncTasks:
         activity_type_id: int | None = None,
         activity_type_name: str | None = None,
         attachment: (
-            ActWebApiModelsAttachmentsAttachment1ActWebApiTasksApi
-            | ActWebApiModelsAttachmentsAttachment1ActWebApiTasksApiDict
+            ActWebApiModelsAttachmentsAttachmentVariantEvjgva
+            | ActWebApiModelsAttachmentsAttachmentVariantEvjgvaDict
             | None
         ) = None,
         banner_color: str | None = None,
         details: str | None = None,
         subject: str | None = None,
-        recur_spec: ActWebApiModelsActivitiesRecurSpec2 | ActWebApiModelsActivitiesRecurSpec2Dict | None = None,
+        recur_spec: (
+            ActWebApiModelsActivitiesRecurSpecVariantVdwzqe | ActWebApiModelsActivitiesRecurSpecVariantVdwzqeDict | None
+        ) = None,
         created: RFC3339DateTime | None = None,
         edited: RFC3339DateTime | None = None,
         scheduled_by_id: str | None = None,
@@ -4292,7 +4320,7 @@ class AsyncTasks:
 class TasksWithRawResponse(BaseRawResponse[RawClient, Server]):
     def tasks_delete_associated_tasks_from_contact_b922_c336(
         self, contact_id: str, task_id: str, *, request_options: RequestOptionsOrDict | None = None
-    ) -> ApiResult[Any, TasksDeleteAssociatedTasksFromContactB922C336ErrorBody]:
+    ) -> ApiResult[dict[str, Any], TasksDeleteAssociatedTasksFromContactB922C336ErrorBody]:
         """Send a ``DELETE`` request.
 
         Args:
@@ -4308,14 +4336,14 @@ class TasksWithRawResponse(BaseRawResponse[RawClient, Server]):
             url_template=self._server.default("/api/contacts/{contactId}/associated-tasks/{taskId}"),
             path_params=[param[str]("contactId", contact_id), param[str]("taskId", task_id)],
             headers=[param[UUID]("Idempotency-Key", uuid4())],
-            decoder=json_decoder[Any],
+            decoder=json_decoder[dict[str, Any]],
             error_mapper=tasks_delete_associated_tasks_from_contact_b922_c336_error_mapper,
             request_options=request_options,
         )
 
     def tasks_delete_clear_task_3_dc85_a04(
         self, task_id: str, *, request_options: RequestOptionsOrDict | None = None
-    ) -> ApiResult[Any, TasksDeleteClearTask3Dc85A04ErrorBody]:
+    ) -> ApiResult[dict[str, Any], TasksDeleteClearTask3Dc85A04ErrorBody]:
         """Send a ``DELETE`` request.
 
         Args:
@@ -4330,14 +4358,14 @@ class TasksWithRawResponse(BaseRawResponse[RawClient, Server]):
             url_template=self._server.default("/api/tasks/{taskId}/clear"),
             path_params=[param[str]("taskId", task_id)],
             headers=[param[UUID]("Idempotency-Key", uuid4())],
-            decoder=json_decoder[Any],
+            decoder=json_decoder[dict[str, Any]],
             error_mapper=tasks_delete_clear_task3_dc85_a04_error_mapper,
             request_options=request_options,
         )
 
     def tasks_delete_clear_task_e382_b558(
         self, *, tasks: list[str] | None = None, request_options: RequestOptionsOrDict | None = None
-    ) -> ApiResult[Any, TasksDeleteClearTaskE382B558ErrorBody]:
+    ) -> ApiResult[dict[str, Any], TasksDeleteClearTaskE382B558ErrorBody]:
         """Send a ``DELETE`` request.
 
         Args:
@@ -4352,14 +4380,14 @@ class TasksWithRawResponse(BaseRawResponse[RawClient, Server]):
             url_template=self._server.default("/api/tasks/clear"),
             headers=[param[UUID]("Idempotency-Key", uuid4())],
             body=form_body(param[list[str] | None]("tasks", tasks)),
-            decoder=json_decoder[Any],
+            decoder=json_decoder[dict[str, Any]],
             error_mapper=tasks_delete_clear_task_e382_b558_error_mapper,
             request_options=request_options,
         )
 
     def tasks_delete_recurring_tasks_82_deae6_f(
         self, recurring_id: str, *, request_options: RequestOptionsOrDict | None = None
-    ) -> ApiResult[Any, TasksDeleteRecurringTasks82Deae6FErrorBody]:
+    ) -> ApiResult[dict[str, Any], TasksDeleteRecurringTasks82Deae6FErrorBody]:
         """This will not remove activities that were part of the series and were rescheduled.
 
         Args:
@@ -4374,14 +4402,14 @@ class TasksWithRawResponse(BaseRawResponse[RawClient, Server]):
             url_template=self._server.default("/api/recurring-tasks/{recurringId}"),
             path_params=[param[str]("recurringId", recurring_id)],
             headers=[param[UUID]("Idempotency-Key", uuid4())],
-            decoder=json_decoder[Any],
+            decoder=json_decoder[dict[str, Any]],
             error_mapper=tasks_delete_recurring_tasks82_deae6_f_error_mapper,
             request_options=request_options,
         )
 
     def tasks_delete_task_79_c0_b39_f(
         self, task_id: str, *, request_options: RequestOptionsOrDict | None = None
-    ) -> ApiResult[Any, TasksDeleteTask79C0B39FErrorBody]:
+    ) -> ApiResult[dict[str, Any], TasksDeleteTask79C0B39FErrorBody]:
         """Send a ``DELETE`` request.
 
         Args:
@@ -4396,14 +4424,14 @@ class TasksWithRawResponse(BaseRawResponse[RawClient, Server]):
             url_template=self._server.default("/api/tasks/{taskId}"),
             path_params=[param[str]("taskId", task_id)],
             headers=[param[UUID]("Idempotency-Key", uuid4())],
-            decoder=json_decoder[Any],
+            decoder=json_decoder[dict[str, Any]],
             error_mapper=tasks_delete_task79_c0_b39_f_error_mapper,
             request_options=request_options,
         )
 
     def tasks_delete_tasks_1_fef77_b8(
         self, *, tasks: list[str] | None = None, request_options: RequestOptionsOrDict | None = None
-    ) -> ApiResult[Any, TasksDeleteTasks1Fef77B8ErrorBody]:
+    ) -> ApiResult[dict[str, Any], TasksDeleteTasks1Fef77B8ErrorBody]:
         """Send a ``DELETE`` request.
 
         Args:
@@ -4418,7 +4446,7 @@ class TasksWithRawResponse(BaseRawResponse[RawClient, Server]):
             url_template=self._server.default("/api/tasks"),
             headers=[param[UUID]("Idempotency-Key", uuid4())],
             body=form_body(param[list[str] | None]("tasks", tasks)),
-            decoder=json_decoder[Any],
+            decoder=json_decoder[dict[str, Any]],
             error_mapper=tasks_delete_tasks1_fef77_b8_error_mapper,
             request_options=request_options,
         )
@@ -4451,7 +4479,8 @@ class TasksWithRawResponse(BaseRawResponse[RawClient, Server]):
             url_template=self._server.default("/api/companies/{companyId}/associated-tasks"),
             path_params=[param[str]("companyId", company_id)],
             query_params=[
-                param[ShowForOrStr | None]("showFor", show_for), param[FormatOrStr | None]("format", format_)
+                param[ShowForOrStr | None]("showFor", show_for),
+                param[FormatOrStr | None]("format", format_),
             ],
             decoder=json_decoder[list[ActWebApiModelsActivitiesActivityOccurrence]],
             error_mapper=tasks_get_associated_tasks_from_company_eb48_d54_f_error_mapper,
@@ -4551,9 +4580,7 @@ class TasksWithRawResponse(BaseRawResponse[RawClient, Server]):
         restriction: RestrictionOrStr | None = None,
         filter_by: FilterByOrStr | None = None,
         request_options: RequestOptionsOrDict | None = None,
-    ) -> ApiResult[
-        list[ActWebApiModelsActivitiesActivitySeriesActWebApiTasksApi], TasksGetRecurringTasks662Bb41BErrorBody
-    ]:
+    ) -> ApiResult[list[ActWebApiModelsActivitiesActivitySeries], TasksGetRecurringTasks662Bb41BErrorBody]:
         """Send a ``GET`` request.
 
         Args:
@@ -4580,7 +4607,7 @@ class TasksWithRawResponse(BaseRawResponse[RawClient, Server]):
                 param[RestrictionOrStr | None]("restriction", restriction),
                 param[FilterByOrStr | None]("filterBy", filter_by),
             ],
-            decoder=json_decoder[list[ActWebApiModelsActivitiesActivitySeriesActWebApiTasksApi]],
+            decoder=json_decoder[list[ActWebApiModelsActivitiesActivitySeries]],
             error_mapper=tasks_get_recurring_tasks662_bb41_b_error_mapper,
             request_options=request_options,
         )
@@ -4591,7 +4618,7 @@ class TasksWithRawResponse(BaseRawResponse[RawClient, Server]):
         *,
         format_: FormatOrStr | None = None,
         request_options: RequestOptionsOrDict | None = None,
-    ) -> ApiResult[ActWebApiModelsActivitiesActivitySeriesActWebApiTasksApi, TasksGetRecurringTasks6D8Fb44EErrorBody]:
+    ) -> ApiResult[ActWebApiModelsActivitiesActivitySeries, TasksGetRecurringTasks6D8Fb44EErrorBody]:
         """Send a ``GET`` request.
 
         Args:
@@ -4608,7 +4635,7 @@ class TasksWithRawResponse(BaseRawResponse[RawClient, Server]):
             url_template=self._server.default("/api/recurring-tasks/{recurringId}"),
             path_params=[param[str]("recurringId", recurring_id)],
             query_params=[param[FormatOrStr | None]("format", format_)],
-            decoder=json_decoder[ActWebApiModelsActivitiesActivitySeriesActWebApiTasksApi],
+            decoder=json_decoder[ActWebApiModelsActivitiesActivitySeries],
             error_mapper=tasks_get_recurring_tasks6_d8_fb44_e_error_mapper,
             request_options=request_options,
         )
@@ -4773,14 +4800,16 @@ class TasksWithRawResponse(BaseRawResponse[RawClient, Server]):
         activity_type_id: int | None = None,
         activity_type_name: str | None = None,
         attachment: (
-            ActWebApiModelsAttachmentsAttachment1ActWebApiTasksApi
-            | ActWebApiModelsAttachmentsAttachment1ActWebApiTasksApiDict
+            ActWebApiModelsAttachmentsAttachmentVariantEvjgva
+            | ActWebApiModelsAttachmentsAttachmentVariantEvjgvaDict
             | None
         ) = None,
         banner_color: str | None = None,
         details: str | None = None,
         subject: str | None = None,
-        recur_spec: ActWebApiModelsActivitiesRecurSpec2 | ActWebApiModelsActivitiesRecurSpec2Dict | None = None,
+        recur_spec: (
+            ActWebApiModelsActivitiesRecurSpecVariantVdwzqe | ActWebApiModelsActivitiesRecurSpecVariantVdwzqeDict | None
+        ) = None,
         created: RFC3339DateTime | None = None,
         edited: RFC3339DateTime | None = None,
         scheduled_by_id: str | None = None,
@@ -4804,7 +4833,7 @@ class TasksWithRawResponse(BaseRawResponse[RawClient, Server]):
             | None
         ) = None,
         request_options: RequestOptionsOrDict | None = None,
-    ) -> ApiResult[ActWebApiModelsActivitiesActivitySeriesActWebApiTasksApi, TasksPatchRecurringTasksAe95Dd6CErrorBody]:
+    ) -> ApiResult[ActWebApiModelsActivitiesActivitySeries, TasksPatchRecurringTasksAe95Dd6CErrorBody]:
         """Send a ``PATCH`` request.
 
         Args:
@@ -4893,17 +4922,21 @@ class TasksWithRawResponse(BaseRawResponse[RawClient, Server]):
                 param[str | None]("activityTypeName", activity_type_name),
                 param[
                     (
-                        ActWebApiModelsAttachmentsAttachment1ActWebApiTasksApi
-                        | ActWebApiModelsAttachmentsAttachment1ActWebApiTasksApiDict
+                        ActWebApiModelsAttachmentsAttachmentVariantEvjgva
+                        | ActWebApiModelsAttachmentsAttachmentVariantEvjgvaDict
                         | None
                     )
                 ]("attachment", attachment),
                 param[str | None]("bannerColor", banner_color),
                 param[str | None]("details", details),
                 param[str | None]("subject", subject),
-                param[ActWebApiModelsActivitiesRecurSpec2 | ActWebApiModelsActivitiesRecurSpec2Dict | None](
-                    "recurSpec", recur_spec
-                ),
+                param[
+                    (
+                        ActWebApiModelsActivitiesRecurSpecVariantVdwzqe
+                        | ActWebApiModelsActivitiesRecurSpecVariantVdwzqeDict
+                        | None
+                    )
+                ]("recurSpec", recur_spec),
                 param[RFC3339DateTime | None]("created", created),
                 param[RFC3339DateTime | None]("edited", edited),
                 param[str | None]("scheduledById", scheduled_by_id),
@@ -4943,7 +4976,7 @@ class TasksWithRawResponse(BaseRawResponse[RawClient, Server]):
                     )
                 ]("opportunities", opportunities),
             ),
-            decoder=json_decoder[ActWebApiModelsActivitiesActivitySeriesActWebApiTasksApi],
+            decoder=json_decoder[ActWebApiModelsActivitiesActivitySeries],
             error_mapper=tasks_patch_recurring_tasks_ae95_dd6_c_error_mapper,
             request_options=request_options,
         )
@@ -4977,14 +5010,16 @@ class TasksWithRawResponse(BaseRawResponse[RawClient, Server]):
         activity_type_id: int | None = None,
         activity_type_name: str | None = None,
         attachment: (
-            ActWebApiModelsAttachmentsAttachment1ActWebApiTasksApi
-            | ActWebApiModelsAttachmentsAttachment1ActWebApiTasksApiDict
+            ActWebApiModelsAttachmentsAttachmentVariantEvjgva
+            | ActWebApiModelsAttachmentsAttachmentVariantEvjgvaDict
             | None
         ) = None,
         banner_color: str | None = None,
         details: str | None = None,
         subject: str | None = None,
-        recur_spec: ActWebApiModelsActivitiesRecurSpec2 | ActWebApiModelsActivitiesRecurSpec2Dict | None = None,
+        recur_spec: (
+            ActWebApiModelsActivitiesRecurSpecVariantVdwzqe | ActWebApiModelsActivitiesRecurSpecVariantVdwzqeDict | None
+        ) = None,
         created: RFC3339DateTime | None = None,
         edited: RFC3339DateTime | None = None,
         scheduled_by_id: str | None = None,
@@ -5101,17 +5136,21 @@ class TasksWithRawResponse(BaseRawResponse[RawClient, Server]):
                 param[str | None]("activityTypeName", activity_type_name),
                 param[
                     (
-                        ActWebApiModelsAttachmentsAttachment1ActWebApiTasksApi
-                        | ActWebApiModelsAttachmentsAttachment1ActWebApiTasksApiDict
+                        ActWebApiModelsAttachmentsAttachmentVariantEvjgva
+                        | ActWebApiModelsAttachmentsAttachmentVariantEvjgvaDict
                         | None
                     )
                 ]("attachment", attachment),
                 param[str | None]("bannerColor", banner_color),
                 param[str | None]("details", details),
                 param[str | None]("subject", subject),
-                param[ActWebApiModelsActivitiesRecurSpec2 | ActWebApiModelsActivitiesRecurSpec2Dict | None](
-                    "recurSpec", recur_spec
-                ),
+                param[
+                    (
+                        ActWebApiModelsActivitiesRecurSpecVariantVdwzqe
+                        | ActWebApiModelsActivitiesRecurSpecVariantVdwzqeDict
+                        | None
+                    )
+                ]("recurSpec", recur_spec),
                 param[RFC3339DateTime | None]("created", created),
                 param[RFC3339DateTime | None]("edited", edited),
                 param[str | None]("scheduledById", scheduled_by_id),
@@ -5183,14 +5222,16 @@ class TasksWithRawResponse(BaseRawResponse[RawClient, Server]):
         activity_type_id: int | None = None,
         activity_type_name: str | None = None,
         attachment: (
-            ActWebApiModelsAttachmentsAttachment1ActWebApiTasksApi
-            | ActWebApiModelsAttachmentsAttachment1ActWebApiTasksApiDict
+            ActWebApiModelsAttachmentsAttachmentVariantEvjgva
+            | ActWebApiModelsAttachmentsAttachmentVariantEvjgvaDict
             | None
         ) = None,
         banner_color: str | None = None,
         details: str | None = None,
         subject: str | None = None,
-        recur_spec: ActWebApiModelsActivitiesRecurSpec2 | ActWebApiModelsActivitiesRecurSpec2Dict | None = None,
+        recur_spec: (
+            ActWebApiModelsActivitiesRecurSpecVariantVdwzqe | ActWebApiModelsActivitiesRecurSpecVariantVdwzqeDict | None
+        ) = None,
         created: RFC3339DateTime | None = None,
         edited: RFC3339DateTime | None = None,
         scheduled_by_id: str | None = None,
@@ -5214,7 +5255,7 @@ class TasksWithRawResponse(BaseRawResponse[RawClient, Server]):
             | None
         ) = None,
         request_options: RequestOptionsOrDict | None = None,
-    ) -> ApiResult[ActWebApiModelsActivitiesActivitySeriesActWebApiTasksApi, TasksPostRecurringTask6D08C5A4ErrorBody]:
+    ) -> ApiResult[ActWebApiModelsActivitiesActivitySeries, TasksPostRecurringTask6D08C5A4ErrorBody]:
         """Send a ``POST`` request.
 
         Args:
@@ -5301,17 +5342,21 @@ class TasksWithRawResponse(BaseRawResponse[RawClient, Server]):
                 param[str | None]("activityTypeName", activity_type_name),
                 param[
                     (
-                        ActWebApiModelsAttachmentsAttachment1ActWebApiTasksApi
-                        | ActWebApiModelsAttachmentsAttachment1ActWebApiTasksApiDict
+                        ActWebApiModelsAttachmentsAttachmentVariantEvjgva
+                        | ActWebApiModelsAttachmentsAttachmentVariantEvjgvaDict
                         | None
                     )
                 ]("attachment", attachment),
                 param[str | None]("bannerColor", banner_color),
                 param[str | None]("details", details),
                 param[str | None]("subject", subject),
-                param[ActWebApiModelsActivitiesRecurSpec2 | ActWebApiModelsActivitiesRecurSpec2Dict | None](
-                    "recurSpec", recur_spec
-                ),
+                param[
+                    (
+                        ActWebApiModelsActivitiesRecurSpecVariantVdwzqe
+                        | ActWebApiModelsActivitiesRecurSpecVariantVdwzqeDict
+                        | None
+                    )
+                ]("recurSpec", recur_spec),
                 param[RFC3339DateTime | None]("created", created),
                 param[RFC3339DateTime | None]("edited", edited),
                 param[str | None]("scheduledById", scheduled_by_id),
@@ -5351,7 +5396,7 @@ class TasksWithRawResponse(BaseRawResponse[RawClient, Server]):
                     )
                 ]("opportunities", opportunities),
             ),
-            decoder=json_decoder[ActWebApiModelsActivitiesActivitySeriesActWebApiTasksApi],
+            decoder=json_decoder[ActWebApiModelsActivitiesActivitySeries],
             error_mapper=tasks_post_recurring_task6_d08_c5_a4_error_mapper,
             request_options=request_options,
         )
@@ -5385,14 +5430,16 @@ class TasksWithRawResponse(BaseRawResponse[RawClient, Server]):
         activity_type_id: int | None = None,
         activity_type_name: str | None = None,
         attachment: (
-            ActWebApiModelsAttachmentsAttachment1ActWebApiTasksApi
-            | ActWebApiModelsAttachmentsAttachment1ActWebApiTasksApiDict
+            ActWebApiModelsAttachmentsAttachmentVariantEvjgva
+            | ActWebApiModelsAttachmentsAttachmentVariantEvjgvaDict
             | None
         ) = None,
         banner_color: str | None = None,
         details: str | None = None,
         subject: str | None = None,
-        recur_spec: ActWebApiModelsActivitiesRecurSpec2 | ActWebApiModelsActivitiesRecurSpec2Dict | None = None,
+        recur_spec: (
+            ActWebApiModelsActivitiesRecurSpecVariantVdwzqe | ActWebApiModelsActivitiesRecurSpecVariantVdwzqeDict | None
+        ) = None,
         created: RFC3339DateTime | None = None,
         edited: RFC3339DateTime | None = None,
         scheduled_by_id: str | None = None,
@@ -5509,17 +5556,21 @@ class TasksWithRawResponse(BaseRawResponse[RawClient, Server]):
                 param[str | None]("activityTypeName", activity_type_name),
                 param[
                     (
-                        ActWebApiModelsAttachmentsAttachment1ActWebApiTasksApi
-                        | ActWebApiModelsAttachmentsAttachment1ActWebApiTasksApiDict
+                        ActWebApiModelsAttachmentsAttachmentVariantEvjgva
+                        | ActWebApiModelsAttachmentsAttachmentVariantEvjgvaDict
                         | None
                     )
                 ]("attachment", attachment),
                 param[str | None]("bannerColor", banner_color),
                 param[str | None]("details", details),
                 param[str | None]("subject", subject),
-                param[ActWebApiModelsActivitiesRecurSpec2 | ActWebApiModelsActivitiesRecurSpec2Dict | None](
-                    "recurSpec", recur_spec
-                ),
+                param[
+                    (
+                        ActWebApiModelsActivitiesRecurSpecVariantVdwzqe
+                        | ActWebApiModelsActivitiesRecurSpecVariantVdwzqeDict
+                        | None
+                    )
+                ]("recurSpec", recur_spec),
                 param[RFC3339DateTime | None]("created", created),
                 param[RFC3339DateTime | None]("edited", edited),
                 param[str | None]("scheduledById", scheduled_by_id),
@@ -5592,14 +5643,16 @@ class TasksWithRawResponse(BaseRawResponse[RawClient, Server]):
         activity_type_id: int | None = None,
         activity_type_name: str | None = None,
         attachment: (
-            ActWebApiModelsAttachmentsAttachment1ActWebApiTasksApi
-            | ActWebApiModelsAttachmentsAttachment1ActWebApiTasksApiDict
+            ActWebApiModelsAttachmentsAttachmentVariantEvjgva
+            | ActWebApiModelsAttachmentsAttachmentVariantEvjgvaDict
             | None
         ) = None,
         banner_color: str | None = None,
         details: str | None = None,
         subject: str | None = None,
-        recur_spec: ActWebApiModelsActivitiesRecurSpec2 | ActWebApiModelsActivitiesRecurSpec2Dict | None = None,
+        recur_spec: (
+            ActWebApiModelsActivitiesRecurSpecVariantVdwzqe | ActWebApiModelsActivitiesRecurSpecVariantVdwzqeDict | None
+        ) = None,
         created: RFC3339DateTime | None = None,
         edited: RFC3339DateTime | None = None,
         scheduled_by_id: str | None = None,
@@ -5714,17 +5767,21 @@ class TasksWithRawResponse(BaseRawResponse[RawClient, Server]):
                 param[str | None]("activityTypeName", activity_type_name),
                 param[
                     (
-                        ActWebApiModelsAttachmentsAttachment1ActWebApiTasksApi
-                        | ActWebApiModelsAttachmentsAttachment1ActWebApiTasksApiDict
+                        ActWebApiModelsAttachmentsAttachmentVariantEvjgva
+                        | ActWebApiModelsAttachmentsAttachmentVariantEvjgvaDict
                         | None
                     )
                 ]("attachment", attachment),
                 param[str | None]("bannerColor", banner_color),
                 param[str | None]("details", details),
                 param[str | None]("subject", subject),
-                param[ActWebApiModelsActivitiesRecurSpec2 | ActWebApiModelsActivitiesRecurSpec2Dict | None](
-                    "recurSpec", recur_spec
-                ),
+                param[
+                    (
+                        ActWebApiModelsActivitiesRecurSpecVariantVdwzqe
+                        | ActWebApiModelsActivitiesRecurSpecVariantVdwzqeDict
+                        | None
+                    )
+                ]("recurSpec", recur_spec),
                 param[RFC3339DateTime | None]("created", created),
                 param[RFC3339DateTime | None]("edited", edited),
                 param[str | None]("scheduledById", scheduled_by_id),
@@ -5794,7 +5851,7 @@ class TasksWithRawResponse(BaseRawResponse[RawClient, Server]):
 
     def tasks_put_clear_all_task_alarms_bfab9_d20(
         self, *, request_options: RequestOptionsOrDict | None = None
-    ) -> ApiResult[Any, TasksPutClearAllTaskAlarmsBfab9D20ErrorBody]:
+    ) -> ApiResult[dict[str, Any], TasksPutClearAllTaskAlarmsBfab9D20ErrorBody]:
         """Send a ``PUT`` request.
 
         Args:
@@ -5807,14 +5864,14 @@ class TasksWithRawResponse(BaseRawResponse[RawClient, Server]):
             http_method="PUT",
             url_template=self._server.default("/api/tasks/clear-all-alarms"),
             headers=[param[UUID]("Idempotency-Key", uuid4())],
-            decoder=json_decoder[Any],
+            decoder=json_decoder[dict[str, Any]],
             error_mapper=tasks_put_clear_all_task_alarms_bfab9_d20_error_mapper,
             request_options=request_options,
         )
 
     def tasks_put_clear_task_alarms_multi_6_d1600_dd(
         self, *, ids: list[str] | None = None, request_options: RequestOptionsOrDict | None = None
-    ) -> ApiResult[Any, TasksPutClearTaskAlarmsMulti6D1600DdErrorBody]:
+    ) -> ApiResult[dict[str, Any], TasksPutClearTaskAlarmsMulti6D1600DdErrorBody]:
         """Send a ``PUT`` request.
 
         Args:
@@ -5831,7 +5888,7 @@ class TasksWithRawResponse(BaseRawResponse[RawClient, Server]):
             url_template=self._server.default("/api/tasks/clear-alarms"),
             headers=[param[UUID]("Idempotency-Key", uuid4())],
             body=form_body(param[list[str] | None]("ids", ids)),
-            decoder=json_decoder[Any],
+            decoder=json_decoder[dict[str, Any]],
             error_mapper=tasks_put_clear_task_alarms_multi6_d1600_dd_error_mapper,
             request_options=request_options,
         )
@@ -5979,7 +6036,7 @@ class TasksWithRawResponse(BaseRawResponse[RawClient, Server]):
 
     def tasks_put_mark_all_task_snooze_alarms_read_25_db106_b(
         self, *, request_options: RequestOptionsOrDict | None = None
-    ) -> ApiResult[Any, TasksPutMarkAllTaskSnoozeAlarmsRead25Db106BErrorBody]:
+    ) -> ApiResult[dict[str, Any], TasksPutMarkAllTaskSnoozeAlarmsRead25Db106BErrorBody]:
         """Send a ``PUT`` request.
 
         Args:
@@ -5992,14 +6049,14 @@ class TasksWithRawResponse(BaseRawResponse[RawClient, Server]):
             http_method="PUT",
             url_template=self._server.default("/api/tasks/alarms/mark-all-snooze-read"),
             headers=[param[UUID]("Idempotency-Key", uuid4())],
-            decoder=json_decoder[Any],
+            decoder=json_decoder[dict[str, Any]],
             error_mapper=tasks_put_mark_all_task_snooze_alarms_read25_db106_b_error_mapper,
             request_options=request_options,
         )
 
     def tasks_put_mark_task_snooze_alarms_read_3_a2_bcc86(
         self, *, activity_ids: list[str] | None = None, request_options: RequestOptionsOrDict | None = None
-    ) -> ApiResult[Any, TasksPutMarkTaskSnoozeAlarmsRead3A2Bcc86ErrorBody]:
+    ) -> ApiResult[dict[str, Any], TasksPutMarkTaskSnoozeAlarmsRead3A2Bcc86ErrorBody]:
         """Send a ``PUT`` request.
 
         Args:
@@ -6015,7 +6072,7 @@ class TasksWithRawResponse(BaseRawResponse[RawClient, Server]):
             url_template=self._server.default("/api/tasks/alarms/mark-snooze-read"),
             headers=[param[UUID]("Idempotency-Key", uuid4())],
             body=form_body(param[list[str] | None]("activityIds", activity_ids)),
-            decoder=json_decoder[Any],
+            decoder=json_decoder[dict[str, Any]],
             error_mapper=tasks_put_mark_task_snooze_alarms_read3_a2_bcc86_error_mapper,
             request_options=request_options,
         )
@@ -6048,14 +6105,16 @@ class TasksWithRawResponse(BaseRawResponse[RawClient, Server]):
         activity_type_id: int | None = None,
         activity_type_name: str | None = None,
         attachment: (
-            ActWebApiModelsAttachmentsAttachment1ActWebApiTasksApi
-            | ActWebApiModelsAttachmentsAttachment1ActWebApiTasksApiDict
+            ActWebApiModelsAttachmentsAttachmentVariantEvjgva
+            | ActWebApiModelsAttachmentsAttachmentVariantEvjgvaDict
             | None
         ) = None,
         banner_color: str | None = None,
         details: str | None = None,
         subject: str | None = None,
-        recur_spec: ActWebApiModelsActivitiesRecurSpec2 | ActWebApiModelsActivitiesRecurSpec2Dict | None = None,
+        recur_spec: (
+            ActWebApiModelsActivitiesRecurSpecVariantVdwzqe | ActWebApiModelsActivitiesRecurSpecVariantVdwzqeDict | None
+        ) = None,
         created: RFC3339DateTime | None = None,
         edited: RFC3339DateTime | None = None,
         scheduled_by_id: str | None = None,
@@ -6079,7 +6138,7 @@ class TasksWithRawResponse(BaseRawResponse[RawClient, Server]):
             | None
         ) = None,
         request_options: RequestOptionsOrDict | None = None,
-    ) -> ApiResult[ActWebApiModelsActivitiesActivitySeriesActWebApiTasksApi, TasksPutRecurringTask0777Aa11ErrorBody]:
+    ) -> ApiResult[ActWebApiModelsActivitiesActivitySeries, TasksPutRecurringTask0777Aa11ErrorBody]:
         """Send a ``PUT`` request.
 
         Args:
@@ -6168,17 +6227,21 @@ class TasksWithRawResponse(BaseRawResponse[RawClient, Server]):
                 param[str | None]("activityTypeName", activity_type_name),
                 param[
                     (
-                        ActWebApiModelsAttachmentsAttachment1ActWebApiTasksApi
-                        | ActWebApiModelsAttachmentsAttachment1ActWebApiTasksApiDict
+                        ActWebApiModelsAttachmentsAttachmentVariantEvjgva
+                        | ActWebApiModelsAttachmentsAttachmentVariantEvjgvaDict
                         | None
                     )
                 ]("attachment", attachment),
                 param[str | None]("bannerColor", banner_color),
                 param[str | None]("details", details),
                 param[str | None]("subject", subject),
-                param[ActWebApiModelsActivitiesRecurSpec2 | ActWebApiModelsActivitiesRecurSpec2Dict | None](
-                    "recurSpec", recur_spec
-                ),
+                param[
+                    (
+                        ActWebApiModelsActivitiesRecurSpecVariantVdwzqe
+                        | ActWebApiModelsActivitiesRecurSpecVariantVdwzqeDict
+                        | None
+                    )
+                ]("recurSpec", recur_spec),
                 param[RFC3339DateTime | None]("created", created),
                 param[RFC3339DateTime | None]("edited", edited),
                 param[str | None]("scheduledById", scheduled_by_id),
@@ -6218,14 +6281,14 @@ class TasksWithRawResponse(BaseRawResponse[RawClient, Server]):
                     )
                 ]("opportunities", opportunities),
             ),
-            decoder=json_decoder[ActWebApiModelsActivitiesActivitySeriesActWebApiTasksApi],
+            decoder=json_decoder[ActWebApiModelsActivitiesActivitySeries],
             error_mapper=tasks_put_recurring_task0777_aa11_error_mapper,
             request_options=request_options,
         )
 
     def tasks_put_scheduled_for_activity_625_fbbdc(
         self, task_id: str, user_id: str, *, request_options: RequestOptionsOrDict | None = None
-    ) -> ApiResult[Any, TasksPutScheduledForActivity625FbbdcErrorBody]:
+    ) -> ApiResult[dict[str, Any], TasksPutScheduledForActivity625FbbdcErrorBody]:
         """Send a ``PUT`` request.
 
         Args:
@@ -6241,7 +6304,7 @@ class TasksWithRawResponse(BaseRawResponse[RawClient, Server]):
             url_template=self._server.default("/api/organizers/{userId}/tasks/{taskId}"),
             path_params=[param[str]("taskId", task_id), param[str]("userId", user_id)],
             headers=[param[UUID]("Idempotency-Key", uuid4())],
-            decoder=json_decoder[Any],
+            decoder=json_decoder[dict[str, Any]],
             error_mapper=tasks_put_scheduled_for_activity625_fbbdc_error_mapper,
             request_options=request_options,
         )
@@ -6252,7 +6315,7 @@ class TasksWithRawResponse(BaseRawResponse[RawClient, Server]):
         activity_ids: list[str] | None = None,
         snooze_minutes: int | None = None,
         request_options: RequestOptionsOrDict | None = None,
-    ) -> ApiResult[Any, TasksPutSnoozeTaskAlarms0Badf053ErrorBody]:
+    ) -> ApiResult[dict[str, Any], TasksPutSnoozeTaskAlarms0Badf053ErrorBody]:
         """Send a ``PUT`` request.
 
         Args:
@@ -6271,7 +6334,7 @@ class TasksWithRawResponse(BaseRawResponse[RawClient, Server]):
             body=form_body(
                 param[list[str] | None]("activityIds", activity_ids), param[int | None]("snoozeMinutes", snooze_minutes)
             ),
-            decoder=json_decoder[Any],
+            decoder=json_decoder[dict[str, Any]],
             error_mapper=tasks_put_snooze_task_alarms0_badf053_error_mapper,
             request_options=request_options,
         )
@@ -6305,14 +6368,16 @@ class TasksWithRawResponse(BaseRawResponse[RawClient, Server]):
         activity_type_id: int | None = None,
         activity_type_name: str | None = None,
         attachment: (
-            ActWebApiModelsAttachmentsAttachment1ActWebApiTasksApi
-            | ActWebApiModelsAttachmentsAttachment1ActWebApiTasksApiDict
+            ActWebApiModelsAttachmentsAttachmentVariantEvjgva
+            | ActWebApiModelsAttachmentsAttachmentVariantEvjgvaDict
             | None
         ) = None,
         banner_color: str | None = None,
         details: str | None = None,
         subject: str | None = None,
-        recur_spec: ActWebApiModelsActivitiesRecurSpec2 | ActWebApiModelsActivitiesRecurSpec2Dict | None = None,
+        recur_spec: (
+            ActWebApiModelsActivitiesRecurSpecVariantVdwzqe | ActWebApiModelsActivitiesRecurSpecVariantVdwzqeDict | None
+        ) = None,
         created: RFC3339DateTime | None = None,
         edited: RFC3339DateTime | None = None,
         scheduled_by_id: str | None = None,
@@ -6429,17 +6494,21 @@ class TasksWithRawResponse(BaseRawResponse[RawClient, Server]):
                 param[str | None]("activityTypeName", activity_type_name),
                 param[
                     (
-                        ActWebApiModelsAttachmentsAttachment1ActWebApiTasksApi
-                        | ActWebApiModelsAttachmentsAttachment1ActWebApiTasksApiDict
+                        ActWebApiModelsAttachmentsAttachmentVariantEvjgva
+                        | ActWebApiModelsAttachmentsAttachmentVariantEvjgvaDict
                         | None
                     )
                 ]("attachment", attachment),
                 param[str | None]("bannerColor", banner_color),
                 param[str | None]("details", details),
                 param[str | None]("subject", subject),
-                param[ActWebApiModelsActivitiesRecurSpec2 | ActWebApiModelsActivitiesRecurSpec2Dict | None](
-                    "recurSpec", recur_spec
-                ),
+                param[
+                    (
+                        ActWebApiModelsActivitiesRecurSpecVariantVdwzqe
+                        | ActWebApiModelsActivitiesRecurSpecVariantVdwzqeDict
+                        | None
+                    )
+                ]("recurSpec", recur_spec),
                 param[RFC3339DateTime | None]("created", created),
                 param[RFC3339DateTime | None]("edited", edited),
                 param[str | None]("scheduledById", scheduled_by_id),
@@ -6488,7 +6557,7 @@ class TasksWithRawResponse(BaseRawResponse[RawClient, Server]):
 class AsyncTasksWithRawResponse(BaseRawResponse[AsyncRawClient, Server]):
     async def tasks_delete_associated_tasks_from_contact_b922_c336(
         self, contact_id: str, task_id: str, *, request_options: AsyncRequestOptionsOrDict | None = None
-    ) -> ApiResult[Any, TasksDeleteAssociatedTasksFromContactB922C336ErrorBody]:
+    ) -> ApiResult[dict[str, Any], TasksDeleteAssociatedTasksFromContactB922C336ErrorBody]:
         """Send a ``DELETE`` request.
 
         Args:
@@ -6504,14 +6573,14 @@ class AsyncTasksWithRawResponse(BaseRawResponse[AsyncRawClient, Server]):
             url_template=self._server.default("/api/contacts/{contactId}/associated-tasks/{taskId}"),
             path_params=[param[str]("contactId", contact_id), param[str]("taskId", task_id)],
             headers=[param[UUID]("Idempotency-Key", uuid4())],
-            decoder=async_json_decoder[Any],
+            decoder=async_json_decoder[dict[str, Any]],
             error_mapper=tasks_delete_associated_tasks_from_contact_b922_c336_error_mapper,
             request_options=request_options,
         )
 
     async def tasks_delete_clear_task_3_dc85_a04(
         self, task_id: str, *, request_options: AsyncRequestOptionsOrDict | None = None
-    ) -> ApiResult[Any, TasksDeleteClearTask3Dc85A04ErrorBody]:
+    ) -> ApiResult[dict[str, Any], TasksDeleteClearTask3Dc85A04ErrorBody]:
         """Send a ``DELETE`` request.
 
         Args:
@@ -6526,14 +6595,14 @@ class AsyncTasksWithRawResponse(BaseRawResponse[AsyncRawClient, Server]):
             url_template=self._server.default("/api/tasks/{taskId}/clear"),
             path_params=[param[str]("taskId", task_id)],
             headers=[param[UUID]("Idempotency-Key", uuid4())],
-            decoder=async_json_decoder[Any],
+            decoder=async_json_decoder[dict[str, Any]],
             error_mapper=tasks_delete_clear_task3_dc85_a04_error_mapper,
             request_options=request_options,
         )
 
     async def tasks_delete_clear_task_e382_b558(
         self, *, tasks: list[str] | None = None, request_options: AsyncRequestOptionsOrDict | None = None
-    ) -> ApiResult[Any, TasksDeleteClearTaskE382B558ErrorBody]:
+    ) -> ApiResult[dict[str, Any], TasksDeleteClearTaskE382B558ErrorBody]:
         """Send a ``DELETE`` request.
 
         Args:
@@ -6548,14 +6617,14 @@ class AsyncTasksWithRawResponse(BaseRawResponse[AsyncRawClient, Server]):
             url_template=self._server.default("/api/tasks/clear"),
             headers=[param[UUID]("Idempotency-Key", uuid4())],
             body=form_body(param[list[str] | None]("tasks", tasks)),
-            decoder=async_json_decoder[Any],
+            decoder=async_json_decoder[dict[str, Any]],
             error_mapper=tasks_delete_clear_task_e382_b558_error_mapper,
             request_options=request_options,
         )
 
     async def tasks_delete_recurring_tasks_82_deae6_f(
         self, recurring_id: str, *, request_options: AsyncRequestOptionsOrDict | None = None
-    ) -> ApiResult[Any, TasksDeleteRecurringTasks82Deae6FErrorBody]:
+    ) -> ApiResult[dict[str, Any], TasksDeleteRecurringTasks82Deae6FErrorBody]:
         """This will not remove activities that were part of the series and were rescheduled.
 
         Args:
@@ -6570,14 +6639,14 @@ class AsyncTasksWithRawResponse(BaseRawResponse[AsyncRawClient, Server]):
             url_template=self._server.default("/api/recurring-tasks/{recurringId}"),
             path_params=[param[str]("recurringId", recurring_id)],
             headers=[param[UUID]("Idempotency-Key", uuid4())],
-            decoder=async_json_decoder[Any],
+            decoder=async_json_decoder[dict[str, Any]],
             error_mapper=tasks_delete_recurring_tasks82_deae6_f_error_mapper,
             request_options=request_options,
         )
 
     async def tasks_delete_task_79_c0_b39_f(
         self, task_id: str, *, request_options: AsyncRequestOptionsOrDict | None = None
-    ) -> ApiResult[Any, TasksDeleteTask79C0B39FErrorBody]:
+    ) -> ApiResult[dict[str, Any], TasksDeleteTask79C0B39FErrorBody]:
         """Send a ``DELETE`` request.
 
         Args:
@@ -6592,14 +6661,14 @@ class AsyncTasksWithRawResponse(BaseRawResponse[AsyncRawClient, Server]):
             url_template=self._server.default("/api/tasks/{taskId}"),
             path_params=[param[str]("taskId", task_id)],
             headers=[param[UUID]("Idempotency-Key", uuid4())],
-            decoder=async_json_decoder[Any],
+            decoder=async_json_decoder[dict[str, Any]],
             error_mapper=tasks_delete_task79_c0_b39_f_error_mapper,
             request_options=request_options,
         )
 
     async def tasks_delete_tasks_1_fef77_b8(
         self, *, tasks: list[str] | None = None, request_options: AsyncRequestOptionsOrDict | None = None
-    ) -> ApiResult[Any, TasksDeleteTasks1Fef77B8ErrorBody]:
+    ) -> ApiResult[dict[str, Any], TasksDeleteTasks1Fef77B8ErrorBody]:
         """Send a ``DELETE`` request.
 
         Args:
@@ -6614,7 +6683,7 @@ class AsyncTasksWithRawResponse(BaseRawResponse[AsyncRawClient, Server]):
             url_template=self._server.default("/api/tasks"),
             headers=[param[UUID]("Idempotency-Key", uuid4())],
             body=form_body(param[list[str] | None]("tasks", tasks)),
-            decoder=async_json_decoder[Any],
+            decoder=async_json_decoder[dict[str, Any]],
             error_mapper=tasks_delete_tasks1_fef77_b8_error_mapper,
             request_options=request_options,
         )
@@ -6647,7 +6716,8 @@ class AsyncTasksWithRawResponse(BaseRawResponse[AsyncRawClient, Server]):
             url_template=self._server.default("/api/companies/{companyId}/associated-tasks"),
             path_params=[param[str]("companyId", company_id)],
             query_params=[
-                param[ShowForOrStr | None]("showFor", show_for), param[FormatOrStr | None]("format", format_)
+                param[ShowForOrStr | None]("showFor", show_for),
+                param[FormatOrStr | None]("format", format_),
             ],
             decoder=async_json_decoder[list[ActWebApiModelsActivitiesActivityOccurrence]],
             error_mapper=tasks_get_associated_tasks_from_company_eb48_d54_f_error_mapper,
@@ -6751,9 +6821,7 @@ class AsyncTasksWithRawResponse(BaseRawResponse[AsyncRawClient, Server]):
         restriction: RestrictionOrStr | None = None,
         filter_by: FilterByOrStr | None = None,
         request_options: AsyncRequestOptionsOrDict | None = None,
-    ) -> ApiResult[
-        list[ActWebApiModelsActivitiesActivitySeriesActWebApiTasksApi], TasksGetRecurringTasks662Bb41BErrorBody
-    ]:
+    ) -> ApiResult[list[ActWebApiModelsActivitiesActivitySeries], TasksGetRecurringTasks662Bb41BErrorBody]:
         """Send a ``GET`` request.
 
         Args:
@@ -6780,7 +6848,7 @@ class AsyncTasksWithRawResponse(BaseRawResponse[AsyncRawClient, Server]):
                 param[RestrictionOrStr | None]("restriction", restriction),
                 param[FilterByOrStr | None]("filterBy", filter_by),
             ],
-            decoder=async_json_decoder[list[ActWebApiModelsActivitiesActivitySeriesActWebApiTasksApi]],
+            decoder=async_json_decoder[list[ActWebApiModelsActivitiesActivitySeries]],
             error_mapper=tasks_get_recurring_tasks662_bb41_b_error_mapper,
             request_options=request_options,
         )
@@ -6791,7 +6859,7 @@ class AsyncTasksWithRawResponse(BaseRawResponse[AsyncRawClient, Server]):
         *,
         format_: FormatOrStr | None = None,
         request_options: AsyncRequestOptionsOrDict | None = None,
-    ) -> ApiResult[ActWebApiModelsActivitiesActivitySeriesActWebApiTasksApi, TasksGetRecurringTasks6D8Fb44EErrorBody]:
+    ) -> ApiResult[ActWebApiModelsActivitiesActivitySeries, TasksGetRecurringTasks6D8Fb44EErrorBody]:
         """Send a ``GET`` request.
 
         Args:
@@ -6808,7 +6876,7 @@ class AsyncTasksWithRawResponse(BaseRawResponse[AsyncRawClient, Server]):
             url_template=self._server.default("/api/recurring-tasks/{recurringId}"),
             path_params=[param[str]("recurringId", recurring_id)],
             query_params=[param[FormatOrStr | None]("format", format_)],
-            decoder=async_json_decoder[ActWebApiModelsActivitiesActivitySeriesActWebApiTasksApi],
+            decoder=async_json_decoder[ActWebApiModelsActivitiesActivitySeries],
             error_mapper=tasks_get_recurring_tasks6_d8_fb44_e_error_mapper,
             request_options=request_options,
         )
@@ -6977,14 +7045,16 @@ class AsyncTasksWithRawResponse(BaseRawResponse[AsyncRawClient, Server]):
         activity_type_id: int | None = None,
         activity_type_name: str | None = None,
         attachment: (
-            ActWebApiModelsAttachmentsAttachment1ActWebApiTasksApi
-            | ActWebApiModelsAttachmentsAttachment1ActWebApiTasksApiDict
+            ActWebApiModelsAttachmentsAttachmentVariantEvjgva
+            | ActWebApiModelsAttachmentsAttachmentVariantEvjgvaDict
             | None
         ) = None,
         banner_color: str | None = None,
         details: str | None = None,
         subject: str | None = None,
-        recur_spec: ActWebApiModelsActivitiesRecurSpec2 | ActWebApiModelsActivitiesRecurSpec2Dict | None = None,
+        recur_spec: (
+            ActWebApiModelsActivitiesRecurSpecVariantVdwzqe | ActWebApiModelsActivitiesRecurSpecVariantVdwzqeDict | None
+        ) = None,
         created: RFC3339DateTime | None = None,
         edited: RFC3339DateTime | None = None,
         scheduled_by_id: str | None = None,
@@ -7008,7 +7078,7 @@ class AsyncTasksWithRawResponse(BaseRawResponse[AsyncRawClient, Server]):
             | None
         ) = None,
         request_options: AsyncRequestOptionsOrDict | None = None,
-    ) -> ApiResult[ActWebApiModelsActivitiesActivitySeriesActWebApiTasksApi, TasksPatchRecurringTasksAe95Dd6CErrorBody]:
+    ) -> ApiResult[ActWebApiModelsActivitiesActivitySeries, TasksPatchRecurringTasksAe95Dd6CErrorBody]:
         """Send a ``PATCH`` request.
 
         Args:
@@ -7097,17 +7167,21 @@ class AsyncTasksWithRawResponse(BaseRawResponse[AsyncRawClient, Server]):
                 param[str | None]("activityTypeName", activity_type_name),
                 param[
                     (
-                        ActWebApiModelsAttachmentsAttachment1ActWebApiTasksApi
-                        | ActWebApiModelsAttachmentsAttachment1ActWebApiTasksApiDict
+                        ActWebApiModelsAttachmentsAttachmentVariantEvjgva
+                        | ActWebApiModelsAttachmentsAttachmentVariantEvjgvaDict
                         | None
                     )
                 ]("attachment", attachment),
                 param[str | None]("bannerColor", banner_color),
                 param[str | None]("details", details),
                 param[str | None]("subject", subject),
-                param[ActWebApiModelsActivitiesRecurSpec2 | ActWebApiModelsActivitiesRecurSpec2Dict | None](
-                    "recurSpec", recur_spec
-                ),
+                param[
+                    (
+                        ActWebApiModelsActivitiesRecurSpecVariantVdwzqe
+                        | ActWebApiModelsActivitiesRecurSpecVariantVdwzqeDict
+                        | None
+                    )
+                ]("recurSpec", recur_spec),
                 param[RFC3339DateTime | None]("created", created),
                 param[RFC3339DateTime | None]("edited", edited),
                 param[str | None]("scheduledById", scheduled_by_id),
@@ -7147,7 +7221,7 @@ class AsyncTasksWithRawResponse(BaseRawResponse[AsyncRawClient, Server]):
                     )
                 ]("opportunities", opportunities),
             ),
-            decoder=async_json_decoder[ActWebApiModelsActivitiesActivitySeriesActWebApiTasksApi],
+            decoder=async_json_decoder[ActWebApiModelsActivitiesActivitySeries],
             error_mapper=tasks_patch_recurring_tasks_ae95_dd6_c_error_mapper,
             request_options=request_options,
         )
@@ -7181,14 +7255,16 @@ class AsyncTasksWithRawResponse(BaseRawResponse[AsyncRawClient, Server]):
         activity_type_id: int | None = None,
         activity_type_name: str | None = None,
         attachment: (
-            ActWebApiModelsAttachmentsAttachment1ActWebApiTasksApi
-            | ActWebApiModelsAttachmentsAttachment1ActWebApiTasksApiDict
+            ActWebApiModelsAttachmentsAttachmentVariantEvjgva
+            | ActWebApiModelsAttachmentsAttachmentVariantEvjgvaDict
             | None
         ) = None,
         banner_color: str | None = None,
         details: str | None = None,
         subject: str | None = None,
-        recur_spec: ActWebApiModelsActivitiesRecurSpec2 | ActWebApiModelsActivitiesRecurSpec2Dict | None = None,
+        recur_spec: (
+            ActWebApiModelsActivitiesRecurSpecVariantVdwzqe | ActWebApiModelsActivitiesRecurSpecVariantVdwzqeDict | None
+        ) = None,
         created: RFC3339DateTime | None = None,
         edited: RFC3339DateTime | None = None,
         scheduled_by_id: str | None = None,
@@ -7305,17 +7381,21 @@ class AsyncTasksWithRawResponse(BaseRawResponse[AsyncRawClient, Server]):
                 param[str | None]("activityTypeName", activity_type_name),
                 param[
                     (
-                        ActWebApiModelsAttachmentsAttachment1ActWebApiTasksApi
-                        | ActWebApiModelsAttachmentsAttachment1ActWebApiTasksApiDict
+                        ActWebApiModelsAttachmentsAttachmentVariantEvjgva
+                        | ActWebApiModelsAttachmentsAttachmentVariantEvjgvaDict
                         | None
                     )
                 ]("attachment", attachment),
                 param[str | None]("bannerColor", banner_color),
                 param[str | None]("details", details),
                 param[str | None]("subject", subject),
-                param[ActWebApiModelsActivitiesRecurSpec2 | ActWebApiModelsActivitiesRecurSpec2Dict | None](
-                    "recurSpec", recur_spec
-                ),
+                param[
+                    (
+                        ActWebApiModelsActivitiesRecurSpecVariantVdwzqe
+                        | ActWebApiModelsActivitiesRecurSpecVariantVdwzqeDict
+                        | None
+                    )
+                ]("recurSpec", recur_spec),
                 param[RFC3339DateTime | None]("created", created),
                 param[RFC3339DateTime | None]("edited", edited),
                 param[str | None]("scheduledById", scheduled_by_id),
@@ -7387,14 +7467,16 @@ class AsyncTasksWithRawResponse(BaseRawResponse[AsyncRawClient, Server]):
         activity_type_id: int | None = None,
         activity_type_name: str | None = None,
         attachment: (
-            ActWebApiModelsAttachmentsAttachment1ActWebApiTasksApi
-            | ActWebApiModelsAttachmentsAttachment1ActWebApiTasksApiDict
+            ActWebApiModelsAttachmentsAttachmentVariantEvjgva
+            | ActWebApiModelsAttachmentsAttachmentVariantEvjgvaDict
             | None
         ) = None,
         banner_color: str | None = None,
         details: str | None = None,
         subject: str | None = None,
-        recur_spec: ActWebApiModelsActivitiesRecurSpec2 | ActWebApiModelsActivitiesRecurSpec2Dict | None = None,
+        recur_spec: (
+            ActWebApiModelsActivitiesRecurSpecVariantVdwzqe | ActWebApiModelsActivitiesRecurSpecVariantVdwzqeDict | None
+        ) = None,
         created: RFC3339DateTime | None = None,
         edited: RFC3339DateTime | None = None,
         scheduled_by_id: str | None = None,
@@ -7418,7 +7500,7 @@ class AsyncTasksWithRawResponse(BaseRawResponse[AsyncRawClient, Server]):
             | None
         ) = None,
         request_options: AsyncRequestOptionsOrDict | None = None,
-    ) -> ApiResult[ActWebApiModelsActivitiesActivitySeriesActWebApiTasksApi, TasksPostRecurringTask6D08C5A4ErrorBody]:
+    ) -> ApiResult[ActWebApiModelsActivitiesActivitySeries, TasksPostRecurringTask6D08C5A4ErrorBody]:
         """Send a ``POST`` request.
 
         Args:
@@ -7505,17 +7587,21 @@ class AsyncTasksWithRawResponse(BaseRawResponse[AsyncRawClient, Server]):
                 param[str | None]("activityTypeName", activity_type_name),
                 param[
                     (
-                        ActWebApiModelsAttachmentsAttachment1ActWebApiTasksApi
-                        | ActWebApiModelsAttachmentsAttachment1ActWebApiTasksApiDict
+                        ActWebApiModelsAttachmentsAttachmentVariantEvjgva
+                        | ActWebApiModelsAttachmentsAttachmentVariantEvjgvaDict
                         | None
                     )
                 ]("attachment", attachment),
                 param[str | None]("bannerColor", banner_color),
                 param[str | None]("details", details),
                 param[str | None]("subject", subject),
-                param[ActWebApiModelsActivitiesRecurSpec2 | ActWebApiModelsActivitiesRecurSpec2Dict | None](
-                    "recurSpec", recur_spec
-                ),
+                param[
+                    (
+                        ActWebApiModelsActivitiesRecurSpecVariantVdwzqe
+                        | ActWebApiModelsActivitiesRecurSpecVariantVdwzqeDict
+                        | None
+                    )
+                ]("recurSpec", recur_spec),
                 param[RFC3339DateTime | None]("created", created),
                 param[RFC3339DateTime | None]("edited", edited),
                 param[str | None]("scheduledById", scheduled_by_id),
@@ -7555,7 +7641,7 @@ class AsyncTasksWithRawResponse(BaseRawResponse[AsyncRawClient, Server]):
                     )
                 ]("opportunities", opportunities),
             ),
-            decoder=async_json_decoder[ActWebApiModelsActivitiesActivitySeriesActWebApiTasksApi],
+            decoder=async_json_decoder[ActWebApiModelsActivitiesActivitySeries],
             error_mapper=tasks_post_recurring_task6_d08_c5_a4_error_mapper,
             request_options=request_options,
         )
@@ -7589,14 +7675,16 @@ class AsyncTasksWithRawResponse(BaseRawResponse[AsyncRawClient, Server]):
         activity_type_id: int | None = None,
         activity_type_name: str | None = None,
         attachment: (
-            ActWebApiModelsAttachmentsAttachment1ActWebApiTasksApi
-            | ActWebApiModelsAttachmentsAttachment1ActWebApiTasksApiDict
+            ActWebApiModelsAttachmentsAttachmentVariantEvjgva
+            | ActWebApiModelsAttachmentsAttachmentVariantEvjgvaDict
             | None
         ) = None,
         banner_color: str | None = None,
         details: str | None = None,
         subject: str | None = None,
-        recur_spec: ActWebApiModelsActivitiesRecurSpec2 | ActWebApiModelsActivitiesRecurSpec2Dict | None = None,
+        recur_spec: (
+            ActWebApiModelsActivitiesRecurSpecVariantVdwzqe | ActWebApiModelsActivitiesRecurSpecVariantVdwzqeDict | None
+        ) = None,
         created: RFC3339DateTime | None = None,
         edited: RFC3339DateTime | None = None,
         scheduled_by_id: str | None = None,
@@ -7713,17 +7801,21 @@ class AsyncTasksWithRawResponse(BaseRawResponse[AsyncRawClient, Server]):
                 param[str | None]("activityTypeName", activity_type_name),
                 param[
                     (
-                        ActWebApiModelsAttachmentsAttachment1ActWebApiTasksApi
-                        | ActWebApiModelsAttachmentsAttachment1ActWebApiTasksApiDict
+                        ActWebApiModelsAttachmentsAttachmentVariantEvjgva
+                        | ActWebApiModelsAttachmentsAttachmentVariantEvjgvaDict
                         | None
                     )
                 ]("attachment", attachment),
                 param[str | None]("bannerColor", banner_color),
                 param[str | None]("details", details),
                 param[str | None]("subject", subject),
-                param[ActWebApiModelsActivitiesRecurSpec2 | ActWebApiModelsActivitiesRecurSpec2Dict | None](
-                    "recurSpec", recur_spec
-                ),
+                param[
+                    (
+                        ActWebApiModelsActivitiesRecurSpecVariantVdwzqe
+                        | ActWebApiModelsActivitiesRecurSpecVariantVdwzqeDict
+                        | None
+                    )
+                ]("recurSpec", recur_spec),
                 param[RFC3339DateTime | None]("created", created),
                 param[RFC3339DateTime | None]("edited", edited),
                 param[str | None]("scheduledById", scheduled_by_id),
@@ -7796,14 +7888,16 @@ class AsyncTasksWithRawResponse(BaseRawResponse[AsyncRawClient, Server]):
         activity_type_id: int | None = None,
         activity_type_name: str | None = None,
         attachment: (
-            ActWebApiModelsAttachmentsAttachment1ActWebApiTasksApi
-            | ActWebApiModelsAttachmentsAttachment1ActWebApiTasksApiDict
+            ActWebApiModelsAttachmentsAttachmentVariantEvjgva
+            | ActWebApiModelsAttachmentsAttachmentVariantEvjgvaDict
             | None
         ) = None,
         banner_color: str | None = None,
         details: str | None = None,
         subject: str | None = None,
-        recur_spec: ActWebApiModelsActivitiesRecurSpec2 | ActWebApiModelsActivitiesRecurSpec2Dict | None = None,
+        recur_spec: (
+            ActWebApiModelsActivitiesRecurSpecVariantVdwzqe | ActWebApiModelsActivitiesRecurSpecVariantVdwzqeDict | None
+        ) = None,
         created: RFC3339DateTime | None = None,
         edited: RFC3339DateTime | None = None,
         scheduled_by_id: str | None = None,
@@ -7918,17 +8012,21 @@ class AsyncTasksWithRawResponse(BaseRawResponse[AsyncRawClient, Server]):
                 param[str | None]("activityTypeName", activity_type_name),
                 param[
                     (
-                        ActWebApiModelsAttachmentsAttachment1ActWebApiTasksApi
-                        | ActWebApiModelsAttachmentsAttachment1ActWebApiTasksApiDict
+                        ActWebApiModelsAttachmentsAttachmentVariantEvjgva
+                        | ActWebApiModelsAttachmentsAttachmentVariantEvjgvaDict
                         | None
                     )
                 ]("attachment", attachment),
                 param[str | None]("bannerColor", banner_color),
                 param[str | None]("details", details),
                 param[str | None]("subject", subject),
-                param[ActWebApiModelsActivitiesRecurSpec2 | ActWebApiModelsActivitiesRecurSpec2Dict | None](
-                    "recurSpec", recur_spec
-                ),
+                param[
+                    (
+                        ActWebApiModelsActivitiesRecurSpecVariantVdwzqe
+                        | ActWebApiModelsActivitiesRecurSpecVariantVdwzqeDict
+                        | None
+                    )
+                ]("recurSpec", recur_spec),
                 param[RFC3339DateTime | None]("created", created),
                 param[RFC3339DateTime | None]("edited", edited),
                 param[str | None]("scheduledById", scheduled_by_id),
@@ -7998,7 +8096,7 @@ class AsyncTasksWithRawResponse(BaseRawResponse[AsyncRawClient, Server]):
 
     async def tasks_put_clear_all_task_alarms_bfab9_d20(
         self, *, request_options: AsyncRequestOptionsOrDict | None = None
-    ) -> ApiResult[Any, TasksPutClearAllTaskAlarmsBfab9D20ErrorBody]:
+    ) -> ApiResult[dict[str, Any], TasksPutClearAllTaskAlarmsBfab9D20ErrorBody]:
         """Send a ``PUT`` request.
 
         Args:
@@ -8011,14 +8109,14 @@ class AsyncTasksWithRawResponse(BaseRawResponse[AsyncRawClient, Server]):
             http_method="PUT",
             url_template=self._server.default("/api/tasks/clear-all-alarms"),
             headers=[param[UUID]("Idempotency-Key", uuid4())],
-            decoder=async_json_decoder[Any],
+            decoder=async_json_decoder[dict[str, Any]],
             error_mapper=tasks_put_clear_all_task_alarms_bfab9_d20_error_mapper,
             request_options=request_options,
         )
 
     async def tasks_put_clear_task_alarms_multi_6_d1600_dd(
         self, *, ids: list[str] | None = None, request_options: AsyncRequestOptionsOrDict | None = None
-    ) -> ApiResult[Any, TasksPutClearTaskAlarmsMulti6D1600DdErrorBody]:
+    ) -> ApiResult[dict[str, Any], TasksPutClearTaskAlarmsMulti6D1600DdErrorBody]:
         """Send a ``PUT`` request.
 
         Args:
@@ -8035,7 +8133,7 @@ class AsyncTasksWithRawResponse(BaseRawResponse[AsyncRawClient, Server]):
             url_template=self._server.default("/api/tasks/clear-alarms"),
             headers=[param[UUID]("Idempotency-Key", uuid4())],
             body=form_body(param[list[str] | None]("ids", ids)),
-            decoder=async_json_decoder[Any],
+            decoder=async_json_decoder[dict[str, Any]],
             error_mapper=tasks_put_clear_task_alarms_multi6_d1600_dd_error_mapper,
             request_options=request_options,
         )
@@ -8183,7 +8281,7 @@ class AsyncTasksWithRawResponse(BaseRawResponse[AsyncRawClient, Server]):
 
     async def tasks_put_mark_all_task_snooze_alarms_read_25_db106_b(
         self, *, request_options: AsyncRequestOptionsOrDict | None = None
-    ) -> ApiResult[Any, TasksPutMarkAllTaskSnoozeAlarmsRead25Db106BErrorBody]:
+    ) -> ApiResult[dict[str, Any], TasksPutMarkAllTaskSnoozeAlarmsRead25Db106BErrorBody]:
         """Send a ``PUT`` request.
 
         Args:
@@ -8196,14 +8294,14 @@ class AsyncTasksWithRawResponse(BaseRawResponse[AsyncRawClient, Server]):
             http_method="PUT",
             url_template=self._server.default("/api/tasks/alarms/mark-all-snooze-read"),
             headers=[param[UUID]("Idempotency-Key", uuid4())],
-            decoder=async_json_decoder[Any],
+            decoder=async_json_decoder[dict[str, Any]],
             error_mapper=tasks_put_mark_all_task_snooze_alarms_read25_db106_b_error_mapper,
             request_options=request_options,
         )
 
     async def tasks_put_mark_task_snooze_alarms_read_3_a2_bcc86(
         self, *, activity_ids: list[str] | None = None, request_options: AsyncRequestOptionsOrDict | None = None
-    ) -> ApiResult[Any, TasksPutMarkTaskSnoozeAlarmsRead3A2Bcc86ErrorBody]:
+    ) -> ApiResult[dict[str, Any], TasksPutMarkTaskSnoozeAlarmsRead3A2Bcc86ErrorBody]:
         """Send a ``PUT`` request.
 
         Args:
@@ -8219,7 +8317,7 @@ class AsyncTasksWithRawResponse(BaseRawResponse[AsyncRawClient, Server]):
             url_template=self._server.default("/api/tasks/alarms/mark-snooze-read"),
             headers=[param[UUID]("Idempotency-Key", uuid4())],
             body=form_body(param[list[str] | None]("activityIds", activity_ids)),
-            decoder=async_json_decoder[Any],
+            decoder=async_json_decoder[dict[str, Any]],
             error_mapper=tasks_put_mark_task_snooze_alarms_read3_a2_bcc86_error_mapper,
             request_options=request_options,
         )
@@ -8252,14 +8350,16 @@ class AsyncTasksWithRawResponse(BaseRawResponse[AsyncRawClient, Server]):
         activity_type_id: int | None = None,
         activity_type_name: str | None = None,
         attachment: (
-            ActWebApiModelsAttachmentsAttachment1ActWebApiTasksApi
-            | ActWebApiModelsAttachmentsAttachment1ActWebApiTasksApiDict
+            ActWebApiModelsAttachmentsAttachmentVariantEvjgva
+            | ActWebApiModelsAttachmentsAttachmentVariantEvjgvaDict
             | None
         ) = None,
         banner_color: str | None = None,
         details: str | None = None,
         subject: str | None = None,
-        recur_spec: ActWebApiModelsActivitiesRecurSpec2 | ActWebApiModelsActivitiesRecurSpec2Dict | None = None,
+        recur_spec: (
+            ActWebApiModelsActivitiesRecurSpecVariantVdwzqe | ActWebApiModelsActivitiesRecurSpecVariantVdwzqeDict | None
+        ) = None,
         created: RFC3339DateTime | None = None,
         edited: RFC3339DateTime | None = None,
         scheduled_by_id: str | None = None,
@@ -8283,7 +8383,7 @@ class AsyncTasksWithRawResponse(BaseRawResponse[AsyncRawClient, Server]):
             | None
         ) = None,
         request_options: AsyncRequestOptionsOrDict | None = None,
-    ) -> ApiResult[ActWebApiModelsActivitiesActivitySeriesActWebApiTasksApi, TasksPutRecurringTask0777Aa11ErrorBody]:
+    ) -> ApiResult[ActWebApiModelsActivitiesActivitySeries, TasksPutRecurringTask0777Aa11ErrorBody]:
         """Send a ``PUT`` request.
 
         Args:
@@ -8372,17 +8472,21 @@ class AsyncTasksWithRawResponse(BaseRawResponse[AsyncRawClient, Server]):
                 param[str | None]("activityTypeName", activity_type_name),
                 param[
                     (
-                        ActWebApiModelsAttachmentsAttachment1ActWebApiTasksApi
-                        | ActWebApiModelsAttachmentsAttachment1ActWebApiTasksApiDict
+                        ActWebApiModelsAttachmentsAttachmentVariantEvjgva
+                        | ActWebApiModelsAttachmentsAttachmentVariantEvjgvaDict
                         | None
                     )
                 ]("attachment", attachment),
                 param[str | None]("bannerColor", banner_color),
                 param[str | None]("details", details),
                 param[str | None]("subject", subject),
-                param[ActWebApiModelsActivitiesRecurSpec2 | ActWebApiModelsActivitiesRecurSpec2Dict | None](
-                    "recurSpec", recur_spec
-                ),
+                param[
+                    (
+                        ActWebApiModelsActivitiesRecurSpecVariantVdwzqe
+                        | ActWebApiModelsActivitiesRecurSpecVariantVdwzqeDict
+                        | None
+                    )
+                ]("recurSpec", recur_spec),
                 param[RFC3339DateTime | None]("created", created),
                 param[RFC3339DateTime | None]("edited", edited),
                 param[str | None]("scheduledById", scheduled_by_id),
@@ -8422,14 +8526,14 @@ class AsyncTasksWithRawResponse(BaseRawResponse[AsyncRawClient, Server]):
                     )
                 ]("opportunities", opportunities),
             ),
-            decoder=async_json_decoder[ActWebApiModelsActivitiesActivitySeriesActWebApiTasksApi],
+            decoder=async_json_decoder[ActWebApiModelsActivitiesActivitySeries],
             error_mapper=tasks_put_recurring_task0777_aa11_error_mapper,
             request_options=request_options,
         )
 
     async def tasks_put_scheduled_for_activity_625_fbbdc(
         self, task_id: str, user_id: str, *, request_options: AsyncRequestOptionsOrDict | None = None
-    ) -> ApiResult[Any, TasksPutScheduledForActivity625FbbdcErrorBody]:
+    ) -> ApiResult[dict[str, Any], TasksPutScheduledForActivity625FbbdcErrorBody]:
         """Send a ``PUT`` request.
 
         Args:
@@ -8445,7 +8549,7 @@ class AsyncTasksWithRawResponse(BaseRawResponse[AsyncRawClient, Server]):
             url_template=self._server.default("/api/organizers/{userId}/tasks/{taskId}"),
             path_params=[param[str]("taskId", task_id), param[str]("userId", user_id)],
             headers=[param[UUID]("Idempotency-Key", uuid4())],
-            decoder=async_json_decoder[Any],
+            decoder=async_json_decoder[dict[str, Any]],
             error_mapper=tasks_put_scheduled_for_activity625_fbbdc_error_mapper,
             request_options=request_options,
         )
@@ -8456,7 +8560,7 @@ class AsyncTasksWithRawResponse(BaseRawResponse[AsyncRawClient, Server]):
         activity_ids: list[str] | None = None,
         snooze_minutes: int | None = None,
         request_options: AsyncRequestOptionsOrDict | None = None,
-    ) -> ApiResult[Any, TasksPutSnoozeTaskAlarms0Badf053ErrorBody]:
+    ) -> ApiResult[dict[str, Any], TasksPutSnoozeTaskAlarms0Badf053ErrorBody]:
         """Send a ``PUT`` request.
 
         Args:
@@ -8475,7 +8579,7 @@ class AsyncTasksWithRawResponse(BaseRawResponse[AsyncRawClient, Server]):
             body=form_body(
                 param[list[str] | None]("activityIds", activity_ids), param[int | None]("snoozeMinutes", snooze_minutes)
             ),
-            decoder=async_json_decoder[Any],
+            decoder=async_json_decoder[dict[str, Any]],
             error_mapper=tasks_put_snooze_task_alarms0_badf053_error_mapper,
             request_options=request_options,
         )
@@ -8509,14 +8613,16 @@ class AsyncTasksWithRawResponse(BaseRawResponse[AsyncRawClient, Server]):
         activity_type_id: int | None = None,
         activity_type_name: str | None = None,
         attachment: (
-            ActWebApiModelsAttachmentsAttachment1ActWebApiTasksApi
-            | ActWebApiModelsAttachmentsAttachment1ActWebApiTasksApiDict
+            ActWebApiModelsAttachmentsAttachmentVariantEvjgva
+            | ActWebApiModelsAttachmentsAttachmentVariantEvjgvaDict
             | None
         ) = None,
         banner_color: str | None = None,
         details: str | None = None,
         subject: str | None = None,
-        recur_spec: ActWebApiModelsActivitiesRecurSpec2 | ActWebApiModelsActivitiesRecurSpec2Dict | None = None,
+        recur_spec: (
+            ActWebApiModelsActivitiesRecurSpecVariantVdwzqe | ActWebApiModelsActivitiesRecurSpecVariantVdwzqeDict | None
+        ) = None,
         created: RFC3339DateTime | None = None,
         edited: RFC3339DateTime | None = None,
         scheduled_by_id: str | None = None,
@@ -8633,17 +8739,21 @@ class AsyncTasksWithRawResponse(BaseRawResponse[AsyncRawClient, Server]):
                 param[str | None]("activityTypeName", activity_type_name),
                 param[
                     (
-                        ActWebApiModelsAttachmentsAttachment1ActWebApiTasksApi
-                        | ActWebApiModelsAttachmentsAttachment1ActWebApiTasksApiDict
+                        ActWebApiModelsAttachmentsAttachmentVariantEvjgva
+                        | ActWebApiModelsAttachmentsAttachmentVariantEvjgvaDict
                         | None
                     )
                 ]("attachment", attachment),
                 param[str | None]("bannerColor", banner_color),
                 param[str | None]("details", details),
                 param[str | None]("subject", subject),
-                param[ActWebApiModelsActivitiesRecurSpec2 | ActWebApiModelsActivitiesRecurSpec2Dict | None](
-                    "recurSpec", recur_spec
-                ),
+                param[
+                    (
+                        ActWebApiModelsActivitiesRecurSpecVariantVdwzqe
+                        | ActWebApiModelsActivitiesRecurSpecVariantVdwzqeDict
+                        | None
+                    )
+                ]("recurSpec", recur_spec),
                 param[RFC3339DateTime | None]("created", created),
                 param[RFC3339DateTime | None]("edited", edited),
                 param[str | None]("scheduledById", scheduled_by_id),

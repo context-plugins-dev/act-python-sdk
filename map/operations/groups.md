@@ -12,8 +12,8 @@ Each `###` block is one operation and assumes `sdk-map.md` is loaded: blocks omi
 - **Signature**: `def groups_delete_associated_groups_from_contact_cfef8_edf(contact_id: str, *, groups: list[str] | None = None, request_options: RequestOptionsOrDict | None = None)`
   - required, positional: `contact_id`
 - **Params**: `contact_id` — path `contactId` · `groups` — form field
-- **Returns (parsed)**: `Any`
-- **Returns (raw)**: `ApiResult[Any, GroupsDeleteAssociatedGroupsFromContactCfef8EdfErrorBody]`
+- **Returns (parsed)**: `dict[str, Any]`
+- **Returns (raw)**: `ApiResult[dict[str, Any], GroupsDeleteAssociatedGroupsFromContactCfef8EdfErrorBody]`
 - **Error**: `GroupsDeleteAssociatedGroupsFromContactCfef8EdfErrorBody` — **Case A (typed)**
 - **Error arms**: `RawError` [400, 401, 404, 500, anything unmapped]
 
@@ -27,8 +27,8 @@ Each `###` block is one operation and assumes `sdk-map.md` is loaded: blocks omi
 - **Signature**: `def groups_delete_associated_groups_from_contact_d64_a54_e1(contact_id: str, group_id: str, *, request_options: RequestOptionsOrDict | None = None)`
   - required, positional: `contact_id`, `group_id`
 - **Params**: `contact_id` — path `contactId` · `group_id` — path `groupId`
-- **Returns (parsed)**: `Any`
-- **Returns (raw)**: `ApiResult[Any, GroupsDeleteAssociatedGroupsFromContactD64A54E1ErrorBody]`
+- **Returns (parsed)**: `dict[str, Any]`
+- **Returns (raw)**: `ApiResult[dict[str, Any], GroupsDeleteAssociatedGroupsFromContactD64A54E1ErrorBody]`
 - **Error**: `GroupsDeleteAssociatedGroupsFromContactD64A54E1ErrorBody` — **Case A (typed)**
 - **Error arms**: `RawError` [400, 401, 404, 500, anything unmapped]
 
@@ -42,8 +42,8 @@ Each `###` block is one operation and assumes `sdk-map.md` is loaded: blocks omi
 - **Signature**: `def groups_delete_associated_groups_from_opportunity_4_a000_b6_e(opportunity_id: str, *, groups: list[str] | None = None, request_options: RequestOptionsOrDict | None = None)`
   - required, positional: `opportunity_id`
 - **Params**: `opportunity_id` — path `opportunityId` · `groups` — form field
-- **Returns (parsed)**: `Any`
-- **Returns (raw)**: `ApiResult[Any, GroupsDeleteAssociatedGroupsFromOpportunity4A000B6EErrorBody]`
+- **Returns (parsed)**: `dict[str, Any]`
+- **Returns (raw)**: `ApiResult[dict[str, Any], GroupsDeleteAssociatedGroupsFromOpportunity4A000B6EErrorBody]`
 - **Error**: `GroupsDeleteAssociatedGroupsFromOpportunity4A000B6EErrorBody` — **Case A (typed)**
 - **Error arms**: `RawError` [400, 401, 404, 500, anything unmapped]
 
@@ -57,8 +57,8 @@ Each `###` block is one operation and assumes `sdk-map.md` is loaded: blocks omi
 - **Signature**: `def groups_delete_associated_groups_from_opportunity_678469_a3(opportunity_id: str, group_id: str, *, request_options: RequestOptionsOrDict | None = None)`
   - required, positional: `opportunity_id`, `group_id`
 - **Params**: `opportunity_id` — path `opportunityId` · `group_id` — path `groupId`
-- **Returns (parsed)**: `Any`
-- **Returns (raw)**: `ApiResult[Any, GroupsDeleteAssociatedGroupsFromOpportunity678469A3ErrorBody]`
+- **Returns (parsed)**: `dict[str, Any]`
+- **Returns (raw)**: `ApiResult[dict[str, Any], GroupsDeleteAssociatedGroupsFromOpportunity678469A3ErrorBody]`
 - **Error**: `GroupsDeleteAssociatedGroupsFromOpportunity678469A3ErrorBody` — **Case A (typed)**
 - **Error arms**: `RawError` [400, 401, 404, 500, anything unmapped]
 
@@ -72,8 +72,8 @@ Each `###` block is one operation and assumes `sdk-map.md` is loaded: blocks omi
 - **Signature**: `def groups_delete_group_26_d17601(group_id: str, *, request_options: RequestOptionsOrDict | None = None)`
   - required, positional: `group_id`
 - **Params**: `group_id` — path `groupId`
-- **Returns (parsed)**: `Any`
-- **Returns (raw)**: `ApiResult[Any, GroupsDeleteGroup26D17601ErrorBody]`
+- **Returns (parsed)**: `dict[str, Any]`
+- **Returns (raw)**: `ApiResult[dict[str, Any], GroupsDeleteGroup26D17601ErrorBody]`
 - **Error**: `GroupsDeleteGroup26D17601ErrorBody` — **Case A (typed)**
 - **Error arms**: `RawError` [400, 401, 404, 500, anything unmapped]
 
@@ -163,8 +163,8 @@ Each `###` block is one operation and assumes `sdk-map.md` is loaded: blocks omi
 
 - **Route**: `GET /api/dynamic-list/operators`
 - **Signature**: `def groups_get_dynamic_list_criteria_operators_199_db107(*, request_options: RequestOptionsOrDict | None = None)`
-- **Returns (parsed)**: `list[Any]`
-- **Returns (raw)**: `ApiResult[list[Any], GroupsGetDynamicListCriteriaOperators199Db107ErrorBody]`
+- **Returns (parsed)**: `list[dict[str, Any]]`
+- **Returns (raw)**: `ApiResult[list[dict[str, Any]], GroupsGetDynamicListCriteriaOperators199Db107ErrorBody]`
 - **Error**: `GroupsGetDynamicListCriteriaOperators199Db107ErrorBody` — **Case A (typed)**
 - **Error arms**: `RawError` [401, 500, anything unmapped]
 
@@ -237,7 +237,7 @@ Each `###` block is one operation and assumes `sdk-map.md` is loaded: blocks omi
 ### client.groups.groups_patch_group_f19_e7730
 
 - **Route**: `PATCH /api/groups/{groupId}`
-- **Signature**: `def groups_patch_group_f19_e7730(group_id: str, *, id_: str | None = None, name: str | None = None, description: str | None = None, contacts: int | None = None, parent_id: str | None = None, has_subgroups: bool | None = None, hierarchy_level: int | None = None, is_private: bool | None = None, acl: str | None = None, import_date: RFC3339DateTime | None = None, address: ActWebApiModelsAddress1ActWebApiGroupsApi | ActWebApiModelsAddress1ActWebApiGroupsApiDict | None = None, record_manager_id: str | None = None, custom_fields: dict[str, Any] | None = None, created: RFC3339DateTime | None = None, edited: RFC3339DateTime | None = None, edited_by: str | None = None, record_manager: str | None = None, request_options: RequestOptionsOrDict | None = None)`
+- **Signature**: `def groups_patch_group_f19_e7730(group_id: str, *, id_: str | None = None, name: str | None = None, description: str | None = None, contacts: int | None = None, parent_id: str | None = None, has_subgroups: bool | None = None, hierarchy_level: int | None = None, is_private: bool | None = None, acl: str | None = None, import_date: RFC3339DateTime | None = None, address: ActWebApiModelsAddressVariantQsmirv | ActWebApiModelsAddressVariantQsmirvDict | None = None, record_manager_id: str | None = None, custom_fields: dict[str, dict[str, Any]] | None = None, created: RFC3339DateTime | None = None, edited: RFC3339DateTime | None = None, edited_by: str | None = None, record_manager: str | None = None, request_options: RequestOptionsOrDict | None = None)`
   - required, positional: `group_id`
 - **Params**: `group_id` — path `groupId` · `id_` — form field `id` · `name` — form field · `description` — form field · `contacts` — form field · `parent_id` — form field `parentID` · `has_subgroups` — form field `hasSubgroups` · `hierarchy_level` — form field `hierarchyLevel` · `is_private` — form field `isPrivate` · `acl` — form field · `import_date` — form field `importDate` · `address` — form field · `record_manager_id` — form field `recordManagerID` · `custom_fields` — form field `customFields` · `created` — form field · `edited` — form field · `edited_by` — form field `editedBy` · `record_manager` — form field `recordManager`
 - **Returns (parsed)**: `ActWebApiModelsGroupsGroup`
@@ -247,8 +247,8 @@ Each `###` block is one operation and assumes `sdk-map.md` is loaded: blocks omi
 
 | Type | Source |
 | --- | --- |
-| `ActWebApiModelsAddress1ActWebApiGroupsApi` | `act/models/act_web_api_models_address1_act_web_api_groups_api.py` |
-| `ActWebApiModelsAddress1ActWebApiGroupsApiDict` | `act/models/act_web_api_models_address1_act_web_api_groups_api.py` |
+| `ActWebApiModelsAddressVariantQsmirv` | `act/models/act_web_api_models_address_variant_qsmirv.py` |
+| `ActWebApiModelsAddressVariantQsmirvDict` | `act/models/act_web_api_models_address_variant_qsmirv.py` |
 | `ActWebApiModelsGroupsGroup` | `act/models/act_web_api_models_groups_group.py` |
 | `GroupsPatchGroupF19E7730ErrorBody` | `act/errors/groups_patch_group_f19_e7730_error.py` |
 
@@ -330,7 +330,7 @@ Each `###` block is one operation and assumes `sdk-map.md` is loaded: blocks omi
 ### client.groups.groups_post_group_22_c1_ba27
 
 - **Route**: `POST /api/groups`
-- **Signature**: `def groups_post_group_22_c1_ba27(*, id_: str | None = None, name: str | None = None, description: str | None = None, contacts: int | None = None, parent_id: str | None = None, has_subgroups: bool | None = None, hierarchy_level: int | None = None, is_private: bool | None = None, acl: str | None = None, import_date: RFC3339DateTime | None = None, address: ActWebApiModelsAddress1ActWebApiGroupsApi | ActWebApiModelsAddress1ActWebApiGroupsApiDict | None = None, record_manager_id: str | None = None, custom_fields: dict[str, Any] | None = None, created: RFC3339DateTime | None = None, edited: RFC3339DateTime | None = None, edited_by: str | None = None, record_manager: str | None = None, request_options: RequestOptionsOrDict | None = None)`
+- **Signature**: `def groups_post_group_22_c1_ba27(*, id_: str | None = None, name: str | None = None, description: str | None = None, contacts: int | None = None, parent_id: str | None = None, has_subgroups: bool | None = None, hierarchy_level: int | None = None, is_private: bool | None = None, acl: str | None = None, import_date: RFC3339DateTime | None = None, address: ActWebApiModelsAddressVariantQsmirv | ActWebApiModelsAddressVariantQsmirvDict | None = None, record_manager_id: str | None = None, custom_fields: dict[str, dict[str, Any]] | None = None, created: RFC3339DateTime | None = None, edited: RFC3339DateTime | None = None, edited_by: str | None = None, record_manager: str | None = None, request_options: RequestOptionsOrDict | None = None)`
 - **Params**: `id_` — form field `id` · `name` — form field · `description` — form field · `contacts` — form field · `parent_id` — form field `parentID` · `has_subgroups` — form field `hasSubgroups` · `hierarchy_level` — form field `hierarchyLevel` · `is_private` — form field `isPrivate` · `acl` — form field · `import_date` — form field `importDate` · `address` — form field · `record_manager_id` — form field `recordManagerID` · `custom_fields` — form field `customFields` · `created` — form field · `edited` — form field · `edited_by` — form field `editedBy` · `record_manager` — form field `recordManager`
 - **Returns (parsed)**: `ActWebApiModelsGroupsGroup`
 - **Returns (raw)**: `ApiResult[ActWebApiModelsGroupsGroup, GroupsPostGroup22C1Ba27ErrorBody]`
@@ -339,8 +339,8 @@ Each `###` block is one operation and assumes `sdk-map.md` is loaded: blocks omi
 
 | Type | Source |
 | --- | --- |
-| `ActWebApiModelsAddress1ActWebApiGroupsApi` | `act/models/act_web_api_models_address1_act_web_api_groups_api.py` |
-| `ActWebApiModelsAddress1ActWebApiGroupsApiDict` | `act/models/act_web_api_models_address1_act_web_api_groups_api.py` |
+| `ActWebApiModelsAddressVariantQsmirv` | `act/models/act_web_api_models_address_variant_qsmirv.py` |
+| `ActWebApiModelsAddressVariantQsmirvDict` | `act/models/act_web_api_models_address_variant_qsmirv.py` |
 | `ActWebApiModelsGroupsGroup` | `act/models/act_web_api_models_groups_group.py` |
 | `GroupsPostGroup22C1Ba27ErrorBody` | `act/errors/groups_post_group22_c1_ba27_error.py` |
 
@@ -447,7 +447,7 @@ Each `###` block is one operation and assumes `sdk-map.md` is loaded: blocks omi
 ### client.groups.groups_put_group_feb23_d37
 
 - **Route**: `PUT /api/groups/{groupId}`
-- **Signature**: `def groups_put_group_feb23_d37(group_id: str, *, id_: str | None = None, name: str | None = None, description: str | None = None, contacts: int | None = None, parent_id: str | None = None, has_subgroups: bool | None = None, hierarchy_level: int | None = None, is_private: bool | None = None, acl: str | None = None, import_date: RFC3339DateTime | None = None, address: ActWebApiModelsAddress1ActWebApiGroupsApi | ActWebApiModelsAddress1ActWebApiGroupsApiDict | None = None, record_manager_id: str | None = None, custom_fields: dict[str, Any] | None = None, created: RFC3339DateTime | None = None, edited: RFC3339DateTime | None = None, edited_by: str | None = None, record_manager: str | None = None, request_options: RequestOptionsOrDict | None = None)`
+- **Signature**: `def groups_put_group_feb23_d37(group_id: str, *, id_: str | None = None, name: str | None = None, description: str | None = None, contacts: int | None = None, parent_id: str | None = None, has_subgroups: bool | None = None, hierarchy_level: int | None = None, is_private: bool | None = None, acl: str | None = None, import_date: RFC3339DateTime | None = None, address: ActWebApiModelsAddressVariantQsmirv | ActWebApiModelsAddressVariantQsmirvDict | None = None, record_manager_id: str | None = None, custom_fields: dict[str, dict[str, Any]] | None = None, created: RFC3339DateTime | None = None, edited: RFC3339DateTime | None = None, edited_by: str | None = None, record_manager: str | None = None, request_options: RequestOptionsOrDict | None = None)`
   - required, positional: `group_id`
 - **Params**: `group_id` — path `groupId` · `id_` — form field `id` · `name` — form field · `description` — form field · `contacts` — form field · `parent_id` — form field `parentID` · `has_subgroups` — form field `hasSubgroups` · `hierarchy_level` — form field `hierarchyLevel` · `is_private` — form field `isPrivate` · `acl` — form field · `import_date` — form field `importDate` · `address` — form field · `record_manager_id` — form field `recordManagerID` · `custom_fields` — form field `customFields` · `created` — form field · `edited` — form field · `edited_by` — form field `editedBy` · `record_manager` — form field `recordManager`
 - **Returns (parsed)**: `ActWebApiModelsGroupsGroup`
@@ -457,8 +457,8 @@ Each `###` block is one operation and assumes `sdk-map.md` is loaded: blocks omi
 
 | Type | Source |
 | --- | --- |
-| `ActWebApiModelsAddress1ActWebApiGroupsApi` | `act/models/act_web_api_models_address1_act_web_api_groups_api.py` |
-| `ActWebApiModelsAddress1ActWebApiGroupsApiDict` | `act/models/act_web_api_models_address1_act_web_api_groups_api.py` |
+| `ActWebApiModelsAddressVariantQsmirv` | `act/models/act_web_api_models_address_variant_qsmirv.py` |
+| `ActWebApiModelsAddressVariantQsmirvDict` | `act/models/act_web_api_models_address_variant_qsmirv.py` |
 | `ActWebApiModelsGroupsGroup` | `act/models/act_web_api_models_groups_group.py` |
 | `GroupsPutGroupFeb23D37ErrorBody` | `act/errors/groups_put_group_feb23_d37_error.py` |
 

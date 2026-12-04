@@ -12,8 +12,8 @@ Each `###` block is one operation and assumes `sdk-map.md` is loaded: blocks omi
 - **Signature**: `def notes_deprecate_disassociate_note_from_contact_a08_a29_ee(id_: str, contact_id: str, *, request_options: RequestOptionsOrDict | None = None)`
   - required, positional: `id_`, `contact_id`
 - **Params**: `id_` — path `id` · `contact_id` — path `contactId`
-- **Returns (parsed)**: `Any`
-- **Returns (raw)**: `ApiResult[Any, NotesDeprecateDisassociateNoteFromContactA08A29EeErrorBody]`
+- **Returns (parsed)**: `dict[str, Any]`
+- **Returns (raw)**: `ApiResult[dict[str, Any], NotesDeprecateDisassociateNoteFromContactA08A29EeErrorBody]`
 - **Error**: `NotesDeprecateDisassociateNoteFromContactA08A29EeErrorBody` — **Case A (typed)**
 - **Error arms**: `RawError` [400, 401, 404, 500, anything unmapped]
 
@@ -27,8 +27,8 @@ Each `###` block is one operation and assumes `sdk-map.md` is loaded: blocks omi
 - **Signature**: `def notes_delete_note_from_contact_285_bfdc0(id_: str, contact_id: str, *, request_options: RequestOptionsOrDict | None = None)`
   - required, positional: `id_`, `contact_id`
 - **Params**: `id_` — path `id` · `contact_id` — path `contactId`
-- **Returns (parsed)**: `Any`
-- **Returns (raw)**: `ApiResult[Any, NotesDeleteNoteFromContact285Bfdc0ErrorBody]`
+- **Returns (parsed)**: `dict[str, Any]`
+- **Returns (raw)**: `ApiResult[dict[str, Any], NotesDeleteNoteFromContact285Bfdc0ErrorBody]`
 - **Error**: `NotesDeleteNoteFromContact285Bfdc0ErrorBody` — **Case A (typed)**
 - **Error arms**: `RawError` [400, 401, 404, 500, anything unmapped]
 
@@ -42,8 +42,8 @@ Each `###` block is one operation and assumes `sdk-map.md` is loaded: blocks omi
 - **Signature**: `def notes_delete_158_a8476(id_: str, *, request_options: RequestOptionsOrDict | None = None)`
   - required, positional: `id_`
 - **Params**: `id_` — path `id`
-- **Returns (parsed)**: `Any`
-- **Returns (raw)**: `ApiResult[Any, NotesDelete158A8476ErrorBody]`
+- **Returns (parsed)**: `dict[str, Any]`
+- **Returns (raw)**: `ApiResult[dict[str, Any], NotesDelete158A8476ErrorBody]`
 - **Error**: `NotesDelete158A8476ErrorBody` — **Case A (typed)**
 - **Error arms**: `RawError` [400, 401, 404, 500, anything unmapped]
 
@@ -57,8 +57,8 @@ Each `###` block is one operation and assumes `sdk-map.md` is loaded: blocks omi
 - **Signature**: `def notes_disassociate_note_from_contact_8_feb308_d(id_: str, contact_id: str, *, request_options: RequestOptionsOrDict | None = None)`
   - required, positional: `id_`, `contact_id`
 - **Params**: `id_` — path `id` · `contact_id` — path `contactId`
-- **Returns (parsed)**: `Any`
-- **Returns (raw)**: `ApiResult[Any, NotesDisassociateNoteFromContact8Feb308DErrorBody]`
+- **Returns (parsed)**: `dict[str, Any]`
+- **Returns (raw)**: `ApiResult[dict[str, Any], NotesDisassociateNoteFromContact8Feb308DErrorBody]`
 - **Error**: `NotesDisassociateNoteFromContact8Feb308DErrorBody` — **Case A (typed)**
 - **Error arms**: `RawError` [400, 401, 404, 500, anything unmapped]
 
@@ -121,7 +121,7 @@ Each `###` block is one operation and assumes `sdk-map.md` is loaded: blocks omi
 ### client.notes.notes_get_by_group_032215_ff
 
 - **Route**: `GET /api/groups/{id}/notes`
-- **Signature**: `def notes_get_by_group_032215_ff(id_: str, *, show_for: ShowFor1OrStr | None = None, format_: FormatOrStr | None = None, request_options: RequestOptionsOrDict | None = None)`
+- **Signature**: `def notes_get_by_group_032215_ff(id_: str, *, show_for: ShowForNotesGetByGroup032215FfOrStr | None = None, format_: FormatOrStr | None = None, request_options: RequestOptionsOrDict | None = None)`
   - required, positional: `id_`
 - **Params**: `id_` — path `id` · `show_for` — query `showFor` · `format_` — query `format`
 - **Returns (parsed)**: `list[ActWebApiModelsNotesNote]`
@@ -131,7 +131,7 @@ Each `###` block is one operation and assumes `sdk-map.md` is loaded: blocks omi
 
 | Type | Source |
 | --- | --- |
-| `ShowFor1OrStr` | `act/models/enums/show_for1.py` |
+| `ShowForNotesGetByGroup032215FfOrStr` | `act/models/enums/show_for_notes_get_by_group032215_ff.py` |
 | `FormatOrStr` | `act/models/enums/format.py` |
 | `ActWebApiModelsNotesNote` | `act/models/act_web_api_models_notes_note.py` |
 | `NotesGetByGroup032215FfErrorBody` | `act/errors/notes_get_by_group032215_ff_error.py` |
@@ -206,7 +206,7 @@ Each `###` block is one operation and assumes `sdk-map.md` is loaded: blocks omi
 ### client.notes.notes_patch_5_f3_a0_f8_f
 
 - **Route**: `PATCH /api/notes/{id}`
-- **Signature**: `def notes_patch_5_f3_a0_f8_f(id_template: str, *, format_: FormatOrStr | None = None, id_: str | None = None, record_manager: str | None = None, record_manager_id: str | None = None, create_user_id: str | None = None, is_private: bool | None = None, note_text: str | None = None, note_type_id: int | None = None, display_date: RFC3339DateTime | None = None, created: RFC3339DateTime | None = None, edited: RFC3339DateTime | None = None, companies: list[ActWebApiModelsCompaniesEmbeddedCompany | ActWebApiModelsCompaniesEmbeddedCompanyDict] | None = None, contacts: list[ActWebApiModelsContactsEmbeddedContact | ActWebApiModelsContactsEmbeddedContactDict] | None = None, groups: list[ActWebApiModelsGroupsEmbeddedGroup | ActWebApiModelsGroupsEmbeddedGroupDict] | None = None, opportunities: list[ActWebApiModelsOpportunitiesEmbeddedOpportunity | ActWebApiModelsOpportunitiesEmbeddedOpportunityDict] | None = None, attachment: ActWebApiModelsAttachmentsAttachment2 | ActWebApiModelsAttachmentsAttachment2Dict | None = None, request_options: RequestOptionsOrDict | None = None)`
+- **Signature**: `def notes_patch_5_f3_a0_f8_f(id_template: str, *, format_: FormatOrStr | None = None, id_: str | None = None, record_manager: str | None = None, record_manager_id: str | None = None, create_user_id: str | None = None, is_private: bool | None = None, note_text: str | None = None, note_type_id: int | None = None, display_date: RFC3339DateTime | None = None, created: RFC3339DateTime | None = None, edited: RFC3339DateTime | None = None, companies: list[ActWebApiModelsCompaniesEmbeddedCompany | ActWebApiModelsCompaniesEmbeddedCompanyDict] | None = None, contacts: list[ActWebApiModelsContactsEmbeddedContact | ActWebApiModelsContactsEmbeddedContactDict] | None = None, groups: list[ActWebApiModelsGroupsEmbeddedGroup | ActWebApiModelsGroupsEmbeddedGroupDict] | None = None, opportunities: list[ActWebApiModelsOpportunitiesEmbeddedOpportunity | ActWebApiModelsOpportunitiesEmbeddedOpportunityDict] | None = None, attachment: ActWebApiModelsAttachmentsAttachmentVariantEvjgva | ActWebApiModelsAttachmentsAttachmentVariantEvjgvaDict | None = None, request_options: RequestOptionsOrDict | None = None)`
   - required, positional: `id_template`
 - **Params**: `id_template` — path `id` · `format_` — query `format` · `id_` — form field `id` · `record_manager` — form field `recordManager` · `record_manager_id` — form field `recordManagerID` · `create_user_id` — form field `createUserID` · `is_private` — form field `isPrivate` · `note_text` — form field `noteText` · `note_type_id` — form field `noteTypeID` · `display_date` — form field `displayDate` · `created` — form field · `edited` — form field · `companies` — form field · `contacts` — form field · `groups` — form field · `opportunities` — form field · `attachment` — form field
 - **Returns (parsed)**: `ActWebApiModelsNotesNote`
@@ -225,15 +225,15 @@ Each `###` block is one operation and assumes `sdk-map.md` is loaded: blocks omi
 | `ActWebApiModelsGroupsEmbeddedGroupDict` | `act/models/act_web_api_models_groups_embedded_group.py` |
 | `ActWebApiModelsOpportunitiesEmbeddedOpportunity` | `act/models/act_web_api_models_opportunities_embedded_opportunity.py` |
 | `ActWebApiModelsOpportunitiesEmbeddedOpportunityDict` | `act/models/act_web_api_models_opportunities_embedded_opportunity.py` |
-| `ActWebApiModelsAttachmentsAttachment2` | `act/models/act_web_api_models_attachments_attachment2.py` |
-| `ActWebApiModelsAttachmentsAttachment2Dict` | `act/models/act_web_api_models_attachments_attachment2.py` |
+| `ActWebApiModelsAttachmentsAttachmentVariantEvjgva` | `act/models/act_web_api_models_attachments_attachment_variant_evjgva.py` |
+| `ActWebApiModelsAttachmentsAttachmentVariantEvjgvaDict` | `act/models/act_web_api_models_attachments_attachment_variant_evjgva.py` |
 | `ActWebApiModelsNotesNote` | `act/models/act_web_api_models_notes_note.py` |
 | `NotesPatch5F3A0F8FErrorBody` | `act/errors/notes_patch5_f3_a0_f8_f_error.py` |
 
 ### client.notes.notes_post_de6_d7616
 
 - **Route**: `POST /api/notes`
-- **Signature**: `def notes_post_de6_d7616(*, format_: FormatOrStr | None = None, id_: str | None = None, record_manager: str | None = None, record_manager_id: str | None = None, create_user_id: str | None = None, is_private: bool | None = None, note_text: str | None = None, note_type_id: int | None = None, display_date: RFC3339DateTime | None = None, created: RFC3339DateTime | None = None, edited: RFC3339DateTime | None = None, companies: list[ActWebApiModelsCompaniesEmbeddedCompany | ActWebApiModelsCompaniesEmbeddedCompanyDict] | None = None, contacts: list[ActWebApiModelsContactsEmbeddedContact | ActWebApiModelsContactsEmbeddedContactDict] | None = None, groups: list[ActWebApiModelsGroupsEmbeddedGroup | ActWebApiModelsGroupsEmbeddedGroupDict] | None = None, opportunities: list[ActWebApiModelsOpportunitiesEmbeddedOpportunity | ActWebApiModelsOpportunitiesEmbeddedOpportunityDict] | None = None, attachment: ActWebApiModelsAttachmentsAttachment2 | ActWebApiModelsAttachmentsAttachment2Dict | None = None, request_options: RequestOptionsOrDict | None = None)`
+- **Signature**: `def notes_post_de6_d7616(*, format_: FormatOrStr | None = None, id_: str | None = None, record_manager: str | None = None, record_manager_id: str | None = None, create_user_id: str | None = None, is_private: bool | None = None, note_text: str | None = None, note_type_id: int | None = None, display_date: RFC3339DateTime | None = None, created: RFC3339DateTime | None = None, edited: RFC3339DateTime | None = None, companies: list[ActWebApiModelsCompaniesEmbeddedCompany | ActWebApiModelsCompaniesEmbeddedCompanyDict] | None = None, contacts: list[ActWebApiModelsContactsEmbeddedContact | ActWebApiModelsContactsEmbeddedContactDict] | None = None, groups: list[ActWebApiModelsGroupsEmbeddedGroup | ActWebApiModelsGroupsEmbeddedGroupDict] | None = None, opportunities: list[ActWebApiModelsOpportunitiesEmbeddedOpportunity | ActWebApiModelsOpportunitiesEmbeddedOpportunityDict] | None = None, attachment: ActWebApiModelsAttachmentsAttachmentVariantEvjgva | ActWebApiModelsAttachmentsAttachmentVariantEvjgvaDict | None = None, request_options: RequestOptionsOrDict | None = None)`
 - **Params**: `format_` — query `format` · `id_` — form field `id` · `record_manager` — form field `recordManager` · `record_manager_id` — form field `recordManagerID` · `create_user_id` — form field `createUserID` · `is_private` — form field `isPrivate` · `note_text` — form field `noteText` · `note_type_id` — form field `noteTypeID` · `display_date` — form field `displayDate` · `created` — form field · `edited` — form field · `companies` — form field · `contacts` — form field · `groups` — form field · `opportunities` — form field · `attachment` — form field
 - **Returns (parsed)**: `ActWebApiModelsNotesNote`
 - **Returns (raw)**: `ApiResult[ActWebApiModelsNotesNote, NotesPostDe6D7616ErrorBody]`
@@ -251,8 +251,8 @@ Each `###` block is one operation and assumes `sdk-map.md` is loaded: blocks omi
 | `ActWebApiModelsGroupsEmbeddedGroupDict` | `act/models/act_web_api_models_groups_embedded_group.py` |
 | `ActWebApiModelsOpportunitiesEmbeddedOpportunity` | `act/models/act_web_api_models_opportunities_embedded_opportunity.py` |
 | `ActWebApiModelsOpportunitiesEmbeddedOpportunityDict` | `act/models/act_web_api_models_opportunities_embedded_opportunity.py` |
-| `ActWebApiModelsAttachmentsAttachment2` | `act/models/act_web_api_models_attachments_attachment2.py` |
-| `ActWebApiModelsAttachmentsAttachment2Dict` | `act/models/act_web_api_models_attachments_attachment2.py` |
+| `ActWebApiModelsAttachmentsAttachmentVariantEvjgva` | `act/models/act_web_api_models_attachments_attachment_variant_evjgva.py` |
+| `ActWebApiModelsAttachmentsAttachmentVariantEvjgvaDict` | `act/models/act_web_api_models_attachments_attachment_variant_evjgva.py` |
 | `ActWebApiModelsNotesNote` | `act/models/act_web_api_models_notes_note.py` |
 | `NotesPostDe6D7616ErrorBody` | `act/errors/notes_post_de6_d7616_error.py` |
 
@@ -275,7 +275,7 @@ Each `###` block is one operation and assumes `sdk-map.md` is loaded: blocks omi
 ### client.notes.notes_put_3281_df1_b
 
 - **Route**: `PUT /api/notes/{id}`
-- **Signature**: `def notes_put_3281_df1_b(id_template: str, *, format_: FormatOrStr | None = None, id_: str | None = None, record_manager: str | None = None, record_manager_id: str | None = None, create_user_id: str | None = None, is_private: bool | None = None, note_text: str | None = None, note_type_id: int | None = None, display_date: RFC3339DateTime | None = None, created: RFC3339DateTime | None = None, edited: RFC3339DateTime | None = None, companies: list[ActWebApiModelsCompaniesEmbeddedCompany | ActWebApiModelsCompaniesEmbeddedCompanyDict] | None = None, contacts: list[ActWebApiModelsContactsEmbeddedContact | ActWebApiModelsContactsEmbeddedContactDict] | None = None, groups: list[ActWebApiModelsGroupsEmbeddedGroup | ActWebApiModelsGroupsEmbeddedGroupDict] | None = None, opportunities: list[ActWebApiModelsOpportunitiesEmbeddedOpportunity | ActWebApiModelsOpportunitiesEmbeddedOpportunityDict] | None = None, attachment: ActWebApiModelsAttachmentsAttachment2 | ActWebApiModelsAttachmentsAttachment2Dict | None = None, request_options: RequestOptionsOrDict | None = None)`
+- **Signature**: `def notes_put_3281_df1_b(id_template: str, *, format_: FormatOrStr | None = None, id_: str | None = None, record_manager: str | None = None, record_manager_id: str | None = None, create_user_id: str | None = None, is_private: bool | None = None, note_text: str | None = None, note_type_id: int | None = None, display_date: RFC3339DateTime | None = None, created: RFC3339DateTime | None = None, edited: RFC3339DateTime | None = None, companies: list[ActWebApiModelsCompaniesEmbeddedCompany | ActWebApiModelsCompaniesEmbeddedCompanyDict] | None = None, contacts: list[ActWebApiModelsContactsEmbeddedContact | ActWebApiModelsContactsEmbeddedContactDict] | None = None, groups: list[ActWebApiModelsGroupsEmbeddedGroup | ActWebApiModelsGroupsEmbeddedGroupDict] | None = None, opportunities: list[ActWebApiModelsOpportunitiesEmbeddedOpportunity | ActWebApiModelsOpportunitiesEmbeddedOpportunityDict] | None = None, attachment: ActWebApiModelsAttachmentsAttachmentVariantEvjgva | ActWebApiModelsAttachmentsAttachmentVariantEvjgvaDict | None = None, request_options: RequestOptionsOrDict | None = None)`
   - required, positional: `id_template`
 - **Params**: `id_template` — path `id` · `format_` — query `format` · `id_` — form field `id` · `record_manager` — form field `recordManager` · `record_manager_id` — form field `recordManagerID` · `create_user_id` — form field `createUserID` · `is_private` — form field `isPrivate` · `note_text` — form field `noteText` · `note_type_id` — form field `noteTypeID` · `display_date` — form field `displayDate` · `created` — form field · `edited` — form field · `companies` — form field · `contacts` — form field · `groups` — form field · `opportunities` — form field · `attachment` — form field
 - **Returns (parsed)**: `ActWebApiModelsNotesNote`
@@ -294,8 +294,8 @@ Each `###` block is one operation and assumes `sdk-map.md` is loaded: blocks omi
 | `ActWebApiModelsGroupsEmbeddedGroupDict` | `act/models/act_web_api_models_groups_embedded_group.py` |
 | `ActWebApiModelsOpportunitiesEmbeddedOpportunity` | `act/models/act_web_api_models_opportunities_embedded_opportunity.py` |
 | `ActWebApiModelsOpportunitiesEmbeddedOpportunityDict` | `act/models/act_web_api_models_opportunities_embedded_opportunity.py` |
-| `ActWebApiModelsAttachmentsAttachment2` | `act/models/act_web_api_models_attachments_attachment2.py` |
-| `ActWebApiModelsAttachmentsAttachment2Dict` | `act/models/act_web_api_models_attachments_attachment2.py` |
+| `ActWebApiModelsAttachmentsAttachmentVariantEvjgva` | `act/models/act_web_api_models_attachments_attachment_variant_evjgva.py` |
+| `ActWebApiModelsAttachmentsAttachmentVariantEvjgvaDict` | `act/models/act_web_api_models_attachments_attachment_variant_evjgva.py` |
 | `ActWebApiModelsNotesNote` | `act/models/act_web_api_models_notes_note.py` |
 | `NotesPut3281Df1BErrorBody` | `act/errors/notes_put3281_df1_b_error.py` |
 

@@ -35,7 +35,9 @@ class Teams:
     def __init__(self, client: RawClient, server: Server) -> None:
         self._with_raw_response = TeamsWithRawResponse(client, server)
 
-    def teams_delete_271736_ca(self, id_: str, *, request_options: RequestOptionsOrDict | None = None) -> Any:
+    def teams_delete_271736_ca(
+        self, id_: str, *, request_options: RequestOptionsOrDict | None = None
+    ) -> dict[str, Any]:
         """Send a ``DELETE`` request.
 
         Args:
@@ -234,7 +236,7 @@ class AsyncTeams:
 
     async def teams_delete_271736_ca(
         self, id_: str, *, request_options: AsyncRequestOptionsOrDict | None = None
-    ) -> Any:
+    ) -> dict[str, Any]:
         """Send a ``DELETE`` request.
 
         Args:
@@ -432,7 +434,7 @@ class AsyncTeams:
 class TeamsWithRawResponse(BaseRawResponse[RawClient, Server]):
     def teams_delete_271736_ca(
         self, id_: str, *, request_options: RequestOptionsOrDict | None = None
-    ) -> ApiResult[Any, TeamsDelete271736CaErrorBody]:
+    ) -> ApiResult[dict[str, Any], TeamsDelete271736CaErrorBody]:
         """Send a ``DELETE`` request.
 
         Args:
@@ -447,7 +449,7 @@ class TeamsWithRawResponse(BaseRawResponse[RawClient, Server]):
             url_template=self._server.default("/api/teams/{id}"),
             path_params=[param[str]("id", id_)],
             headers=[param[UUID]("Idempotency-Key", uuid4())],
-            decoder=json_decoder[Any],
+            decoder=json_decoder[dict[str, Any]],
             error_mapper=teams_delete271736_ca_error_mapper,
             request_options=request_options,
         )
@@ -631,7 +633,7 @@ class TeamsWithRawResponse(BaseRawResponse[RawClient, Server]):
 class AsyncTeamsWithRawResponse(BaseRawResponse[AsyncRawClient, Server]):
     async def teams_delete_271736_ca(
         self, id_: str, *, request_options: AsyncRequestOptionsOrDict | None = None
-    ) -> ApiResult[Any, TeamsDelete271736CaErrorBody]:
+    ) -> ApiResult[dict[str, Any], TeamsDelete271736CaErrorBody]:
         """Send a ``DELETE`` request.
 
         Args:
@@ -646,7 +648,7 @@ class AsyncTeamsWithRawResponse(BaseRawResponse[AsyncRawClient, Server]):
             url_template=self._server.default("/api/teams/{id}"),
             path_params=[param[str]("id", id_)],
             headers=[param[UUID]("Idempotency-Key", uuid4())],
-            decoder=async_json_decoder[Any],
+            decoder=async_json_decoder[dict[str, Any]],
             error_mapper=teams_delete271736_ca_error_mapper,
             request_options=request_options,
         )

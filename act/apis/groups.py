@@ -134,9 +134,9 @@ from ..errors.groups_put_group_feb23_d37_error import (
     GroupsPutGroupFeb23D37ErrorBody,
     groups_put_group_feb23_d37_error_mapper,
 )
-from ..models.act_web_api_models_address1_act_web_api_groups_api import (
-    ActWebApiModelsAddress1ActWebApiGroupsApi,
-    ActWebApiModelsAddress1ActWebApiGroupsApiDict,
+from ..models.act_web_api_models_address_variant_qsmirv import (
+    ActWebApiModelsAddressVariantQsmirv,
+    ActWebApiModelsAddressVariantQsmirvDict,
 )
 from ..models.act_web_api_models_companies_company_act_web_api_groups_api import (
     ActWebApiModelsCompaniesCompanyActWebApiGroupsApi,
@@ -160,7 +160,7 @@ class Groups:
 
     def groups_delete_associated_groups_from_contact_cfef8_edf(
         self, contact_id: str, *, groups: list[str] | None = None, request_options: RequestOptionsOrDict | None = None
-    ) -> Any:
+    ) -> dict[str, Any]:
         """Send a ``DELETE`` request.
 
         Args:
@@ -187,7 +187,7 @@ class Groups:
 
     def groups_delete_associated_groups_from_contact_d64_a54_e1(
         self, contact_id: str, group_id: str, *, request_options: RequestOptionsOrDict | None = None
-    ) -> Any:
+    ) -> dict[str, Any]:
         """Send a ``DELETE`` request.
 
         Args:
@@ -218,7 +218,7 @@ class Groups:
         *,
         groups: list[str] | None = None,
         request_options: RequestOptionsOrDict | None = None,
-    ) -> Any:
+    ) -> dict[str, Any]:
         """Send a ``DELETE`` request.
 
         Args:
@@ -245,7 +245,7 @@ class Groups:
 
     def groups_delete_associated_groups_from_opportunity_678469_a3(
         self, opportunity_id: str, group_id: str, *, request_options: RequestOptionsOrDict | None = None
-    ) -> Any:
+    ) -> dict[str, Any]:
         """Send a ``DELETE`` request.
 
         Args:
@@ -272,7 +272,7 @@ class Groups:
 
     def groups_delete_group_26_d17601(
         self, group_id: str, *, request_options: RequestOptionsOrDict | None = None
-    ) -> Any:
+    ) -> dict[str, Any]:
         """Send a ``DELETE`` request.
 
         Args:
@@ -417,7 +417,7 @@ class Groups:
 
     def groups_get_dynamic_list_criteria_operators_199_db107(
         self, *, request_options: RequestOptionsOrDict | None = None
-    ) -> list[Any]:
+    ) -> list[dict[str, Any]]:
         """Send a ``GET`` request.
 
         Args:
@@ -534,11 +534,9 @@ class Groups:
         is_private: bool | None = None,
         acl: str | None = None,
         import_date: RFC3339DateTime | None = None,
-        address: (
-            ActWebApiModelsAddress1ActWebApiGroupsApi | ActWebApiModelsAddress1ActWebApiGroupsApiDict | None
-        ) = None,
+        address: ActWebApiModelsAddressVariantQsmirv | ActWebApiModelsAddressVariantQsmirvDict | None = None,
         record_manager_id: str | None = None,
-        custom_fields: dict[str, Any] | None = None,
+        custom_fields: dict[str, dict[str, Any]] | None = None,
         created: RFC3339DateTime | None = None,
         edited: RFC3339DateTime | None = None,
         edited_by: str | None = None,
@@ -771,11 +769,9 @@ class Groups:
         is_private: bool | None = None,
         acl: str | None = None,
         import_date: RFC3339DateTime | None = None,
-        address: (
-            ActWebApiModelsAddress1ActWebApiGroupsApi | ActWebApiModelsAddress1ActWebApiGroupsApiDict | None
-        ) = None,
+        address: ActWebApiModelsAddressVariantQsmirv | ActWebApiModelsAddressVariantQsmirvDict | None = None,
         record_manager_id: str | None = None,
-        custom_fields: dict[str, Any] | None = None,
+        custom_fields: dict[str, dict[str, Any]] | None = None,
         created: RFC3339DateTime | None = None,
         edited: RFC3339DateTime | None = None,
         edited_by: str | None = None,
@@ -1029,11 +1025,9 @@ class Groups:
         is_private: bool | None = None,
         acl: str | None = None,
         import_date: RFC3339DateTime | None = None,
-        address: (
-            ActWebApiModelsAddress1ActWebApiGroupsApi | ActWebApiModelsAddress1ActWebApiGroupsApiDict | None
-        ) = None,
+        address: ActWebApiModelsAddressVariantQsmirv | ActWebApiModelsAddressVariantQsmirvDict | None = None,
         record_manager_id: str | None = None,
-        custom_fields: dict[str, Any] | None = None,
+        custom_fields: dict[str, dict[str, Any]] | None = None,
         created: RFC3339DateTime | None = None,
         edited: RFC3339DateTime | None = None,
         edited_by: str | None = None,
@@ -1113,7 +1107,7 @@ class AsyncGroups:
         *,
         groups: list[str] | None = None,
         request_options: AsyncRequestOptionsOrDict | None = None,
-    ) -> Any:
+    ) -> dict[str, Any]:
         """Send a ``DELETE`` request.
 
         Args:
@@ -1140,7 +1134,7 @@ class AsyncGroups:
 
     async def groups_delete_associated_groups_from_contact_d64_a54_e1(
         self, contact_id: str, group_id: str, *, request_options: AsyncRequestOptionsOrDict | None = None
-    ) -> Any:
+    ) -> dict[str, Any]:
         """Send a ``DELETE`` request.
 
         Args:
@@ -1171,7 +1165,7 @@ class AsyncGroups:
         *,
         groups: list[str] | None = None,
         request_options: AsyncRequestOptionsOrDict | None = None,
-    ) -> Any:
+    ) -> dict[str, Any]:
         """Send a ``DELETE`` request.
 
         Args:
@@ -1198,7 +1192,7 @@ class AsyncGroups:
 
     async def groups_delete_associated_groups_from_opportunity_678469_a3(
         self, opportunity_id: str, group_id: str, *, request_options: AsyncRequestOptionsOrDict | None = None
-    ) -> Any:
+    ) -> dict[str, Any]:
         """Send a ``DELETE`` request.
 
         Args:
@@ -1225,7 +1219,7 @@ class AsyncGroups:
 
     async def groups_delete_group_26_d17601(
         self, group_id: str, *, request_options: AsyncRequestOptionsOrDict | None = None
-    ) -> Any:
+    ) -> dict[str, Any]:
         """Send a ``DELETE`` request.
 
         Args:
@@ -1372,7 +1366,7 @@ class AsyncGroups:
 
     async def groups_get_dynamic_list_criteria_operators_199_db107(
         self, *, request_options: AsyncRequestOptionsOrDict | None = None
-    ) -> list[Any]:
+    ) -> list[dict[str, Any]]:
         """Send a ``GET`` request.
 
         Args:
@@ -1493,11 +1487,9 @@ class AsyncGroups:
         is_private: bool | None = None,
         acl: str | None = None,
         import_date: RFC3339DateTime | None = None,
-        address: (
-            ActWebApiModelsAddress1ActWebApiGroupsApi | ActWebApiModelsAddress1ActWebApiGroupsApiDict | None
-        ) = None,
+        address: ActWebApiModelsAddressVariantQsmirv | ActWebApiModelsAddressVariantQsmirvDict | None = None,
         record_manager_id: str | None = None,
-        custom_fields: dict[str, Any] | None = None,
+        custom_fields: dict[str, dict[str, Any]] | None = None,
         created: RFC3339DateTime | None = None,
         edited: RFC3339DateTime | None = None,
         edited_by: str | None = None,
@@ -1730,11 +1722,9 @@ class AsyncGroups:
         is_private: bool | None = None,
         acl: str | None = None,
         import_date: RFC3339DateTime | None = None,
-        address: (
-            ActWebApiModelsAddress1ActWebApiGroupsApi | ActWebApiModelsAddress1ActWebApiGroupsApiDict | None
-        ) = None,
+        address: ActWebApiModelsAddressVariantQsmirv | ActWebApiModelsAddressVariantQsmirvDict | None = None,
         record_manager_id: str | None = None,
-        custom_fields: dict[str, Any] | None = None,
+        custom_fields: dict[str, dict[str, Any]] | None = None,
         created: RFC3339DateTime | None = None,
         edited: RFC3339DateTime | None = None,
         edited_by: str | None = None,
@@ -1992,11 +1982,9 @@ class AsyncGroups:
         is_private: bool | None = None,
         acl: str | None = None,
         import_date: RFC3339DateTime | None = None,
-        address: (
-            ActWebApiModelsAddress1ActWebApiGroupsApi | ActWebApiModelsAddress1ActWebApiGroupsApiDict | None
-        ) = None,
+        address: ActWebApiModelsAddressVariantQsmirv | ActWebApiModelsAddressVariantQsmirvDict | None = None,
         record_manager_id: str | None = None,
-        custom_fields: dict[str, Any] | None = None,
+        custom_fields: dict[str, dict[str, Any]] | None = None,
         created: RFC3339DateTime | None = None,
         edited: RFC3339DateTime | None = None,
         edited_by: str | None = None,
@@ -2069,7 +2057,7 @@ class AsyncGroups:
 class GroupsWithRawResponse(BaseRawResponse[RawClient, Server]):
     def groups_delete_associated_groups_from_contact_cfef8_edf(
         self, contact_id: str, *, groups: list[str] | None = None, request_options: RequestOptionsOrDict | None = None
-    ) -> ApiResult[Any, GroupsDeleteAssociatedGroupsFromContactCfef8EdfErrorBody]:
+    ) -> ApiResult[dict[str, Any], GroupsDeleteAssociatedGroupsFromContactCfef8EdfErrorBody]:
         """Send a ``DELETE`` request.
 
         Args:
@@ -2086,14 +2074,14 @@ class GroupsWithRawResponse(BaseRawResponse[RawClient, Server]):
             path_params=[param[str]("contactId", contact_id)],
             headers=[param[UUID]("Idempotency-Key", uuid4())],
             body=form_body(param[list[str] | None]("groups", groups)),
-            decoder=json_decoder[Any],
+            decoder=json_decoder[dict[str, Any]],
             error_mapper=groups_delete_associated_groups_from_contact_cfef8_edf_error_mapper,
             request_options=request_options,
         )
 
     def groups_delete_associated_groups_from_contact_d64_a54_e1(
         self, contact_id: str, group_id: str, *, request_options: RequestOptionsOrDict | None = None
-    ) -> ApiResult[Any, GroupsDeleteAssociatedGroupsFromContactD64A54E1ErrorBody]:
+    ) -> ApiResult[dict[str, Any], GroupsDeleteAssociatedGroupsFromContactD64A54E1ErrorBody]:
         """Send a ``DELETE`` request.
 
         Args:
@@ -2109,7 +2097,7 @@ class GroupsWithRawResponse(BaseRawResponse[RawClient, Server]):
             url_template=self._server.default("/api/contacts/{contactId}/associated-groups/{groupId}"),
             path_params=[param[str]("contactId", contact_id), param[str]("groupId", group_id)],
             headers=[param[UUID]("Idempotency-Key", uuid4())],
-            decoder=json_decoder[Any],
+            decoder=json_decoder[dict[str, Any]],
             error_mapper=groups_delete_associated_groups_from_contact_d64_a54_e1_error_mapper,
             request_options=request_options,
         )
@@ -2120,7 +2108,7 @@ class GroupsWithRawResponse(BaseRawResponse[RawClient, Server]):
         *,
         groups: list[str] | None = None,
         request_options: RequestOptionsOrDict | None = None,
-    ) -> ApiResult[Any, GroupsDeleteAssociatedGroupsFromOpportunity4A000B6EErrorBody]:
+    ) -> ApiResult[dict[str, Any], GroupsDeleteAssociatedGroupsFromOpportunity4A000B6EErrorBody]:
         """Send a ``DELETE`` request.
 
         Args:
@@ -2137,14 +2125,14 @@ class GroupsWithRawResponse(BaseRawResponse[RawClient, Server]):
             path_params=[param[str]("opportunityId", opportunity_id)],
             headers=[param[UUID]("Idempotency-Key", uuid4())],
             body=form_body(param[list[str] | None]("groups", groups)),
-            decoder=json_decoder[Any],
+            decoder=json_decoder[dict[str, Any]],
             error_mapper=groups_delete_associated_groups_from_opportunity4_a000_b6_e_error_mapper,
             request_options=request_options,
         )
 
     def groups_delete_associated_groups_from_opportunity_678469_a3(
         self, opportunity_id: str, group_id: str, *, request_options: RequestOptionsOrDict | None = None
-    ) -> ApiResult[Any, GroupsDeleteAssociatedGroupsFromOpportunity678469A3ErrorBody]:
+    ) -> ApiResult[dict[str, Any], GroupsDeleteAssociatedGroupsFromOpportunity678469A3ErrorBody]:
         """Send a ``DELETE`` request.
 
         Args:
@@ -2160,14 +2148,14 @@ class GroupsWithRawResponse(BaseRawResponse[RawClient, Server]):
             url_template=self._server.default("/api/opportunities/{opportunityId}/associated-groups/{groupId}"),
             path_params=[param[str]("opportunityId", opportunity_id), param[str]("groupId", group_id)],
             headers=[param[UUID]("Idempotency-Key", uuid4())],
-            decoder=json_decoder[Any],
+            decoder=json_decoder[dict[str, Any]],
             error_mapper=groups_delete_associated_groups_from_opportunity678469_a3_error_mapper,
             request_options=request_options,
         )
 
     def groups_delete_group_26_d17601(
         self, group_id: str, *, request_options: RequestOptionsOrDict | None = None
-    ) -> ApiResult[Any, GroupsDeleteGroup26D17601ErrorBody]:
+    ) -> ApiResult[dict[str, Any], GroupsDeleteGroup26D17601ErrorBody]:
         """Send a ``DELETE`` request.
 
         Args:
@@ -2182,7 +2170,7 @@ class GroupsWithRawResponse(BaseRawResponse[RawClient, Server]):
             url_template=self._server.default("/api/groups/{groupId}"),
             path_params=[param[str]("groupId", group_id)],
             headers=[param[UUID]("Idempotency-Key", uuid4())],
-            decoder=json_decoder[Any],
+            decoder=json_decoder[dict[str, Any]],
             error_mapper=groups_delete_group26_d17601_error_mapper,
             request_options=request_options,
         )
@@ -2295,7 +2283,7 @@ class GroupsWithRawResponse(BaseRawResponse[RawClient, Server]):
 
     def groups_get_dynamic_list_criteria_operators_199_db107(
         self, *, request_options: RequestOptionsOrDict | None = None
-    ) -> ApiResult[list[Any], GroupsGetDynamicListCriteriaOperators199Db107ErrorBody]:
+    ) -> ApiResult[list[dict[str, Any]], GroupsGetDynamicListCriteriaOperators199Db107ErrorBody]:
         """Send a ``GET`` request.
 
         Args:
@@ -2307,7 +2295,7 @@ class GroupsWithRawResponse(BaseRawResponse[RawClient, Server]):
         return self._client.execute(
             http_method="GET",
             url_template=self._server.default("/api/dynamic-list/operators"),
-            decoder=json_decoder[list[Any]],
+            decoder=json_decoder[list[dict[str, Any]]],
             error_mapper=groups_get_dynamic_list_criteria_operators199_db107_error_mapper,
             request_options=request_options,
         )
@@ -2408,11 +2396,9 @@ class GroupsWithRawResponse(BaseRawResponse[RawClient, Server]):
         is_private: bool | None = None,
         acl: str | None = None,
         import_date: RFC3339DateTime | None = None,
-        address: (
-            ActWebApiModelsAddress1ActWebApiGroupsApi | ActWebApiModelsAddress1ActWebApiGroupsApiDict | None
-        ) = None,
+        address: ActWebApiModelsAddressVariantQsmirv | ActWebApiModelsAddressVariantQsmirvDict | None = None,
         record_manager_id: str | None = None,
-        custom_fields: dict[str, Any] | None = None,
+        custom_fields: dict[str, dict[str, Any]] | None = None,
         created: RFC3339DateTime | None = None,
         edited: RFC3339DateTime | None = None,
         edited_by: str | None = None,
@@ -2462,11 +2448,11 @@ class GroupsWithRawResponse(BaseRawResponse[RawClient, Server]):
                 param[bool | None]("isPrivate", is_private),
                 param[str | None]("acl", acl),
                 param[RFC3339DateTime | None]("importDate", import_date),
-                param[ActWebApiModelsAddress1ActWebApiGroupsApi | ActWebApiModelsAddress1ActWebApiGroupsApiDict | None](
+                param[ActWebApiModelsAddressVariantQsmirv | ActWebApiModelsAddressVariantQsmirvDict | None](
                     "address", address
                 ),
                 param[str | None]("recordManagerID", record_manager_id),
-                param[dict[str, Any] | None]("customFields", custom_fields),
+                param[dict[str, dict[str, Any]] | None]("customFields", custom_fields),
                 param[RFC3339DateTime | None]("created", created),
                 param[RFC3339DateTime | None]("edited", edited),
                 param[str | None]("editedBy", edited_by),
@@ -2502,7 +2488,8 @@ class GroupsWithRawResponse(BaseRawResponse[RawClient, Server]):
             http_method="POST",
             url_template=self._server.default("/api/dynamic-list/company-preview"),
             query_params=[
-                param[bool | None]("includePrivate", include_private), param[str | None]("dateFormat", date_format)
+                param[bool | None]("includePrivate", include_private),
+                param[str | None]("dateFormat", date_format),
             ],
             headers=[param[UUID]("Idempotency-Key", uuid4())],
             decoder=json_decoder[list[ActWebApiModelsCompaniesCompanyActWebApiGroupsApi]],
@@ -2569,7 +2556,8 @@ class GroupsWithRawResponse(BaseRawResponse[RawClient, Server]):
             http_method="POST",
             url_template=self._server.default("/api/dynamic-list/group-preview"),
             query_params=[
-                param[bool | None]("includePrivate", include_private), param[str | None]("dateFormat", date_format)
+                param[bool | None]("includePrivate", include_private),
+                param[str | None]("dateFormat", date_format),
             ],
             headers=[param[UUID]("Idempotency-Key", uuid4())],
             decoder=json_decoder[list[ActWebApiModelsGroupsGroup]],
@@ -2601,7 +2589,8 @@ class GroupsWithRawResponse(BaseRawResponse[RawClient, Server]):
             http_method="POST",
             url_template=self._server.default("/api/dynamic-list/opportunity-preview"),
             query_params=[
-                param[bool | None]("includePrivate", include_private), param[str | None]("dateFormat", date_format)
+                param[bool | None]("includePrivate", include_private),
+                param[str | None]("dateFormat", date_format),
             ],
             headers=[param[UUID]("Idempotency-Key", uuid4())],
             decoder=json_decoder[list[ActWebApiModelsOpportunitiesOpportunity]],
@@ -2658,11 +2647,9 @@ class GroupsWithRawResponse(BaseRawResponse[RawClient, Server]):
         is_private: bool | None = None,
         acl: str | None = None,
         import_date: RFC3339DateTime | None = None,
-        address: (
-            ActWebApiModelsAddress1ActWebApiGroupsApi | ActWebApiModelsAddress1ActWebApiGroupsApiDict | None
-        ) = None,
+        address: ActWebApiModelsAddressVariantQsmirv | ActWebApiModelsAddressVariantQsmirvDict | None = None,
         record_manager_id: str | None = None,
-        custom_fields: dict[str, Any] | None = None,
+        custom_fields: dict[str, dict[str, Any]] | None = None,
         created: RFC3339DateTime | None = None,
         edited: RFC3339DateTime | None = None,
         edited_by: str | None = None,
@@ -2710,11 +2697,11 @@ class GroupsWithRawResponse(BaseRawResponse[RawClient, Server]):
                 param[bool | None]("isPrivate", is_private),
                 param[str | None]("acl", acl),
                 param[RFC3339DateTime | None]("importDate", import_date),
-                param[ActWebApiModelsAddress1ActWebApiGroupsApi | ActWebApiModelsAddress1ActWebApiGroupsApiDict | None](
+                param[ActWebApiModelsAddressVariantQsmirv | ActWebApiModelsAddressVariantQsmirvDict | None](
                     "address", address
                 ),
                 param[str | None]("recordManagerID", record_manager_id),
-                param[dict[str, Any] | None]("customFields", custom_fields),
+                param[dict[str, dict[str, Any]] | None]("customFields", custom_fields),
                 param[RFC3339DateTime | None]("created", created),
                 param[RFC3339DateTime | None]("edited", edited),
                 param[str | None]("editedBy", edited_by),
@@ -2912,11 +2899,9 @@ class GroupsWithRawResponse(BaseRawResponse[RawClient, Server]):
         is_private: bool | None = None,
         acl: str | None = None,
         import_date: RFC3339DateTime | None = None,
-        address: (
-            ActWebApiModelsAddress1ActWebApiGroupsApi | ActWebApiModelsAddress1ActWebApiGroupsApiDict | None
-        ) = None,
+        address: ActWebApiModelsAddressVariantQsmirv | ActWebApiModelsAddressVariantQsmirvDict | None = None,
         record_manager_id: str | None = None,
-        custom_fields: dict[str, Any] | None = None,
+        custom_fields: dict[str, dict[str, Any]] | None = None,
         created: RFC3339DateTime | None = None,
         edited: RFC3339DateTime | None = None,
         edited_by: str | None = None,
@@ -2966,11 +2951,11 @@ class GroupsWithRawResponse(BaseRawResponse[RawClient, Server]):
                 param[bool | None]("isPrivate", is_private),
                 param[str | None]("acl", acl),
                 param[RFC3339DateTime | None]("importDate", import_date),
-                param[ActWebApiModelsAddress1ActWebApiGroupsApi | ActWebApiModelsAddress1ActWebApiGroupsApiDict | None](
+                param[ActWebApiModelsAddressVariantQsmirv | ActWebApiModelsAddressVariantQsmirvDict | None](
                     "address", address
                 ),
                 param[str | None]("recordManagerID", record_manager_id),
-                param[dict[str, Any] | None]("customFields", custom_fields),
+                param[dict[str, dict[str, Any]] | None]("customFields", custom_fields),
                 param[RFC3339DateTime | None]("created", created),
                 param[RFC3339DateTime | None]("edited", edited),
                 param[str | None]("editedBy", edited_by),
@@ -2989,7 +2974,7 @@ class AsyncGroupsWithRawResponse(BaseRawResponse[AsyncRawClient, Server]):
         *,
         groups: list[str] | None = None,
         request_options: AsyncRequestOptionsOrDict | None = None,
-    ) -> ApiResult[Any, GroupsDeleteAssociatedGroupsFromContactCfef8EdfErrorBody]:
+    ) -> ApiResult[dict[str, Any], GroupsDeleteAssociatedGroupsFromContactCfef8EdfErrorBody]:
         """Send a ``DELETE`` request.
 
         Args:
@@ -3006,14 +2991,14 @@ class AsyncGroupsWithRawResponse(BaseRawResponse[AsyncRawClient, Server]):
             path_params=[param[str]("contactId", contact_id)],
             headers=[param[UUID]("Idempotency-Key", uuid4())],
             body=form_body(param[list[str] | None]("groups", groups)),
-            decoder=async_json_decoder[Any],
+            decoder=async_json_decoder[dict[str, Any]],
             error_mapper=groups_delete_associated_groups_from_contact_cfef8_edf_error_mapper,
             request_options=request_options,
         )
 
     async def groups_delete_associated_groups_from_contact_d64_a54_e1(
         self, contact_id: str, group_id: str, *, request_options: AsyncRequestOptionsOrDict | None = None
-    ) -> ApiResult[Any, GroupsDeleteAssociatedGroupsFromContactD64A54E1ErrorBody]:
+    ) -> ApiResult[dict[str, Any], GroupsDeleteAssociatedGroupsFromContactD64A54E1ErrorBody]:
         """Send a ``DELETE`` request.
 
         Args:
@@ -3029,7 +3014,7 @@ class AsyncGroupsWithRawResponse(BaseRawResponse[AsyncRawClient, Server]):
             url_template=self._server.default("/api/contacts/{contactId}/associated-groups/{groupId}"),
             path_params=[param[str]("contactId", contact_id), param[str]("groupId", group_id)],
             headers=[param[UUID]("Idempotency-Key", uuid4())],
-            decoder=async_json_decoder[Any],
+            decoder=async_json_decoder[dict[str, Any]],
             error_mapper=groups_delete_associated_groups_from_contact_d64_a54_e1_error_mapper,
             request_options=request_options,
         )
@@ -3040,7 +3025,7 @@ class AsyncGroupsWithRawResponse(BaseRawResponse[AsyncRawClient, Server]):
         *,
         groups: list[str] | None = None,
         request_options: AsyncRequestOptionsOrDict | None = None,
-    ) -> ApiResult[Any, GroupsDeleteAssociatedGroupsFromOpportunity4A000B6EErrorBody]:
+    ) -> ApiResult[dict[str, Any], GroupsDeleteAssociatedGroupsFromOpportunity4A000B6EErrorBody]:
         """Send a ``DELETE`` request.
 
         Args:
@@ -3057,14 +3042,14 @@ class AsyncGroupsWithRawResponse(BaseRawResponse[AsyncRawClient, Server]):
             path_params=[param[str]("opportunityId", opportunity_id)],
             headers=[param[UUID]("Idempotency-Key", uuid4())],
             body=form_body(param[list[str] | None]("groups", groups)),
-            decoder=async_json_decoder[Any],
+            decoder=async_json_decoder[dict[str, Any]],
             error_mapper=groups_delete_associated_groups_from_opportunity4_a000_b6_e_error_mapper,
             request_options=request_options,
         )
 
     async def groups_delete_associated_groups_from_opportunity_678469_a3(
         self, opportunity_id: str, group_id: str, *, request_options: AsyncRequestOptionsOrDict | None = None
-    ) -> ApiResult[Any, GroupsDeleteAssociatedGroupsFromOpportunity678469A3ErrorBody]:
+    ) -> ApiResult[dict[str, Any], GroupsDeleteAssociatedGroupsFromOpportunity678469A3ErrorBody]:
         """Send a ``DELETE`` request.
 
         Args:
@@ -3080,14 +3065,14 @@ class AsyncGroupsWithRawResponse(BaseRawResponse[AsyncRawClient, Server]):
             url_template=self._server.default("/api/opportunities/{opportunityId}/associated-groups/{groupId}"),
             path_params=[param[str]("opportunityId", opportunity_id), param[str]("groupId", group_id)],
             headers=[param[UUID]("Idempotency-Key", uuid4())],
-            decoder=async_json_decoder[Any],
+            decoder=async_json_decoder[dict[str, Any]],
             error_mapper=groups_delete_associated_groups_from_opportunity678469_a3_error_mapper,
             request_options=request_options,
         )
 
     async def groups_delete_group_26_d17601(
         self, group_id: str, *, request_options: AsyncRequestOptionsOrDict | None = None
-    ) -> ApiResult[Any, GroupsDeleteGroup26D17601ErrorBody]:
+    ) -> ApiResult[dict[str, Any], GroupsDeleteGroup26D17601ErrorBody]:
         """Send a ``DELETE`` request.
 
         Args:
@@ -3102,7 +3087,7 @@ class AsyncGroupsWithRawResponse(BaseRawResponse[AsyncRawClient, Server]):
             url_template=self._server.default("/api/groups/{groupId}"),
             path_params=[param[str]("groupId", group_id)],
             headers=[param[UUID]("Idempotency-Key", uuid4())],
-            decoder=async_json_decoder[Any],
+            decoder=async_json_decoder[dict[str, Any]],
             error_mapper=groups_delete_group26_d17601_error_mapper,
             request_options=request_options,
         )
@@ -3215,7 +3200,7 @@ class AsyncGroupsWithRawResponse(BaseRawResponse[AsyncRawClient, Server]):
 
     async def groups_get_dynamic_list_criteria_operators_199_db107(
         self, *, request_options: AsyncRequestOptionsOrDict | None = None
-    ) -> ApiResult[list[Any], GroupsGetDynamicListCriteriaOperators199Db107ErrorBody]:
+    ) -> ApiResult[list[dict[str, Any]], GroupsGetDynamicListCriteriaOperators199Db107ErrorBody]:
         """Send a ``GET`` request.
 
         Args:
@@ -3227,7 +3212,7 @@ class AsyncGroupsWithRawResponse(BaseRawResponse[AsyncRawClient, Server]):
         return await self._client.execute(
             http_method="GET",
             url_template=self._server.default("/api/dynamic-list/operators"),
-            decoder=async_json_decoder[list[Any]],
+            decoder=async_json_decoder[list[dict[str, Any]]],
             error_mapper=groups_get_dynamic_list_criteria_operators199_db107_error_mapper,
             request_options=request_options,
         )
@@ -3328,11 +3313,9 @@ class AsyncGroupsWithRawResponse(BaseRawResponse[AsyncRawClient, Server]):
         is_private: bool | None = None,
         acl: str | None = None,
         import_date: RFC3339DateTime | None = None,
-        address: (
-            ActWebApiModelsAddress1ActWebApiGroupsApi | ActWebApiModelsAddress1ActWebApiGroupsApiDict | None
-        ) = None,
+        address: ActWebApiModelsAddressVariantQsmirv | ActWebApiModelsAddressVariantQsmirvDict | None = None,
         record_manager_id: str | None = None,
-        custom_fields: dict[str, Any] | None = None,
+        custom_fields: dict[str, dict[str, Any]] | None = None,
         created: RFC3339DateTime | None = None,
         edited: RFC3339DateTime | None = None,
         edited_by: str | None = None,
@@ -3382,11 +3365,11 @@ class AsyncGroupsWithRawResponse(BaseRawResponse[AsyncRawClient, Server]):
                 param[bool | None]("isPrivate", is_private),
                 param[str | None]("acl", acl),
                 param[RFC3339DateTime | None]("importDate", import_date),
-                param[ActWebApiModelsAddress1ActWebApiGroupsApi | ActWebApiModelsAddress1ActWebApiGroupsApiDict | None](
+                param[ActWebApiModelsAddressVariantQsmirv | ActWebApiModelsAddressVariantQsmirvDict | None](
                     "address", address
                 ),
                 param[str | None]("recordManagerID", record_manager_id),
-                param[dict[str, Any] | None]("customFields", custom_fields),
+                param[dict[str, dict[str, Any]] | None]("customFields", custom_fields),
                 param[RFC3339DateTime | None]("created", created),
                 param[RFC3339DateTime | None]("edited", edited),
                 param[str | None]("editedBy", edited_by),
@@ -3422,7 +3405,8 @@ class AsyncGroupsWithRawResponse(BaseRawResponse[AsyncRawClient, Server]):
             http_method="POST",
             url_template=self._server.default("/api/dynamic-list/company-preview"),
             query_params=[
-                param[bool | None]("includePrivate", include_private), param[str | None]("dateFormat", date_format)
+                param[bool | None]("includePrivate", include_private),
+                param[str | None]("dateFormat", date_format),
             ],
             headers=[param[UUID]("Idempotency-Key", uuid4())],
             decoder=async_json_decoder[list[ActWebApiModelsCompaniesCompanyActWebApiGroupsApi]],
@@ -3489,7 +3473,8 @@ class AsyncGroupsWithRawResponse(BaseRawResponse[AsyncRawClient, Server]):
             http_method="POST",
             url_template=self._server.default("/api/dynamic-list/group-preview"),
             query_params=[
-                param[bool | None]("includePrivate", include_private), param[str | None]("dateFormat", date_format)
+                param[bool | None]("includePrivate", include_private),
+                param[str | None]("dateFormat", date_format),
             ],
             headers=[param[UUID]("Idempotency-Key", uuid4())],
             decoder=async_json_decoder[list[ActWebApiModelsGroupsGroup]],
@@ -3521,7 +3506,8 @@ class AsyncGroupsWithRawResponse(BaseRawResponse[AsyncRawClient, Server]):
             http_method="POST",
             url_template=self._server.default("/api/dynamic-list/opportunity-preview"),
             query_params=[
-                param[bool | None]("includePrivate", include_private), param[str | None]("dateFormat", date_format)
+                param[bool | None]("includePrivate", include_private),
+                param[str | None]("dateFormat", date_format),
             ],
             headers=[param[UUID]("Idempotency-Key", uuid4())],
             decoder=async_json_decoder[list[ActWebApiModelsOpportunitiesOpportunity]],
@@ -3578,11 +3564,9 @@ class AsyncGroupsWithRawResponse(BaseRawResponse[AsyncRawClient, Server]):
         is_private: bool | None = None,
         acl: str | None = None,
         import_date: RFC3339DateTime | None = None,
-        address: (
-            ActWebApiModelsAddress1ActWebApiGroupsApi | ActWebApiModelsAddress1ActWebApiGroupsApiDict | None
-        ) = None,
+        address: ActWebApiModelsAddressVariantQsmirv | ActWebApiModelsAddressVariantQsmirvDict | None = None,
         record_manager_id: str | None = None,
-        custom_fields: dict[str, Any] | None = None,
+        custom_fields: dict[str, dict[str, Any]] | None = None,
         created: RFC3339DateTime | None = None,
         edited: RFC3339DateTime | None = None,
         edited_by: str | None = None,
@@ -3630,11 +3614,11 @@ class AsyncGroupsWithRawResponse(BaseRawResponse[AsyncRawClient, Server]):
                 param[bool | None]("isPrivate", is_private),
                 param[str | None]("acl", acl),
                 param[RFC3339DateTime | None]("importDate", import_date),
-                param[ActWebApiModelsAddress1ActWebApiGroupsApi | ActWebApiModelsAddress1ActWebApiGroupsApiDict | None](
+                param[ActWebApiModelsAddressVariantQsmirv | ActWebApiModelsAddressVariantQsmirvDict | None](
                     "address", address
                 ),
                 param[str | None]("recordManagerID", record_manager_id),
-                param[dict[str, Any] | None]("customFields", custom_fields),
+                param[dict[str, dict[str, Any]] | None]("customFields", custom_fields),
                 param[RFC3339DateTime | None]("created", created),
                 param[RFC3339DateTime | None]("edited", edited),
                 param[str | None]("editedBy", edited_by),
@@ -3836,11 +3820,9 @@ class AsyncGroupsWithRawResponse(BaseRawResponse[AsyncRawClient, Server]):
         is_private: bool | None = None,
         acl: str | None = None,
         import_date: RFC3339DateTime | None = None,
-        address: (
-            ActWebApiModelsAddress1ActWebApiGroupsApi | ActWebApiModelsAddress1ActWebApiGroupsApiDict | None
-        ) = None,
+        address: ActWebApiModelsAddressVariantQsmirv | ActWebApiModelsAddressVariantQsmirvDict | None = None,
         record_manager_id: str | None = None,
-        custom_fields: dict[str, Any] | None = None,
+        custom_fields: dict[str, dict[str, Any]] | None = None,
         created: RFC3339DateTime | None = None,
         edited: RFC3339DateTime | None = None,
         edited_by: str | None = None,
@@ -3890,11 +3872,11 @@ class AsyncGroupsWithRawResponse(BaseRawResponse[AsyncRawClient, Server]):
                 param[bool | None]("isPrivate", is_private),
                 param[str | None]("acl", acl),
                 param[RFC3339DateTime | None]("importDate", import_date),
-                param[ActWebApiModelsAddress1ActWebApiGroupsApi | ActWebApiModelsAddress1ActWebApiGroupsApiDict | None](
+                param[ActWebApiModelsAddressVariantQsmirv | ActWebApiModelsAddressVariantQsmirvDict | None](
                     "address", address
                 ),
                 param[str | None]("recordManagerID", record_manager_id),
-                param[dict[str, Any] | None]("customFields", custom_fields),
+                param[dict[str, dict[str, Any]] | None]("customFields", custom_fields),
                 param[RFC3339DateTime | None]("created", created),
                 param[RFC3339DateTime | None]("edited", edited),
                 param[str | None]("editedBy", edited_by),

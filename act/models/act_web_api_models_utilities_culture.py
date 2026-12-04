@@ -4,9 +4,9 @@ from pydantic import Field
 from typing_extensions import NotRequired, TypedDict
 
 from ..core import UNSET, Optional, SdkBaseModel
-from .act_web_api_models_utilities_date_format1 import (
-    ActWebApiModelsUtilitiesDateFormat1,
-    ActWebApiModelsUtilitiesDateFormat1Dict,
+from .act_web_api_models_utilities_date_format_act_web_api_models_utilities_culture import (
+    ActWebApiModelsUtilitiesDateFormatActWebApiModelsUtilitiesCulture,
+    ActWebApiModelsUtilitiesDateFormatActWebApiModelsUtilitiesCultureDict,
 )
 
 
@@ -29,7 +29,9 @@ class ActWebApiModelsUtilitiesCulture(SdkBaseModel):
     two_letter_iso_language_name: Optional[str] = Field(default=UNSET, alias="twoLetterISOLanguageName")
     """Gets the ISO 639-1 two-letter code for the language of the current System.Globalization.CultureInfo."""
 
-    date_time_format: Optional[ActWebApiModelsUtilitiesDateFormat1] = Field(default=UNSET, alias="dateTimeFormat")
+    date_time_format: Optional[ActWebApiModelsUtilitiesDateFormatActWebApiModelsUtilitiesCulture] = Field(
+        default=UNSET, alias="dateTimeFormat"
+    )
     """The Culture"""
 
 
@@ -39,4 +41,4 @@ class ActWebApiModelsUtilitiesCultureDict(TypedDict):
     native_name: NotRequired[str]
     three_letter_iso_language_name: NotRequired[str]
     two_letter_iso_language_name: NotRequired[str]
-    date_time_format: NotRequired[ActWebApiModelsUtilitiesDateFormat1Dict]
+    date_time_format: NotRequired[ActWebApiModelsUtilitiesDateFormatActWebApiModelsUtilitiesCultureDict]

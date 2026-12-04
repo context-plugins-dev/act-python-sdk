@@ -71,7 +71,7 @@ class Configurations:
 
     def configurations_delete_analytic_configuration_insight_view_definitions_49_fef34_f(
         self, *, request_options: RequestOptionsOrDict | None = None
-    ) -> Any:
+    ) -> dict[str, Any]:
         """Send a ``DELETE`` request.
 
         Args:
@@ -95,7 +95,7 @@ class Configurations:
 
     def configurations_delete_analytic_configuration_my_act_view_definitions_09_b0834_e(
         self, *, request_options: RequestOptionsOrDict | None = None
-    ) -> Any:
+    ) -> dict[str, Any]:
         """Send a ``DELETE`` request.
 
         Args:
@@ -220,7 +220,7 @@ class Configurations:
         user_id: str | None = None,
         definition: str | None = None,
         request_options: RequestOptionsOrDict | None = None,
-    ) -> Any:
+    ) -> dict[str, Any]:
         """Send a ``PUT`` request.
 
         Args:
@@ -251,7 +251,7 @@ class Configurations:
         user_id: str | None = None,
         definition: str | None = None,
         request_options: RequestOptionsOrDict | None = None,
-    ) -> Any:
+    ) -> dict[str, Any]:
         """Send a ``PUT`` request.
 
         Args:
@@ -282,7 +282,7 @@ class Configurations:
         user_id: str | None = None,
         definition: str | None = None,
         request_options: RequestOptionsOrDict | None = None,
-    ) -> Any:
+    ) -> dict[str, Any]:
         """Send a ``PUT`` request.
 
         Args:
@@ -312,7 +312,7 @@ class Configurations:
         user_id: str | None = None,
         settings_definition: str | None = None,
         request_options: RequestOptionsOrDict | None = None,
-    ) -> Any:
+    ) -> dict[str, Any]:
         """Send a ``PUT`` request.
 
         Args:
@@ -347,7 +347,7 @@ class AsyncConfigurations:
 
     async def configurations_delete_analytic_configuration_insight_view_definitions_49_fef34_f(
         self, *, request_options: AsyncRequestOptionsOrDict | None = None
-    ) -> Any:
+    ) -> dict[str, Any]:
         """Send a ``DELETE`` request.
 
         Args:
@@ -371,7 +371,7 @@ class AsyncConfigurations:
 
     async def configurations_delete_analytic_configuration_my_act_view_definitions_09_b0834_e(
         self, *, request_options: AsyncRequestOptionsOrDict | None = None
-    ) -> Any:
+    ) -> dict[str, Any]:
         """Send a ``DELETE`` request.
 
         Args:
@@ -496,7 +496,7 @@ class AsyncConfigurations:
         user_id: str | None = None,
         definition: str | None = None,
         request_options: AsyncRequestOptionsOrDict | None = None,
-    ) -> Any:
+    ) -> dict[str, Any]:
         """Send a ``PUT`` request.
 
         Args:
@@ -527,7 +527,7 @@ class AsyncConfigurations:
         user_id: str | None = None,
         definition: str | None = None,
         request_options: AsyncRequestOptionsOrDict | None = None,
-    ) -> Any:
+    ) -> dict[str, Any]:
         """Send a ``PUT`` request.
 
         Args:
@@ -558,7 +558,7 @@ class AsyncConfigurations:
         user_id: str | None = None,
         definition: str | None = None,
         request_options: AsyncRequestOptionsOrDict | None = None,
-    ) -> Any:
+    ) -> dict[str, Any]:
         """Send a ``PUT`` request.
 
         Args:
@@ -588,7 +588,7 @@ class AsyncConfigurations:
         user_id: str | None = None,
         settings_definition: str | None = None,
         request_options: AsyncRequestOptionsOrDict | None = None,
-    ) -> Any:
+    ) -> dict[str, Any]:
         """Send a ``PUT`` request.
 
         Args:
@@ -620,7 +620,7 @@ class AsyncConfigurations:
 class ConfigurationsWithRawResponse(BaseRawResponse[RawClient, Server]):
     def configurations_delete_analytic_configuration_insight_view_definitions_49_fef34_f(
         self, *, request_options: RequestOptionsOrDict | None = None
-    ) -> ApiResult[Any, ConfigurationsDeleteAnalyticConfigurationInsightViewDefinitions49Fef34FErrorBody]:
+    ) -> ApiResult[dict[str, Any], ConfigurationsDeleteAnalyticConfigurationInsightViewDefinitions49Fef34FErrorBody]:
         """Send a ``DELETE`` request.
 
         Args:
@@ -633,14 +633,14 @@ class ConfigurationsWithRawResponse(BaseRawResponse[RawClient, Server]):
             http_method="DELETE",
             url_template=self._server.default("/api/analytics/definitions/insight-views"),
             headers=[param[UUID]("Idempotency-Key", uuid4())],
-            decoder=json_decoder[Any],
+            decoder=json_decoder[dict[str, Any]],
             error_mapper=configurations_delete_analytic_configuration_insight_view_definitions49_fef34_f_error_mapper,
             request_options=request_options,
         )
 
     def configurations_delete_analytic_configuration_my_act_view_definitions_09_b0834_e(
         self, *, request_options: RequestOptionsOrDict | None = None
-    ) -> ApiResult[Any, ConfigurationsDeleteAnalyticConfigurationMyActViewDefinitions09B0834EErrorBody]:
+    ) -> ApiResult[dict[str, Any], ConfigurationsDeleteAnalyticConfigurationMyActViewDefinitions09B0834EErrorBody]:
         """Send a ``DELETE`` request.
 
         Args:
@@ -653,7 +653,7 @@ class ConfigurationsWithRawResponse(BaseRawResponse[RawClient, Server]):
             http_method="DELETE",
             url_template=self._server.default("/api/analytics/definitions/myact-views"),
             headers=[param[UUID]("Idempotency-Key", uuid4())],
-            decoder=json_decoder[Any],
+            decoder=json_decoder[dict[str, Any]],
             error_mapper=configurations_delete_analytic_configuration_my_act_view_definitions09_b0834_e_error_mapper,
             request_options=request_options,
         )
@@ -754,7 +754,7 @@ class ConfigurationsWithRawResponse(BaseRawResponse[RawClient, Server]):
         user_id: str | None = None,
         definition: str | None = None,
         request_options: RequestOptionsOrDict | None = None,
-    ) -> ApiResult[Any, ConfigurationsPutAnalyticConfigurationInsightViewDefinitionsD6450485ErrorBody]:
+    ) -> ApiResult[dict[str, Any], ConfigurationsPutAnalyticConfigurationInsightViewDefinitionsD6450485ErrorBody]:
         """Send a ``PUT`` request.
 
         Args:
@@ -770,7 +770,7 @@ class ConfigurationsWithRawResponse(BaseRawResponse[RawClient, Server]):
             url_template=self._server.default("/api/analytics/definitions/insight-views"),
             headers=[param[UUID]("Idempotency-Key", uuid4())],
             body=form_body(param[str | None]("userId", user_id), param[str | None]("definition", definition)),
-            decoder=json_decoder[Any],
+            decoder=json_decoder[dict[str, Any]],
             error_mapper=configurations_put_analytic_configuration_insight_view_definitions_d6450485_error_mapper,
             request_options=request_options,
         )
@@ -782,7 +782,7 @@ class ConfigurationsWithRawResponse(BaseRawResponse[RawClient, Server]):
         user_id: str | None = None,
         definition: str | None = None,
         request_options: RequestOptionsOrDict | None = None,
-    ) -> ApiResult[Any, ConfigurationsPutAnalyticConfigurationKpiViewDefinitions7F2F92D8ErrorBody]:
+    ) -> ApiResult[dict[str, Any], ConfigurationsPutAnalyticConfigurationKpiViewDefinitions7F2F92D8ErrorBody]:
         """Send a ``PUT`` request.
 
         Args:
@@ -800,7 +800,7 @@ class ConfigurationsWithRawResponse(BaseRawResponse[RawClient, Server]):
             path_params=[param[str]("name", name)],
             headers=[param[UUID]("Idempotency-Key", uuid4())],
             body=form_body(param[str | None]("userId", user_id), param[str | None]("definition", definition)),
-            decoder=json_decoder[Any],
+            decoder=json_decoder[dict[str, Any]],
             error_mapper=configurations_put_analytic_configuration_kpi_view_definitions7_f2_f92_d8_error_mapper,
             request_options=request_options,
         )
@@ -811,7 +811,7 @@ class ConfigurationsWithRawResponse(BaseRawResponse[RawClient, Server]):
         user_id: str | None = None,
         definition: str | None = None,
         request_options: RequestOptionsOrDict | None = None,
-    ) -> ApiResult[Any, ConfigurationsPutAnalyticConfigurationMyActViewDefinitions63Cd19DcErrorBody]:
+    ) -> ApiResult[dict[str, Any], ConfigurationsPutAnalyticConfigurationMyActViewDefinitions63Cd19DcErrorBody]:
         """Send a ``PUT`` request.
 
         Args:
@@ -827,7 +827,7 @@ class ConfigurationsWithRawResponse(BaseRawResponse[RawClient, Server]):
             url_template=self._server.default("/api/analytics/definitions/myact-views"),
             headers=[param[UUID]("Idempotency-Key", uuid4())],
             body=form_body(param[str | None]("userId", user_id), param[str | None]("definition", definition)),
-            decoder=json_decoder[Any],
+            decoder=json_decoder[dict[str, Any]],
             error_mapper=configurations_put_analytic_configuration_my_act_view_definitions63_cd19_dc_error_mapper,
             request_options=request_options,
         )
@@ -838,7 +838,9 @@ class ConfigurationsWithRawResponse(BaseRawResponse[RawClient, Server]):
         user_id: str | None = None,
         settings_definition: str | None = None,
         request_options: RequestOptionsOrDict | None = None,
-    ) -> ApiResult[Any, ConfigurationsPutAnalyticConfigurationOpportunityPipelineViewSettings6B0Fe79AErrorBody]:
+    ) -> ApiResult[
+        dict[str, Any], ConfigurationsPutAnalyticConfigurationOpportunityPipelineViewSettings6B0Fe79AErrorBody
+    ]:
         """Send a ``PUT`` request.
 
         Args:
@@ -856,7 +858,7 @@ class ConfigurationsWithRawResponse(BaseRawResponse[RawClient, Server]):
             body=form_body(
                 param[str | None]("userId", user_id), param[str | None]("settingsDefinition", settings_definition)
             ),
-            decoder=json_decoder[Any],
+            decoder=json_decoder[dict[str, Any]],
             error_mapper=configurations_put_analytic_configuration_opportunity_pipeline_view_settings6_b0_fe79_a_error_mapper,
             request_options=request_options,
         )
@@ -865,7 +867,7 @@ class ConfigurationsWithRawResponse(BaseRawResponse[RawClient, Server]):
 class AsyncConfigurationsWithRawResponse(BaseRawResponse[AsyncRawClient, Server]):
     async def configurations_delete_analytic_configuration_insight_view_definitions_49_fef34_f(
         self, *, request_options: AsyncRequestOptionsOrDict | None = None
-    ) -> ApiResult[Any, ConfigurationsDeleteAnalyticConfigurationInsightViewDefinitions49Fef34FErrorBody]:
+    ) -> ApiResult[dict[str, Any], ConfigurationsDeleteAnalyticConfigurationInsightViewDefinitions49Fef34FErrorBody]:
         """Send a ``DELETE`` request.
 
         Args:
@@ -878,14 +880,14 @@ class AsyncConfigurationsWithRawResponse(BaseRawResponse[AsyncRawClient, Server]
             http_method="DELETE",
             url_template=self._server.default("/api/analytics/definitions/insight-views"),
             headers=[param[UUID]("Idempotency-Key", uuid4())],
-            decoder=async_json_decoder[Any],
+            decoder=async_json_decoder[dict[str, Any]],
             error_mapper=configurations_delete_analytic_configuration_insight_view_definitions49_fef34_f_error_mapper,
             request_options=request_options,
         )
 
     async def configurations_delete_analytic_configuration_my_act_view_definitions_09_b0834_e(
         self, *, request_options: AsyncRequestOptionsOrDict | None = None
-    ) -> ApiResult[Any, ConfigurationsDeleteAnalyticConfigurationMyActViewDefinitions09B0834EErrorBody]:
+    ) -> ApiResult[dict[str, Any], ConfigurationsDeleteAnalyticConfigurationMyActViewDefinitions09B0834EErrorBody]:
         """Send a ``DELETE`` request.
 
         Args:
@@ -898,7 +900,7 @@ class AsyncConfigurationsWithRawResponse(BaseRawResponse[AsyncRawClient, Server]
             http_method="DELETE",
             url_template=self._server.default("/api/analytics/definitions/myact-views"),
             headers=[param[UUID]("Idempotency-Key", uuid4())],
-            decoder=async_json_decoder[Any],
+            decoder=async_json_decoder[dict[str, Any]],
             error_mapper=configurations_delete_analytic_configuration_my_act_view_definitions09_b0834_e_error_mapper,
             request_options=request_options,
         )
@@ -999,7 +1001,7 @@ class AsyncConfigurationsWithRawResponse(BaseRawResponse[AsyncRawClient, Server]
         user_id: str | None = None,
         definition: str | None = None,
         request_options: AsyncRequestOptionsOrDict | None = None,
-    ) -> ApiResult[Any, ConfigurationsPutAnalyticConfigurationInsightViewDefinitionsD6450485ErrorBody]:
+    ) -> ApiResult[dict[str, Any], ConfigurationsPutAnalyticConfigurationInsightViewDefinitionsD6450485ErrorBody]:
         """Send a ``PUT`` request.
 
         Args:
@@ -1015,7 +1017,7 @@ class AsyncConfigurationsWithRawResponse(BaseRawResponse[AsyncRawClient, Server]
             url_template=self._server.default("/api/analytics/definitions/insight-views"),
             headers=[param[UUID]("Idempotency-Key", uuid4())],
             body=form_body(param[str | None]("userId", user_id), param[str | None]("definition", definition)),
-            decoder=async_json_decoder[Any],
+            decoder=async_json_decoder[dict[str, Any]],
             error_mapper=configurations_put_analytic_configuration_insight_view_definitions_d6450485_error_mapper,
             request_options=request_options,
         )
@@ -1027,7 +1029,7 @@ class AsyncConfigurationsWithRawResponse(BaseRawResponse[AsyncRawClient, Server]
         user_id: str | None = None,
         definition: str | None = None,
         request_options: AsyncRequestOptionsOrDict | None = None,
-    ) -> ApiResult[Any, ConfigurationsPutAnalyticConfigurationKpiViewDefinitions7F2F92D8ErrorBody]:
+    ) -> ApiResult[dict[str, Any], ConfigurationsPutAnalyticConfigurationKpiViewDefinitions7F2F92D8ErrorBody]:
         """Send a ``PUT`` request.
 
         Args:
@@ -1045,7 +1047,7 @@ class AsyncConfigurationsWithRawResponse(BaseRawResponse[AsyncRawClient, Server]
             path_params=[param[str]("name", name)],
             headers=[param[UUID]("Idempotency-Key", uuid4())],
             body=form_body(param[str | None]("userId", user_id), param[str | None]("definition", definition)),
-            decoder=async_json_decoder[Any],
+            decoder=async_json_decoder[dict[str, Any]],
             error_mapper=configurations_put_analytic_configuration_kpi_view_definitions7_f2_f92_d8_error_mapper,
             request_options=request_options,
         )
@@ -1056,7 +1058,7 @@ class AsyncConfigurationsWithRawResponse(BaseRawResponse[AsyncRawClient, Server]
         user_id: str | None = None,
         definition: str | None = None,
         request_options: AsyncRequestOptionsOrDict | None = None,
-    ) -> ApiResult[Any, ConfigurationsPutAnalyticConfigurationMyActViewDefinitions63Cd19DcErrorBody]:
+    ) -> ApiResult[dict[str, Any], ConfigurationsPutAnalyticConfigurationMyActViewDefinitions63Cd19DcErrorBody]:
         """Send a ``PUT`` request.
 
         Args:
@@ -1072,7 +1074,7 @@ class AsyncConfigurationsWithRawResponse(BaseRawResponse[AsyncRawClient, Server]
             url_template=self._server.default("/api/analytics/definitions/myact-views"),
             headers=[param[UUID]("Idempotency-Key", uuid4())],
             body=form_body(param[str | None]("userId", user_id), param[str | None]("definition", definition)),
-            decoder=async_json_decoder[Any],
+            decoder=async_json_decoder[dict[str, Any]],
             error_mapper=configurations_put_analytic_configuration_my_act_view_definitions63_cd19_dc_error_mapper,
             request_options=request_options,
         )
@@ -1083,7 +1085,9 @@ class AsyncConfigurationsWithRawResponse(BaseRawResponse[AsyncRawClient, Server]
         user_id: str | None = None,
         settings_definition: str | None = None,
         request_options: AsyncRequestOptionsOrDict | None = None,
-    ) -> ApiResult[Any, ConfigurationsPutAnalyticConfigurationOpportunityPipelineViewSettings6B0Fe79AErrorBody]:
+    ) -> ApiResult[
+        dict[str, Any], ConfigurationsPutAnalyticConfigurationOpportunityPipelineViewSettings6B0Fe79AErrorBody
+    ]:
         """Send a ``PUT`` request.
 
         Args:
@@ -1101,7 +1105,7 @@ class AsyncConfigurationsWithRawResponse(BaseRawResponse[AsyncRawClient, Server]
             body=form_body(
                 param[str | None]("userId", user_id), param[str | None]("settingsDefinition", settings_definition)
             ),
-            decoder=async_json_decoder[Any],
+            decoder=async_json_decoder[dict[str, Any]],
             error_mapper=configurations_put_analytic_configuration_opportunity_pipeline_view_settings6_b0_fe79_a_error_mapper,
             request_options=request_options,
         )

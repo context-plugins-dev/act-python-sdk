@@ -12,8 +12,8 @@ Each `###` block is one operation and assumes `sdk-map.md` is loaded: blocks omi
 - **Signature**: `def users_delete_analytic_configuration_view_definitions_bde9_ad07(id_: str, *, request_options: RequestOptionsOrDict | None = None)`
   - required, positional: `id_`
 - **Params**: `id_` — path `id`
-- **Returns (parsed)**: `Any`
-- **Returns (raw)**: `ApiResult[Any, UsersDeleteAnalyticConfigurationViewDefinitionsBde9Ad07ErrorBody]`
+- **Returns (parsed)**: `dict[str, Any]`
+- **Returns (raw)**: `ApiResult[dict[str, Any], UsersDeleteAnalyticConfigurationViewDefinitionsBde9Ad07ErrorBody]`
 - **Error**: `UsersDeleteAnalyticConfigurationViewDefinitionsBde9Ad07ErrorBody` — **Case A (typed)**
 - **Error arms**: `RawError` [400, 401, 500, anything unmapped]
 
@@ -27,8 +27,8 @@ Each `###` block is one operation and assumes `sdk-map.md` is loaded: blocks omi
 - **Signature**: `def users_delete_and_contact_6643_f4_aa(id_: str, *, request_options: RequestOptionsOrDict | None = None)`
   - required, positional: `id_`
 - **Params**: `id_` — path `id`
-- **Returns (parsed)**: `Any`
-- **Returns (raw)**: `ApiResult[Any, UsersDeleteAndContact6643F4AaErrorBody]`
+- **Returns (parsed)**: `dict[str, Any]`
+- **Returns (raw)**: `ApiResult[dict[str, Any], UsersDeleteAndContact6643F4AaErrorBody]`
 - **Error**: `UsersDeleteAndContact6643F4AaErrorBody` — **Case A (typed)**
 - **Error arms**: `RawError` [400, 401, 404, 500, anything unmapped]
 
@@ -42,8 +42,8 @@ Each `###` block is one operation and assumes `sdk-map.md` is loaded: blocks omi
 - **Signature**: `def users_delete_3_c7_f08_ed(id_: str, *, reassign_to: str | None = None, remove_contact: bool | None = None, request_options: RequestOptionsOrDict | None = None)`
   - required, positional: `id_`
 - **Params**: `id_` — path `id` · `reassign_to` — query `reassignTo` · `remove_contact` — query `removeContact`
-- **Returns (parsed)**: `Any`
-- **Returns (raw)**: `ApiResult[Any, UsersDelete3C7F08EdErrorBody]`
+- **Returns (parsed)**: `dict[str, Any]`
+- **Returns (raw)**: `ApiResult[dict[str, Any], UsersDelete3C7F08EdErrorBody]`
 - **Error**: `UsersDelete3C7F08EdErrorBody` — **Case A (typed)**
 - **Error arms**: `RawError` [400, 401, 404, 500, anything unmapped]
 
@@ -242,8 +242,8 @@ Each `###` block is one operation and assumes `sdk-map.md` is loaded: blocks omi
 - **Signature**: `def users_put_analytic_configuration_view_definitions_676_a59_fa(id_: str, *, user_id: str | None = None, definition: str | None = None, request_options: RequestOptionsOrDict | None = None)`
   - required, positional: `id_`
 - **Params**: `id_` — path `id` · `user_id` — form field `userId` · `definition` — form field
-- **Returns (parsed)**: `Any`
-- **Returns (raw)**: `ApiResult[Any, UsersPutAnalyticConfigurationViewDefinitions676A59FaErrorBody]`
+- **Returns (parsed)**: `dict[str, Any]`
+- **Returns (raw)**: `ApiResult[dict[str, Any], UsersPutAnalyticConfigurationViewDefinitions676A59FaErrorBody]`
 - **Error**: `UsersPutAnalyticConfigurationViewDefinitions676A59FaErrorBody` — **Case A (typed)**
 - **Error arms**: `RawError` [400, 401, 500, anything unmapped]
 
@@ -257,8 +257,8 @@ Each `###` block is one operation and assumes `sdk-map.md` is loaded: blocks omi
 - **Signature**: `def users_put_opportunity_pipeline_view_settings_cb26_e079(user_id_template: str, *, user_id: str | None = None, settings_definition: str | None = None, request_options: RequestOptionsOrDict | None = None)`
   - required, positional: `user_id_template`
 - **Params**: `user_id_template` — path `userId` · `user_id` — form field `userId` · `settings_definition` — form field `settingsDefinition`
-- **Returns (parsed)**: `Any`
-- **Returns (raw)**: `ApiResult[Any, UsersPutOpportunityPipelineViewSettingsCb26E079ErrorBody]`
+- **Returns (parsed)**: `dict[str, Any]`
+- **Returns (raw)**: `ApiResult[dict[str, Any], UsersPutOpportunityPipelineViewSettingsCb26E079ErrorBody]`
 - **Error**: `UsersPutOpportunityPipelineViewSettingsCb26E079ErrorBody` — **Case A (typed)**
 - **Error arms**: `RawError` [400, 401, 500, anything unmapped]
 

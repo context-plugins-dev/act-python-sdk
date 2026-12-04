@@ -65,7 +65,9 @@ class TaskTypes:
     def __init__(self, client: RawClient, server: Server) -> None:
         self._with_raw_response = TaskTypesWithRawResponse(client, server)
 
-    def task_types_delete_aa10_e002(self, id_: int, *, request_options: RequestOptionsOrDict | None = None) -> Any:
+    def task_types_delete_aa10_e002(
+        self, id_: int, *, request_options: RequestOptionsOrDict | None = None
+    ) -> dict[str, Any]:
         """Send a ``DELETE`` request.
 
         Args:
@@ -369,7 +371,7 @@ class AsyncTaskTypes:
 
     async def task_types_delete_aa10_e002(
         self, id_: int, *, request_options: AsyncRequestOptionsOrDict | None = None
-    ) -> Any:
+    ) -> dict[str, Any]:
         """Send a ``DELETE`` request.
 
         Args:
@@ -672,7 +674,7 @@ class AsyncTaskTypes:
 class TaskTypesWithRawResponse(BaseRawResponse[RawClient, Server]):
     def task_types_delete_aa10_e002(
         self, id_: int, *, request_options: RequestOptionsOrDict | None = None
-    ) -> ApiResult[Any, TaskTypesDeleteAa10E002ErrorBody]:
+    ) -> ApiResult[dict[str, Any], TaskTypesDeleteAa10E002ErrorBody]:
         """Send a ``DELETE`` request.
 
         Args:
@@ -687,7 +689,7 @@ class TaskTypesWithRawResponse(BaseRawResponse[RawClient, Server]):
             url_template=self._server.default("/api/task-types/{id}"),
             path_params=[param[int]("id", id_)],
             headers=[param[UUID]("Idempotency-Key", uuid4())],
-            decoder=json_decoder[Any],
+            decoder=json_decoder[dict[str, Any]],
             error_mapper=task_types_delete_aa10_e002_error_mapper,
             request_options=request_options,
         )
@@ -1009,7 +1011,7 @@ class TaskTypesWithRawResponse(BaseRawResponse[RawClient, Server]):
 class AsyncTaskTypesWithRawResponse(BaseRawResponse[AsyncRawClient, Server]):
     async def task_types_delete_aa10_e002(
         self, id_: int, *, request_options: AsyncRequestOptionsOrDict | None = None
-    ) -> ApiResult[Any, TaskTypesDeleteAa10E002ErrorBody]:
+    ) -> ApiResult[dict[str, Any], TaskTypesDeleteAa10E002ErrorBody]:
         """Send a ``DELETE`` request.
 
         Args:
@@ -1024,7 +1026,7 @@ class AsyncTaskTypesWithRawResponse(BaseRawResponse[AsyncRawClient, Server]):
             url_template=self._server.default("/api/task-types/{id}"),
             path_params=[param[int]("id", id_)],
             headers=[param[UUID]("Idempotency-Key", uuid4())],
-            decoder=async_json_decoder[Any],
+            decoder=async_json_decoder[dict[str, Any]],
             error_mapper=task_types_delete_aa10_e002_error_mapper,
             request_options=request_options,
         )

@@ -9,7 +9,7 @@
 > Source: [ActivitySeries](act/apis/activity_series.py)
 
 <details>
-<summary><code>def activity_series_delete_deprecated_fbe2_ffcb(id_: str, *, request_options: RequestOptionsOrDict | None = None) -> ApiResult[Any, ActivitySeriesDeleteDeprecatedFbe2FfcbErrorBody]</code></summary>
+<summary><code>def activity_series_delete_deprecated_fbe2_ffcb(id_: str, *, request_options: RequestOptionsOrDict | None = None) -> ApiResult[dict[str, Any], ActivitySeriesDeleteDeprecatedFbe2FfcbErrorBody]</code></summary>
 
 <dl>
 <dd>
@@ -35,7 +35,7 @@ This will not remove activities that were part of the series and were reschedule
 result = client.activity_series.with_raw_response.activity_series_delete_deprecated_fbe2_ffcb("some example string")
 match result:
     case Success(payload=payload):
-        ...  # TODO: Handle 'payload' of type Any
+        ...  # TODO: Handle 'payload' of type dict[str, Any]
     case Failure(error=error):
         ...  # TODO: Handle 'error' of type ActivitySeriesDeleteDeprecatedFbe2FfcbErrorBody
 ```
@@ -48,7 +48,7 @@ result = await async_client.activity_series.with_raw_response.activity_series_de
 )
 match result:
     case Success(payload=payload):
-        ...  # TODO: Handle 'payload' of type Any
+        ...  # TODO: Handle 'payload' of type dict[str, Any]
     case Failure(error=error):
         ...  # TODO: Handle 'error' of type ActivitySeriesDeleteDeprecatedFbe2FfcbErrorBody
 ```
@@ -74,9 +74,9 @@ match result:
 <dl>
 <dd>
 
-**Returns**: <code>[ApiResult](act/core/results.py)&#91;Any, [ActivitySeriesDeleteDeprecatedFbe2FfcbErrorBody](act/errors/activity_series_delete_deprecated_fbe2_ffcb_error.py)&#93;</code>
+**Returns**: <code>[ApiResult](act/core/results.py)&#91;dict&#91;str, Any&#93;, [ActivitySeriesDeleteDeprecatedFbe2FfcbErrorBody](act/errors/activity_series_delete_deprecated_fbe2_ffcb_error.py)&#93;</code>
 
-**On `Success`**: `payload` is <code>Any</code> -- NoContent indicates that the request has been successfully processed and that the response is intentionally blank.
+**On `Success`**: `payload` is <code>dict&#91;str, Any&#93;</code> -- NoContent indicates that the request has been successfully processed and that the response is intentionally blank.
 
 **On `Failure`**: `error` is <code>[ActivitySeriesDeleteDeprecatedFbe2FfcbErrorBody](act/errors/activity_series_delete_deprecated_fbe2_ffcb_error.py)</code>
 
@@ -270,7 +270,7 @@ Mapped in first-match order -- an earlier row wins over a later range that also 
 </details>
 
 <details>
-<summary><code>def activity_series_patch_deprecated_70_f1_ee46(id_template: str, *, format_: FormatOrStr | None = None, id_: str | None = None, is_cleared: bool | None = None, is_alarm_cleared: bool | None = None, is_alarmed: bool | None = None, lead_minutes: int | None = None, alarm_due: str | None = None, original_time: RFC3339DateTime | None = None, start_time: RFC3339DateTime | None = None, end_time: RFC3339DateTime | None = None, external_id: str | None = None, calendar_uid: str | None = None, duration: str | None = None, duration_display: str | None = None, location: str | None = None, is_timeless: bool | None = None, is_all_day: bool | None = None, is_private: bool | None = None, is_recurring: bool | None = None, activity_priority_id: int | None = None, activity_priority_name: str | None = None, activity_type_id: int | None = None, activity_type_name: str | None = None, attachment: ActWebApiModelsAttachmentsAttachment2 | ActWebApiModelsAttachmentsAttachment2Dict | None = None, banner_color: str | None = None, details: str | None = None, subject: str | None = None, recur_spec: ActWebApiModelsActivitiesRecurSpec2 | ActWebApiModelsActivitiesRecurSpec2Dict | None = None, created: RFC3339DateTime | None = None, edited: RFC3339DateTime | None = None, scheduled_by_id: str | None = None, scheduled_by: str | None = None, scheduled_for_id: str | None = None, scheduled_for: str | None = None, scheduled_with_company: str | None = None, scheduled_with_email: str | None = None, scheduled_with_phone: str | None = None, scheduled_with_phone_ext: str | None = None, companies: list[ActWebApiModelsCompaniesEmbeddedCompany | ActWebApiModelsCompaniesEmbeddedCompanyDict] | None = None, contacts: list[ActWebApiModelsActivitiesEmbededActivityContact | ActWebApiModelsActivitiesEmbededActivityContactDict] | None = None, groups: list[ActWebApiModelsGroupsEmbeddedGroup | ActWebApiModelsGroupsEmbeddedGroupDict] | None = None, opportunities: list[ActWebApiModelsOpportunitiesEmbeddedOpportunity | ActWebApiModelsOpportunitiesEmbeddedOpportunityDict] | None = None, request_options: RequestOptionsOrDict | None = None) -> ApiResult[ActWebApiModelsActivitiesActivitySeries, ActivitySeriesPatchDeprecated70F1Ee46ErrorBody]</code></summary>
+<summary><code>def activity_series_patch_deprecated_70_f1_ee46(id_template: str, *, format_: FormatOrStr | None = None, id_: str | None = None, is_cleared: bool | None = None, is_alarm_cleared: bool | None = None, is_alarmed: bool | None = None, lead_minutes: int | None = None, alarm_due: str | None = None, original_time: RFC3339DateTime | None = None, start_time: RFC3339DateTime | None = None, end_time: RFC3339DateTime | None = None, external_id: str | None = None, calendar_uid: str | None = None, duration: str | None = None, duration_display: str | None = None, location: str | None = None, is_timeless: bool | None = None, is_all_day: bool | None = None, is_private: bool | None = None, is_recurring: bool | None = None, activity_priority_id: int | None = None, activity_priority_name: str | None = None, activity_type_id: int | None = None, activity_type_name: str | None = None, attachment: ActWebApiModelsAttachmentsAttachmentVariantEvjgva | ActWebApiModelsAttachmentsAttachmentVariantEvjgvaDict | None = None, banner_color: str | None = None, details: str | None = None, subject: str | None = None, recur_spec: ActWebApiModelsActivitiesRecurSpecVariantVdwzqe | ActWebApiModelsActivitiesRecurSpecVariantVdwzqeDict | None = None, created: RFC3339DateTime | None = None, edited: RFC3339DateTime | None = None, scheduled_by_id: str | None = None, scheduled_by: str | None = None, scheduled_for_id: str | None = None, scheduled_for: str | None = None, scheduled_with_company: str | None = None, scheduled_with_email: str | None = None, scheduled_with_phone: str | None = None, scheduled_with_phone_ext: str | None = None, companies: list[ActWebApiModelsCompaniesEmbeddedCompany | ActWebApiModelsCompaniesEmbeddedCompanyDict] | None = None, contacts: list[ActWebApiModelsActivitiesEmbededActivityContact | ActWebApiModelsActivitiesEmbededActivityContactDict] | None = None, groups: list[ActWebApiModelsGroupsEmbeddedGroup | ActWebApiModelsGroupsEmbeddedGroupDict] | None = None, opportunities: list[ActWebApiModelsOpportunitiesEmbeddedOpportunity | ActWebApiModelsOpportunitiesEmbeddedOpportunityDict] | None = None, request_options: RequestOptionsOrDict | None = None) -> ApiResult[ActWebApiModelsActivitiesActivitySeries, ActivitySeriesPatchDeprecated70F1Ee46ErrorBody]</code></summary>
 
 <dl>
 <dd>
@@ -348,11 +348,11 @@ match result:
 | <code>activity_priority_name</code> | <code>str \| None</code> | Displays the priority of the activity.<br>**Default**: <code>None</code> |
 | <code>activity_type_id</code> | <code>int \| None</code> | Displays the type of the activity.<br>**Default**: <code>None</code> |
 | <code>activity_type_name</code> | <code>str \| None</code> | Displays the type of the activity.<br>**Default**: <code>None</code> |
-| <code>attachment</code> | <code>[ActWebApiModelsAttachmentsAttachment2](act/models/act_web_api_models_attachments_attachment2.py) \| [ActWebApiModelsAttachmentsAttachment2Dict](act/models/act_web_api_models_attachments_attachment2.py) \| None</code> | Gets the attachment referenced by this note.<br>**Default**: <code>None</code> |
+| <code>attachment</code> | <code>[ActWebApiModelsAttachmentsAttachmentVariantEvjgva](act/models/act_web_api_models_attachments_attachment_variant_evjgva.py) \| [ActWebApiModelsAttachmentsAttachmentVariantEvjgvaDict](act/models/act_web_api_models_attachments_attachment_variant_evjgva.py) \| None</code> | Gets the attachment referenced by this note.<br>**Default**: <code>None</code> |
 | <code>banner_color</code> | <code>str \| None</code> | The banner color.<br>**Default**: <code>None</code> |
 | <code>details</code> | <code>str \| None</code> | Additional detailed information about the activity.<br>**Default**: <code>None</code> |
 | <code>subject</code> | <code>str \| None</code> | A description of the action to be completed.<br>**Default**: <code>None</code> |
-| <code>recur_spec</code> | <code>[ActWebApiModelsActivitiesRecurSpec2](act/models/act_web_api_models_activities_recur_spec2.py) \| [ActWebApiModelsActivitiesRecurSpec2Dict](act/models/act_web_api_models_activities_recur_spec2.py) \| None</code> | The recurrence pattern for the activity.<br>**Default**: <code>None</code> |
+| <code>recur_spec</code> | <code>[ActWebApiModelsActivitiesRecurSpecVariantVdwzqe](act/models/act_web_api_models_activities_recur_spec_variant_vdwzqe.py) \| [ActWebApiModelsActivitiesRecurSpecVariantVdwzqeDict](act/models/act_web_api_models_activities_recur_spec_variant_vdwzqe.py) \| None</code> | The recurrence pattern for the activity.<br>**Default**: <code>None</code> |
 | <code>created</code> | <code>RFC3339DateTime \| None</code> | The date and time the activity was created.<br>**Default**: <code>None</code> |
 | <code>edited</code> | <code>RFC3339DateTime \| None</code> | The date and time the activity was last updated.<br>**Default**: <code>None</code> |
 | <code>scheduled_by_id</code> | <code>str \| None</code> | The id of the activity's organizer.<br>**Default**: <code>None</code> |
@@ -399,7 +399,7 @@ Mapped in first-match order -- an earlier row wins over a later range that also 
 </details>
 
 <details>
-<summary><code>def activity_series_post_deprecated_3028_aef2(*, format_: FormatOrStr | None = None, id_: str | None = None, is_cleared: bool | None = None, is_alarm_cleared: bool | None = None, is_alarmed: bool | None = None, lead_minutes: int | None = None, alarm_due: str | None = None, original_time: RFC3339DateTime | None = None, start_time: RFC3339DateTime | None = None, end_time: RFC3339DateTime | None = None, external_id: str | None = None, calendar_uid: str | None = None, duration: str | None = None, duration_display: str | None = None, location: str | None = None, is_timeless: bool | None = None, is_all_day: bool | None = None, is_private: bool | None = None, is_recurring: bool | None = None, activity_priority_id: int | None = None, activity_priority_name: str | None = None, activity_type_id: int | None = None, activity_type_name: str | None = None, attachment: ActWebApiModelsAttachmentsAttachment2 | ActWebApiModelsAttachmentsAttachment2Dict | None = None, banner_color: str | None = None, details: str | None = None, subject: str | None = None, recur_spec: ActWebApiModelsActivitiesRecurSpec2 | ActWebApiModelsActivitiesRecurSpec2Dict | None = None, created: RFC3339DateTime | None = None, edited: RFC3339DateTime | None = None, scheduled_by_id: str | None = None, scheduled_by: str | None = None, scheduled_for_id: str | None = None, scheduled_for: str | None = None, scheduled_with_company: str | None = None, scheduled_with_email: str | None = None, scheduled_with_phone: str | None = None, scheduled_with_phone_ext: str | None = None, companies: list[ActWebApiModelsCompaniesEmbeddedCompany | ActWebApiModelsCompaniesEmbeddedCompanyDict] | None = None, contacts: list[ActWebApiModelsActivitiesEmbededActivityContact | ActWebApiModelsActivitiesEmbededActivityContactDict] | None = None, groups: list[ActWebApiModelsGroupsEmbeddedGroup | ActWebApiModelsGroupsEmbeddedGroupDict] | None = None, opportunities: list[ActWebApiModelsOpportunitiesEmbeddedOpportunity | ActWebApiModelsOpportunitiesEmbeddedOpportunityDict] | None = None, request_options: RequestOptionsOrDict | None = None) -> ApiResult[ActWebApiModelsActivitiesActivitySeries, ActivitySeriesPostDeprecated3028Aef2ErrorBody]</code></summary>
+<summary><code>def activity_series_post_deprecated_3028_aef2(*, format_: FormatOrStr | None = None, id_: str | None = None, is_cleared: bool | None = None, is_alarm_cleared: bool | None = None, is_alarmed: bool | None = None, lead_minutes: int | None = None, alarm_due: str | None = None, original_time: RFC3339DateTime | None = None, start_time: RFC3339DateTime | None = None, end_time: RFC3339DateTime | None = None, external_id: str | None = None, calendar_uid: str | None = None, duration: str | None = None, duration_display: str | None = None, location: str | None = None, is_timeless: bool | None = None, is_all_day: bool | None = None, is_private: bool | None = None, is_recurring: bool | None = None, activity_priority_id: int | None = None, activity_priority_name: str | None = None, activity_type_id: int | None = None, activity_type_name: str | None = None, attachment: ActWebApiModelsAttachmentsAttachmentVariantEvjgva | ActWebApiModelsAttachmentsAttachmentVariantEvjgvaDict | None = None, banner_color: str | None = None, details: str | None = None, subject: str | None = None, recur_spec: ActWebApiModelsActivitiesRecurSpecVariantVdwzqe | ActWebApiModelsActivitiesRecurSpecVariantVdwzqeDict | None = None, created: RFC3339DateTime | None = None, edited: RFC3339DateTime | None = None, scheduled_by_id: str | None = None, scheduled_by: str | None = None, scheduled_for_id: str | None = None, scheduled_for: str | None = None, scheduled_with_company: str | None = None, scheduled_with_email: str | None = None, scheduled_with_phone: str | None = None, scheduled_with_phone_ext: str | None = None, companies: list[ActWebApiModelsCompaniesEmbeddedCompany | ActWebApiModelsCompaniesEmbeddedCompanyDict] | None = None, contacts: list[ActWebApiModelsActivitiesEmbededActivityContact | ActWebApiModelsActivitiesEmbededActivityContactDict] | None = None, groups: list[ActWebApiModelsGroupsEmbeddedGroup | ActWebApiModelsGroupsEmbeddedGroupDict] | None = None, opportunities: list[ActWebApiModelsOpportunitiesEmbeddedOpportunity | ActWebApiModelsOpportunitiesEmbeddedOpportunityDict] | None = None, request_options: RequestOptionsOrDict | None = None) -> ApiResult[ActWebApiModelsActivitiesActivitySeries, ActivitySeriesPostDeprecated3028Aef2ErrorBody]</code></summary>
 
 <dl>
 <dd>
@@ -474,11 +474,11 @@ match result:
 | <code>activity_priority_name</code> | <code>str \| None</code> | Displays the priority of the activity.<br>**Default**: <code>None</code> |
 | <code>activity_type_id</code> | <code>int \| None</code> | Displays the type of the activity.<br>**Default**: <code>None</code> |
 | <code>activity_type_name</code> | <code>str \| None</code> | Displays the type of the activity.<br>**Default**: <code>None</code> |
-| <code>attachment</code> | <code>[ActWebApiModelsAttachmentsAttachment2](act/models/act_web_api_models_attachments_attachment2.py) \| [ActWebApiModelsAttachmentsAttachment2Dict](act/models/act_web_api_models_attachments_attachment2.py) \| None</code> | Gets the attachment referenced by this note.<br>**Default**: <code>None</code> |
+| <code>attachment</code> | <code>[ActWebApiModelsAttachmentsAttachmentVariantEvjgva](act/models/act_web_api_models_attachments_attachment_variant_evjgva.py) \| [ActWebApiModelsAttachmentsAttachmentVariantEvjgvaDict](act/models/act_web_api_models_attachments_attachment_variant_evjgva.py) \| None</code> | Gets the attachment referenced by this note.<br>**Default**: <code>None</code> |
 | <code>banner_color</code> | <code>str \| None</code> | The banner color.<br>**Default**: <code>None</code> |
 | <code>details</code> | <code>str \| None</code> | Additional detailed information about the activity.<br>**Default**: <code>None</code> |
 | <code>subject</code> | <code>str \| None</code> | A description of the action to be completed.<br>**Default**: <code>None</code> |
-| <code>recur_spec</code> | <code>[ActWebApiModelsActivitiesRecurSpec2](act/models/act_web_api_models_activities_recur_spec2.py) \| [ActWebApiModelsActivitiesRecurSpec2Dict](act/models/act_web_api_models_activities_recur_spec2.py) \| None</code> | The recurrence pattern for the activity.<br>**Default**: <code>None</code> |
+| <code>recur_spec</code> | <code>[ActWebApiModelsActivitiesRecurSpecVariantVdwzqe](act/models/act_web_api_models_activities_recur_spec_variant_vdwzqe.py) \| [ActWebApiModelsActivitiesRecurSpecVariantVdwzqeDict](act/models/act_web_api_models_activities_recur_spec_variant_vdwzqe.py) \| None</code> | The recurrence pattern for the activity.<br>**Default**: <code>None</code> |
 | <code>created</code> | <code>RFC3339DateTime \| None</code> | The date and time the activity was created.<br>**Default**: <code>None</code> |
 | <code>edited</code> | <code>RFC3339DateTime \| None</code> | The date and time the activity was last updated.<br>**Default**: <code>None</code> |
 | <code>scheduled_by_id</code> | <code>str \| None</code> | The id of the activity's organizer.<br>**Default**: <code>None</code> |
@@ -525,7 +525,7 @@ Mapped in first-match order -- an earlier row wins over a later range that also 
 </details>
 
 <details>
-<summary><code>def activity_series_put_deprecated_cda0_e3_cc(id_template: str, *, format_: FormatOrStr | None = None, id_: str | None = None, is_cleared: bool | None = None, is_alarm_cleared: bool | None = None, is_alarmed: bool | None = None, lead_minutes: int | None = None, alarm_due: str | None = None, original_time: RFC3339DateTime | None = None, start_time: RFC3339DateTime | None = None, end_time: RFC3339DateTime | None = None, external_id: str | None = None, calendar_uid: str | None = None, duration: str | None = None, duration_display: str | None = None, location: str | None = None, is_timeless: bool | None = None, is_all_day: bool | None = None, is_private: bool | None = None, is_recurring: bool | None = None, activity_priority_id: int | None = None, activity_priority_name: str | None = None, activity_type_id: int | None = None, activity_type_name: str | None = None, attachment: ActWebApiModelsAttachmentsAttachment2 | ActWebApiModelsAttachmentsAttachment2Dict | None = None, banner_color: str | None = None, details: str | None = None, subject: str | None = None, recur_spec: ActWebApiModelsActivitiesRecurSpec2 | ActWebApiModelsActivitiesRecurSpec2Dict | None = None, created: RFC3339DateTime | None = None, edited: RFC3339DateTime | None = None, scheduled_by_id: str | None = None, scheduled_by: str | None = None, scheduled_for_id: str | None = None, scheduled_for: str | None = None, scheduled_with_company: str | None = None, scheduled_with_email: str | None = None, scheduled_with_phone: str | None = None, scheduled_with_phone_ext: str | None = None, companies: list[ActWebApiModelsCompaniesEmbeddedCompany | ActWebApiModelsCompaniesEmbeddedCompanyDict] | None = None, contacts: list[ActWebApiModelsActivitiesEmbededActivityContact | ActWebApiModelsActivitiesEmbededActivityContactDict] | None = None, groups: list[ActWebApiModelsGroupsEmbeddedGroup | ActWebApiModelsGroupsEmbeddedGroupDict] | None = None, opportunities: list[ActWebApiModelsOpportunitiesEmbeddedOpportunity | ActWebApiModelsOpportunitiesEmbeddedOpportunityDict] | None = None, request_options: RequestOptionsOrDict | None = None) -> ApiResult[ActWebApiModelsActivitiesActivitySeries, ActivitySeriesPutDeprecatedCda0E3CcErrorBody]</code></summary>
+<summary><code>def activity_series_put_deprecated_cda0_e3_cc(id_template: str, *, format_: FormatOrStr | None = None, id_: str | None = None, is_cleared: bool | None = None, is_alarm_cleared: bool | None = None, is_alarmed: bool | None = None, lead_minutes: int | None = None, alarm_due: str | None = None, original_time: RFC3339DateTime | None = None, start_time: RFC3339DateTime | None = None, end_time: RFC3339DateTime | None = None, external_id: str | None = None, calendar_uid: str | None = None, duration: str | None = None, duration_display: str | None = None, location: str | None = None, is_timeless: bool | None = None, is_all_day: bool | None = None, is_private: bool | None = None, is_recurring: bool | None = None, activity_priority_id: int | None = None, activity_priority_name: str | None = None, activity_type_id: int | None = None, activity_type_name: str | None = None, attachment: ActWebApiModelsAttachmentsAttachmentVariantEvjgva | ActWebApiModelsAttachmentsAttachmentVariantEvjgvaDict | None = None, banner_color: str | None = None, details: str | None = None, subject: str | None = None, recur_spec: ActWebApiModelsActivitiesRecurSpecVariantVdwzqe | ActWebApiModelsActivitiesRecurSpecVariantVdwzqeDict | None = None, created: RFC3339DateTime | None = None, edited: RFC3339DateTime | None = None, scheduled_by_id: str | None = None, scheduled_by: str | None = None, scheduled_for_id: str | None = None, scheduled_for: str | None = None, scheduled_with_company: str | None = None, scheduled_with_email: str | None = None, scheduled_with_phone: str | None = None, scheduled_with_phone_ext: str | None = None, companies: list[ActWebApiModelsCompaniesEmbeddedCompany | ActWebApiModelsCompaniesEmbeddedCompanyDict] | None = None, contacts: list[ActWebApiModelsActivitiesEmbededActivityContact | ActWebApiModelsActivitiesEmbededActivityContactDict] | None = None, groups: list[ActWebApiModelsGroupsEmbeddedGroup | ActWebApiModelsGroupsEmbeddedGroupDict] | None = None, opportunities: list[ActWebApiModelsOpportunitiesEmbeddedOpportunity | ActWebApiModelsOpportunitiesEmbeddedOpportunityDict] | None = None, request_options: RequestOptionsOrDict | None = None) -> ApiResult[ActWebApiModelsActivitiesActivitySeries, ActivitySeriesPutDeprecatedCda0E3CcErrorBody]</code></summary>
 
 <dl>
 <dd>
@@ -603,11 +603,11 @@ match result:
 | <code>activity_priority_name</code> | <code>str \| None</code> | Displays the priority of the activity.<br>**Default**: <code>None</code> |
 | <code>activity_type_id</code> | <code>int \| None</code> | Displays the type of the activity.<br>**Default**: <code>None</code> |
 | <code>activity_type_name</code> | <code>str \| None</code> | Displays the type of the activity.<br>**Default**: <code>None</code> |
-| <code>attachment</code> | <code>[ActWebApiModelsAttachmentsAttachment2](act/models/act_web_api_models_attachments_attachment2.py) \| [ActWebApiModelsAttachmentsAttachment2Dict](act/models/act_web_api_models_attachments_attachment2.py) \| None</code> | Gets the attachment referenced by this note.<br>**Default**: <code>None</code> |
+| <code>attachment</code> | <code>[ActWebApiModelsAttachmentsAttachmentVariantEvjgva](act/models/act_web_api_models_attachments_attachment_variant_evjgva.py) \| [ActWebApiModelsAttachmentsAttachmentVariantEvjgvaDict](act/models/act_web_api_models_attachments_attachment_variant_evjgva.py) \| None</code> | Gets the attachment referenced by this note.<br>**Default**: <code>None</code> |
 | <code>banner_color</code> | <code>str \| None</code> | The banner color.<br>**Default**: <code>None</code> |
 | <code>details</code> | <code>str \| None</code> | Additional detailed information about the activity.<br>**Default**: <code>None</code> |
 | <code>subject</code> | <code>str \| None</code> | A description of the action to be completed.<br>**Default**: <code>None</code> |
-| <code>recur_spec</code> | <code>[ActWebApiModelsActivitiesRecurSpec2](act/models/act_web_api_models_activities_recur_spec2.py) \| [ActWebApiModelsActivitiesRecurSpec2Dict](act/models/act_web_api_models_activities_recur_spec2.py) \| None</code> | The recurrence pattern for the activity.<br>**Default**: <code>None</code> |
+| <code>recur_spec</code> | <code>[ActWebApiModelsActivitiesRecurSpecVariantVdwzqe](act/models/act_web_api_models_activities_recur_spec_variant_vdwzqe.py) \| [ActWebApiModelsActivitiesRecurSpecVariantVdwzqeDict](act/models/act_web_api_models_activities_recur_spec_variant_vdwzqe.py) \| None</code> | The recurrence pattern for the activity.<br>**Default**: <code>None</code> |
 | <code>created</code> | <code>RFC3339DateTime \| None</code> | The date and time the activity was created.<br>**Default**: <code>None</code> |
 | <code>edited</code> | <code>RFC3339DateTime \| None</code> | The date and time the activity was last updated.<br>**Default**: <code>None</code> |
 | <code>scheduled_by_id</code> | <code>str \| None</code> | The id of the activity's organizer.<br>**Default**: <code>None</code> |
@@ -3366,7 +3366,7 @@ Mapped in first-match order -- an earlier row wins over a later range that also 
 > Source: [Cors](act/apis/cors.py)
 
 <details>
-<summary><code>def cors_delete_allowed_cors_origin_c0_a842_d5(id_: str, *, request_options: RequestOptionsOrDict | None = None) -> ApiResult[Any, CorsDeleteAllowedCorsOriginC0A842D5ErrorBody]</code></summary>
+<summary><code>def cors_delete_allowed_cors_origin_c0_a842_d5(id_: str, *, request_options: RequestOptionsOrDict | None = None) -> ApiResult[dict[str, Any], CorsDeleteAllowedCorsOriginC0A842D5ErrorBody]</code></summary>
 
 <dl>
 <dd>
@@ -3392,7 +3392,7 @@ Send a `DELETE` request.
 result = client.cors.with_raw_response.cors_delete_allowed_cors_origin_c0_a842_d5("some example string")
 match result:
     case Success(payload=payload):
-        ...  # TODO: Handle 'payload' of type Any
+        ...  # TODO: Handle 'payload' of type dict[str, Any]
     case Failure(error=error):
         ...  # TODO: Handle 'error' of type CorsDeleteAllowedCorsOriginC0A842D5ErrorBody
 ```
@@ -3403,7 +3403,7 @@ match result:
 result = await async_client.cors.with_raw_response.cors_delete_allowed_cors_origin_c0_a842_d5("some example string")
 match result:
     case Success(payload=payload):
-        ...  # TODO: Handle 'payload' of type Any
+        ...  # TODO: Handle 'payload' of type dict[str, Any]
     case Failure(error=error):
         ...  # TODO: Handle 'error' of type CorsDeleteAllowedCorsOriginC0A842D5ErrorBody
 ```
@@ -3429,9 +3429,9 @@ match result:
 <dl>
 <dd>
 
-**Returns**: <code>[ApiResult](act/core/results.py)&#91;Any, [CorsDeleteAllowedCorsOriginC0A842D5ErrorBody](act/errors/cors_delete_allowed_cors_origin_c0_a842_d5_error.py)&#93;</code>
+**Returns**: <code>[ApiResult](act/core/results.py)&#91;dict&#91;str, Any&#93;, [CorsDeleteAllowedCorsOriginC0A842D5ErrorBody](act/errors/cors_delete_allowed_cors_origin_c0_a842_d5_error.py)&#93;</code>
 
-**On `Success`**: `payload` is <code>Any</code> -- NoContent indicates that the request has been successfully processed and that the response is intentionally blank.
+**On `Success`**: `payload` is <code>dict&#91;str, Any&#93;</code> -- NoContent indicates that the request has been successfully processed and that the response is intentionally blank.
 
 **On `Failure`**: `error` is <code>[CorsDeleteAllowedCorsOriginC0A842D5ErrorBody](act/errors/cors_delete_allowed_cors_origin_c0_a842_d5_error.py)</code>
 
@@ -4075,7 +4075,7 @@ Mapped in first-match order -- an earlier row wins over a later range that also 
 > Source: [Companies](act/apis/companies.py)
 
 <details>
-<summary><code>def companies_delete_associated_companies_from_contact_e46_f5427(contact_id: str, *, companies: list[str] | None = None, request_options: RequestOptionsOrDict | None = None) -> ApiResult[Any, CompaniesDeleteAssociatedCompaniesFromContactE46F5427ErrorBody]</code></summary>
+<summary><code>def companies_delete_associated_companies_from_contact_e46_f5427(contact_id: str, *, companies: list[str] | None = None, request_options: RequestOptionsOrDict | None = None) -> ApiResult[dict[str, Any], CompaniesDeleteAssociatedCompaniesFromContactE46F5427ErrorBody]</code></summary>
 
 <dl>
 <dd>
@@ -4103,7 +4103,7 @@ result = client.companies.with_raw_response.companies_delete_associated_companie
 )
 match result:
     case Success(payload=payload):
-        ...  # TODO: Handle 'payload' of type Any
+        ...  # TODO: Handle 'payload' of type dict[str, Any]
     case Failure(error=error):
         ...  # TODO: Handle 'error' of type CompaniesDeleteAssociatedCompaniesFromContactE46F5427ErrorBody
 ```
@@ -4116,7 +4116,7 @@ result = await async_client.companies.with_raw_response.companies_delete_associa
 )
 match result:
     case Success(payload=payload):
-        ...  # TODO: Handle 'payload' of type Any
+        ...  # TODO: Handle 'payload' of type dict[str, Any]
     case Failure(error=error):
         ...  # TODO: Handle 'error' of type CompaniesDeleteAssociatedCompaniesFromContactE46F5427ErrorBody
 ```
@@ -4143,9 +4143,9 @@ match result:
 <dl>
 <dd>
 
-**Returns**: <code>[ApiResult](act/core/results.py)&#91;Any, [CompaniesDeleteAssociatedCompaniesFromContactE46F5427ErrorBody](act/errors/companies_delete_associated_companies_from_contact_e46_f5427_error.py)&#93;</code>
+**Returns**: <code>[ApiResult](act/core/results.py)&#91;dict&#91;str, Any&#93;, [CompaniesDeleteAssociatedCompaniesFromContactE46F5427ErrorBody](act/errors/companies_delete_associated_companies_from_contact_e46_f5427_error.py)&#93;</code>
 
-**On `Success`**: `payload` is <code>Any</code> -- NoContent indicates that the request has been successfully processed and that the response is intentionally blank.
+**On `Success`**: `payload` is <code>dict&#91;str, Any&#93;</code> -- NoContent indicates that the request has been successfully processed and that the response is intentionally blank.
 
 **On `Failure`**: `error` is <code>[CompaniesDeleteAssociatedCompaniesFromContactE46F5427ErrorBody](act/errors/companies_delete_associated_companies_from_contact_e46_f5427_error.py)</code>
 
@@ -4165,7 +4165,7 @@ Mapped in first-match order -- an earlier row wins over a later range that also 
 </details>
 
 <details>
-<summary><code>def companies_delete_associated_companies_from_contact_f2_baec23(contact_id: str, company_id: str, *, request_options: RequestOptionsOrDict | None = None) -> ApiResult[Any, CompaniesDeleteAssociatedCompaniesFromContactF2Baec23ErrorBody]</code></summary>
+<summary><code>def companies_delete_associated_companies_from_contact_f2_baec23(contact_id: str, company_id: str, *, request_options: RequestOptionsOrDict | None = None) -> ApiResult[dict[str, Any], CompaniesDeleteAssociatedCompaniesFromContactF2Baec23ErrorBody]</code></summary>
 
 <dl>
 <dd>
@@ -4193,7 +4193,7 @@ result = client.companies.with_raw_response.companies_delete_associated_companie
 )
 match result:
     case Success(payload=payload):
-        ...  # TODO: Handle 'payload' of type Any
+        ...  # TODO: Handle 'payload' of type dict[str, Any]
     case Failure(error=error):
         ...  # TODO: Handle 'error' of type CompaniesDeleteAssociatedCompaniesFromContactF2Baec23ErrorBody
 ```
@@ -4206,7 +4206,7 @@ result = await async_client.companies.with_raw_response.companies_delete_associa
 )
 match result:
     case Success(payload=payload):
-        ...  # TODO: Handle 'payload' of type Any
+        ...  # TODO: Handle 'payload' of type dict[str, Any]
     case Failure(error=error):
         ...  # TODO: Handle 'error' of type CompaniesDeleteAssociatedCompaniesFromContactF2Baec23ErrorBody
 ```
@@ -4233,9 +4233,9 @@ match result:
 <dl>
 <dd>
 
-**Returns**: <code>[ApiResult](act/core/results.py)&#91;Any, [CompaniesDeleteAssociatedCompaniesFromContactF2Baec23ErrorBody](act/errors/companies_delete_associated_companies_from_contact_f2_baec23_error.py)&#93;</code>
+**Returns**: <code>[ApiResult](act/core/results.py)&#91;dict&#91;str, Any&#93;, [CompaniesDeleteAssociatedCompaniesFromContactF2Baec23ErrorBody](act/errors/companies_delete_associated_companies_from_contact_f2_baec23_error.py)&#93;</code>
 
-**On `Success`**: `payload` is <code>Any</code> -- NoContent indicates that the request has been successfully processed and that the response is intentionally blank.
+**On `Success`**: `payload` is <code>dict&#91;str, Any&#93;</code> -- NoContent indicates that the request has been successfully processed and that the response is intentionally blank.
 
 **On `Failure`**: `error` is <code>[CompaniesDeleteAssociatedCompaniesFromContactF2Baec23ErrorBody](act/errors/companies_delete_associated_companies_from_contact_f2_baec23_error.py)</code>
 
@@ -4255,7 +4255,7 @@ Mapped in first-match order -- an earlier row wins over a later range that also 
 </details>
 
 <details>
-<summary><code>def companies_delete_associated_companies_from_opportunity_5_a36_c037(opportunity_id: str, company_id: str, *, request_options: RequestOptionsOrDict | None = None) -> ApiResult[Any, CompaniesDeleteAssociatedCompaniesFromOpportunity5A36C037ErrorBody]</code></summary>
+<summary><code>def companies_delete_associated_companies_from_opportunity_5_a36_c037(opportunity_id: str, company_id: str, *, request_options: RequestOptionsOrDict | None = None) -> ApiResult[dict[str, Any], CompaniesDeleteAssociatedCompaniesFromOpportunity5A36C037ErrorBody]</code></summary>
 
 <dl>
 <dd>
@@ -4283,7 +4283,7 @@ result = client.companies.with_raw_response.companies_delete_associated_companie
 )
 match result:
     case Success(payload=payload):
-        ...  # TODO: Handle 'payload' of type Any
+        ...  # TODO: Handle 'payload' of type dict[str, Any]
     case Failure(error=error):
         ...  # TODO: Handle 'error' of type CompaniesDeleteAssociatedCompaniesFromOpportunity5A36C037ErrorBody
 ```
@@ -4296,7 +4296,7 @@ result = await async_client.companies.with_raw_response.companies_delete_associa
 )
 match result:
     case Success(payload=payload):
-        ...  # TODO: Handle 'payload' of type Any
+        ...  # TODO: Handle 'payload' of type dict[str, Any]
     case Failure(error=error):
         ...  # TODO: Handle 'error' of type CompaniesDeleteAssociatedCompaniesFromOpportunity5A36C037ErrorBody
 ```
@@ -4323,9 +4323,9 @@ match result:
 <dl>
 <dd>
 
-**Returns**: <code>[ApiResult](act/core/results.py)&#91;Any, [CompaniesDeleteAssociatedCompaniesFromOpportunity5A36C037ErrorBody](act/errors/companies_delete_associated_companies_from_opportunity5_a36_c037_error.py)&#93;</code>
+**Returns**: <code>[ApiResult](act/core/results.py)&#91;dict&#91;str, Any&#93;, [CompaniesDeleteAssociatedCompaniesFromOpportunity5A36C037ErrorBody](act/errors/companies_delete_associated_companies_from_opportunity5_a36_c037_error.py)&#93;</code>
 
-**On `Success`**: `payload` is <code>Any</code> -- OK
+**On `Success`**: `payload` is <code>dict&#91;str, Any&#93;</code> -- OK
 
 **On `Failure`**: `error` is <code>[CompaniesDeleteAssociatedCompaniesFromOpportunity5A36C037ErrorBody](act/errors/companies_delete_associated_companies_from_opportunity5_a36_c037_error.py)</code>
 
@@ -4345,7 +4345,7 @@ Mapped in first-match order -- an earlier row wins over a later range that also 
 </details>
 
 <details>
-<summary><code>def companies_delete_associated_companies_from_opportunity_c7536000(opportunity_id: str, *, companies: list[str] | None = None, request_options: RequestOptionsOrDict | None = None) -> ApiResult[Any, CompaniesDeleteAssociatedCompaniesFromOpportunityC7536000ErrorBody]</code></summary>
+<summary><code>def companies_delete_associated_companies_from_opportunity_c7536000(opportunity_id: str, *, companies: list[str] | None = None, request_options: RequestOptionsOrDict | None = None) -> ApiResult[dict[str, Any], CompaniesDeleteAssociatedCompaniesFromOpportunityC7536000ErrorBody]</code></summary>
 
 <dl>
 <dd>
@@ -4373,7 +4373,7 @@ result = client.companies.with_raw_response.companies_delete_associated_companie
 )
 match result:
     case Success(payload=payload):
-        ...  # TODO: Handle 'payload' of type Any
+        ...  # TODO: Handle 'payload' of type dict[str, Any]
     case Failure(error=error):
         ...  # TODO: Handle 'error' of type CompaniesDeleteAssociatedCompaniesFromOpportunityC7536000ErrorBody
 ```
@@ -4386,7 +4386,7 @@ result = await async_client.companies.with_raw_response.companies_delete_associa
 )
 match result:
     case Success(payload=payload):
-        ...  # TODO: Handle 'payload' of type Any
+        ...  # TODO: Handle 'payload' of type dict[str, Any]
     case Failure(error=error):
         ...  # TODO: Handle 'error' of type CompaniesDeleteAssociatedCompaniesFromOpportunityC7536000ErrorBody
 ```
@@ -4413,9 +4413,9 @@ match result:
 <dl>
 <dd>
 
-**Returns**: <code>[ApiResult](act/core/results.py)&#91;Any, [CompaniesDeleteAssociatedCompaniesFromOpportunityC7536000ErrorBody](act/errors/companies_delete_associated_companies_from_opportunity_c7536000_error.py)&#93;</code>
+**Returns**: <code>[ApiResult](act/core/results.py)&#91;dict&#91;str, Any&#93;, [CompaniesDeleteAssociatedCompaniesFromOpportunityC7536000ErrorBody](act/errors/companies_delete_associated_companies_from_opportunity_c7536000_error.py)&#93;</code>
 
-**On `Success`**: `payload` is <code>Any</code> -- OK
+**On `Success`**: `payload` is <code>dict&#91;str, Any&#93;</code> -- OK
 
 **On `Failure`**: `error` is <code>[CompaniesDeleteAssociatedCompaniesFromOpportunityC7536000ErrorBody](act/errors/companies_delete_associated_companies_from_opportunity_c7536000_error.py)</code>
 
@@ -4435,7 +4435,7 @@ Mapped in first-match order -- an earlier row wins over a later range that also 
 </details>
 
 <details>
-<summary><code>def companies_delete_company_b5_d7_c6_b0(company_id: str, *, request_options: RequestOptionsOrDict | None = None) -> ApiResult[Any, CompaniesDeleteCompanyB5D7C6B0ErrorBody]</code></summary>
+<summary><code>def companies_delete_company_b5_d7_c6_b0(company_id: str, *, request_options: RequestOptionsOrDict | None = None) -> ApiResult[dict[str, Any], CompaniesDeleteCompanyB5D7C6B0ErrorBody]</code></summary>
 
 <dl>
 <dd>
@@ -4461,7 +4461,7 @@ Send a `DELETE` request.
 result = client.companies.with_raw_response.companies_delete_company_b5_d7_c6_b0("some example string")
 match result:
     case Success(payload=payload):
-        ...  # TODO: Handle 'payload' of type Any
+        ...  # TODO: Handle 'payload' of type dict[str, Any]
     case Failure(error=error):
         ...  # TODO: Handle 'error' of type CompaniesDeleteCompanyB5D7C6B0ErrorBody
 ```
@@ -4472,7 +4472,7 @@ match result:
 result = await async_client.companies.with_raw_response.companies_delete_company_b5_d7_c6_b0("some example string")
 match result:
     case Success(payload=payload):
-        ...  # TODO: Handle 'payload' of type Any
+        ...  # TODO: Handle 'payload' of type dict[str, Any]
     case Failure(error=error):
         ...  # TODO: Handle 'error' of type CompaniesDeleteCompanyB5D7C6B0ErrorBody
 ```
@@ -4498,9 +4498,9 @@ match result:
 <dl>
 <dd>
 
-**Returns**: <code>[ApiResult](act/core/results.py)&#91;Any, [CompaniesDeleteCompanyB5D7C6B0ErrorBody](act/errors/companies_delete_company_b5_d7_c6_b0_error.py)&#93;</code>
+**Returns**: <code>[ApiResult](act/core/results.py)&#91;dict&#91;str, Any&#93;, [CompaniesDeleteCompanyB5D7C6B0ErrorBody](act/errors/companies_delete_company_b5_d7_c6_b0_error.py)&#93;</code>
 
-**On `Success`**: `payload` is <code>Any</code> -- NoContent indicates that the request has been successfully processed and that the response is intentionally blank.
+**On `Success`**: `payload` is <code>dict&#91;str, Any&#93;</code> -- NoContent indicates that the request has been successfully processed and that the response is intentionally blank.
 
 **On `Failure`**: `error` is <code>[CompaniesDeleteCompanyB5D7C6B0ErrorBody](act/errors/companies_delete_company_b5_d7_c6_b0_error.py)</code>
 
@@ -5304,7 +5304,7 @@ Mapped in first-match order -- an earlier row wins over a later range that also 
 </details>
 
 <details>
-<summary><code>def companies_patch_company_316_d8304(company_id: str, *, id_: str | None = None, name: str | None = None, address: ActWebApiModelsAddress2 | ActWebApiModelsAddress2Dict | None = None, billing_address: ActWebApiModelsAddress3 | ActWebApiModelsAddress3Dict | None = None, description: str | None = None, division: str | None = None, fax: str | None = None, fax_extension: str | None = None, has_divisions: bool | None = None, hierarchy_level: int | None = None, id_status: str | None = None, import_date: RFC3339DateTime | None = None, industry: str | None = None, is_private: bool | None = None, acl: str | None = None, number_of_employees: int | None = None, root_parent_id: str | None = None, parent_id: str | None = None, phone: str | None = None, phone_extension: str | None = None, referred_by: str | None = None, region: str | None = None, revenue: float | None = None, shipping_address: ActWebApiModelsAddress4 | ActWebApiModelsAddress4Dict | None = None, sic_code: str | None = None, territory: str | None = None, ticker_symbol: str | None = None, toll_free_phone: str | None = None, toll_free_extension: str | None = None, website: str | None = None, record_manager_id: str | None = None, custom_fields: dict[str, Any] | None = None, created: RFC3339DateTime | None = None, edited: RFC3339DateTime | None = None, edited_by: str | None = None, record_manager: str | None = None, request_options: RequestOptionsOrDict | None = None) -> ApiResult[ActWebApiModelsCompaniesCompany, CompaniesPatchCompany316D8304ErrorBody]</code></summary>
+<summary><code>def companies_patch_company_316_d8304(company_id: str, *, id_: str | None = None, name: str | None = None, address: ActWebApiModelsAddressVariantSuwimi | ActWebApiModelsAddressVariantSuwimiDict | None = None, billing_address: ActWebApiModelsAddressVariantWxdvxv | ActWebApiModelsAddressVariantWxdvxvDict | None = None, description: str | None = None, division: str | None = None, fax: str | None = None, fax_extension: str | None = None, has_divisions: bool | None = None, hierarchy_level: int | None = None, id_status: str | None = None, import_date: RFC3339DateTime | None = None, industry: str | None = None, is_private: bool | None = None, acl: str | None = None, number_of_employees: int | None = None, root_parent_id: str | None = None, parent_id: str | None = None, phone: str | None = None, phone_extension: str | None = None, referred_by: str | None = None, region: str | None = None, revenue: float | None = None, shipping_address: ActWebApiModelsAddressVariantUbgfaa | ActWebApiModelsAddressVariantUbgfaaDict | None = None, sic_code: str | None = None, territory: str | None = None, ticker_symbol: str | None = None, toll_free_phone: str | None = None, toll_free_extension: str | None = None, website: str | None = None, record_manager_id: str | None = None, custom_fields: dict[str, dict[str, Any]] | None = None, created: RFC3339DateTime | None = None, edited: RFC3339DateTime | None = None, edited_by: str | None = None, record_manager: str | None = None, request_options: RequestOptionsOrDict | None = None) -> ApiResult[ActWebApiModelsCompaniesCompany, CompaniesPatchCompany316D8304ErrorBody]</code></summary>
 
 <dl>
 <dd>
@@ -5359,8 +5359,8 @@ match result:
 | <code>company_id</code> | <code>str</code> | The unique identifier (id) for a given company. |
 | <code>id_</code> | <code>str \| None</code> | The unique identifier (id) for this company.<br>**Default**: <code>None</code> |
 | <code>name</code> | <code>str \| None</code> | The company's given name.<br>**Default**: <code>None</code> |
-| <code>address</code> | <code>[ActWebApiModelsAddress2](act/models/act_web_api_models_address2.py) \| [ActWebApiModelsAddress2Dict](act/models/act_web_api_models_address2.py) \| None</code> | The company's business address.<br>**Default**: <code>None</code> |
-| <code>billing_address</code> | <code>[ActWebApiModelsAddress3](act/models/act_web_api_models_address3.py) \| [ActWebApiModelsAddress3Dict](act/models/act_web_api_models_address3.py) \| None</code> | The company's billing address.<br>**Default**: <code>None</code> |
+| <code>address</code> | <code>[ActWebApiModelsAddressVariantSuwimi](act/models/act_web_api_models_address_variant_suwimi.py) \| [ActWebApiModelsAddressVariantSuwimiDict](act/models/act_web_api_models_address_variant_suwimi.py) \| None</code> | The company's business address.<br>**Default**: <code>None</code> |
+| <code>billing_address</code> | <code>[ActWebApiModelsAddressVariantWxdvxv](act/models/act_web_api_models_address_variant_wxdvxv.py) \| [ActWebApiModelsAddressVariantWxdvxvDict](act/models/act_web_api_models_address_variant_wxdvxv.py) \| None</code> | The company's billing address.<br>**Default**: <code>None</code> |
 | <code>description</code> | <code>str \| None</code> | A brief written representation or account of this company.<br>**Default**: <code>None</code> |
 | <code>division</code> | <code>str \| None</code> | The name of a smaller part of a parent company tasked with overseeing different types of products or services than those offered by the parent company.<br>**Default**: <code>None</code> |
 | <code>fax</code> | <code>str \| None</code> | The company's fax phone number.<br>**Default**: <code>None</code> |
@@ -5380,7 +5380,7 @@ match result:
 | <code>referred_by</code> | <code>str \| None</code> | Mention or allude to.<br>**Default**: <code>None</code> |
 | <code>region</code> | <code>str \| None</code> | A part of a country, of the world, etc., that is different or separate from other parts in some way.<br>**Default**: <code>None</code> |
 | <code>revenue</code> | <code>float \| None</code> | The amount of money that this company actually receives during a specific period, including discounts and deductions for returned merchandise.<br>**Default**: <code>None</code> |
-| <code>shipping_address</code> | <code>[ActWebApiModelsAddress4](act/models/act_web_api_models_address4.py) \| [ActWebApiModelsAddress4Dict](act/models/act_web_api_models_address4.py) \| None</code> | The company's shipping address.<br>**Default**: <code>None</code> |
+| <code>shipping_address</code> | <code>[ActWebApiModelsAddressVariantUbgfaa](act/models/act_web_api_models_address_variant_ubgfaa.py) \| [ActWebApiModelsAddressVariantUbgfaaDict](act/models/act_web_api_models_address_variant_ubgfaa.py) \| None</code> | The company's shipping address.<br>**Default**: <code>None</code> |
 | <code>sic_code</code> | <code>str \| None</code> | Standard Industrial Classification (SIC) codes are four-digit numerical codes assigned by the U.S. government to business establishments to identify the primary business of the establishment.<br>**Default**: <code>None</code> |
 | <code>territory</code> | <code>str \| None</code> | Geographical area.<br>**Default**: <code>None</code> |
 | <code>ticker_symbol</code> | <code>str \| None</code> | An arrangement of characters (usually letters) representing a particular security listed on an exchange or otherwise traded publicly.<br>**Default**: <code>None</code> |
@@ -5388,7 +5388,7 @@ match result:
 | <code>toll_free_extension</code> | <code>str \| None</code> | The company's toll free phone number.<br>**Default**: <code>None</code> |
 | <code>website</code> | <code>str \| None</code> | The company's website.<br>**Default**: <code>None</code> |
 | <code>record_manager_id</code> | <code>str \| None</code> | The record manager.<br>**Default**: <code>None</code> |
-| <code>custom_fields</code> | <code>dict&#91;str, Any&#93; \| None</code> | Value sent with the request.<br>**Default**: <code>None</code> |
+| <code>custom_fields</code> | <code>dict&#91;str, dict&#91;str, Any&#93;&#93; \| None</code> | Value sent with the request.<br>**Default**: <code>None</code> |
 | <code>created</code> | <code>RFC3339DateTime \| None</code> | Value sent with the request.<br>**Default**: <code>None</code> |
 | <code>edited</code> | <code>RFC3339DateTime \| None</code> | Value sent with the request.<br>**Default**: <code>None</code> |
 | <code>edited_by</code> | <code>str \| None</code> | Value sent with the request.<br>**Default**: <code>None</code> |
@@ -5425,7 +5425,7 @@ Mapped in first-match order -- an earlier row wins over a later range that also 
 </details>
 
 <details>
-<summary><code>def companies_post_company_6941_acd1(*, id_: str | None = None, name: str | None = None, address: ActWebApiModelsAddress2 | ActWebApiModelsAddress2Dict | None = None, billing_address: ActWebApiModelsAddress3 | ActWebApiModelsAddress3Dict | None = None, description: str | None = None, division: str | None = None, fax: str | None = None, fax_extension: str | None = None, has_divisions: bool | None = None, hierarchy_level: int | None = None, id_status: str | None = None, import_date: RFC3339DateTime | None = None, industry: str | None = None, is_private: bool | None = None, acl: str | None = None, number_of_employees: int | None = None, root_parent_id: str | None = None, parent_id: str | None = None, phone: str | None = None, phone_extension: str | None = None, referred_by: str | None = None, region: str | None = None, revenue: float | None = None, shipping_address: ActWebApiModelsAddress4 | ActWebApiModelsAddress4Dict | None = None, sic_code: str | None = None, territory: str | None = None, ticker_symbol: str | None = None, toll_free_phone: str | None = None, toll_free_extension: str | None = None, website: str | None = None, record_manager_id: str | None = None, custom_fields: dict[str, Any] | None = None, created: RFC3339DateTime | None = None, edited: RFC3339DateTime | None = None, edited_by: str | None = None, record_manager: str | None = None, request_options: RequestOptionsOrDict | None = None) -> ApiResult[ActWebApiModelsCompaniesCompany, CompaniesPostCompany6941Acd1ErrorBody]</code></summary>
+<summary><code>def companies_post_company_6941_acd1(*, id_: str | None = None, name: str | None = None, address: ActWebApiModelsAddressVariantSuwimi | ActWebApiModelsAddressVariantSuwimiDict | None = None, billing_address: ActWebApiModelsAddressVariantWxdvxv | ActWebApiModelsAddressVariantWxdvxvDict | None = None, description: str | None = None, division: str | None = None, fax: str | None = None, fax_extension: str | None = None, has_divisions: bool | None = None, hierarchy_level: int | None = None, id_status: str | None = None, import_date: RFC3339DateTime | None = None, industry: str | None = None, is_private: bool | None = None, acl: str | None = None, number_of_employees: int | None = None, root_parent_id: str | None = None, parent_id: str | None = None, phone: str | None = None, phone_extension: str | None = None, referred_by: str | None = None, region: str | None = None, revenue: float | None = None, shipping_address: ActWebApiModelsAddressVariantUbgfaa | ActWebApiModelsAddressVariantUbgfaaDict | None = None, sic_code: str | None = None, territory: str | None = None, ticker_symbol: str | None = None, toll_free_phone: str | None = None, toll_free_extension: str | None = None, website: str | None = None, record_manager_id: str | None = None, custom_fields: dict[str, dict[str, Any]] | None = None, created: RFC3339DateTime | None = None, edited: RFC3339DateTime | None = None, edited_by: str | None = None, record_manager: str | None = None, request_options: RequestOptionsOrDict | None = None) -> ApiResult[ActWebApiModelsCompaniesCompany, CompaniesPostCompany6941Acd1ErrorBody]</code></summary>
 
 <dl>
 <dd>
@@ -5479,8 +5479,8 @@ match result:
 | --- | --- | --- |
 | <code>id_</code> | <code>str \| None</code> | The unique identifier (id) for this company.<br>**Default**: <code>None</code> |
 | <code>name</code> | <code>str \| None</code> | The company's given name.<br>**Default**: <code>None</code> |
-| <code>address</code> | <code>[ActWebApiModelsAddress2](act/models/act_web_api_models_address2.py) \| [ActWebApiModelsAddress2Dict](act/models/act_web_api_models_address2.py) \| None</code> | The company's business address.<br>**Default**: <code>None</code> |
-| <code>billing_address</code> | <code>[ActWebApiModelsAddress3](act/models/act_web_api_models_address3.py) \| [ActWebApiModelsAddress3Dict](act/models/act_web_api_models_address3.py) \| None</code> | The company's billing address.<br>**Default**: <code>None</code> |
+| <code>address</code> | <code>[ActWebApiModelsAddressVariantSuwimi](act/models/act_web_api_models_address_variant_suwimi.py) \| [ActWebApiModelsAddressVariantSuwimiDict](act/models/act_web_api_models_address_variant_suwimi.py) \| None</code> | The company's business address.<br>**Default**: <code>None</code> |
+| <code>billing_address</code> | <code>[ActWebApiModelsAddressVariantWxdvxv](act/models/act_web_api_models_address_variant_wxdvxv.py) \| [ActWebApiModelsAddressVariantWxdvxvDict](act/models/act_web_api_models_address_variant_wxdvxv.py) \| None</code> | The company's billing address.<br>**Default**: <code>None</code> |
 | <code>description</code> | <code>str \| None</code> | A brief written representation or account of this company.<br>**Default**: <code>None</code> |
 | <code>division</code> | <code>str \| None</code> | The name of a smaller part of a parent company tasked with overseeing different types of products or services than those offered by the parent company.<br>**Default**: <code>None</code> |
 | <code>fax</code> | <code>str \| None</code> | The company's fax phone number.<br>**Default**: <code>None</code> |
@@ -5500,7 +5500,7 @@ match result:
 | <code>referred_by</code> | <code>str \| None</code> | Mention or allude to.<br>**Default**: <code>None</code> |
 | <code>region</code> | <code>str \| None</code> | A part of a country, of the world, etc., that is different or separate from other parts in some way.<br>**Default**: <code>None</code> |
 | <code>revenue</code> | <code>float \| None</code> | The amount of money that this company actually receives during a specific period, including discounts and deductions for returned merchandise.<br>**Default**: <code>None</code> |
-| <code>shipping_address</code> | <code>[ActWebApiModelsAddress4](act/models/act_web_api_models_address4.py) \| [ActWebApiModelsAddress4Dict](act/models/act_web_api_models_address4.py) \| None</code> | The company's shipping address.<br>**Default**: <code>None</code> |
+| <code>shipping_address</code> | <code>[ActWebApiModelsAddressVariantUbgfaa](act/models/act_web_api_models_address_variant_ubgfaa.py) \| [ActWebApiModelsAddressVariantUbgfaaDict](act/models/act_web_api_models_address_variant_ubgfaa.py) \| None</code> | The company's shipping address.<br>**Default**: <code>None</code> |
 | <code>sic_code</code> | <code>str \| None</code> | Standard Industrial Classification (SIC) codes are four-digit numerical codes assigned by the U.S. government to business establishments to identify the primary business of the establishment.<br>**Default**: <code>None</code> |
 | <code>territory</code> | <code>str \| None</code> | Geographical area.<br>**Default**: <code>None</code> |
 | <code>ticker_symbol</code> | <code>str \| None</code> | An arrangement of characters (usually letters) representing a particular security listed on an exchange or otherwise traded publicly.<br>**Default**: <code>None</code> |
@@ -5508,7 +5508,7 @@ match result:
 | <code>toll_free_extension</code> | <code>str \| None</code> | The company's toll free phone number.<br>**Default**: <code>None</code> |
 | <code>website</code> | <code>str \| None</code> | The company's website.<br>**Default**: <code>None</code> |
 | <code>record_manager_id</code> | <code>str \| None</code> | The record manager.<br>**Default**: <code>None</code> |
-| <code>custom_fields</code> | <code>dict&#91;str, Any&#93; \| None</code> | Value sent with the request.<br>**Default**: <code>None</code> |
+| <code>custom_fields</code> | <code>dict&#91;str, dict&#91;str, Any&#93;&#93; \| None</code> | Value sent with the request.<br>**Default**: <code>None</code> |
 | <code>created</code> | <code>RFC3339DateTime \| None</code> | Value sent with the request.<br>**Default**: <code>None</code> |
 | <code>edited</code> | <code>RFC3339DateTime \| None</code> | Value sent with the request.<br>**Default**: <code>None</code> |
 | <code>edited_by</code> | <code>str \| None</code> | Value sent with the request.<br>**Default**: <code>None</code> |
@@ -6087,7 +6087,7 @@ Mapped in first-match order -- an earlier row wins over a later range that also 
 </details>
 
 <details>
-<summary><code>def companies_put_company_a1350_c65(company_id: str, *, id_: str | None = None, name: str | None = None, address: ActWebApiModelsAddress2 | ActWebApiModelsAddress2Dict | None = None, billing_address: ActWebApiModelsAddress3 | ActWebApiModelsAddress3Dict | None = None, description: str | None = None, division: str | None = None, fax: str | None = None, fax_extension: str | None = None, has_divisions: bool | None = None, hierarchy_level: int | None = None, id_status: str | None = None, import_date: RFC3339DateTime | None = None, industry: str | None = None, is_private: bool | None = None, acl: str | None = None, number_of_employees: int | None = None, root_parent_id: str | None = None, parent_id: str | None = None, phone: str | None = None, phone_extension: str | None = None, referred_by: str | None = None, region: str | None = None, revenue: float | None = None, shipping_address: ActWebApiModelsAddress4 | ActWebApiModelsAddress4Dict | None = None, sic_code: str | None = None, territory: str | None = None, ticker_symbol: str | None = None, toll_free_phone: str | None = None, toll_free_extension: str | None = None, website: str | None = None, record_manager_id: str | None = None, custom_fields: dict[str, Any] | None = None, created: RFC3339DateTime | None = None, edited: RFC3339DateTime | None = None, edited_by: str | None = None, record_manager: str | None = None, request_options: RequestOptionsOrDict | None = None) -> ApiResult[ActWebApiModelsCompaniesCompany, CompaniesPutCompanyA1350C65ErrorBody]</code></summary>
+<summary><code>def companies_put_company_a1350_c65(company_id: str, *, id_: str | None = None, name: str | None = None, address: ActWebApiModelsAddressVariantSuwimi | ActWebApiModelsAddressVariantSuwimiDict | None = None, billing_address: ActWebApiModelsAddressVariantWxdvxv | ActWebApiModelsAddressVariantWxdvxvDict | None = None, description: str | None = None, division: str | None = None, fax: str | None = None, fax_extension: str | None = None, has_divisions: bool | None = None, hierarchy_level: int | None = None, id_status: str | None = None, import_date: RFC3339DateTime | None = None, industry: str | None = None, is_private: bool | None = None, acl: str | None = None, number_of_employees: int | None = None, root_parent_id: str | None = None, parent_id: str | None = None, phone: str | None = None, phone_extension: str | None = None, referred_by: str | None = None, region: str | None = None, revenue: float | None = None, shipping_address: ActWebApiModelsAddressVariantUbgfaa | ActWebApiModelsAddressVariantUbgfaaDict | None = None, sic_code: str | None = None, territory: str | None = None, ticker_symbol: str | None = None, toll_free_phone: str | None = None, toll_free_extension: str | None = None, website: str | None = None, record_manager_id: str | None = None, custom_fields: dict[str, dict[str, Any]] | None = None, created: RFC3339DateTime | None = None, edited: RFC3339DateTime | None = None, edited_by: str | None = None, record_manager: str | None = None, request_options: RequestOptionsOrDict | None = None) -> ApiResult[ActWebApiModelsCompaniesCompany, CompaniesPutCompanyA1350C65ErrorBody]</code></summary>
 
 <dl>
 <dd>
@@ -6142,8 +6142,8 @@ match result:
 | <code>company_id</code> | <code>str</code> | The unique identifier (id) for a given company. |
 | <code>id_</code> | <code>str \| None</code> | The unique identifier (id) for this company.<br>**Default**: <code>None</code> |
 | <code>name</code> | <code>str \| None</code> | The company's given name.<br>**Default**: <code>None</code> |
-| <code>address</code> | <code>[ActWebApiModelsAddress2](act/models/act_web_api_models_address2.py) \| [ActWebApiModelsAddress2Dict](act/models/act_web_api_models_address2.py) \| None</code> | The company's business address.<br>**Default**: <code>None</code> |
-| <code>billing_address</code> | <code>[ActWebApiModelsAddress3](act/models/act_web_api_models_address3.py) \| [ActWebApiModelsAddress3Dict](act/models/act_web_api_models_address3.py) \| None</code> | The company's billing address.<br>**Default**: <code>None</code> |
+| <code>address</code> | <code>[ActWebApiModelsAddressVariantSuwimi](act/models/act_web_api_models_address_variant_suwimi.py) \| [ActWebApiModelsAddressVariantSuwimiDict](act/models/act_web_api_models_address_variant_suwimi.py) \| None</code> | The company's business address.<br>**Default**: <code>None</code> |
+| <code>billing_address</code> | <code>[ActWebApiModelsAddressVariantWxdvxv](act/models/act_web_api_models_address_variant_wxdvxv.py) \| [ActWebApiModelsAddressVariantWxdvxvDict](act/models/act_web_api_models_address_variant_wxdvxv.py) \| None</code> | The company's billing address.<br>**Default**: <code>None</code> |
 | <code>description</code> | <code>str \| None</code> | A brief written representation or account of this company.<br>**Default**: <code>None</code> |
 | <code>division</code> | <code>str \| None</code> | The name of a smaller part of a parent company tasked with overseeing different types of products or services than those offered by the parent company.<br>**Default**: <code>None</code> |
 | <code>fax</code> | <code>str \| None</code> | The company's fax phone number.<br>**Default**: <code>None</code> |
@@ -6163,7 +6163,7 @@ match result:
 | <code>referred_by</code> | <code>str \| None</code> | Mention or allude to.<br>**Default**: <code>None</code> |
 | <code>region</code> | <code>str \| None</code> | A part of a country, of the world, etc., that is different or separate from other parts in some way.<br>**Default**: <code>None</code> |
 | <code>revenue</code> | <code>float \| None</code> | The amount of money that this company actually receives during a specific period, including discounts and deductions for returned merchandise.<br>**Default**: <code>None</code> |
-| <code>shipping_address</code> | <code>[ActWebApiModelsAddress4](act/models/act_web_api_models_address4.py) \| [ActWebApiModelsAddress4Dict](act/models/act_web_api_models_address4.py) \| None</code> | The company's shipping address.<br>**Default**: <code>None</code> |
+| <code>shipping_address</code> | <code>[ActWebApiModelsAddressVariantUbgfaa](act/models/act_web_api_models_address_variant_ubgfaa.py) \| [ActWebApiModelsAddressVariantUbgfaaDict](act/models/act_web_api_models_address_variant_ubgfaa.py) \| None</code> | The company's shipping address.<br>**Default**: <code>None</code> |
 | <code>sic_code</code> | <code>str \| None</code> | Standard Industrial Classification (SIC) codes are four-digit numerical codes assigned by the U.S. government to business establishments to identify the primary business of the establishment.<br>**Default**: <code>None</code> |
 | <code>territory</code> | <code>str \| None</code> | Geographical area.<br>**Default**: <code>None</code> |
 | <code>ticker_symbol</code> | <code>str \| None</code> | An arrangement of characters (usually letters) representing a particular security listed on an exchange or otherwise traded publicly.<br>**Default**: <code>None</code> |
@@ -6171,7 +6171,7 @@ match result:
 | <code>toll_free_extension</code> | <code>str \| None</code> | The company's toll free phone number.<br>**Default**: <code>None</code> |
 | <code>website</code> | <code>str \| None</code> | The company's website.<br>**Default**: <code>None</code> |
 | <code>record_manager_id</code> | <code>str \| None</code> | The record manager.<br>**Default**: <code>None</code> |
-| <code>custom_fields</code> | <code>dict&#91;str, Any&#93; \| None</code> | Value sent with the request.<br>**Default**: <code>None</code> |
+| <code>custom_fields</code> | <code>dict&#91;str, dict&#91;str, Any&#93;&#93; \| None</code> | Value sent with the request.<br>**Default**: <code>None</code> |
 | <code>created</code> | <code>RFC3339DateTime \| None</code> | Value sent with the request.<br>**Default**: <code>None</code> |
 | <code>edited</code> | <code>RFC3339DateTime \| None</code> | Value sent with the request.<br>**Default**: <code>None</code> |
 | <code>edited_by</code> | <code>str \| None</code> | Value sent with the request.<br>**Default**: <code>None</code> |
@@ -6212,7 +6212,7 @@ Mapped in first-match order -- an earlier row wins over a later range that also 
 > Source: [Configurations](act/apis/configurations.py)
 
 <details>
-<summary><code>def configurations_delete_analytic_configuration_insight_view_definitions_49_fef34_f(*, request_options: RequestOptionsOrDict | None = None) -> ApiResult[Any, ConfigurationsDeleteAnalyticConfigurationInsightViewDefinitions49Fef34FErrorBody]</code></summary>
+<summary><code>def configurations_delete_analytic_configuration_insight_view_definitions_49_fef34_f(*, request_options: RequestOptionsOrDict | None = None) -> ApiResult[dict[str, Any], ConfigurationsDeleteAnalyticConfigurationInsightViewDefinitions49Fef34FErrorBody]</code></summary>
 
 <dl>
 <dd>
@@ -6238,7 +6238,7 @@ Send a `DELETE` request.
 result = client.configurations.with_raw_response.configurations_delete_analytic_configuration_insight_view_definitions_49_fef34_f()
 match result:
     case Success(payload=payload):
-        ...  # TODO: Handle 'payload' of type Any
+        ...  # TODO: Handle 'payload' of type dict[str, Any]
     case Failure(error=error):
         # TODO: Handle 'error' of type ConfigurationsDeleteAnalyticConfigurationInsightViewDefinitions49Fef34FErrorBody
         ...
@@ -6250,7 +6250,7 @@ match result:
 result = await async_client.configurations.with_raw_response.configurations_delete_analytic_configuration_insight_view_definitions_49_fef34_f()
 match result:
     case Success(payload=payload):
-        ...  # TODO: Handle 'payload' of type Any
+        ...  # TODO: Handle 'payload' of type dict[str, Any]
     case Failure(error=error):
         # TODO: Handle 'error' of type ConfigurationsDeleteAnalyticConfigurationInsightViewDefinitions49Fef34FErrorBody
         ...
@@ -6276,9 +6276,9 @@ match result:
 <dl>
 <dd>
 
-**Returns**: <code>[ApiResult](act/core/results.py)&#91;Any, [ConfigurationsDeleteAnalyticConfigurationInsightViewDefinitions49Fef34FErrorBody](act/errors/configurations_delete_analytic_configuration_insight_view_definitions49_fef34_f_error.py)&#93;</code>
+**Returns**: <code>[ApiResult](act/core/results.py)&#91;dict&#91;str, Any&#93;, [ConfigurationsDeleteAnalyticConfigurationInsightViewDefinitions49Fef34FErrorBody](act/errors/configurations_delete_analytic_configuration_insight_view_definitions49_fef34_f_error.py)&#93;</code>
 
-**On `Success`**: `payload` is <code>Any</code> -- OK
+**On `Success`**: `payload` is <code>dict&#91;str, Any&#93;</code> -- OK
 
 **On `Failure`**: `error` is <code>[ConfigurationsDeleteAnalyticConfigurationInsightViewDefinitions49Fef34FErrorBody](act/errors/configurations_delete_analytic_configuration_insight_view_definitions49_fef34_f_error.py)</code>
 
@@ -6298,7 +6298,7 @@ Mapped in first-match order -- an earlier row wins over a later range that also 
 </details>
 
 <details>
-<summary><code>def configurations_delete_analytic_configuration_my_act_view_definitions_09_b0834_e(*, request_options: RequestOptionsOrDict | None = None) -> ApiResult[Any, ConfigurationsDeleteAnalyticConfigurationMyActViewDefinitions09B0834EErrorBody]</code></summary>
+<summary><code>def configurations_delete_analytic_configuration_my_act_view_definitions_09_b0834_e(*, request_options: RequestOptionsOrDict | None = None) -> ApiResult[dict[str, Any], ConfigurationsDeleteAnalyticConfigurationMyActViewDefinitions09B0834EErrorBody]</code></summary>
 
 <dl>
 <dd>
@@ -6324,7 +6324,7 @@ Send a `DELETE` request.
 result = client.configurations.with_raw_response.configurations_delete_analytic_configuration_my_act_view_definitions_09_b0834_e()
 match result:
     case Success(payload=payload):
-        ...  # TODO: Handle 'payload' of type Any
+        ...  # TODO: Handle 'payload' of type dict[str, Any]
     case Failure(error=error):
         # TODO: Handle 'error' of type ConfigurationsDeleteAnalyticConfigurationMyActViewDefinitions09B0834EErrorBody
         ...
@@ -6336,7 +6336,7 @@ match result:
 result = await async_client.configurations.with_raw_response.configurations_delete_analytic_configuration_my_act_view_definitions_09_b0834_e()
 match result:
     case Success(payload=payload):
-        ...  # TODO: Handle 'payload' of type Any
+        ...  # TODO: Handle 'payload' of type dict[str, Any]
     case Failure(error=error):
         # TODO: Handle 'error' of type ConfigurationsDeleteAnalyticConfigurationMyActViewDefinitions09B0834EErrorBody
         ...
@@ -6362,9 +6362,9 @@ match result:
 <dl>
 <dd>
 
-**Returns**: <code>[ApiResult](act/core/results.py)&#91;Any, [ConfigurationsDeleteAnalyticConfigurationMyActViewDefinitions09B0834EErrorBody](act/errors/configurations_delete_analytic_configuration_my_act_view_definitions09_b0834_e_error.py)&#93;</code>
+**Returns**: <code>[ApiResult](act/core/results.py)&#91;dict&#91;str, Any&#93;, [ConfigurationsDeleteAnalyticConfigurationMyActViewDefinitions09B0834EErrorBody](act/errors/configurations_delete_analytic_configuration_my_act_view_definitions09_b0834_e_error.py)&#93;</code>
 
-**On `Success`**: `payload` is <code>Any</code> -- OK
+**On `Success`**: `payload` is <code>dict&#91;str, Any&#93;</code> -- OK
 
 **On `Failure`**: `error` is <code>[ConfigurationsDeleteAnalyticConfigurationMyActViewDefinitions09B0834EErrorBody](act/errors/configurations_delete_analytic_configuration_my_act_view_definitions09_b0834_e_error.py)</code>
 
@@ -6731,7 +6731,7 @@ Mapped in first-match order -- an earlier row wins over a later range that also 
 </details>
 
 <details>
-<summary><code>def configurations_put_analytic_configuration_insight_view_definitions_d6450485(*, user_id: str | None = None, definition: str | None = None, request_options: RequestOptionsOrDict | None = None) -> ApiResult[Any, ConfigurationsPutAnalyticConfigurationInsightViewDefinitionsD6450485ErrorBody]</code></summary>
+<summary><code>def configurations_put_analytic_configuration_insight_view_definitions_d6450485(*, user_id: str | None = None, definition: str | None = None, request_options: RequestOptionsOrDict | None = None) -> ApiResult[dict[str, Any], ConfigurationsPutAnalyticConfigurationInsightViewDefinitionsD6450485ErrorBody]</code></summary>
 
 <dl>
 <dd>
@@ -6757,7 +6757,7 @@ Send a `PUT` request.
 result = client.configurations.with_raw_response.configurations_put_analytic_configuration_insight_view_definitions_d6450485()
 match result:
     case Success(payload=payload):
-        ...  # TODO: Handle 'payload' of type Any
+        ...  # TODO: Handle 'payload' of type dict[str, Any]
     case Failure(error=error):
         # TODO: Handle 'error' of type ConfigurationsPutAnalyticConfigurationInsightViewDefinitionsD6450485ErrorBody
         ...
@@ -6769,7 +6769,7 @@ match result:
 result = await async_client.configurations.with_raw_response.configurations_put_analytic_configuration_insight_view_definitions_d6450485()
 match result:
     case Success(payload=payload):
-        ...  # TODO: Handle 'payload' of type Any
+        ...  # TODO: Handle 'payload' of type dict[str, Any]
     case Failure(error=error):
         # TODO: Handle 'error' of type ConfigurationsPutAnalyticConfigurationInsightViewDefinitionsD6450485ErrorBody
         ...
@@ -6797,9 +6797,9 @@ match result:
 <dl>
 <dd>
 
-**Returns**: <code>[ApiResult](act/core/results.py)&#91;Any, [ConfigurationsPutAnalyticConfigurationInsightViewDefinitionsD6450485ErrorBody](act/errors/configurations_put_analytic_configuration_insight_view_definitions_d6450485_error.py)&#93;</code>
+**Returns**: <code>[ApiResult](act/core/results.py)&#91;dict&#91;str, Any&#93;, [ConfigurationsPutAnalyticConfigurationInsightViewDefinitionsD6450485ErrorBody](act/errors/configurations_put_analytic_configuration_insight_view_definitions_d6450485_error.py)&#93;</code>
 
-**On `Success`**: `payload` is <code>Any</code> -- OK
+**On `Success`**: `payload` is <code>dict&#91;str, Any&#93;</code> -- OK
 
 **On `Failure`**: `error` is <code>[ConfigurationsPutAnalyticConfigurationInsightViewDefinitionsD6450485ErrorBody](act/errors/configurations_put_analytic_configuration_insight_view_definitions_d6450485_error.py)</code>
 
@@ -6819,7 +6819,7 @@ Mapped in first-match order -- an earlier row wins over a later range that also 
 </details>
 
 <details>
-<summary><code>def configurations_put_analytic_configuration_kpi_view_definitions_7_f2_f92_d8(name: str, *, user_id: str | None = None, definition: str | None = None, request_options: RequestOptionsOrDict | None = None) -> ApiResult[Any, ConfigurationsPutAnalyticConfigurationKpiViewDefinitions7F2F92D8ErrorBody]</code></summary>
+<summary><code>def configurations_put_analytic_configuration_kpi_view_definitions_7_f2_f92_d8(name: str, *, user_id: str | None = None, definition: str | None = None, request_options: RequestOptionsOrDict | None = None) -> ApiResult[dict[str, Any], ConfigurationsPutAnalyticConfigurationKpiViewDefinitions7F2F92D8ErrorBody]</code></summary>
 
 <dl>
 <dd>
@@ -6847,7 +6847,7 @@ result = client.configurations.with_raw_response.configurations_put_analytic_con
 )
 match result:
     case Success(payload=payload):
-        ...  # TODO: Handle 'payload' of type Any
+        ...  # TODO: Handle 'payload' of type dict[str, Any]
     case Failure(error=error):
         ...  # TODO: Handle 'error' of type ConfigurationsPutAnalyticConfigurationKpiViewDefinitions7F2F92D8ErrorBody
 ```
@@ -6860,7 +6860,7 @@ result = await async_client.configurations.with_raw_response.configurations_put_
 )
 match result:
     case Success(payload=payload):
-        ...  # TODO: Handle 'payload' of type Any
+        ...  # TODO: Handle 'payload' of type dict[str, Any]
     case Failure(error=error):
         ...  # TODO: Handle 'error' of type ConfigurationsPutAnalyticConfigurationKpiViewDefinitions7F2F92D8ErrorBody
 ```
@@ -6888,9 +6888,9 @@ match result:
 <dl>
 <dd>
 
-**Returns**: <code>[ApiResult](act/core/results.py)&#91;Any, [ConfigurationsPutAnalyticConfigurationKpiViewDefinitions7F2F92D8ErrorBody](act/errors/configurations_put_analytic_configuration_kpi_view_definitions7_f2_f92_d8_error.py)&#93;</code>
+**Returns**: <code>[ApiResult](act/core/results.py)&#91;dict&#91;str, Any&#93;, [ConfigurationsPutAnalyticConfigurationKpiViewDefinitions7F2F92D8ErrorBody](act/errors/configurations_put_analytic_configuration_kpi_view_definitions7_f2_f92_d8_error.py)&#93;</code>
 
-**On `Success`**: `payload` is <code>Any</code> -- OK
+**On `Success`**: `payload` is <code>dict&#91;str, Any&#93;</code> -- OK
 
 **On `Failure`**: `error` is <code>[ConfigurationsPutAnalyticConfigurationKpiViewDefinitions7F2F92D8ErrorBody](act/errors/configurations_put_analytic_configuration_kpi_view_definitions7_f2_f92_d8_error.py)</code>
 
@@ -6910,7 +6910,7 @@ Mapped in first-match order -- an earlier row wins over a later range that also 
 </details>
 
 <details>
-<summary><code>def configurations_put_analytic_configuration_my_act_view_definitions_63_cd19_dc(*, user_id: str | None = None, definition: str | None = None, request_options: RequestOptionsOrDict | None = None) -> ApiResult[Any, ConfigurationsPutAnalyticConfigurationMyActViewDefinitions63Cd19DcErrorBody]</code></summary>
+<summary><code>def configurations_put_analytic_configuration_my_act_view_definitions_63_cd19_dc(*, user_id: str | None = None, definition: str | None = None, request_options: RequestOptionsOrDict | None = None) -> ApiResult[dict[str, Any], ConfigurationsPutAnalyticConfigurationMyActViewDefinitions63Cd19DcErrorBody]</code></summary>
 
 <dl>
 <dd>
@@ -6936,7 +6936,7 @@ Send a `PUT` request.
 result = client.configurations.with_raw_response.configurations_put_analytic_configuration_my_act_view_definitions_63_cd19_dc()
 match result:
     case Success(payload=payload):
-        ...  # TODO: Handle 'payload' of type Any
+        ...  # TODO: Handle 'payload' of type dict[str, Any]
     case Failure(error=error):
         ...  # TODO: Handle 'error' of type ConfigurationsPutAnalyticConfigurationMyActViewDefinitions63Cd19DcErrorBody
 ```
@@ -6947,7 +6947,7 @@ match result:
 result = await async_client.configurations.with_raw_response.configurations_put_analytic_configuration_my_act_view_definitions_63_cd19_dc()
 match result:
     case Success(payload=payload):
-        ...  # TODO: Handle 'payload' of type Any
+        ...  # TODO: Handle 'payload' of type dict[str, Any]
     case Failure(error=error):
         ...  # TODO: Handle 'error' of type ConfigurationsPutAnalyticConfigurationMyActViewDefinitions63Cd19DcErrorBody
 ```
@@ -6974,9 +6974,9 @@ match result:
 <dl>
 <dd>
 
-**Returns**: <code>[ApiResult](act/core/results.py)&#91;Any, [ConfigurationsPutAnalyticConfigurationMyActViewDefinitions63Cd19DcErrorBody](act/errors/configurations_put_analytic_configuration_my_act_view_definitions63_cd19_dc_error.py)&#93;</code>
+**Returns**: <code>[ApiResult](act/core/results.py)&#91;dict&#91;str, Any&#93;, [ConfigurationsPutAnalyticConfigurationMyActViewDefinitions63Cd19DcErrorBody](act/errors/configurations_put_analytic_configuration_my_act_view_definitions63_cd19_dc_error.py)&#93;</code>
 
-**On `Success`**: `payload` is <code>Any</code> -- OK
+**On `Success`**: `payload` is <code>dict&#91;str, Any&#93;</code> -- OK
 
 **On `Failure`**: `error` is <code>[ConfigurationsPutAnalyticConfigurationMyActViewDefinitions63Cd19DcErrorBody](act/errors/configurations_put_analytic_configuration_my_act_view_definitions63_cd19_dc_error.py)</code>
 
@@ -6996,7 +6996,7 @@ Mapped in first-match order -- an earlier row wins over a later range that also 
 </details>
 
 <details>
-<summary><code>def configurations_put_analytic_configuration_opportunity_pipeline_view_settings_6_b0_fe79_a(*, user_id: str | None = None, settings_definition: str | None = None, request_options: RequestOptionsOrDict | None = None) -> ApiResult[Any, ConfigurationsPutAnalyticConfigurationOpportunityPipelineViewSettings6B0Fe79AErrorBody]</code></summary>
+<summary><code>def configurations_put_analytic_configuration_opportunity_pipeline_view_settings_6_b0_fe79_a(*, user_id: str | None = None, settings_definition: str | None = None, request_options: RequestOptionsOrDict | None = None) -> ApiResult[dict[str, Any], ConfigurationsPutAnalyticConfigurationOpportunityPipelineViewSettings6B0Fe79AErrorBody]</code></summary>
 
 <dl>
 <dd>
@@ -7022,7 +7022,7 @@ Send a `PUT` request.
 result = client.configurations.with_raw_response.configurations_put_analytic_configuration_opportunity_pipeline_view_settings_6_b0_fe79_a()
 match result:
     case Success(payload=payload):
-        ...  # TODO: Handle 'payload' of type Any
+        ...  # TODO: Handle 'payload' of type dict[str, Any]
     case Failure(error=error):
         # TODO: Handle 'error' of type
         # ConfigurationsPutAnalyticConfigurationOpportunityPipelineViewSettings6B0Fe79AErrorBody
@@ -7035,7 +7035,7 @@ match result:
 result = await async_client.configurations.with_raw_response.configurations_put_analytic_configuration_opportunity_pipeline_view_settings_6_b0_fe79_a()
 match result:
     case Success(payload=payload):
-        ...  # TODO: Handle 'payload' of type Any
+        ...  # TODO: Handle 'payload' of type dict[str, Any]
     case Failure(error=error):
         # TODO: Handle 'error' of type
         # ConfigurationsPutAnalyticConfigurationOpportunityPipelineViewSettings6B0Fe79AErrorBody
@@ -7064,9 +7064,9 @@ match result:
 <dl>
 <dd>
 
-**Returns**: <code>[ApiResult](act/core/results.py)&#91;Any, [ConfigurationsPutAnalyticConfigurationOpportunityPipelineViewSettings6B0Fe79AErrorBody](act/errors/configurations_put_analytic_configuration_opportunity_pipeline_view_settings6_b0_fe79_a_error.py)&#93;</code>
+**Returns**: <code>[ApiResult](act/core/results.py)&#91;dict&#91;str, Any&#93;, [ConfigurationsPutAnalyticConfigurationOpportunityPipelineViewSettings6B0Fe79AErrorBody](act/errors/configurations_put_analytic_configuration_opportunity_pipeline_view_settings6_b0_fe79_a_error.py)&#93;</code>
 
-**On `Success`**: `payload` is <code>Any</code> -- OK
+**On `Success`**: `payload` is <code>dict&#91;str, Any&#93;</code> -- OK
 
 **On `Failure`**: `error` is <code>[ConfigurationsPutAnalyticConfigurationOpportunityPipelineViewSettings6B0Fe79AErrorBody](act/errors/configurations_put_analytic_configuration_opportunity_pipeline_view_settings6_b0_fe79_a_error.py)</code>
 
@@ -7090,7 +7090,7 @@ Mapped in first-match order -- an earlier row wins over a later range that also 
 > Source: [Contacts](act/apis/contacts.py)
 
 <details>
-<summary><code>def contacts_delete_associated_contacts_from_company_01636144(company_id: str, *, contacts: list[str] | None = None, request_options: RequestOptionsOrDict | None = None) -> ApiResult[Any, ContactsDeleteAssociatedContactsFromCompany01636144ErrorBody]</code></summary>
+<summary><code>def contacts_delete_associated_contacts_from_company_01636144(company_id: str, *, contacts: list[str] | None = None, request_options: RequestOptionsOrDict | None = None) -> ApiResult[dict[str, Any], ContactsDeleteAssociatedContactsFromCompany01636144ErrorBody]</code></summary>
 
 <dl>
 <dd>
@@ -7118,7 +7118,7 @@ result = client.contacts.with_raw_response.contacts_delete_associated_contacts_f
 )
 match result:
     case Success(payload=payload):
-        ...  # TODO: Handle 'payload' of type Any
+        ...  # TODO: Handle 'payload' of type dict[str, Any]
     case Failure(error=error):
         ...  # TODO: Handle 'error' of type ContactsDeleteAssociatedContactsFromCompany01636144ErrorBody
 ```
@@ -7131,7 +7131,7 @@ result = await async_client.contacts.with_raw_response.contacts_delete_associate
 )
 match result:
     case Success(payload=payload):
-        ...  # TODO: Handle 'payload' of type Any
+        ...  # TODO: Handle 'payload' of type dict[str, Any]
     case Failure(error=error):
         ...  # TODO: Handle 'error' of type ContactsDeleteAssociatedContactsFromCompany01636144ErrorBody
 ```
@@ -7158,9 +7158,9 @@ match result:
 <dl>
 <dd>
 
-**Returns**: <code>[ApiResult](act/core/results.py)&#91;Any, [ContactsDeleteAssociatedContactsFromCompany01636144ErrorBody](act/errors/contacts_delete_associated_contacts_from_company01636144_error.py)&#93;</code>
+**Returns**: <code>[ApiResult](act/core/results.py)&#91;dict&#91;str, Any&#93;, [ContactsDeleteAssociatedContactsFromCompany01636144ErrorBody](act/errors/contacts_delete_associated_contacts_from_company01636144_error.py)&#93;</code>
 
-**On `Success`**: `payload` is <code>Any</code> -- NoContent indicates that the request has been successfully processed and that the response is intentionally blank.
+**On `Success`**: `payload` is <code>dict&#91;str, Any&#93;</code> -- NoContent indicates that the request has been successfully processed and that the response is intentionally blank.
 
 **On `Failure`**: `error` is <code>[ContactsDeleteAssociatedContactsFromCompany01636144ErrorBody](act/errors/contacts_delete_associated_contacts_from_company01636144_error.py)</code>
 
@@ -7180,7 +7180,7 @@ Mapped in first-match order -- an earlier row wins over a later range that also 
 </details>
 
 <details>
-<summary><code>def contacts_delete_associated_contacts_from_company_bf82_bc0_f(company_id: str, contact_id: str, *, request_options: RequestOptionsOrDict | None = None) -> ApiResult[Any, ContactsDeleteAssociatedContactsFromCompanyBf82Bc0FErrorBody]</code></summary>
+<summary><code>def contacts_delete_associated_contacts_from_company_bf82_bc0_f(company_id: str, contact_id: str, *, request_options: RequestOptionsOrDict | None = None) -> ApiResult[dict[str, Any], ContactsDeleteAssociatedContactsFromCompanyBf82Bc0FErrorBody]</code></summary>
 
 <dl>
 <dd>
@@ -7208,7 +7208,7 @@ result = client.contacts.with_raw_response.contacts_delete_associated_contacts_f
 )
 match result:
     case Success(payload=payload):
-        ...  # TODO: Handle 'payload' of type Any
+        ...  # TODO: Handle 'payload' of type dict[str, Any]
     case Failure(error=error):
         ...  # TODO: Handle 'error' of type ContactsDeleteAssociatedContactsFromCompanyBf82Bc0FErrorBody
 ```
@@ -7221,7 +7221,7 @@ result = await async_client.contacts.with_raw_response.contacts_delete_associate
 )
 match result:
     case Success(payload=payload):
-        ...  # TODO: Handle 'payload' of type Any
+        ...  # TODO: Handle 'payload' of type dict[str, Any]
     case Failure(error=error):
         ...  # TODO: Handle 'error' of type ContactsDeleteAssociatedContactsFromCompanyBf82Bc0FErrorBody
 ```
@@ -7248,9 +7248,9 @@ match result:
 <dl>
 <dd>
 
-**Returns**: <code>[ApiResult](act/core/results.py)&#91;Any, [ContactsDeleteAssociatedContactsFromCompanyBf82Bc0FErrorBody](act/errors/contacts_delete_associated_contacts_from_company_bf82_bc0_f_error.py)&#93;</code>
+**Returns**: <code>[ApiResult](act/core/results.py)&#91;dict&#91;str, Any&#93;, [ContactsDeleteAssociatedContactsFromCompanyBf82Bc0FErrorBody](act/errors/contacts_delete_associated_contacts_from_company_bf82_bc0_f_error.py)&#93;</code>
 
-**On `Success`**: `payload` is <code>Any</code> -- NoContent indicates that the request has been successfully processed and that the response is intentionally blank.
+**On `Success`**: `payload` is <code>dict&#91;str, Any&#93;</code> -- NoContent indicates that the request has been successfully processed and that the response is intentionally blank.
 
 **On `Failure`**: `error` is <code>[ContactsDeleteAssociatedContactsFromCompanyBf82Bc0FErrorBody](act/errors/contacts_delete_associated_contacts_from_company_bf82_bc0_f_error.py)</code>
 
@@ -7270,7 +7270,7 @@ Mapped in first-match order -- an earlier row wins over a later range that also 
 </details>
 
 <details>
-<summary><code>def contacts_delete_associated_contacts_from_group_62_f8_f0_fa(group_id: str, contact_id: str, *, request_options: RequestOptionsOrDict | None = None) -> ApiResult[Any, ContactsDeleteAssociatedContactsFromGroup62F8F0FaErrorBody]</code></summary>
+<summary><code>def contacts_delete_associated_contacts_from_group_62_f8_f0_fa(group_id: str, contact_id: str, *, request_options: RequestOptionsOrDict | None = None) -> ApiResult[dict[str, Any], ContactsDeleteAssociatedContactsFromGroup62F8F0FaErrorBody]</code></summary>
 
 <dl>
 <dd>
@@ -7298,7 +7298,7 @@ result = client.contacts.with_raw_response.contacts_delete_associated_contacts_f
 )
 match result:
     case Success(payload=payload):
-        ...  # TODO: Handle 'payload' of type Any
+        ...  # TODO: Handle 'payload' of type dict[str, Any]
     case Failure(error=error):
         ...  # TODO: Handle 'error' of type ContactsDeleteAssociatedContactsFromGroup62F8F0FaErrorBody
 ```
@@ -7311,7 +7311,7 @@ result = await async_client.contacts.with_raw_response.contacts_delete_associate
 )
 match result:
     case Success(payload=payload):
-        ...  # TODO: Handle 'payload' of type Any
+        ...  # TODO: Handle 'payload' of type dict[str, Any]
     case Failure(error=error):
         ...  # TODO: Handle 'error' of type ContactsDeleteAssociatedContactsFromGroup62F8F0FaErrorBody
 ```
@@ -7338,9 +7338,9 @@ match result:
 <dl>
 <dd>
 
-**Returns**: <code>[ApiResult](act/core/results.py)&#91;Any, [ContactsDeleteAssociatedContactsFromGroup62F8F0FaErrorBody](act/errors/contacts_delete_associated_contacts_from_group62_f8_f0_fa_error.py)&#93;</code>
+**Returns**: <code>[ApiResult](act/core/results.py)&#91;dict&#91;str, Any&#93;, [ContactsDeleteAssociatedContactsFromGroup62F8F0FaErrorBody](act/errors/contacts_delete_associated_contacts_from_group62_f8_f0_fa_error.py)&#93;</code>
 
-**On `Success`**: `payload` is <code>Any</code> -- NoContent indicates that the request has been successfully processed and that the response is intentionally blank.
+**On `Success`**: `payload` is <code>dict&#91;str, Any&#93;</code> -- NoContent indicates that the request has been successfully processed and that the response is intentionally blank.
 
 **On `Failure`**: `error` is <code>[ContactsDeleteAssociatedContactsFromGroup62F8F0FaErrorBody](act/errors/contacts_delete_associated_contacts_from_group62_f8_f0_fa_error.py)</code>
 
@@ -7360,7 +7360,7 @@ Mapped in first-match order -- an earlier row wins over a later range that also 
 </details>
 
 <details>
-<summary><code>def contacts_delete_associated_contacts_from_group_acb6_d180(group_id: str, *, contacts: list[str] | None = None, request_options: RequestOptionsOrDict | None = None) -> ApiResult[Any, ContactsDeleteAssociatedContactsFromGroupAcb6D180ErrorBody]</code></summary>
+<summary><code>def contacts_delete_associated_contacts_from_group_acb6_d180(group_id: str, *, contacts: list[str] | None = None, request_options: RequestOptionsOrDict | None = None) -> ApiResult[dict[str, Any], ContactsDeleteAssociatedContactsFromGroupAcb6D180ErrorBody]</code></summary>
 
 <dl>
 <dd>
@@ -7388,7 +7388,7 @@ result = client.contacts.with_raw_response.contacts_delete_associated_contacts_f
 )
 match result:
     case Success(payload=payload):
-        ...  # TODO: Handle 'payload' of type Any
+        ...  # TODO: Handle 'payload' of type dict[str, Any]
     case Failure(error=error):
         ...  # TODO: Handle 'error' of type ContactsDeleteAssociatedContactsFromGroupAcb6D180ErrorBody
 ```
@@ -7401,7 +7401,7 @@ result = await async_client.contacts.with_raw_response.contacts_delete_associate
 )
 match result:
     case Success(payload=payload):
-        ...  # TODO: Handle 'payload' of type Any
+        ...  # TODO: Handle 'payload' of type dict[str, Any]
     case Failure(error=error):
         ...  # TODO: Handle 'error' of type ContactsDeleteAssociatedContactsFromGroupAcb6D180ErrorBody
 ```
@@ -7428,9 +7428,9 @@ match result:
 <dl>
 <dd>
 
-**Returns**: <code>[ApiResult](act/core/results.py)&#91;Any, [ContactsDeleteAssociatedContactsFromGroupAcb6D180ErrorBody](act/errors/contacts_delete_associated_contacts_from_group_acb6_d180_error.py)&#93;</code>
+**Returns**: <code>[ApiResult](act/core/results.py)&#91;dict&#91;str, Any&#93;, [ContactsDeleteAssociatedContactsFromGroupAcb6D180ErrorBody](act/errors/contacts_delete_associated_contacts_from_group_acb6_d180_error.py)&#93;</code>
 
-**On `Success`**: `payload` is <code>Any</code> -- NoContent indicates that the request has been successfully processed and that the response is intentionally blank.
+**On `Success`**: `payload` is <code>dict&#91;str, Any&#93;</code> -- NoContent indicates that the request has been successfully processed and that the response is intentionally blank.
 
 **On `Failure`**: `error` is <code>[ContactsDeleteAssociatedContactsFromGroupAcb6D180ErrorBody](act/errors/contacts_delete_associated_contacts_from_group_acb6_d180_error.py)</code>
 
@@ -7630,7 +7630,7 @@ Mapped in first-match order -- an earlier row wins over a later range that also 
 </details>
 
 <details>
-<summary><code>def contacts_delete_contact_59870332(contact_id: str, *, request_options: RequestOptionsOrDict | None = None) -> ApiResult[Any, ContactsDeleteContact59870332ErrorBody]</code></summary>
+<summary><code>def contacts_delete_contact_59870332(contact_id: str, *, request_options: RequestOptionsOrDict | None = None) -> ApiResult[dict[str, Any], ContactsDeleteContact59870332ErrorBody]</code></summary>
 
 <dl>
 <dd>
@@ -7656,7 +7656,7 @@ Send a `DELETE` request.
 result = client.contacts.with_raw_response.contacts_delete_contact_59870332("some example string")
 match result:
     case Success(payload=payload):
-        ...  # TODO: Handle 'payload' of type Any
+        ...  # TODO: Handle 'payload' of type dict[str, Any]
     case Failure(error=error):
         ...  # TODO: Handle 'error' of type ContactsDeleteContact59870332ErrorBody
 ```
@@ -7667,7 +7667,7 @@ match result:
 result = await async_client.contacts.with_raw_response.contacts_delete_contact_59870332("some example string")
 match result:
     case Success(payload=payload):
-        ...  # TODO: Handle 'payload' of type Any
+        ...  # TODO: Handle 'payload' of type dict[str, Any]
     case Failure(error=error):
         ...  # TODO: Handle 'error' of type ContactsDeleteContact59870332ErrorBody
 ```
@@ -7693,9 +7693,9 @@ match result:
 <dl>
 <dd>
 
-**Returns**: <code>[ApiResult](act/core/results.py)&#91;Any, [ContactsDeleteContact59870332ErrorBody](act/errors/contacts_delete_contact59870332_error.py)&#93;</code>
+**Returns**: <code>[ApiResult](act/core/results.py)&#91;dict&#91;str, Any&#93;, [ContactsDeleteContact59870332ErrorBody](act/errors/contacts_delete_contact59870332_error.py)&#93;</code>
 
-**On `Success`**: `payload` is <code>Any</code> -- NoContent indicates that the request has been successfully processed and that the response is intentionally blank.
+**On `Success`**: `payload` is <code>dict&#91;str, Any&#93;</code> -- NoContent indicates that the request has been successfully processed and that the response is intentionally blank.
 
 **On `Failure`**: `error` is <code>[ContactsDeleteContact59870332ErrorBody](act/errors/contacts_delete_contact59870332_error.py)</code>
 
@@ -8761,7 +8761,7 @@ Mapped in first-match order -- an earlier row wins over a later range that also 
 </details>
 
 <details>
-<summary><code>def contacts_patch_contact_7296_ff7_d(contact_id: str, *, phone_format: PhoneFormatOrStr | None = None, id_: str | None = None, id_status: str | None = None, is_user: bool | None = None, company: str | None = None, department: str | None = None, company_id: str | None = None, contact_type: str | None = None, name_prefix: str | None = None, first_name: str | None = None, middle_name: str | None = None, last_name: str | None = None, name_suffix: str | None = None, full_name: str | None = None, is_favorite: bool | None = None, is_imported: bool | None = None, import_date: RFC3339DateTime | None = None, is_private: bool | None = None, acl: str | None = None, last_results: str | None = None, last_email: RFC3339DateTime | None = None, last_attempt: RFC3339DateTime | None = None, last_reach: RFC3339DateTime | None = None, last_meeting: RFC3339DateTime | None = None, last_letter_sent: RFC3339DateTime | None = None, messenger_id: str | None = None, referred_by: str | None = None, salutation: str | None = None, job_title: str | None = None, ama_score: int | None = None, email_address: str | None = None, alt_email_address: str | None = None, personal_email_address: str | None = None, website: str | None = None, birthday: RFC3339DateTime | None = None, business_address: ActWebApiModelsAddress3ActWebApiContactsApi | ActWebApiModelsAddress3ActWebApiContactsApiDict | None = None, business_phone: str | None = None, business_extension: str | None = None, business_country_code: int | None = None, business_mask_format: str | None = None, mobile_phone: str | None = None, mobile_extension: str | None = None, mobile_country_code: int | None = None, mobile_mask_format: str | None = None, fax_phone: str | None = None, fax_extension: str | None = None, fax_country_code: int | None = None, fax_mask_format: str | None = None, home_address: ActWebApiModelsAddress1 | ActWebApiModelsAddress1Dict | None = None, home_phone: str | None = None, home_extension: str | None = None, home_country_code: int | None = None, home_mask_format: str | None = None, alternate_phone: str | None = None, alternate_extension: str | None = None, alternate_country_code: int | None = None, alternate_mask_format: str | None = None, pager_phone: str | None = None, pager_extension: str | None = None, pager_country_code: int | None = None, pager_mask_format: str | None = None, aem_opt_out: bool | None = None, aem_bounce_back: bool | None = None, record_manager_id: str | None = None, quickbooks_id: str | None = None, nylas_contact_id: str | None = None, custom_fields: dict[str, Any] | None = None, created: RFC3339DateTime | None = None, edited: RFC3339DateTime | None = None, edited_by: str | None = None, record_manager: str | None = None, request_options: RequestOptionsOrDict | None = None) -> ApiResult[ActWebApiModelsContactsContactActWebApiContactsApi, ContactsPatchContact7296Ff7DErrorBody]</code></summary>
+<summary><code>def contacts_patch_contact_7296_ff7_d(contact_id: str, *, phone_format: PhoneFormatOrStr | None = None, id_: str | None = None, id_status: str | None = None, is_user: bool | None = None, company: str | None = None, department: str | None = None, company_id: str | None = None, contact_type: str | None = None, name_prefix: str | None = None, first_name: str | None = None, middle_name: str | None = None, last_name: str | None = None, name_suffix: str | None = None, full_name: str | None = None, is_favorite: bool | None = None, is_imported: bool | None = None, import_date: RFC3339DateTime | None = None, is_private: bool | None = None, acl: str | None = None, last_results: str | None = None, last_email: RFC3339DateTime | None = None, last_attempt: RFC3339DateTime | None = None, last_reach: RFC3339DateTime | None = None, last_meeting: RFC3339DateTime | None = None, last_letter_sent: RFC3339DateTime | None = None, messenger_id: str | None = None, referred_by: str | None = None, salutation: str | None = None, job_title: str | None = None, ama_score: int | None = None, email_address: str | None = None, alt_email_address: str | None = None, personal_email_address: str | None = None, website: str | None = None, birthday: RFC3339DateTime | None = None, business_address: ActWebApiModelsAddressVariantHnjfvw | ActWebApiModelsAddressVariantHnjfvwDict | None = None, business_phone: str | None = None, business_extension: str | None = None, business_country_code: int | None = None, business_mask_format: str | None = None, mobile_phone: str | None = None, mobile_extension: str | None = None, mobile_country_code: int | None = None, mobile_mask_format: str | None = None, fax_phone: str | None = None, fax_extension: str | None = None, fax_country_code: int | None = None, fax_mask_format: str | None = None, home_address: ActWebApiModelsAddressVariantBhwthg | ActWebApiModelsAddressVariantBhwthgDict | None = None, home_phone: str | None = None, home_extension: str | None = None, home_country_code: int | None = None, home_mask_format: str | None = None, alternate_phone: str | None = None, alternate_extension: str | None = None, alternate_country_code: int | None = None, alternate_mask_format: str | None = None, pager_phone: str | None = None, pager_extension: str | None = None, pager_country_code: int | None = None, pager_mask_format: str | None = None, aem_opt_out: bool | None = None, aem_bounce_back: bool | None = None, record_manager_id: str | None = None, quickbooks_id: str | None = None, nylas_contact_id: str | None = None, custom_fields: dict[str, dict[str, Any]] | None = None, created: RFC3339DateTime | None = None, edited: RFC3339DateTime | None = None, edited_by: str | None = None, record_manager: str | None = None, request_options: RequestOptionsOrDict | None = None) -> ApiResult[ActWebApiModelsContactsContactActWebApiContactsApi, ContactsPatchContact7296Ff7DErrorBody]</code></summary>
 
 <dl>
 <dd>
@@ -8849,7 +8849,7 @@ match result:
 | <code>personal_email_address</code> | <code>str \| None</code> | A unique electronic address that an individual can be contacted.<br>**Default**: <code>None</code> |
 | <code>website</code> | <code>str \| None</code> | The contact's web site.<br>**Default**: <code>None</code> |
 | <code>birthday</code> | <code>RFC3339DateTime \| None</code> | The anniversary of the day on which a person was born.<br>**Default**: <code>None</code> |
-| <code>business_address</code> | <code>[ActWebApiModelsAddress3ActWebApiContactsApi](act/models/act_web_api_models_address3_act_web_api_contacts_api.py) \| [ActWebApiModelsAddress3ActWebApiContactsApiDict](act/models/act_web_api_models_address3_act_web_api_contacts_api.py) \| None</code> | The contact's business address.<br>**Default**: <code>None</code> |
+| <code>business_address</code> | <code>[ActWebApiModelsAddressVariantHnjfvw](act/models/act_web_api_models_address_variant_hnjfvw.py) \| [ActWebApiModelsAddressVariantHnjfvwDict](act/models/act_web_api_models_address_variant_hnjfvw.py) \| None</code> | The contact's business address.<br>**Default**: <code>None</code> |
 | <code>business_phone</code> | <code>str \| None</code> | The contact's business phone number.<br>**Default**: <code>None</code> |
 | <code>business_extension</code> | <code>str \| None</code> | The contact's business phone number extension.<br>**Default**: <code>None</code> |
 | <code>business_country_code</code> | <code>int \| None</code> | The contact's business phone country code.<br>**Default**: <code>None</code> |
@@ -8862,7 +8862,7 @@ match result:
 | <code>fax_extension</code> | <code>str \| None</code> | The contact's fax phone number extension.<br>**Default**: <code>None</code> |
 | <code>fax_country_code</code> | <code>int \| None</code> | The contact's fax phone country code.<br>**Default**: <code>None</code> |
 | <code>fax_mask_format</code> | <code>str \| None</code> | The contact's fax phone mask format.<br>**Default**: <code>None</code> |
-| <code>home_address</code> | <code>[ActWebApiModelsAddress1](act/models/act_web_api_models_address1.py) \| [ActWebApiModelsAddress1Dict](act/models/act_web_api_models_address1.py) \| None</code> | The contact's home address.<br>**Default**: <code>None</code> |
+| <code>home_address</code> | <code>[ActWebApiModelsAddressVariantBhwthg](act/models/act_web_api_models_address_variant_bhwthg.py) \| [ActWebApiModelsAddressVariantBhwthgDict](act/models/act_web_api_models_address_variant_bhwthg.py) \| None</code> | The contact's home address.<br>**Default**: <code>None</code> |
 | <code>home_phone</code> | <code>str \| None</code> | The contact's home phone number.<br>**Default**: <code>None</code> |
 | <code>home_extension</code> | <code>str \| None</code> | The contact's home phone extension.<br>**Default**: <code>None</code> |
 | <code>home_country_code</code> | <code>int \| None</code> | The contact's home phone country code.<br>**Default**: <code>None</code> |
@@ -8880,7 +8880,7 @@ match result:
 | <code>record_manager_id</code> | <code>str \| None</code> | The record manager.<br>**Default**: <code>None</code> |
 | <code>quickbooks_id</code> | <code>str \| None</code> | Quickbooks external Id to match record with quickbooks contact<br>**Default**: <code>None</code> |
 | <code>nylas_contact_id</code> | <code>str \| None</code> | Nylas contact Id to match record with a contact<br>**Default**: <code>None</code> |
-| <code>custom_fields</code> | <code>dict&#91;str, Any&#93; \| None</code> | Value sent with the request.<br>**Default**: <code>None</code> |
+| <code>custom_fields</code> | <code>dict&#91;str, dict&#91;str, Any&#93;&#93; \| None</code> | Value sent with the request.<br>**Default**: <code>None</code> |
 | <code>created</code> | <code>RFC3339DateTime \| None</code> | Value sent with the request.<br>**Default**: <code>None</code> |
 | <code>edited</code> | <code>RFC3339DateTime \| None</code> | Value sent with the request.<br>**Default**: <code>None</code> |
 | <code>edited_by</code> | <code>str \| None</code> | Value sent with the request.<br>**Default**: <code>None</code> |
@@ -8917,7 +8917,7 @@ Mapped in first-match order -- an earlier row wins over a later range that also 
 </details>
 
 <details>
-<summary><code>def contacts_post_contact_03914590(*, phone_format: PhoneFormatOrStr | None = None, id_: str | None = None, id_status: str | None = None, is_user: bool | None = None, company: str | None = None, department: str | None = None, company_id: str | None = None, contact_type: str | None = None, name_prefix: str | None = None, first_name: str | None = None, middle_name: str | None = None, last_name: str | None = None, name_suffix: str | None = None, full_name: str | None = None, is_favorite: bool | None = None, is_imported: bool | None = None, import_date: RFC3339DateTime | None = None, is_private: bool | None = None, acl: str | None = None, last_results: str | None = None, last_email: RFC3339DateTime | None = None, last_attempt: RFC3339DateTime | None = None, last_reach: RFC3339DateTime | None = None, last_meeting: RFC3339DateTime | None = None, last_letter_sent: RFC3339DateTime | None = None, messenger_id: str | None = None, referred_by: str | None = None, salutation: str | None = None, job_title: str | None = None, ama_score: int | None = None, email_address: str | None = None, alt_email_address: str | None = None, personal_email_address: str | None = None, website: str | None = None, birthday: RFC3339DateTime | None = None, business_address: ActWebApiModelsAddress3ActWebApiContactsApi | ActWebApiModelsAddress3ActWebApiContactsApiDict | None = None, business_phone: str | None = None, business_extension: str | None = None, business_country_code: int | None = None, business_mask_format: str | None = None, mobile_phone: str | None = None, mobile_extension: str | None = None, mobile_country_code: int | None = None, mobile_mask_format: str | None = None, fax_phone: str | None = None, fax_extension: str | None = None, fax_country_code: int | None = None, fax_mask_format: str | None = None, home_address: ActWebApiModelsAddress1 | ActWebApiModelsAddress1Dict | None = None, home_phone: str | None = None, home_extension: str | None = None, home_country_code: int | None = None, home_mask_format: str | None = None, alternate_phone: str | None = None, alternate_extension: str | None = None, alternate_country_code: int | None = None, alternate_mask_format: str | None = None, pager_phone: str | None = None, pager_extension: str | None = None, pager_country_code: int | None = None, pager_mask_format: str | None = None, aem_opt_out: bool | None = None, aem_bounce_back: bool | None = None, record_manager_id: str | None = None, quickbooks_id: str | None = None, nylas_contact_id: str | None = None, custom_fields: dict[str, Any] | None = None, created: RFC3339DateTime | None = None, edited: RFC3339DateTime | None = None, edited_by: str | None = None, record_manager: str | None = None, request_options: RequestOptionsOrDict | None = None) -> ApiResult[ActWebApiModelsContactsContactActWebApiContactsApi, ContactsPostContact03914590ErrorBody]</code></summary>
+<summary><code>def contacts_post_contact_03914590(*, phone_format: PhoneFormatOrStr | None = None, id_: str | None = None, id_status: str | None = None, is_user: bool | None = None, company: str | None = None, department: str | None = None, company_id: str | None = None, contact_type: str | None = None, name_prefix: str | None = None, first_name: str | None = None, middle_name: str | None = None, last_name: str | None = None, name_suffix: str | None = None, full_name: str | None = None, is_favorite: bool | None = None, is_imported: bool | None = None, import_date: RFC3339DateTime | None = None, is_private: bool | None = None, acl: str | None = None, last_results: str | None = None, last_email: RFC3339DateTime | None = None, last_attempt: RFC3339DateTime | None = None, last_reach: RFC3339DateTime | None = None, last_meeting: RFC3339DateTime | None = None, last_letter_sent: RFC3339DateTime | None = None, messenger_id: str | None = None, referred_by: str | None = None, salutation: str | None = None, job_title: str | None = None, ama_score: int | None = None, email_address: str | None = None, alt_email_address: str | None = None, personal_email_address: str | None = None, website: str | None = None, birthday: RFC3339DateTime | None = None, business_address: ActWebApiModelsAddressVariantHnjfvw | ActWebApiModelsAddressVariantHnjfvwDict | None = None, business_phone: str | None = None, business_extension: str | None = None, business_country_code: int | None = None, business_mask_format: str | None = None, mobile_phone: str | None = None, mobile_extension: str | None = None, mobile_country_code: int | None = None, mobile_mask_format: str | None = None, fax_phone: str | None = None, fax_extension: str | None = None, fax_country_code: int | None = None, fax_mask_format: str | None = None, home_address: ActWebApiModelsAddressVariantBhwthg | ActWebApiModelsAddressVariantBhwthgDict | None = None, home_phone: str | None = None, home_extension: str | None = None, home_country_code: int | None = None, home_mask_format: str | None = None, alternate_phone: str | None = None, alternate_extension: str | None = None, alternate_country_code: int | None = None, alternate_mask_format: str | None = None, pager_phone: str | None = None, pager_extension: str | None = None, pager_country_code: int | None = None, pager_mask_format: str | None = None, aem_opt_out: bool | None = None, aem_bounce_back: bool | None = None, record_manager_id: str | None = None, quickbooks_id: str | None = None, nylas_contact_id: str | None = None, custom_fields: dict[str, dict[str, Any]] | None = None, created: RFC3339DateTime | None = None, edited: RFC3339DateTime | None = None, edited_by: str | None = None, record_manager: str | None = None, request_options: RequestOptionsOrDict | None = None) -> ApiResult[ActWebApiModelsContactsContactActWebApiContactsApi, ContactsPostContact03914590ErrorBody]</code></summary>
 
 <dl>
 <dd>
@@ -9004,7 +9004,7 @@ match result:
 | <code>personal_email_address</code> | <code>str \| None</code> | A unique electronic address that an individual can be contacted.<br>**Default**: <code>None</code> |
 | <code>website</code> | <code>str \| None</code> | The contact's web site.<br>**Default**: <code>None</code> |
 | <code>birthday</code> | <code>RFC3339DateTime \| None</code> | The anniversary of the day on which a person was born.<br>**Default**: <code>None</code> |
-| <code>business_address</code> | <code>[ActWebApiModelsAddress3ActWebApiContactsApi](act/models/act_web_api_models_address3_act_web_api_contacts_api.py) \| [ActWebApiModelsAddress3ActWebApiContactsApiDict](act/models/act_web_api_models_address3_act_web_api_contacts_api.py) \| None</code> | The contact's business address.<br>**Default**: <code>None</code> |
+| <code>business_address</code> | <code>[ActWebApiModelsAddressVariantHnjfvw](act/models/act_web_api_models_address_variant_hnjfvw.py) \| [ActWebApiModelsAddressVariantHnjfvwDict](act/models/act_web_api_models_address_variant_hnjfvw.py) \| None</code> | The contact's business address.<br>**Default**: <code>None</code> |
 | <code>business_phone</code> | <code>str \| None</code> | The contact's business phone number.<br>**Default**: <code>None</code> |
 | <code>business_extension</code> | <code>str \| None</code> | The contact's business phone number extension.<br>**Default**: <code>None</code> |
 | <code>business_country_code</code> | <code>int \| None</code> | The contact's business phone country code.<br>**Default**: <code>None</code> |
@@ -9017,7 +9017,7 @@ match result:
 | <code>fax_extension</code> | <code>str \| None</code> | The contact's fax phone number extension.<br>**Default**: <code>None</code> |
 | <code>fax_country_code</code> | <code>int \| None</code> | The contact's fax phone country code.<br>**Default**: <code>None</code> |
 | <code>fax_mask_format</code> | <code>str \| None</code> | The contact's fax phone mask format.<br>**Default**: <code>None</code> |
-| <code>home_address</code> | <code>[ActWebApiModelsAddress1](act/models/act_web_api_models_address1.py) \| [ActWebApiModelsAddress1Dict](act/models/act_web_api_models_address1.py) \| None</code> | The contact's home address.<br>**Default**: <code>None</code> |
+| <code>home_address</code> | <code>[ActWebApiModelsAddressVariantBhwthg](act/models/act_web_api_models_address_variant_bhwthg.py) \| [ActWebApiModelsAddressVariantBhwthgDict](act/models/act_web_api_models_address_variant_bhwthg.py) \| None</code> | The contact's home address.<br>**Default**: <code>None</code> |
 | <code>home_phone</code> | <code>str \| None</code> | The contact's home phone number.<br>**Default**: <code>None</code> |
 | <code>home_extension</code> | <code>str \| None</code> | The contact's home phone extension.<br>**Default**: <code>None</code> |
 | <code>home_country_code</code> | <code>int \| None</code> | The contact's home phone country code.<br>**Default**: <code>None</code> |
@@ -9035,7 +9035,7 @@ match result:
 | <code>record_manager_id</code> | <code>str \| None</code> | The record manager.<br>**Default**: <code>None</code> |
 | <code>quickbooks_id</code> | <code>str \| None</code> | Quickbooks external Id to match record with quickbooks contact<br>**Default**: <code>None</code> |
 | <code>nylas_contact_id</code> | <code>str \| None</code> | Nylas contact Id to match record with a contact<br>**Default**: <code>None</code> |
-| <code>custom_fields</code> | <code>dict&#91;str, Any&#93; \| None</code> | Value sent with the request.<br>**Default**: <code>None</code> |
+| <code>custom_fields</code> | <code>dict&#91;str, dict&#91;str, Any&#93;&#93; \| None</code> | Value sent with the request.<br>**Default**: <code>None</code> |
 | <code>created</code> | <code>RFC3339DateTime \| None</code> | Value sent with the request.<br>**Default**: <code>None</code> |
 | <code>edited</code> | <code>RFC3339DateTime \| None</code> | Value sent with the request.<br>**Default**: <code>None</code> |
 | <code>edited_by</code> | <code>str \| None</code> | Value sent with the request.<br>**Default**: <code>None</code> |
@@ -9697,7 +9697,7 @@ Mapped in first-match order -- an earlier row wins over a later range that also 
 </details>
 
 <details>
-<summary><code>def contacts_put_contact_9_b5285_c5(contact_id: str, *, phone_format: PhoneFormatOrStr | None = None, id_: str | None = None, id_status: str | None = None, is_user: bool | None = None, company: str | None = None, department: str | None = None, company_id: str | None = None, contact_type: str | None = None, name_prefix: str | None = None, first_name: str | None = None, middle_name: str | None = None, last_name: str | None = None, name_suffix: str | None = None, full_name: str | None = None, is_favorite: bool | None = None, is_imported: bool | None = None, import_date: RFC3339DateTime | None = None, is_private: bool | None = None, acl: str | None = None, last_results: str | None = None, last_email: RFC3339DateTime | None = None, last_attempt: RFC3339DateTime | None = None, last_reach: RFC3339DateTime | None = None, last_meeting: RFC3339DateTime | None = None, last_letter_sent: RFC3339DateTime | None = None, messenger_id: str | None = None, referred_by: str | None = None, salutation: str | None = None, job_title: str | None = None, ama_score: int | None = None, email_address: str | None = None, alt_email_address: str | None = None, personal_email_address: str | None = None, website: str | None = None, birthday: RFC3339DateTime | None = None, business_address: ActWebApiModelsAddress3ActWebApiContactsApi | ActWebApiModelsAddress3ActWebApiContactsApiDict | None = None, business_phone: str | None = None, business_extension: str | None = None, business_country_code: int | None = None, business_mask_format: str | None = None, mobile_phone: str | None = None, mobile_extension: str | None = None, mobile_country_code: int | None = None, mobile_mask_format: str | None = None, fax_phone: str | None = None, fax_extension: str | None = None, fax_country_code: int | None = None, fax_mask_format: str | None = None, home_address: ActWebApiModelsAddress1 | ActWebApiModelsAddress1Dict | None = None, home_phone: str | None = None, home_extension: str | None = None, home_country_code: int | None = None, home_mask_format: str | None = None, alternate_phone: str | None = None, alternate_extension: str | None = None, alternate_country_code: int | None = None, alternate_mask_format: str | None = None, pager_phone: str | None = None, pager_extension: str | None = None, pager_country_code: int | None = None, pager_mask_format: str | None = None, aem_opt_out: bool | None = None, aem_bounce_back: bool | None = None, record_manager_id: str | None = None, quickbooks_id: str | None = None, nylas_contact_id: str | None = None, custom_fields: dict[str, Any] | None = None, created: RFC3339DateTime | None = None, edited: RFC3339DateTime | None = None, edited_by: str | None = None, record_manager: str | None = None, request_options: RequestOptionsOrDict | None = None) -> ApiResult[ActWebApiModelsContactsContactActWebApiContactsApi, ContactsPutContact9B5285C5ErrorBody]</code></summary>
+<summary><code>def contacts_put_contact_9_b5285_c5(contact_id: str, *, phone_format: PhoneFormatOrStr | None = None, id_: str | None = None, id_status: str | None = None, is_user: bool | None = None, company: str | None = None, department: str | None = None, company_id: str | None = None, contact_type: str | None = None, name_prefix: str | None = None, first_name: str | None = None, middle_name: str | None = None, last_name: str | None = None, name_suffix: str | None = None, full_name: str | None = None, is_favorite: bool | None = None, is_imported: bool | None = None, import_date: RFC3339DateTime | None = None, is_private: bool | None = None, acl: str | None = None, last_results: str | None = None, last_email: RFC3339DateTime | None = None, last_attempt: RFC3339DateTime | None = None, last_reach: RFC3339DateTime | None = None, last_meeting: RFC3339DateTime | None = None, last_letter_sent: RFC3339DateTime | None = None, messenger_id: str | None = None, referred_by: str | None = None, salutation: str | None = None, job_title: str | None = None, ama_score: int | None = None, email_address: str | None = None, alt_email_address: str | None = None, personal_email_address: str | None = None, website: str | None = None, birthday: RFC3339DateTime | None = None, business_address: ActWebApiModelsAddressVariantHnjfvw | ActWebApiModelsAddressVariantHnjfvwDict | None = None, business_phone: str | None = None, business_extension: str | None = None, business_country_code: int | None = None, business_mask_format: str | None = None, mobile_phone: str | None = None, mobile_extension: str | None = None, mobile_country_code: int | None = None, mobile_mask_format: str | None = None, fax_phone: str | None = None, fax_extension: str | None = None, fax_country_code: int | None = None, fax_mask_format: str | None = None, home_address: ActWebApiModelsAddressVariantBhwthg | ActWebApiModelsAddressVariantBhwthgDict | None = None, home_phone: str | None = None, home_extension: str | None = None, home_country_code: int | None = None, home_mask_format: str | None = None, alternate_phone: str | None = None, alternate_extension: str | None = None, alternate_country_code: int | None = None, alternate_mask_format: str | None = None, pager_phone: str | None = None, pager_extension: str | None = None, pager_country_code: int | None = None, pager_mask_format: str | None = None, aem_opt_out: bool | None = None, aem_bounce_back: bool | None = None, record_manager_id: str | None = None, quickbooks_id: str | None = None, nylas_contact_id: str | None = None, custom_fields: dict[str, dict[str, Any]] | None = None, created: RFC3339DateTime | None = None, edited: RFC3339DateTime | None = None, edited_by: str | None = None, record_manager: str | None = None, request_options: RequestOptionsOrDict | None = None) -> ApiResult[ActWebApiModelsContactsContactActWebApiContactsApi, ContactsPutContact9B5285C5ErrorBody]</code></summary>
 
 <dl>
 <dd>
@@ -9785,7 +9785,7 @@ match result:
 | <code>personal_email_address</code> | <code>str \| None</code> | A unique electronic address that an individual can be contacted.<br>**Default**: <code>None</code> |
 | <code>website</code> | <code>str \| None</code> | The contact's web site.<br>**Default**: <code>None</code> |
 | <code>birthday</code> | <code>RFC3339DateTime \| None</code> | The anniversary of the day on which a person was born.<br>**Default**: <code>None</code> |
-| <code>business_address</code> | <code>[ActWebApiModelsAddress3ActWebApiContactsApi](act/models/act_web_api_models_address3_act_web_api_contacts_api.py) \| [ActWebApiModelsAddress3ActWebApiContactsApiDict](act/models/act_web_api_models_address3_act_web_api_contacts_api.py) \| None</code> | The contact's business address.<br>**Default**: <code>None</code> |
+| <code>business_address</code> | <code>[ActWebApiModelsAddressVariantHnjfvw](act/models/act_web_api_models_address_variant_hnjfvw.py) \| [ActWebApiModelsAddressVariantHnjfvwDict](act/models/act_web_api_models_address_variant_hnjfvw.py) \| None</code> | The contact's business address.<br>**Default**: <code>None</code> |
 | <code>business_phone</code> | <code>str \| None</code> | The contact's business phone number.<br>**Default**: <code>None</code> |
 | <code>business_extension</code> | <code>str \| None</code> | The contact's business phone number extension.<br>**Default**: <code>None</code> |
 | <code>business_country_code</code> | <code>int \| None</code> | The contact's business phone country code.<br>**Default**: <code>None</code> |
@@ -9798,7 +9798,7 @@ match result:
 | <code>fax_extension</code> | <code>str \| None</code> | The contact's fax phone number extension.<br>**Default**: <code>None</code> |
 | <code>fax_country_code</code> | <code>int \| None</code> | The contact's fax phone country code.<br>**Default**: <code>None</code> |
 | <code>fax_mask_format</code> | <code>str \| None</code> | The contact's fax phone mask format.<br>**Default**: <code>None</code> |
-| <code>home_address</code> | <code>[ActWebApiModelsAddress1](act/models/act_web_api_models_address1.py) \| [ActWebApiModelsAddress1Dict](act/models/act_web_api_models_address1.py) \| None</code> | The contact's home address.<br>**Default**: <code>None</code> |
+| <code>home_address</code> | <code>[ActWebApiModelsAddressVariantBhwthg](act/models/act_web_api_models_address_variant_bhwthg.py) \| [ActWebApiModelsAddressVariantBhwthgDict](act/models/act_web_api_models_address_variant_bhwthg.py) \| None</code> | The contact's home address.<br>**Default**: <code>None</code> |
 | <code>home_phone</code> | <code>str \| None</code> | The contact's home phone number.<br>**Default**: <code>None</code> |
 | <code>home_extension</code> | <code>str \| None</code> | The contact's home phone extension.<br>**Default**: <code>None</code> |
 | <code>home_country_code</code> | <code>int \| None</code> | The contact's home phone country code.<br>**Default**: <code>None</code> |
@@ -9816,7 +9816,7 @@ match result:
 | <code>record_manager_id</code> | <code>str \| None</code> | The record manager.<br>**Default**: <code>None</code> |
 | <code>quickbooks_id</code> | <code>str \| None</code> | Quickbooks external Id to match record with quickbooks contact<br>**Default**: <code>None</code> |
 | <code>nylas_contact_id</code> | <code>str \| None</code> | Nylas contact Id to match record with a contact<br>**Default**: <code>None</code> |
-| <code>custom_fields</code> | <code>dict&#91;str, Any&#93; \| None</code> | Value sent with the request.<br>**Default**: <code>None</code> |
+| <code>custom_fields</code> | <code>dict&#91;str, dict&#91;str, Any&#93;&#93; \| None</code> | Value sent with the request.<br>**Default**: <code>None</code> |
 | <code>created</code> | <code>RFC3339DateTime \| None</code> | Value sent with the request.<br>**Default**: <code>None</code> |
 | <code>edited</code> | <code>RFC3339DateTime \| None</code> | Value sent with the request.<br>**Default**: <code>None</code> |
 | <code>edited_by</code> | <code>str \| None</code> | Value sent with the request.<br>**Default**: <code>None</code> |
@@ -10210,7 +10210,7 @@ Mapped in first-match order -- an earlier row wins over a later range that also 
 > Source: [CustomEntities](act/apis/custom_entities.py)
 
 <details>
-<summary><code>def custom_entities_delete_b426_ab4_b(entity_name: str, id_: str, *, request_options: RequestOptionsOrDict | None = None) -> ApiResult[Any, CustomEntitiesDeleteB426Ab4BErrorBody]</code></summary>
+<summary><code>def custom_entities_delete_b426_ab4_b(entity_name: str, id_: str, *, request_options: RequestOptionsOrDict | None = None) -> ApiResult[dict[str, Any], CustomEntitiesDeleteB426Ab4BErrorBody]</code></summary>
 
 <dl>
 <dd>
@@ -10238,7 +10238,7 @@ result = client.custom_entities.with_raw_response.custom_entities_delete_b426_ab
 )
 match result:
     case Success(payload=payload):
-        ...  # TODO: Handle 'payload' of type Any
+        ...  # TODO: Handle 'payload' of type dict[str, Any]
     case Failure(error=error):
         ...  # TODO: Handle 'error' of type CustomEntitiesDeleteB426Ab4BErrorBody
 ```
@@ -10251,7 +10251,7 @@ result = await async_client.custom_entities.with_raw_response.custom_entities_de
 )
 match result:
     case Success(payload=payload):
-        ...  # TODO: Handle 'payload' of type Any
+        ...  # TODO: Handle 'payload' of type dict[str, Any]
     case Failure(error=error):
         ...  # TODO: Handle 'error' of type CustomEntitiesDeleteB426Ab4BErrorBody
 ```
@@ -10278,9 +10278,9 @@ match result:
 <dl>
 <dd>
 
-**Returns**: <code>[ApiResult](act/core/results.py)&#91;Any, [CustomEntitiesDeleteB426Ab4BErrorBody](act/errors/custom_entities_delete_b426_ab4_b_error.py)&#93;</code>
+**Returns**: <code>[ApiResult](act/core/results.py)&#91;dict&#91;str, Any&#93;, [CustomEntitiesDeleteB426Ab4BErrorBody](act/errors/custom_entities_delete_b426_ab4_b_error.py)&#93;</code>
 
-**On `Success`**: `payload` is <code>Any</code> -- NoContent indicates that the request has been successfully processed and that the response is intentionally blank.
+**On `Success`**: `payload` is <code>dict&#91;str, Any&#93;</code> -- NoContent indicates that the request has been successfully processed and that the response is intentionally blank.
 
 **On `Failure`**: `error` is <code>[CustomEntitiesDeleteB426Ab4BErrorBody](act/errors/custom_entities_delete_b426_ab4_b_error.py)</code>
 
@@ -10475,7 +10475,7 @@ Mapped in first-match order -- an earlier row wins over a later range that also 
 </details>
 
 <details>
-<summary><code>def custom_entities_post_4_be499_f1(entity_name: str, body: dict[str, Any], *, request_options: RequestOptionsOrDict | None = None) -> ApiResult[ActWebApiModelsCustomEntity, CustomEntitiesPost4Be499F1ErrorBody]</code></summary>
+<summary><code>def custom_entities_post_4_be499_f1(entity_name: str, body: dict[str, dict[str, Any]], *, request_options: RequestOptionsOrDict | None = None) -> ApiResult[ActWebApiModelsCustomEntity, CustomEntitiesPost4Be499F1ErrorBody]</code></summary>
 
 <dl>
 <dd>
@@ -10498,7 +10498,9 @@ Send a `POST` request.
 **Sync**
 
 ```python
-result = client.custom_entities.with_raw_response.custom_entities_post_4_be499_f1("some example string", {"key": {}})
+result = client.custom_entities.with_raw_response.custom_entities_post_4_be499_f1(
+    "some example string", {"key": {"key": {}}}
+)
 match result:
     case Success(payload=payload):
         ...  # TODO: Handle 'payload' of type ActWebApiModelsCustomEntity
@@ -10510,7 +10512,7 @@ match result:
 
 ```python
 result = await async_client.custom_entities.with_raw_response.custom_entities_post_4_be499_f1(
-    "some example string", {"key": {}}
+    "some example string", {"key": {"key": {}}}
 )
 match result:
     case Success(payload=payload):
@@ -10530,7 +10532,7 @@ match result:
 | Name | Type | Description |
 | --- | --- | --- |
 | <code>entity_name</code> | <code>str</code> | The name of the custom entity. |
-| <code>body</code> | <code>dict&#91;str, Any&#93;</code> | The company definition. |
+| <code>body</code> | <code>dict&#91;str, dict&#91;str, Any&#93;&#93;</code> | The company definition. |
 | <code>request_options</code> | <code>[RequestOptionsOrDict](act/core/request_options.py) \| None</code> | Per-call overrides for this one request, such as a timeout, extra headers, or its retry count and statuses. |
 
 </dd>
@@ -10563,7 +10565,7 @@ Mapped in first-match order -- an earlier row wins over a later range that also 
 </details>
 
 <details>
-<summary><code>def custom_entities_put_e2_ee1_d22(entity_name: str, id_: str, body: dict[str, Any], *, request_options: RequestOptionsOrDict | None = None) -> ApiResult[ActWebApiModelsCustomEntity, CustomEntitiesPutE2Ee1D22ErrorBody]</code></summary>
+<summary><code>def custom_entities_put_e2_ee1_d22(entity_name: str, id_: str, body: dict[str, dict[str, Any]], *, request_options: RequestOptionsOrDict | None = None) -> ApiResult[ActWebApiModelsCustomEntity, CustomEntitiesPutE2Ee1D22ErrorBody]</code></summary>
 
 <dl>
 <dd>
@@ -10587,7 +10589,7 @@ Send a `PUT` request.
 
 ```python
 result = client.custom_entities.with_raw_response.custom_entities_put_e2_ee1_d22(
-    "some example string", "some example string", {"key": {}}
+    "some example string", "some example string", {"key": {"key": {}}}
 )
 match result:
     case Success(payload=payload):
@@ -10600,7 +10602,7 @@ match result:
 
 ```python
 result = await async_client.custom_entities.with_raw_response.custom_entities_put_e2_ee1_d22(
-    "some example string", "some example string", {"key": {}}
+    "some example string", "some example string", {"key": {"key": {}}}
 )
 match result:
     case Success(payload=payload):
@@ -10621,7 +10623,7 @@ match result:
 | --- | --- | --- |
 | <code>entity_name</code> | <code>str</code> | The name of the custom entity. |
 | <code>id_</code> | <code>str</code> | The unique identifier (id) for a given custom entity. |
-| <code>body</code> | <code>dict&#91;str, Any&#93;</code> | The company definition. |
+| <code>body</code> | <code>dict&#91;str, dict&#91;str, Any&#93;&#93;</code> | The company definition. |
 | <code>request_options</code> | <code>[RequestOptionsOrDict](act/core/request_options.py) \| None</code> | Per-call overrides for this one request, such as a timeout, extra headers, or its retry count and statuses. |
 
 </dd>
@@ -10658,7 +10660,7 @@ Mapped in first-match order -- an earlier row wins over a later range that also 
 > Source: [Database](act/apis/database.py)
 
 <details>
-<summary><code>def database_delete_database_backup_13928_ffb(filename: str, *, request_options: RequestOptionsOrDict | None = None) -> ApiResult[Any, DatabaseDeleteDatabaseBackup13928FfbErrorBody]</code></summary>
+<summary><code>def database_delete_database_backup_13928_ffb(filename: str, *, request_options: RequestOptionsOrDict | None = None) -> ApiResult[dict[str, Any], DatabaseDeleteDatabaseBackup13928FfbErrorBody]</code></summary>
 
 <dl>
 <dd>
@@ -10684,7 +10686,7 @@ Send a `DELETE` request.
 result = client.database.with_raw_response.database_delete_database_backup_13928_ffb("some example string")
 match result:
     case Success(payload=payload):
-        ...  # TODO: Handle 'payload' of type Any
+        ...  # TODO: Handle 'payload' of type dict[str, Any]
     case Failure(error=error):
         ...  # TODO: Handle 'error' of type DatabaseDeleteDatabaseBackup13928FfbErrorBody
 ```
@@ -10695,7 +10697,7 @@ match result:
 result = await async_client.database.with_raw_response.database_delete_database_backup_13928_ffb("some example string")
 match result:
     case Success(payload=payload):
-        ...  # TODO: Handle 'payload' of type Any
+        ...  # TODO: Handle 'payload' of type dict[str, Any]
     case Failure(error=error):
         ...  # TODO: Handle 'error' of type DatabaseDeleteDatabaseBackup13928FfbErrorBody
 ```
@@ -10721,9 +10723,9 @@ match result:
 <dl>
 <dd>
 
-**Returns**: <code>[ApiResult](act/core/results.py)&#91;Any, [DatabaseDeleteDatabaseBackup13928FfbErrorBody](act/errors/database_delete_database_backup13928_ffb_error.py)&#93;</code>
+**Returns**: <code>[ApiResult](act/core/results.py)&#91;dict&#91;str, Any&#93;, [DatabaseDeleteDatabaseBackup13928FfbErrorBody](act/errors/database_delete_database_backup13928_ffb_error.py)&#93;</code>
 
-**On `Success`**: `payload` is <code>Any</code> -- NoContent indicates that the request has been successfully processed and that the response is intentionally blank.
+**On `Success`**: `payload` is <code>dict&#91;str, Any&#93;</code> -- NoContent indicates that the request has been successfully processed and that the response is intentionally blank.
 
 **On `Failure`**: `error` is <code>[DatabaseDeleteDatabaseBackup13928FfbErrorBody](act/errors/database_delete_database_backup13928_ffb_error.py)</code>
 
@@ -10743,7 +10745,7 @@ Mapped in first-match order -- an earlier row wins over a later range that also 
 </details>
 
 <details>
-<summary><code>def database_delete_demo_data_e0546_cc6(*, request_options: RequestOptionsOrDict | None = None) -> ApiResult[Any, DatabaseDeleteDemoDataE0546Cc6ErrorBody]</code></summary>
+<summary><code>def database_delete_demo_data_e0546_cc6(*, request_options: RequestOptionsOrDict | None = None) -> ApiResult[dict[str, Any], DatabaseDeleteDemoDataE0546Cc6ErrorBody]</code></summary>
 
 <dl>
 <dd>
@@ -10769,7 +10771,7 @@ Send a `DELETE` request.
 result = client.database.with_raw_response.database_delete_demo_data_e0546_cc6()
 match result:
     case Success(payload=payload):
-        ...  # TODO: Handle 'payload' of type Any
+        ...  # TODO: Handle 'payload' of type dict[str, Any]
     case Failure(error=error):
         ...  # TODO: Handle 'error' of type DatabaseDeleteDemoDataE0546Cc6ErrorBody
 ```
@@ -10780,7 +10782,7 @@ match result:
 result = await async_client.database.with_raw_response.database_delete_demo_data_e0546_cc6()
 match result:
     case Success(payload=payload):
-        ...  # TODO: Handle 'payload' of type Any
+        ...  # TODO: Handle 'payload' of type dict[str, Any]
     case Failure(error=error):
         ...  # TODO: Handle 'error' of type DatabaseDeleteDemoDataE0546Cc6ErrorBody
 ```
@@ -10805,9 +10807,9 @@ match result:
 <dl>
 <dd>
 
-**Returns**: <code>[ApiResult](act/core/results.py)&#91;Any, [DatabaseDeleteDemoDataE0546Cc6ErrorBody](act/errors/database_delete_demo_data_e0546_cc6_error.py)&#93;</code>
+**Returns**: <code>[ApiResult](act/core/results.py)&#91;dict&#91;str, Any&#93;, [DatabaseDeleteDemoDataE0546Cc6ErrorBody](act/errors/database_delete_demo_data_e0546_cc6_error.py)&#93;</code>
 
-**On `Success`**: `payload` is <code>Any</code> -- NoContent indicates that the request has been successfully processed and that the response is intentionally blank.
+**On `Success`**: `payload` is <code>dict&#91;str, Any&#93;</code> -- NoContent indicates that the request has been successfully processed and that the response is intentionally blank.
 
 **On `Failure`**: `error` is <code>[DatabaseDeleteDemoDataE0546Cc6ErrorBody](act/errors/database_delete_demo_data_e0546_cc6_error.py)</code>
 
@@ -10996,7 +10998,7 @@ Mapped in first-match order -- an earlier row wins over a later range that also 
 </details>
 
 <details>
-<summary><code>def database_get_demo_data_status_d1_cd9_d1_f(*, request_options: RequestOptionsOrDict | None = None) -> ApiResult[Any, DatabaseGetDemoDataStatusD1Cd9D1FErrorBody]</code></summary>
+<summary><code>def database_get_demo_data_status_d1_cd9_d1_f(*, request_options: RequestOptionsOrDict | None = None) -> ApiResult[dict[str, Any], DatabaseGetDemoDataStatusD1Cd9D1FErrorBody]</code></summary>
 
 <dl>
 <dd>
@@ -11022,7 +11024,7 @@ Send a `GET` request.
 result = client.database.with_raw_response.database_get_demo_data_status_d1_cd9_d1_f()
 match result:
     case Success(payload=payload):
-        ...  # TODO: Handle 'payload' of type Any
+        ...  # TODO: Handle 'payload' of type dict[str, Any]
     case Failure(error=error):
         ...  # TODO: Handle 'error' of type DatabaseGetDemoDataStatusD1Cd9D1FErrorBody
 ```
@@ -11033,7 +11035,7 @@ match result:
 result = await async_client.database.with_raw_response.database_get_demo_data_status_d1_cd9_d1_f()
 match result:
     case Success(payload=payload):
-        ...  # TODO: Handle 'payload' of type Any
+        ...  # TODO: Handle 'payload' of type dict[str, Any]
     case Failure(error=error):
         ...  # TODO: Handle 'error' of type DatabaseGetDemoDataStatusD1Cd9D1FErrorBody
 ```
@@ -11058,9 +11060,9 @@ match result:
 <dl>
 <dd>
 
-**Returns**: <code>[ApiResult](act/core/results.py)&#91;Any, [DatabaseGetDemoDataStatusD1Cd9D1FErrorBody](act/errors/database_get_demo_data_status_d1_cd9_d1_f_error.py)&#93;</code>
+**Returns**: <code>[ApiResult](act/core/results.py)&#91;dict&#91;str, Any&#93;, [DatabaseGetDemoDataStatusD1Cd9D1FErrorBody](act/errors/database_get_demo_data_status_d1_cd9_d1_f_error.py)&#93;</code>
 
-**On `Success`**: `payload` is <code>Any</code> -- OK indicates that the request succeeded and that the requested information is in the response.
+**On `Success`**: `payload` is <code>dict&#91;str, Any&#93;</code> -- OK indicates that the request succeeded and that the requested information is in the response.
 
 **On `Failure`**: `error` is <code>[DatabaseGetDemoDataStatusD1Cd9D1FErrorBody](act/errors/database_get_demo_data_status_d1_cd9_d1_f_error.py)</code>
 
@@ -11080,7 +11082,7 @@ Mapped in first-match order -- an earlier row wins over a later range that also 
 </details>
 
 <details>
-<summary><code>def database_get_lock_1_b68_f9_f3(*, request_options: RequestOptionsOrDict | None = None) -> ApiResult[Any, DatabaseGetLock1B68F9F3ErrorBody]</code></summary>
+<summary><code>def database_get_lock_1_b68_f9_f3(*, request_options: RequestOptionsOrDict | None = None) -> ApiResult[dict[str, Any], DatabaseGetLock1B68F9F3ErrorBody]</code></summary>
 
 <dl>
 <dd>
@@ -11106,7 +11108,7 @@ Send a `GET` request.
 result = client.database.with_raw_response.database_get_lock_1_b68_f9_f3()
 match result:
     case Success(payload=payload):
-        ...  # TODO: Handle 'payload' of type Any
+        ...  # TODO: Handle 'payload' of type dict[str, Any]
     case Failure(error=error):
         ...  # TODO: Handle 'error' of type DatabaseGetLock1B68F9F3ErrorBody
 ```
@@ -11117,7 +11119,7 @@ match result:
 result = await async_client.database.with_raw_response.database_get_lock_1_b68_f9_f3()
 match result:
     case Success(payload=payload):
-        ...  # TODO: Handle 'payload' of type Any
+        ...  # TODO: Handle 'payload' of type dict[str, Any]
     case Failure(error=error):
         ...  # TODO: Handle 'error' of type DatabaseGetLock1B68F9F3ErrorBody
 ```
@@ -11142,9 +11144,9 @@ match result:
 <dl>
 <dd>
 
-**Returns**: <code>[ApiResult](act/core/results.py)&#91;Any, [DatabaseGetLock1B68F9F3ErrorBody](act/errors/database_get_lock1_b68_f9_f3_error.py)&#93;</code>
+**Returns**: <code>[ApiResult](act/core/results.py)&#91;dict&#91;str, Any&#93;, [DatabaseGetLock1B68F9F3ErrorBody](act/errors/database_get_lock1_b68_f9_f3_error.py)&#93;</code>
 
-**On `Success`**: `payload` is <code>Any</code> -- OK indicates that the request succeeded and that the requested information is in the response.
+**On `Success`**: `payload` is <code>dict&#91;str, Any&#93;</code> -- OK indicates that the request succeeded and that the requested information is in the response.
 
 **On `Failure`**: `error` is <code>[DatabaseGetLock1B68F9F3ErrorBody](act/errors/database_get_lock1_b68_f9_f3_error.py)</code>
 
@@ -11164,7 +11166,7 @@ Mapped in first-match order -- an earlier row wins over a later range that also 
 </details>
 
 <details>
-<summary><code>def database_get_open_sessions_e10_d6976(*, request_options: RequestOptionsOrDict | None = None) -> ApiResult[Any, DatabaseGetOpenSessionsE10D6976ErrorBody]</code></summary>
+<summary><code>def database_get_open_sessions_e10_d6976(*, request_options: RequestOptionsOrDict | None = None) -> ApiResult[dict[str, Any], DatabaseGetOpenSessionsE10D6976ErrorBody]</code></summary>
 
 <dl>
 <dd>
@@ -11190,7 +11192,7 @@ Send a `GET` request.
 result = client.database.with_raw_response.database_get_open_sessions_e10_d6976()
 match result:
     case Success(payload=payload):
-        ...  # TODO: Handle 'payload' of type Any
+        ...  # TODO: Handle 'payload' of type dict[str, Any]
     case Failure(error=error):
         ...  # TODO: Handle 'error' of type DatabaseGetOpenSessionsE10D6976ErrorBody
 ```
@@ -11201,7 +11203,7 @@ match result:
 result = await async_client.database.with_raw_response.database_get_open_sessions_e10_d6976()
 match result:
     case Success(payload=payload):
-        ...  # TODO: Handle 'payload' of type Any
+        ...  # TODO: Handle 'payload' of type dict[str, Any]
     case Failure(error=error):
         ...  # TODO: Handle 'error' of type DatabaseGetOpenSessionsE10D6976ErrorBody
 ```
@@ -11226,9 +11228,9 @@ match result:
 <dl>
 <dd>
 
-**Returns**: <code>[ApiResult](act/core/results.py)&#91;Any, [DatabaseGetOpenSessionsE10D6976ErrorBody](act/errors/database_get_open_sessions_e10_d6976_error.py)&#93;</code>
+**Returns**: <code>[ApiResult](act/core/results.py)&#91;dict&#91;str, Any&#93;, [DatabaseGetOpenSessionsE10D6976ErrorBody](act/errors/database_get_open_sessions_e10_d6976_error.py)&#93;</code>
 
-**On `Success`**: `payload` is <code>Any</code> -- OK indicates that the request succeeded and that the requested information is in the response.
+**On `Success`**: `payload` is <code>dict&#91;str, Any&#93;</code> -- OK indicates that the request succeeded and that the requested information is in the response.
 
 **On `Failure`**: `error` is <code>[DatabaseGetOpenSessionsE10D6976ErrorBody](act/errors/database_get_open_sessions_e10_d6976_error.py)</code>
 
@@ -11427,7 +11429,7 @@ Mapped in first-match order -- an earlier row wins over a later range that also 
 </details>
 
 <details>
-<summary><code>def database_post_demo_data_8_bc3_a811(*, request_options: RequestOptionsOrDict | None = None) -> ApiResult[Any, DatabasePostDemoData8Bc3A811ErrorBody]</code></summary>
+<summary><code>def database_post_demo_data_8_bc3_a811(*, request_options: RequestOptionsOrDict | None = None) -> ApiResult[dict[str, Any], DatabasePostDemoData8Bc3A811ErrorBody]</code></summary>
 
 <dl>
 <dd>
@@ -11453,7 +11455,7 @@ Send a `POST` request.
 result = client.database.with_raw_response.database_post_demo_data_8_bc3_a811()
 match result:
     case Success(payload=payload):
-        ...  # TODO: Handle 'payload' of type Any
+        ...  # TODO: Handle 'payload' of type dict[str, Any]
     case Failure(error=error):
         ...  # TODO: Handle 'error' of type DatabasePostDemoData8Bc3A811ErrorBody
 ```
@@ -11464,7 +11466,7 @@ match result:
 result = await async_client.database.with_raw_response.database_post_demo_data_8_bc3_a811()
 match result:
     case Success(payload=payload):
-        ...  # TODO: Handle 'payload' of type Any
+        ...  # TODO: Handle 'payload' of type dict[str, Any]
     case Failure(error=error):
         ...  # TODO: Handle 'error' of type DatabasePostDemoData8Bc3A811ErrorBody
 ```
@@ -11489,9 +11491,9 @@ match result:
 <dl>
 <dd>
 
-**Returns**: <code>[ApiResult](act/core/results.py)&#91;Any, [DatabasePostDemoData8Bc3A811ErrorBody](act/errors/database_post_demo_data8_bc3_a811_error.py)&#93;</code>
+**Returns**: <code>[ApiResult](act/core/results.py)&#91;dict&#91;str, Any&#93;, [DatabasePostDemoData8Bc3A811ErrorBody](act/errors/database_post_demo_data8_bc3_a811_error.py)&#93;</code>
 
-**On `Success`**: `payload` is <code>Any</code> -- NoContent indicates that the request has been successfully processed and that the response is intentionally blank.
+**On `Success`**: `payload` is <code>dict&#91;str, Any&#93;</code> -- NoContent indicates that the request has been successfully processed and that the response is intentionally blank.
 
 **On `Failure`**: `error` is <code>[DatabasePostDemoData8Bc3A811ErrorBody](act/errors/database_post_demo_data8_bc3_a811_error.py)</code>
 
@@ -11598,7 +11600,7 @@ Mapped in first-match order -- an earlier row wins over a later range that also 
 </details>
 
 <details>
-<summary><code>def database_post_unlock_2_cd3_dc88(*, request_options: RequestOptionsOrDict | None = None) -> ApiResult[Any, DatabasePostUnlock2Cd3Dc88ErrorBody]</code></summary>
+<summary><code>def database_post_unlock_2_cd3_dc88(*, request_options: RequestOptionsOrDict | None = None) -> ApiResult[dict[str, Any], DatabasePostUnlock2Cd3Dc88ErrorBody]</code></summary>
 
 <dl>
 <dd>
@@ -11624,7 +11626,7 @@ Send a `POST` request.
 result = client.database.with_raw_response.database_post_unlock_2_cd3_dc88()
 match result:
     case Success(payload=payload):
-        ...  # TODO: Handle 'payload' of type Any
+        ...  # TODO: Handle 'payload' of type dict[str, Any]
     case Failure(error=error):
         ...  # TODO: Handle 'error' of type DatabasePostUnlock2Cd3Dc88ErrorBody
 ```
@@ -11635,7 +11637,7 @@ match result:
 result = await async_client.database.with_raw_response.database_post_unlock_2_cd3_dc88()
 match result:
     case Success(payload=payload):
-        ...  # TODO: Handle 'payload' of type Any
+        ...  # TODO: Handle 'payload' of type dict[str, Any]
     case Failure(error=error):
         ...  # TODO: Handle 'error' of type DatabasePostUnlock2Cd3Dc88ErrorBody
 ```
@@ -11660,9 +11662,9 @@ match result:
 <dl>
 <dd>
 
-**Returns**: <code>[ApiResult](act/core/results.py)&#91;Any, [DatabasePostUnlock2Cd3Dc88ErrorBody](act/errors/database_post_unlock2_cd3_dc88_error.py)&#93;</code>
+**Returns**: <code>[ApiResult](act/core/results.py)&#91;dict&#91;str, Any&#93;, [DatabasePostUnlock2Cd3Dc88ErrorBody](act/errors/database_post_unlock2_cd3_dc88_error.py)&#93;</code>
 
-**On `Success`**: `payload` is <code>Any</code> -- OK indicates that the request succeeded and that the requested information is in the response.
+**On `Success`**: `payload` is <code>dict&#91;str, Any&#93;</code> -- OK indicates that the request succeeded and that the requested information is in the response.
 
 **On `Failure`**: `error` is <code>[DatabasePostUnlock2Cd3Dc88ErrorBody](act/errors/database_post_unlock2_cd3_dc88_error.py)</code>
 
@@ -12120,7 +12122,7 @@ Mapped in first-match order -- an earlier row wins over a later range that also 
 > Source: [Documents](act/apis/documents.py)
 
 <details>
-<summary><code>def documents_delete_279427_f5(id_: str, *, request_options: RequestOptionsOrDict | None = None) -> ApiResult[Any, DocumentsDelete279427F5ErrorBody]</code></summary>
+<summary><code>def documents_delete_279427_f5(id_: str, *, request_options: RequestOptionsOrDict | None = None) -> ApiResult[dict[str, Any], DocumentsDelete279427F5ErrorBody]</code></summary>
 
 <dl>
 <dd>
@@ -12146,7 +12148,7 @@ Send a `DELETE` request.
 result = client.documents.with_raw_response.documents_delete_279427_f5("some example string")
 match result:
     case Success(payload=payload):
-        ...  # TODO: Handle 'payload' of type Any
+        ...  # TODO: Handle 'payload' of type dict[str, Any]
     case Failure(error=error):
         ...  # TODO: Handle 'error' of type DocumentsDelete279427F5ErrorBody
 ```
@@ -12157,7 +12159,7 @@ match result:
 result = await async_client.documents.with_raw_response.documents_delete_279427_f5("some example string")
 match result:
     case Success(payload=payload):
-        ...  # TODO: Handle 'payload' of type Any
+        ...  # TODO: Handle 'payload' of type dict[str, Any]
     case Failure(error=error):
         ...  # TODO: Handle 'error' of type DocumentsDelete279427F5ErrorBody
 ```
@@ -12183,9 +12185,9 @@ match result:
 <dl>
 <dd>
 
-**Returns**: <code>[ApiResult](act/core/results.py)&#91;Any, [DocumentsDelete279427F5ErrorBody](act/errors/documents_delete279427_f5_error.py)&#93;</code>
+**Returns**: <code>[ApiResult](act/core/results.py)&#91;dict&#91;str, Any&#93;, [DocumentsDelete279427F5ErrorBody](act/errors/documents_delete279427_f5_error.py)&#93;</code>
 
-**On `Success`**: `payload` is <code>Any</code> -- NoContent indicates that the request has been successfully processed and that the response is intentionally blank.
+**On `Success`**: `payload` is <code>dict&#91;str, Any&#93;</code> -- NoContent indicates that the request has been successfully processed and that the response is intentionally blank.
 
 **On `Failure`**: `error` is <code>[DocumentsDelete279427F5ErrorBody](act/errors/documents_delete279427_f5_error.py)</code>
 
@@ -12378,7 +12380,7 @@ Mapped in first-match order -- an earlier row wins over a later range that also 
 </details>
 
 <details>
-<summary><code>def documents_get_by_group_ee07_fd6_e(id_: str, *, show_for: ShowFor1OrStr | None = None, format_: FormatOrStr | None = None, request_options: RequestOptionsOrDict | None = None) -> ApiResult[list[ActWebApiModelsHistoriesHistory], DocumentsGetByGroupEe07Fd6EErrorBody]</code></summary>
+<summary><code>def documents_get_by_group_ee07_fd6_e(id_: str, *, show_for: ShowForDocumentsGetByGroupEe07Fd6EOrStr | None = None, format_: FormatOrStr | None = None, request_options: RequestOptionsOrDict | None = None) -> ApiResult[list[ActWebApiModelsHistoriesHistory], DocumentsGetByGroupEe07Fd6EErrorBody]</code></summary>
 
 <dl>
 <dd>
@@ -12431,7 +12433,7 @@ match result:
 | Name | Type | Description |
 | --- | --- | --- |
 | <code>id_</code> | <code>str</code> | The unique identifier (id) for a given group. |
-| <code>show_for</code> | <code>[ShowFor1OrStr](act/models/enums/show_for1.py) \| None</code> | Filtering based on associations: 0 = All associations, 1 = Company associations, 2 = Company contact associations.<br>**Default**: <code>None</code> |
+| <code>show_for</code> | <code>[ShowForDocumentsGetByGroupEe07Fd6EOrStr](act/models/enums/show_for_documents_get_by_group_ee07_fd6_e.py) \| None</code> | Filtering based on associations: 0 = All associations, 1 = Company associations, 2 = Company contact associations.<br>**Default**: <code>None</code> |
 | <code>format_</code> | <code>[FormatOrStr](act/models/enums/format.py) \| None</code> | Specifics different formats that the API can convert the details ((RichText (Default), PlainText, and HyperText).<br>**Default**: <code>None</code> |
 | <code>request_options</code> | <code>[RequestOptionsOrDict](act/core/request_options.py) \| None</code> | Per-call overrides for this one request, such as a timeout, extra headers, or its retry count and statuses. |
 
@@ -12722,7 +12724,7 @@ Mapped in first-match order -- an earlier row wins over a later range that also 
 </details>
 
 <details>
-<summary><code>def documents_post_eff22_da1(*, format_: FormatOrStr | None = None, id_: str | None = None, record_manager_id: str | None = None, record_manager: str | None = None, create_user_id: str | None = None, create_user_name: str | None = None, edit_user_id: str | None = None, edit_user_name: str | None = None, contact_email: str | None = None, contact_phone: str | None = None, contact_phone_ext: str | None = None, contact_company: str | None = None, is_private: bool | None = None, details: str | None = None, regarding: str | None = None, duration: str | None = None, start_time: RFC3339DateTime | None = None, end_time: RFC3339DateTime | None = None, outlook_id: str | None = None, history_type_id: int | None = None, history_type: ActWebApiModelsHistoriesHistoryType | ActWebApiModelsHistoriesHistoryTypeDict | None = None, created: RFC3339DateTime | None = None, edited: RFC3339DateTime | None = None, companies: list[ActWebApiModelsCompaniesEmbeddedCompany | ActWebApiModelsCompaniesEmbeddedCompanyDict] | None = None, contacts: list[ActWebApiModelsContactsEmbeddedContact | ActWebApiModelsContactsEmbeddedContactDict] | None = None, groups: list[ActWebApiModelsGroupsEmbeddedGroup | ActWebApiModelsGroupsEmbeddedGroupDict] | None = None, opportunities: list[ActWebApiModelsOpportunitiesEmbeddedOpportunity | ActWebApiModelsOpportunitiesEmbeddedOpportunityDict] | None = None, attachment: ActWebApiModelsAttachmentsAttachment1 | ActWebApiModelsAttachmentsAttachment1Dict | None = None, request_options: RequestOptionsOrDict | None = None) -> ApiResult[ActWebApiModelsHistoriesHistory, DocumentsPostEff22Da1ErrorBody]</code></summary>
+<summary><code>def documents_post_eff22_da1(*, format_: FormatOrStr | None = None, id_: str | None = None, record_manager_id: str | None = None, record_manager: str | None = None, create_user_id: str | None = None, create_user_name: str | None = None, edit_user_id: str | None = None, edit_user_name: str | None = None, contact_email: str | None = None, contact_phone: str | None = None, contact_phone_ext: str | None = None, contact_company: str | None = None, is_private: bool | None = None, details: str | None = None, regarding: str | None = None, duration: str | None = None, start_time: RFC3339DateTime | None = None, end_time: RFC3339DateTime | None = None, outlook_id: str | None = None, history_type_id: int | None = None, history_type: ActWebApiModelsHistoriesHistoryType | ActWebApiModelsHistoriesHistoryTypeDict | None = None, created: RFC3339DateTime | None = None, edited: RFC3339DateTime | None = None, companies: list[ActWebApiModelsCompaniesEmbeddedCompany | ActWebApiModelsCompaniesEmbeddedCompanyDict] | None = None, contacts: list[ActWebApiModelsContactsEmbeddedContact | ActWebApiModelsContactsEmbeddedContactDict] | None = None, groups: list[ActWebApiModelsGroupsEmbeddedGroup | ActWebApiModelsGroupsEmbeddedGroupDict] | None = None, opportunities: list[ActWebApiModelsOpportunitiesEmbeddedOpportunity | ActWebApiModelsOpportunitiesEmbeddedOpportunityDict] | None = None, attachment: ActWebApiModelsAttachmentsAttachmentVariantCzfkdr | ActWebApiModelsAttachmentsAttachmentVariantCzfkdrDict | None = None, request_options: RequestOptionsOrDict | None = None) -> ApiResult[ActWebApiModelsHistoriesHistory, DocumentsPostEff22Da1ErrorBody]</code></summary>
 
 <dl>
 <dd>
@@ -12801,7 +12803,7 @@ match result:
 | <code>contacts</code> | <code>list&#91;[ActWebApiModelsContactsEmbeddedContact](act/models/act_web_api_models_contacts_embedded_contact.py) \| [ActWebApiModelsContactsEmbeddedContactDict](act/models/act_web_api_models_contacts_embedded_contact.py)&#93; \| None</code> | List of contacts that are associated to this history entity.<br>**Default**: <code>None</code> |
 | <code>groups</code> | <code>list&#91;[ActWebApiModelsGroupsEmbeddedGroup](act/models/act_web_api_models_groups_embedded_group.py) \| [ActWebApiModelsGroupsEmbeddedGroupDict](act/models/act_web_api_models_groups_embedded_group.py)&#93; \| None</code> | List a groups that are associated to this history entity.<br>**Default**: <code>None</code> |
 | <code>opportunities</code> | <code>list&#91;[ActWebApiModelsOpportunitiesEmbeddedOpportunity](act/models/act_web_api_models_opportunities_embedded_opportunity.py) \| [ActWebApiModelsOpportunitiesEmbeddedOpportunityDict](act/models/act_web_api_models_opportunities_embedded_opportunity.py)&#93; \| None</code> | List a opportunities that are associated to this history entity.<br>**Default**: <code>None</code> |
-| <code>attachment</code> | <code>[ActWebApiModelsAttachmentsAttachment1](act/models/act_web_api_models_attachments_attachment1.py) \| [ActWebApiModelsAttachmentsAttachment1Dict](act/models/act_web_api_models_attachments_attachment1.py) \| None</code> | Gets the attachment referenced by this history item.<br>**Default**: <code>None</code> |
+| <code>attachment</code> | <code>[ActWebApiModelsAttachmentsAttachmentVariantCzfkdr](act/models/act_web_api_models_attachments_attachment_variant_czfkdr.py) \| [ActWebApiModelsAttachmentsAttachmentVariantCzfkdrDict](act/models/act_web_api_models_attachments_attachment_variant_czfkdr.py) \| None</code> | Gets the attachment referenced by this history item.<br>**Default**: <code>None</code> |
 | <code>request_options</code> | <code>[RequestOptionsOrDict](act/core/request_options.py) \| None</code> | Per-call overrides for this one request, such as a timeout, extra headers, or its retry count and statuses. |
 
 </dd>
@@ -12834,7 +12836,7 @@ Mapped in first-match order -- an earlier row wins over a later range that also 
 </details>
 
 <details>
-<summary><code>def documents_put_33_a1_cd5_b(id_template: str, *, format_: FormatOrStr | None = None, id_: str | None = None, record_manager_id: str | None = None, record_manager: str | None = None, create_user_id: str | None = None, create_user_name: str | None = None, edit_user_id: str | None = None, edit_user_name: str | None = None, contact_email: str | None = None, contact_phone: str | None = None, contact_phone_ext: str | None = None, contact_company: str | None = None, is_private: bool | None = None, details: str | None = None, regarding: str | None = None, duration: str | None = None, start_time: RFC3339DateTime | None = None, end_time: RFC3339DateTime | None = None, outlook_id: str | None = None, history_type_id: int | None = None, history_type: ActWebApiModelsHistoriesHistoryType | ActWebApiModelsHistoriesHistoryTypeDict | None = None, created: RFC3339DateTime | None = None, edited: RFC3339DateTime | None = None, companies: list[ActWebApiModelsCompaniesEmbeddedCompany | ActWebApiModelsCompaniesEmbeddedCompanyDict] | None = None, contacts: list[ActWebApiModelsContactsEmbeddedContact | ActWebApiModelsContactsEmbeddedContactDict] | None = None, groups: list[ActWebApiModelsGroupsEmbeddedGroup | ActWebApiModelsGroupsEmbeddedGroupDict] | None = None, opportunities: list[ActWebApiModelsOpportunitiesEmbeddedOpportunity | ActWebApiModelsOpportunitiesEmbeddedOpportunityDict] | None = None, attachment: ActWebApiModelsAttachmentsAttachment1 | ActWebApiModelsAttachmentsAttachment1Dict | None = None, request_options: RequestOptionsOrDict | None = None) -> ApiResult[ActWebApiModelsHistoriesHistory, DocumentsPut33A1Cd5BErrorBody]</code></summary>
+<summary><code>def documents_put_33_a1_cd5_b(id_template: str, *, format_: FormatOrStr | None = None, id_: str | None = None, record_manager_id: str | None = None, record_manager: str | None = None, create_user_id: str | None = None, create_user_name: str | None = None, edit_user_id: str | None = None, edit_user_name: str | None = None, contact_email: str | None = None, contact_phone: str | None = None, contact_phone_ext: str | None = None, contact_company: str | None = None, is_private: bool | None = None, details: str | None = None, regarding: str | None = None, duration: str | None = None, start_time: RFC3339DateTime | None = None, end_time: RFC3339DateTime | None = None, outlook_id: str | None = None, history_type_id: int | None = None, history_type: ActWebApiModelsHistoriesHistoryType | ActWebApiModelsHistoriesHistoryTypeDict | None = None, created: RFC3339DateTime | None = None, edited: RFC3339DateTime | None = None, companies: list[ActWebApiModelsCompaniesEmbeddedCompany | ActWebApiModelsCompaniesEmbeddedCompanyDict] | None = None, contacts: list[ActWebApiModelsContactsEmbeddedContact | ActWebApiModelsContactsEmbeddedContactDict] | None = None, groups: list[ActWebApiModelsGroupsEmbeddedGroup | ActWebApiModelsGroupsEmbeddedGroupDict] | None = None, opportunities: list[ActWebApiModelsOpportunitiesEmbeddedOpportunity | ActWebApiModelsOpportunitiesEmbeddedOpportunityDict] | None = None, attachment: ActWebApiModelsAttachmentsAttachmentVariantCzfkdr | ActWebApiModelsAttachmentsAttachmentVariantCzfkdrDict | None = None, request_options: RequestOptionsOrDict | None = None) -> ApiResult[ActWebApiModelsHistoriesHistory, DocumentsPut33A1Cd5BErrorBody]</code></summary>
 
 <dl>
 <dd>
@@ -12914,7 +12916,7 @@ match result:
 | <code>contacts</code> | <code>list&#91;[ActWebApiModelsContactsEmbeddedContact](act/models/act_web_api_models_contacts_embedded_contact.py) \| [ActWebApiModelsContactsEmbeddedContactDict](act/models/act_web_api_models_contacts_embedded_contact.py)&#93; \| None</code> | List of contacts that are associated to this history entity.<br>**Default**: <code>None</code> |
 | <code>groups</code> | <code>list&#91;[ActWebApiModelsGroupsEmbeddedGroup](act/models/act_web_api_models_groups_embedded_group.py) \| [ActWebApiModelsGroupsEmbeddedGroupDict](act/models/act_web_api_models_groups_embedded_group.py)&#93; \| None</code> | List a groups that are associated to this history entity.<br>**Default**: <code>None</code> |
 | <code>opportunities</code> | <code>list&#91;[ActWebApiModelsOpportunitiesEmbeddedOpportunity](act/models/act_web_api_models_opportunities_embedded_opportunity.py) \| [ActWebApiModelsOpportunitiesEmbeddedOpportunityDict](act/models/act_web_api_models_opportunities_embedded_opportunity.py)&#93; \| None</code> | List a opportunities that are associated to this history entity.<br>**Default**: <code>None</code> |
-| <code>attachment</code> | <code>[ActWebApiModelsAttachmentsAttachment1](act/models/act_web_api_models_attachments_attachment1.py) \| [ActWebApiModelsAttachmentsAttachment1Dict](act/models/act_web_api_models_attachments_attachment1.py) \| None</code> | Gets the attachment referenced by this history item.<br>**Default**: <code>None</code> |
+| <code>attachment</code> | <code>[ActWebApiModelsAttachmentsAttachmentVariantCzfkdr](act/models/act_web_api_models_attachments_attachment_variant_czfkdr.py) \| [ActWebApiModelsAttachmentsAttachmentVariantCzfkdrDict](act/models/act_web_api_models_attachments_attachment_variant_czfkdr.py) \| None</code> | Gets the attachment referenced by this history item.<br>**Default**: <code>None</code> |
 | <code>request_options</code> | <code>[RequestOptionsOrDict](act/core/request_options.py) \| None</code> | Per-call overrides for this one request, such as a timeout, extra headers, or its retry count and statuses. |
 
 </dd>
@@ -13382,7 +13384,7 @@ Mapped in first-match order -- an earlier row wins over a later range that also 
 > Source: [Groups](act/apis/groups.py)
 
 <details>
-<summary><code>def groups_delete_associated_groups_from_contact_cfef8_edf(contact_id: str, *, groups: list[str] | None = None, request_options: RequestOptionsOrDict | None = None) -> ApiResult[Any, GroupsDeleteAssociatedGroupsFromContactCfef8EdfErrorBody]</code></summary>
+<summary><code>def groups_delete_associated_groups_from_contact_cfef8_edf(contact_id: str, *, groups: list[str] | None = None, request_options: RequestOptionsOrDict | None = None) -> ApiResult[dict[str, Any], GroupsDeleteAssociatedGroupsFromContactCfef8EdfErrorBody]</code></summary>
 
 <dl>
 <dd>
@@ -13408,7 +13410,7 @@ Send a `DELETE` request.
 result = client.groups.with_raw_response.groups_delete_associated_groups_from_contact_cfef8_edf("some example string")
 match result:
     case Success(payload=payload):
-        ...  # TODO: Handle 'payload' of type Any
+        ...  # TODO: Handle 'payload' of type dict[str, Any]
     case Failure(error=error):
         ...  # TODO: Handle 'error' of type GroupsDeleteAssociatedGroupsFromContactCfef8EdfErrorBody
 ```
@@ -13421,7 +13423,7 @@ result = await async_client.groups.with_raw_response.groups_delete_associated_gr
 )
 match result:
     case Success(payload=payload):
-        ...  # TODO: Handle 'payload' of type Any
+        ...  # TODO: Handle 'payload' of type dict[str, Any]
     case Failure(error=error):
         ...  # TODO: Handle 'error' of type GroupsDeleteAssociatedGroupsFromContactCfef8EdfErrorBody
 ```
@@ -13448,9 +13450,9 @@ match result:
 <dl>
 <dd>
 
-**Returns**: <code>[ApiResult](act/core/results.py)&#91;Any, [GroupsDeleteAssociatedGroupsFromContactCfef8EdfErrorBody](act/errors/groups_delete_associated_groups_from_contact_cfef8_edf_error.py)&#93;</code>
+**Returns**: <code>[ApiResult](act/core/results.py)&#91;dict&#91;str, Any&#93;, [GroupsDeleteAssociatedGroupsFromContactCfef8EdfErrorBody](act/errors/groups_delete_associated_groups_from_contact_cfef8_edf_error.py)&#93;</code>
 
-**On `Success`**: `payload` is <code>Any</code> -- NoContent indicates that the request has been successfully processed and that the response is intentionally blank.
+**On `Success`**: `payload` is <code>dict&#91;str, Any&#93;</code> -- NoContent indicates that the request has been successfully processed and that the response is intentionally blank.
 
 **On `Failure`**: `error` is <code>[GroupsDeleteAssociatedGroupsFromContactCfef8EdfErrorBody](act/errors/groups_delete_associated_groups_from_contact_cfef8_edf_error.py)</code>
 
@@ -13470,7 +13472,7 @@ Mapped in first-match order -- an earlier row wins over a later range that also 
 </details>
 
 <details>
-<summary><code>def groups_delete_associated_groups_from_contact_d64_a54_e1(contact_id: str, group_id: str, *, request_options: RequestOptionsOrDict | None = None) -> ApiResult[Any, GroupsDeleteAssociatedGroupsFromContactD64A54E1ErrorBody]</code></summary>
+<summary><code>def groups_delete_associated_groups_from_contact_d64_a54_e1(contact_id: str, group_id: str, *, request_options: RequestOptionsOrDict | None = None) -> ApiResult[dict[str, Any], GroupsDeleteAssociatedGroupsFromContactD64A54E1ErrorBody]</code></summary>
 
 <dl>
 <dd>
@@ -13498,7 +13500,7 @@ result = client.groups.with_raw_response.groups_delete_associated_groups_from_co
 )
 match result:
     case Success(payload=payload):
-        ...  # TODO: Handle 'payload' of type Any
+        ...  # TODO: Handle 'payload' of type dict[str, Any]
     case Failure(error=error):
         ...  # TODO: Handle 'error' of type GroupsDeleteAssociatedGroupsFromContactD64A54E1ErrorBody
 ```
@@ -13511,7 +13513,7 @@ result = await async_client.groups.with_raw_response.groups_delete_associated_gr
 )
 match result:
     case Success(payload=payload):
-        ...  # TODO: Handle 'payload' of type Any
+        ...  # TODO: Handle 'payload' of type dict[str, Any]
     case Failure(error=error):
         ...  # TODO: Handle 'error' of type GroupsDeleteAssociatedGroupsFromContactD64A54E1ErrorBody
 ```
@@ -13538,9 +13540,9 @@ match result:
 <dl>
 <dd>
 
-**Returns**: <code>[ApiResult](act/core/results.py)&#91;Any, [GroupsDeleteAssociatedGroupsFromContactD64A54E1ErrorBody](act/errors/groups_delete_associated_groups_from_contact_d64_a54_e1_error.py)&#93;</code>
+**Returns**: <code>[ApiResult](act/core/results.py)&#91;dict&#91;str, Any&#93;, [GroupsDeleteAssociatedGroupsFromContactD64A54E1ErrorBody](act/errors/groups_delete_associated_groups_from_contact_d64_a54_e1_error.py)&#93;</code>
 
-**On `Success`**: `payload` is <code>Any</code> -- NoContent indicates that the request has been successfully processed and that the response is intentionally blank.
+**On `Success`**: `payload` is <code>dict&#91;str, Any&#93;</code> -- NoContent indicates that the request has been successfully processed and that the response is intentionally blank.
 
 **On `Failure`**: `error` is <code>[GroupsDeleteAssociatedGroupsFromContactD64A54E1ErrorBody](act/errors/groups_delete_associated_groups_from_contact_d64_a54_e1_error.py)</code>
 
@@ -13560,7 +13562,7 @@ Mapped in first-match order -- an earlier row wins over a later range that also 
 </details>
 
 <details>
-<summary><code>def groups_delete_associated_groups_from_opportunity_4_a000_b6_e(opportunity_id: str, *, groups: list[str] | None = None, request_options: RequestOptionsOrDict | None = None) -> ApiResult[Any, GroupsDeleteAssociatedGroupsFromOpportunity4A000B6EErrorBody]</code></summary>
+<summary><code>def groups_delete_associated_groups_from_opportunity_4_a000_b6_e(opportunity_id: str, *, groups: list[str] | None = None, request_options: RequestOptionsOrDict | None = None) -> ApiResult[dict[str, Any], GroupsDeleteAssociatedGroupsFromOpportunity4A000B6EErrorBody]</code></summary>
 
 <dl>
 <dd>
@@ -13588,7 +13590,7 @@ result = client.groups.with_raw_response.groups_delete_associated_groups_from_op
 )
 match result:
     case Success(payload=payload):
-        ...  # TODO: Handle 'payload' of type Any
+        ...  # TODO: Handle 'payload' of type dict[str, Any]
     case Failure(error=error):
         ...  # TODO: Handle 'error' of type GroupsDeleteAssociatedGroupsFromOpportunity4A000B6EErrorBody
 ```
@@ -13601,7 +13603,7 @@ result = await async_client.groups.with_raw_response.groups_delete_associated_gr
 )
 match result:
     case Success(payload=payload):
-        ...  # TODO: Handle 'payload' of type Any
+        ...  # TODO: Handle 'payload' of type dict[str, Any]
     case Failure(error=error):
         ...  # TODO: Handle 'error' of type GroupsDeleteAssociatedGroupsFromOpportunity4A000B6EErrorBody
 ```
@@ -13628,9 +13630,9 @@ match result:
 <dl>
 <dd>
 
-**Returns**: <code>[ApiResult](act/core/results.py)&#91;Any, [GroupsDeleteAssociatedGroupsFromOpportunity4A000B6EErrorBody](act/errors/groups_delete_associated_groups_from_opportunity4_a000_b6_e_error.py)&#93;</code>
+**Returns**: <code>[ApiResult](act/core/results.py)&#91;dict&#91;str, Any&#93;, [GroupsDeleteAssociatedGroupsFromOpportunity4A000B6EErrorBody](act/errors/groups_delete_associated_groups_from_opportunity4_a000_b6_e_error.py)&#93;</code>
 
-**On `Success`**: `payload` is <code>Any</code> -- NoContent indicates that the request has been successfully processed and that the response is intentionally blank.
+**On `Success`**: `payload` is <code>dict&#91;str, Any&#93;</code> -- NoContent indicates that the request has been successfully processed and that the response is intentionally blank.
 
 **On `Failure`**: `error` is <code>[GroupsDeleteAssociatedGroupsFromOpportunity4A000B6EErrorBody](act/errors/groups_delete_associated_groups_from_opportunity4_a000_b6_e_error.py)</code>
 
@@ -13650,7 +13652,7 @@ Mapped in first-match order -- an earlier row wins over a later range that also 
 </details>
 
 <details>
-<summary><code>def groups_delete_associated_groups_from_opportunity_678469_a3(opportunity_id: str, group_id: str, *, request_options: RequestOptionsOrDict | None = None) -> ApiResult[Any, GroupsDeleteAssociatedGroupsFromOpportunity678469A3ErrorBody]</code></summary>
+<summary><code>def groups_delete_associated_groups_from_opportunity_678469_a3(opportunity_id: str, group_id: str, *, request_options: RequestOptionsOrDict | None = None) -> ApiResult[dict[str, Any], GroupsDeleteAssociatedGroupsFromOpportunity678469A3ErrorBody]</code></summary>
 
 <dl>
 <dd>
@@ -13678,7 +13680,7 @@ result = client.groups.with_raw_response.groups_delete_associated_groups_from_op
 )
 match result:
     case Success(payload=payload):
-        ...  # TODO: Handle 'payload' of type Any
+        ...  # TODO: Handle 'payload' of type dict[str, Any]
     case Failure(error=error):
         ...  # TODO: Handle 'error' of type GroupsDeleteAssociatedGroupsFromOpportunity678469A3ErrorBody
 ```
@@ -13691,7 +13693,7 @@ result = await async_client.groups.with_raw_response.groups_delete_associated_gr
 )
 match result:
     case Success(payload=payload):
-        ...  # TODO: Handle 'payload' of type Any
+        ...  # TODO: Handle 'payload' of type dict[str, Any]
     case Failure(error=error):
         ...  # TODO: Handle 'error' of type GroupsDeleteAssociatedGroupsFromOpportunity678469A3ErrorBody
 ```
@@ -13718,9 +13720,9 @@ match result:
 <dl>
 <dd>
 
-**Returns**: <code>[ApiResult](act/core/results.py)&#91;Any, [GroupsDeleteAssociatedGroupsFromOpportunity678469A3ErrorBody](act/errors/groups_delete_associated_groups_from_opportunity678469_a3_error.py)&#93;</code>
+**Returns**: <code>[ApiResult](act/core/results.py)&#91;dict&#91;str, Any&#93;, [GroupsDeleteAssociatedGroupsFromOpportunity678469A3ErrorBody](act/errors/groups_delete_associated_groups_from_opportunity678469_a3_error.py)&#93;</code>
 
-**On `Success`**: `payload` is <code>Any</code> -- NoContent indicates that the request has been successfully processed and that the response is intentionally blank.
+**On `Success`**: `payload` is <code>dict&#91;str, Any&#93;</code> -- NoContent indicates that the request has been successfully processed and that the response is intentionally blank.
 
 **On `Failure`**: `error` is <code>[GroupsDeleteAssociatedGroupsFromOpportunity678469A3ErrorBody](act/errors/groups_delete_associated_groups_from_opportunity678469_a3_error.py)</code>
 
@@ -13740,7 +13742,7 @@ Mapped in first-match order -- an earlier row wins over a later range that also 
 </details>
 
 <details>
-<summary><code>def groups_delete_group_26_d17601(group_id: str, *, request_options: RequestOptionsOrDict | None = None) -> ApiResult[Any, GroupsDeleteGroup26D17601ErrorBody]</code></summary>
+<summary><code>def groups_delete_group_26_d17601(group_id: str, *, request_options: RequestOptionsOrDict | None = None) -> ApiResult[dict[str, Any], GroupsDeleteGroup26D17601ErrorBody]</code></summary>
 
 <dl>
 <dd>
@@ -13766,7 +13768,7 @@ Send a `DELETE` request.
 result = client.groups.with_raw_response.groups_delete_group_26_d17601("some example string")
 match result:
     case Success(payload=payload):
-        ...  # TODO: Handle 'payload' of type Any
+        ...  # TODO: Handle 'payload' of type dict[str, Any]
     case Failure(error=error):
         ...  # TODO: Handle 'error' of type GroupsDeleteGroup26D17601ErrorBody
 ```
@@ -13777,7 +13779,7 @@ match result:
 result = await async_client.groups.with_raw_response.groups_delete_group_26_d17601("some example string")
 match result:
     case Success(payload=payload):
-        ...  # TODO: Handle 'payload' of type Any
+        ...  # TODO: Handle 'payload' of type dict[str, Any]
     case Failure(error=error):
         ...  # TODO: Handle 'error' of type GroupsDeleteGroup26D17601ErrorBody
 ```
@@ -13803,9 +13805,9 @@ match result:
 <dl>
 <dd>
 
-**Returns**: <code>[ApiResult](act/core/results.py)&#91;Any, [GroupsDeleteGroup26D17601ErrorBody](act/errors/groups_delete_group26_d17601_error.py)&#93;</code>
+**Returns**: <code>[ApiResult](act/core/results.py)&#91;dict&#91;str, Any&#93;, [GroupsDeleteGroup26D17601ErrorBody](act/errors/groups_delete_group26_d17601_error.py)&#93;</code>
 
-**On `Success`**: `payload` is <code>Any</code> -- NoContent indicates that the request has been successfully processed and that the response is intentionally blank.
+**On `Success`**: `payload` is <code>dict&#91;str, Any&#93;</code> -- NoContent indicates that the request has been successfully processed and that the response is intentionally blank.
 
 **On `Failure`**: `error` is <code>[GroupsDeleteGroup26D17601ErrorBody](act/errors/groups_delete_group26_d17601_error.py)</code>
 
@@ -14260,7 +14262,7 @@ Mapped in first-match order -- an earlier row wins over a later range that also 
 </details>
 
 <details>
-<summary><code>def groups_get_dynamic_list_criteria_operators_199_db107(*, request_options: RequestOptionsOrDict | None = None) -> ApiResult[list[Any], GroupsGetDynamicListCriteriaOperators199Db107ErrorBody]</code></summary>
+<summary><code>def groups_get_dynamic_list_criteria_operators_199_db107(*, request_options: RequestOptionsOrDict | None = None) -> ApiResult[list[dict[str, Any]], GroupsGetDynamicListCriteriaOperators199Db107ErrorBody]</code></summary>
 
 <dl>
 <dd>
@@ -14286,7 +14288,7 @@ Send a `GET` request.
 result = client.groups.with_raw_response.groups_get_dynamic_list_criteria_operators_199_db107()
 match result:
     case Success(payload=payload):
-        ...  # TODO: Handle 'payload' of type list[Any]
+        ...  # TODO: Handle 'payload' of type list[dict[str, Any]]
     case Failure(error=error):
         ...  # TODO: Handle 'error' of type GroupsGetDynamicListCriteriaOperators199Db107ErrorBody
 ```
@@ -14297,7 +14299,7 @@ match result:
 result = await async_client.groups.with_raw_response.groups_get_dynamic_list_criteria_operators_199_db107()
 match result:
     case Success(payload=payload):
-        ...  # TODO: Handle 'payload' of type list[Any]
+        ...  # TODO: Handle 'payload' of type list[dict[str, Any]]
     case Failure(error=error):
         ...  # TODO: Handle 'error' of type GroupsGetDynamicListCriteriaOperators199Db107ErrorBody
 ```
@@ -14322,9 +14324,9 @@ match result:
 <dl>
 <dd>
 
-**Returns**: <code>[ApiResult](act/core/results.py)&#91;list&#91;Any&#93;, [GroupsGetDynamicListCriteriaOperators199Db107ErrorBody](act/errors/groups_get_dynamic_list_criteria_operators199_db107_error.py)&#93;</code>
+**Returns**: <code>[ApiResult](act/core/results.py)&#91;list&#91;dict&#91;str, Any&#93;&#93;, [GroupsGetDynamicListCriteriaOperators199Db107ErrorBody](act/errors/groups_get_dynamic_list_criteria_operators199_db107_error.py)&#93;</code>
 
-**On `Success`**: `payload` is <code>list&#91;Any&#93;</code> -- OK indicates that the request succeeded and that the requested information is in the response.
+**On `Success`**: `payload` is <code>list&#91;dict&#91;str, Any&#93;&#93;</code> -- OK indicates that the request succeeded and that the requested information is in the response.
 
 **On `Failure`**: `error` is <code>[GroupsGetDynamicListCriteriaOperators199Db107ErrorBody](act/errors/groups_get_dynamic_list_criteria_operators199_db107_error.py)</code>
 
@@ -14683,7 +14685,7 @@ Mapped in first-match order -- an earlier row wins over a later range that also 
 </details>
 
 <details>
-<summary><code>def groups_patch_group_f19_e7730(group_id: str, *, id_: str | None = None, name: str | None = None, description: str | None = None, contacts: int | None = None, parent_id: str | None = None, has_subgroups: bool | None = None, hierarchy_level: int | None = None, is_private: bool | None = None, acl: str | None = None, import_date: RFC3339DateTime | None = None, address: ActWebApiModelsAddress1ActWebApiGroupsApi | ActWebApiModelsAddress1ActWebApiGroupsApiDict | None = None, record_manager_id: str | None = None, custom_fields: dict[str, Any] | None = None, created: RFC3339DateTime | None = None, edited: RFC3339DateTime | None = None, edited_by: str | None = None, record_manager: str | None = None, request_options: RequestOptionsOrDict | None = None) -> ApiResult[ActWebApiModelsGroupsGroup, GroupsPatchGroupF19E7730ErrorBody]</code></summary>
+<summary><code>def groups_patch_group_f19_e7730(group_id: str, *, id_: str | None = None, name: str | None = None, description: str | None = None, contacts: int | None = None, parent_id: str | None = None, has_subgroups: bool | None = None, hierarchy_level: int | None = None, is_private: bool | None = None, acl: str | None = None, import_date: RFC3339DateTime | None = None, address: ActWebApiModelsAddressVariantQsmirv | ActWebApiModelsAddressVariantQsmirvDict | None = None, record_manager_id: str | None = None, custom_fields: dict[str, dict[str, Any]] | None = None, created: RFC3339DateTime | None = None, edited: RFC3339DateTime | None = None, edited_by: str | None = None, record_manager: str | None = None, request_options: RequestOptionsOrDict | None = None) -> ApiResult[ActWebApiModelsGroupsGroup, GroupsPatchGroupF19E7730ErrorBody]</code></summary>
 
 <dl>
 <dd>
@@ -14746,9 +14748,9 @@ match result:
 | <code>is_private</code> | <code>bool \| None</code> | Indicates elevated security that only the creator/owner has access to this company.<br>**Default**: <code>None</code> |
 | <code>acl</code> | <code>str \| None</code> | Access Levels<br>**Default**: <code>None</code> |
 | <code>import_date</code> | <code>RFC3339DateTime \| None</code> | This readonly property displays the date that the opportunity was imported into the system.<br>**Default**: <code>None</code> |
-| <code>address</code> | <code>[ActWebApiModelsAddress1ActWebApiGroupsApi](act/models/act_web_api_models_address1_act_web_api_groups_api.py) \| [ActWebApiModelsAddress1ActWebApiGroupsApiDict](act/models/act_web_api_models_address1_act_web_api_groups_api.py) \| None</code> | The group address.<br>**Default**: <code>None</code> |
+| <code>address</code> | <code>[ActWebApiModelsAddressVariantQsmirv](act/models/act_web_api_models_address_variant_qsmirv.py) \| [ActWebApiModelsAddressVariantQsmirvDict](act/models/act_web_api_models_address_variant_qsmirv.py) \| None</code> | The group address.<br>**Default**: <code>None</code> |
 | <code>record_manager_id</code> | <code>str \| None</code> | The record manager.<br>**Default**: <code>None</code> |
-| <code>custom_fields</code> | <code>dict&#91;str, Any&#93; \| None</code> | Value sent with the request.<br>**Default**: <code>None</code> |
+| <code>custom_fields</code> | <code>dict&#91;str, dict&#91;str, Any&#93;&#93; \| None</code> | Value sent with the request.<br>**Default**: <code>None</code> |
 | <code>created</code> | <code>RFC3339DateTime \| None</code> | Value sent with the request.<br>**Default**: <code>None</code> |
 | <code>edited</code> | <code>RFC3339DateTime \| None</code> | Value sent with the request.<br>**Default**: <code>None</code> |
 | <code>edited_by</code> | <code>str \| None</code> | Value sent with the request.<br>**Default**: <code>None</code> |
@@ -15217,7 +15219,7 @@ Mapped in first-match order -- an earlier row wins over a later range that also 
 </details>
 
 <details>
-<summary><code>def groups_post_group_22_c1_ba27(*, id_: str | None = None, name: str | None = None, description: str | None = None, contacts: int | None = None, parent_id: str | None = None, has_subgroups: bool | None = None, hierarchy_level: int | None = None, is_private: bool | None = None, acl: str | None = None, import_date: RFC3339DateTime | None = None, address: ActWebApiModelsAddress1ActWebApiGroupsApi | ActWebApiModelsAddress1ActWebApiGroupsApiDict | None = None, record_manager_id: str | None = None, custom_fields: dict[str, Any] | None = None, created: RFC3339DateTime | None = None, edited: RFC3339DateTime | None = None, edited_by: str | None = None, record_manager: str | None = None, request_options: RequestOptionsOrDict | None = None) -> ApiResult[ActWebApiModelsGroupsGroup, GroupsPostGroup22C1Ba27ErrorBody]</code></summary>
+<summary><code>def groups_post_group_22_c1_ba27(*, id_: str | None = None, name: str | None = None, description: str | None = None, contacts: int | None = None, parent_id: str | None = None, has_subgroups: bool | None = None, hierarchy_level: int | None = None, is_private: bool | None = None, acl: str | None = None, import_date: RFC3339DateTime | None = None, address: ActWebApiModelsAddressVariantQsmirv | ActWebApiModelsAddressVariantQsmirvDict | None = None, record_manager_id: str | None = None, custom_fields: dict[str, dict[str, Any]] | None = None, created: RFC3339DateTime | None = None, edited: RFC3339DateTime | None = None, edited_by: str | None = None, record_manager: str | None = None, request_options: RequestOptionsOrDict | None = None) -> ApiResult[ActWebApiModelsGroupsGroup, GroupsPostGroup22C1Ba27ErrorBody]</code></summary>
 
 <dl>
 <dd>
@@ -15279,9 +15281,9 @@ match result:
 | <code>is_private</code> | <code>bool \| None</code> | Indicates elevated security that only the creator/owner has access to this company.<br>**Default**: <code>None</code> |
 | <code>acl</code> | <code>str \| None</code> | Access Levels<br>**Default**: <code>None</code> |
 | <code>import_date</code> | <code>RFC3339DateTime \| None</code> | This readonly property displays the date that the opportunity was imported into the system.<br>**Default**: <code>None</code> |
-| <code>address</code> | <code>[ActWebApiModelsAddress1ActWebApiGroupsApi](act/models/act_web_api_models_address1_act_web_api_groups_api.py) \| [ActWebApiModelsAddress1ActWebApiGroupsApiDict](act/models/act_web_api_models_address1_act_web_api_groups_api.py) \| None</code> | The group address.<br>**Default**: <code>None</code> |
+| <code>address</code> | <code>[ActWebApiModelsAddressVariantQsmirv](act/models/act_web_api_models_address_variant_qsmirv.py) \| [ActWebApiModelsAddressVariantQsmirvDict](act/models/act_web_api_models_address_variant_qsmirv.py) \| None</code> | The group address.<br>**Default**: <code>None</code> |
 | <code>record_manager_id</code> | <code>str \| None</code> | The record manager.<br>**Default**: <code>None</code> |
-| <code>custom_fields</code> | <code>dict&#91;str, Any&#93; \| None</code> | Value sent with the request.<br>**Default**: <code>None</code> |
+| <code>custom_fields</code> | <code>dict&#91;str, dict&#91;str, Any&#93;&#93; \| None</code> | Value sent with the request.<br>**Default**: <code>None</code> |
 | <code>created</code> | <code>RFC3339DateTime \| None</code> | Value sent with the request.<br>**Default**: <code>None</code> |
 | <code>edited</code> | <code>RFC3339DateTime \| None</code> | Value sent with the request.<br>**Default**: <code>None</code> |
 | <code>edited_by</code> | <code>str \| None</code> | Value sent with the request.<br>**Default**: <code>None</code> |
@@ -15852,7 +15854,7 @@ Mapped in first-match order -- an earlier row wins over a later range that also 
 </details>
 
 <details>
-<summary><code>def groups_put_group_feb23_d37(group_id: str, *, id_: str | None = None, name: str | None = None, description: str | None = None, contacts: int | None = None, parent_id: str | None = None, has_subgroups: bool | None = None, hierarchy_level: int | None = None, is_private: bool | None = None, acl: str | None = None, import_date: RFC3339DateTime | None = None, address: ActWebApiModelsAddress1ActWebApiGroupsApi | ActWebApiModelsAddress1ActWebApiGroupsApiDict | None = None, record_manager_id: str | None = None, custom_fields: dict[str, Any] | None = None, created: RFC3339DateTime | None = None, edited: RFC3339DateTime | None = None, edited_by: str | None = None, record_manager: str | None = None, request_options: RequestOptionsOrDict | None = None) -> ApiResult[ActWebApiModelsGroupsGroup, GroupsPutGroupFeb23D37ErrorBody]</code></summary>
+<summary><code>def groups_put_group_feb23_d37(group_id: str, *, id_: str | None = None, name: str | None = None, description: str | None = None, contacts: int | None = None, parent_id: str | None = None, has_subgroups: bool | None = None, hierarchy_level: int | None = None, is_private: bool | None = None, acl: str | None = None, import_date: RFC3339DateTime | None = None, address: ActWebApiModelsAddressVariantQsmirv | ActWebApiModelsAddressVariantQsmirvDict | None = None, record_manager_id: str | None = None, custom_fields: dict[str, dict[str, Any]] | None = None, created: RFC3339DateTime | None = None, edited: RFC3339DateTime | None = None, edited_by: str | None = None, record_manager: str | None = None, request_options: RequestOptionsOrDict | None = None) -> ApiResult[ActWebApiModelsGroupsGroup, GroupsPutGroupFeb23D37ErrorBody]</code></summary>
 
 <dl>
 <dd>
@@ -15915,9 +15917,9 @@ match result:
 | <code>is_private</code> | <code>bool \| None</code> | Indicates elevated security that only the creator/owner has access to this company.<br>**Default**: <code>None</code> |
 | <code>acl</code> | <code>str \| None</code> | Access Levels<br>**Default**: <code>None</code> |
 | <code>import_date</code> | <code>RFC3339DateTime \| None</code> | This readonly property displays the date that the opportunity was imported into the system.<br>**Default**: <code>None</code> |
-| <code>address</code> | <code>[ActWebApiModelsAddress1ActWebApiGroupsApi](act/models/act_web_api_models_address1_act_web_api_groups_api.py) \| [ActWebApiModelsAddress1ActWebApiGroupsApiDict](act/models/act_web_api_models_address1_act_web_api_groups_api.py) \| None</code> | The group address.<br>**Default**: <code>None</code> |
+| <code>address</code> | <code>[ActWebApiModelsAddressVariantQsmirv](act/models/act_web_api_models_address_variant_qsmirv.py) \| [ActWebApiModelsAddressVariantQsmirvDict](act/models/act_web_api_models_address_variant_qsmirv.py) \| None</code> | The group address.<br>**Default**: <code>None</code> |
 | <code>record_manager_id</code> | <code>str \| None</code> | The record manager.<br>**Default**: <code>None</code> |
-| <code>custom_fields</code> | <code>dict&#91;str, Any&#93; \| None</code> | Value sent with the request.<br>**Default**: <code>None</code> |
+| <code>custom_fields</code> | <code>dict&#91;str, dict&#91;str, Any&#93;&#93; \| None</code> | Value sent with the request.<br>**Default**: <code>None</code> |
 | <code>created</code> | <code>RFC3339DateTime \| None</code> | Value sent with the request.<br>**Default**: <code>None</code> |
 | <code>edited</code> | <code>RFC3339DateTime \| None</code> | Value sent with the request.<br>**Default**: <code>None</code> |
 | <code>edited_by</code> | <code>str \| None</code> | Value sent with the request.<br>**Default**: <code>None</code> |
@@ -15958,7 +15960,7 @@ Mapped in first-match order -- an earlier row wins over a later range that also 
 > Source: [History](act/apis/history.py)
 
 <details>
-<summary><code>def history_delete_contact_20_f52_d44(id_: str, contact_id: str, *, request_options: RequestOptionsOrDict | None = None) -> ApiResult[Any, HistoryDeleteContact20F52D44ErrorBody]</code></summary>
+<summary><code>def history_delete_contact_20_f52_d44(id_: str, contact_id: str, *, request_options: RequestOptionsOrDict | None = None) -> ApiResult[dict[str, Any], HistoryDeleteContact20F52D44ErrorBody]</code></summary>
 
 <dl>
 <dd>
@@ -15986,7 +15988,7 @@ result = client.history.with_raw_response.history_delete_contact_20_f52_d44(
 )
 match result:
     case Success(payload=payload):
-        ...  # TODO: Handle 'payload' of type Any
+        ...  # TODO: Handle 'payload' of type dict[str, Any]
     case Failure(error=error):
         ...  # TODO: Handle 'error' of type HistoryDeleteContact20F52D44ErrorBody
 ```
@@ -15999,7 +16001,7 @@ result = await async_client.history.with_raw_response.history_delete_contact_20_
 )
 match result:
     case Success(payload=payload):
-        ...  # TODO: Handle 'payload' of type Any
+        ...  # TODO: Handle 'payload' of type dict[str, Any]
     case Failure(error=error):
         ...  # TODO: Handle 'error' of type HistoryDeleteContact20F52D44ErrorBody
 ```
@@ -16026,9 +16028,9 @@ match result:
 <dl>
 <dd>
 
-**Returns**: <code>[ApiResult](act/core/results.py)&#91;Any, [HistoryDeleteContact20F52D44ErrorBody](act/errors/history_delete_contact20_f52_d44_error.py)&#93;</code>
+**Returns**: <code>[ApiResult](act/core/results.py)&#91;dict&#91;str, Any&#93;, [HistoryDeleteContact20F52D44ErrorBody](act/errors/history_delete_contact20_f52_d44_error.py)&#93;</code>
 
-**On `Success`**: `payload` is <code>Any</code> -- NoContent indicates that the request has been successfully processed and that the response is intentionally blank.
+**On `Success`**: `payload` is <code>dict&#91;str, Any&#93;</code> -- NoContent indicates that the request has been successfully processed and that the response is intentionally blank.
 
 **On `Failure`**: `error` is <code>[HistoryDeleteContact20F52D44ErrorBody](act/errors/history_delete_contact20_f52_d44_error.py)</code>
 
@@ -16048,7 +16050,7 @@ Mapped in first-match order -- an earlier row wins over a later range that also 
 </details>
 
 <details>
-<summary><code>def history_delete_bd3_b55_a2(id_: str, *, request_options: RequestOptionsOrDict | None = None) -> ApiResult[Any, HistoryDeleteBd3B55A2ErrorBody]</code></summary>
+<summary><code>def history_delete_bd3_b55_a2(id_: str, *, request_options: RequestOptionsOrDict | None = None) -> ApiResult[dict[str, Any], HistoryDeleteBd3B55A2ErrorBody]</code></summary>
 
 <dl>
 <dd>
@@ -16074,7 +16076,7 @@ Send a `DELETE` request.
 result = client.history.with_raw_response.history_delete_bd3_b55_a2("some example string")
 match result:
     case Success(payload=payload):
-        ...  # TODO: Handle 'payload' of type Any
+        ...  # TODO: Handle 'payload' of type dict[str, Any]
     case Failure(error=error):
         ...  # TODO: Handle 'error' of type HistoryDeleteBd3B55A2ErrorBody
 ```
@@ -16085,7 +16087,7 @@ match result:
 result = await async_client.history.with_raw_response.history_delete_bd3_b55_a2("some example string")
 match result:
     case Success(payload=payload):
-        ...  # TODO: Handle 'payload' of type Any
+        ...  # TODO: Handle 'payload' of type dict[str, Any]
     case Failure(error=error):
         ...  # TODO: Handle 'error' of type HistoryDeleteBd3B55A2ErrorBody
 ```
@@ -16111,9 +16113,9 @@ match result:
 <dl>
 <dd>
 
-**Returns**: <code>[ApiResult](act/core/results.py)&#91;Any, [HistoryDeleteBd3B55A2ErrorBody](act/errors/history_delete_bd3_b55_a2_error.py)&#93;</code>
+**Returns**: <code>[ApiResult](act/core/results.py)&#91;dict&#91;str, Any&#93;, [HistoryDeleteBd3B55A2ErrorBody](act/errors/history_delete_bd3_b55_a2_error.py)&#93;</code>
 
-**On `Success`**: `payload` is <code>Any</code> -- NoContent indicates that the request has been successfully processed and that the response is intentionally blank.
+**On `Success`**: `payload` is <code>dict&#91;str, Any&#93;</code> -- NoContent indicates that the request has been successfully processed and that the response is intentionally blank.
 
 **On `Failure`**: `error` is <code>[HistoryDeleteBd3B55A2ErrorBody](act/errors/history_delete_bd3_b55_a2_error.py)</code>
 
@@ -16392,7 +16394,7 @@ Mapped in first-match order -- an earlier row wins over a later range that also 
 </details>
 
 <details>
-<summary><code>def history_get_by_group_b093613_f(id_: str, *, show_for: ShowFor1OrStr | None = None, format_: FormatOrStr | None = None, request_options: RequestOptionsOrDict | None = None) -> ApiResult[list[ActWebApiModelsHistoriesHistory], HistoryGetByGroupB093613FErrorBody]</code></summary>
+<summary><code>def history_get_by_group_b093613_f(id_: str, *, show_for: ShowForHistoryGetByGroupB093613FOrStr | None = None, format_: FormatOrStr | None = None, request_options: RequestOptionsOrDict | None = None) -> ApiResult[list[ActWebApiModelsHistoriesHistory], HistoryGetByGroupB093613FErrorBody]</code></summary>
 
 <dl>
 <dd>
@@ -16445,7 +16447,7 @@ match result:
 | Name | Type | Description |
 | --- | --- | --- |
 | <code>id_</code> | <code>str</code> | The unique identifier (id) for a given contact that is associated with a history item. |
-| <code>show_for</code> | <code>[ShowFor1OrStr](act/models/enums/show_for1.py) \| None</code> | Filtering based on associations: 0 = All associations, 1 = Company associations, 2 = Company contact associations.<br>**Default**: <code>None</code> |
+| <code>show_for</code> | <code>[ShowForHistoryGetByGroupB093613FOrStr](act/models/enums/show_for_history_get_by_group_b093613_f.py) \| None</code> | Filtering based on associations: 0 = All associations, 1 = Company associations, 2 = Company contact associations.<br>**Default**: <code>None</code> |
 | <code>format_</code> | <code>[FormatOrStr](act/models/enums/format.py) \| None</code> | Specifics different formats that the API can convert the details ((RichText (Default), PlainText, and HyperText).<br>**Default**: <code>None</code> |
 | <code>request_options</code> | <code>[RequestOptionsOrDict](act/core/request_options.py) \| None</code> | Per-call overrides for this one request, such as a timeout, extra headers, or its retry count and statuses. |
 
@@ -16736,7 +16738,7 @@ Mapped in first-match order -- an earlier row wins over a later range that also 
 </details>
 
 <details>
-<summary><code>def history_patch_b2_b2_dd81(id_template: str, *, format_: FormatOrStr | None = None, id_: str | None = None, record_manager_id: str | None = None, record_manager: str | None = None, create_user_id: str | None = None, create_user_name: str | None = None, edit_user_id: str | None = None, edit_user_name: str | None = None, contact_email: str | None = None, contact_phone: str | None = None, contact_phone_ext: str | None = None, contact_company: str | None = None, is_private: bool | None = None, details: str | None = None, regarding: str | None = None, duration: str | None = None, start_time: RFC3339DateTime | None = None, end_time: RFC3339DateTime | None = None, outlook_id: str | None = None, history_type_id: int | None = None, history_type: ActWebApiModelsHistoriesHistoryType | ActWebApiModelsHistoriesHistoryTypeDict | None = None, created: RFC3339DateTime | None = None, edited: RFC3339DateTime | None = None, companies: list[ActWebApiModelsCompaniesEmbeddedCompany | ActWebApiModelsCompaniesEmbeddedCompanyDict] | None = None, contacts: list[ActWebApiModelsContactsEmbeddedContact | ActWebApiModelsContactsEmbeddedContactDict] | None = None, groups: list[ActWebApiModelsGroupsEmbeddedGroup | ActWebApiModelsGroupsEmbeddedGroupDict] | None = None, opportunities: list[ActWebApiModelsOpportunitiesEmbeddedOpportunity | ActWebApiModelsOpportunitiesEmbeddedOpportunityDict] | None = None, attachment: ActWebApiModelsAttachmentsAttachment1 | ActWebApiModelsAttachmentsAttachment1Dict | None = None, request_options: RequestOptionsOrDict | None = None) -> ApiResult[ActWebApiModelsHistoriesHistory, HistoryPatchB2B2Dd81ErrorBody]</code></summary>
+<summary><code>def history_patch_b2_b2_dd81(id_template: str, *, format_: FormatOrStr | None = None, id_: str | None = None, record_manager_id: str | None = None, record_manager: str | None = None, create_user_id: str | None = None, create_user_name: str | None = None, edit_user_id: str | None = None, edit_user_name: str | None = None, contact_email: str | None = None, contact_phone: str | None = None, contact_phone_ext: str | None = None, contact_company: str | None = None, is_private: bool | None = None, details: str | None = None, regarding: str | None = None, duration: str | None = None, start_time: RFC3339DateTime | None = None, end_time: RFC3339DateTime | None = None, outlook_id: str | None = None, history_type_id: int | None = None, history_type: ActWebApiModelsHistoriesHistoryType | ActWebApiModelsHistoriesHistoryTypeDict | None = None, created: RFC3339DateTime | None = None, edited: RFC3339DateTime | None = None, companies: list[ActWebApiModelsCompaniesEmbeddedCompany | ActWebApiModelsCompaniesEmbeddedCompanyDict] | None = None, contacts: list[ActWebApiModelsContactsEmbeddedContact | ActWebApiModelsContactsEmbeddedContactDict] | None = None, groups: list[ActWebApiModelsGroupsEmbeddedGroup | ActWebApiModelsGroupsEmbeddedGroupDict] | None = None, opportunities: list[ActWebApiModelsOpportunitiesEmbeddedOpportunity | ActWebApiModelsOpportunitiesEmbeddedOpportunityDict] | None = None, attachment: ActWebApiModelsAttachmentsAttachmentVariantCzfkdr | ActWebApiModelsAttachmentsAttachmentVariantCzfkdrDict | None = None, request_options: RequestOptionsOrDict | None = None) -> ApiResult[ActWebApiModelsHistoriesHistory, HistoryPatchB2B2Dd81ErrorBody]</code></summary>
 
 <dl>
 <dd>
@@ -16816,7 +16818,7 @@ match result:
 | <code>contacts</code> | <code>list&#91;[ActWebApiModelsContactsEmbeddedContact](act/models/act_web_api_models_contacts_embedded_contact.py) \| [ActWebApiModelsContactsEmbeddedContactDict](act/models/act_web_api_models_contacts_embedded_contact.py)&#93; \| None</code> | List of contacts that are associated to this history entity.<br>**Default**: <code>None</code> |
 | <code>groups</code> | <code>list&#91;[ActWebApiModelsGroupsEmbeddedGroup](act/models/act_web_api_models_groups_embedded_group.py) \| [ActWebApiModelsGroupsEmbeddedGroupDict](act/models/act_web_api_models_groups_embedded_group.py)&#93; \| None</code> | List a groups that are associated to this history entity.<br>**Default**: <code>None</code> |
 | <code>opportunities</code> | <code>list&#91;[ActWebApiModelsOpportunitiesEmbeddedOpportunity](act/models/act_web_api_models_opportunities_embedded_opportunity.py) \| [ActWebApiModelsOpportunitiesEmbeddedOpportunityDict](act/models/act_web_api_models_opportunities_embedded_opportunity.py)&#93; \| None</code> | List a opportunities that are associated to this history entity.<br>**Default**: <code>None</code> |
-| <code>attachment</code> | <code>[ActWebApiModelsAttachmentsAttachment1](act/models/act_web_api_models_attachments_attachment1.py) \| [ActWebApiModelsAttachmentsAttachment1Dict](act/models/act_web_api_models_attachments_attachment1.py) \| None</code> | Gets the attachment referenced by this history item.<br>**Default**: <code>None</code> |
+| <code>attachment</code> | <code>[ActWebApiModelsAttachmentsAttachmentVariantCzfkdr](act/models/act_web_api_models_attachments_attachment_variant_czfkdr.py) \| [ActWebApiModelsAttachmentsAttachmentVariantCzfkdrDict](act/models/act_web_api_models_attachments_attachment_variant_czfkdr.py) \| None</code> | Gets the attachment referenced by this history item.<br>**Default**: <code>None</code> |
 | <code>request_options</code> | <code>[RequestOptionsOrDict](act/core/request_options.py) \| None</code> | Per-call overrides for this one request, such as a timeout, extra headers, or its retry count and statuses. |
 
 </dd>
@@ -16849,7 +16851,7 @@ Mapped in first-match order -- an earlier row wins over a later range that also 
 </details>
 
 <details>
-<summary><code>def history_post_e2_b6_cabd(*, format_: FormatOrStr | None = None, id_: str | None = None, record_manager_id: str | None = None, record_manager: str | None = None, create_user_id: str | None = None, create_user_name: str | None = None, edit_user_id: str | None = None, edit_user_name: str | None = None, contact_email: str | None = None, contact_phone: str | None = None, contact_phone_ext: str | None = None, contact_company: str | None = None, is_private: bool | None = None, details: str | None = None, regarding: str | None = None, duration: str | None = None, start_time: RFC3339DateTime | None = None, end_time: RFC3339DateTime | None = None, outlook_id: str | None = None, history_type_id: int | None = None, history_type: ActWebApiModelsHistoriesHistoryType | ActWebApiModelsHistoriesHistoryTypeDict | None = None, created: RFC3339DateTime | None = None, edited: RFC3339DateTime | None = None, companies: list[ActWebApiModelsCompaniesEmbeddedCompany | ActWebApiModelsCompaniesEmbeddedCompanyDict] | None = None, contacts: list[ActWebApiModelsContactsEmbeddedContact | ActWebApiModelsContactsEmbeddedContactDict] | None = None, groups: list[ActWebApiModelsGroupsEmbeddedGroup | ActWebApiModelsGroupsEmbeddedGroupDict] | None = None, opportunities: list[ActWebApiModelsOpportunitiesEmbeddedOpportunity | ActWebApiModelsOpportunitiesEmbeddedOpportunityDict] | None = None, attachment: ActWebApiModelsAttachmentsAttachment1 | ActWebApiModelsAttachmentsAttachment1Dict | None = None, request_options: RequestOptionsOrDict | None = None) -> ApiResult[ActWebApiModelsHistoriesHistory, HistoryPostE2B6CabdErrorBody]</code></summary>
+<summary><code>def history_post_e2_b6_cabd(*, format_: FormatOrStr | None = None, id_: str | None = None, record_manager_id: str | None = None, record_manager: str | None = None, create_user_id: str | None = None, create_user_name: str | None = None, edit_user_id: str | None = None, edit_user_name: str | None = None, contact_email: str | None = None, contact_phone: str | None = None, contact_phone_ext: str | None = None, contact_company: str | None = None, is_private: bool | None = None, details: str | None = None, regarding: str | None = None, duration: str | None = None, start_time: RFC3339DateTime | None = None, end_time: RFC3339DateTime | None = None, outlook_id: str | None = None, history_type_id: int | None = None, history_type: ActWebApiModelsHistoriesHistoryType | ActWebApiModelsHistoriesHistoryTypeDict | None = None, created: RFC3339DateTime | None = None, edited: RFC3339DateTime | None = None, companies: list[ActWebApiModelsCompaniesEmbeddedCompany | ActWebApiModelsCompaniesEmbeddedCompanyDict] | None = None, contacts: list[ActWebApiModelsContactsEmbeddedContact | ActWebApiModelsContactsEmbeddedContactDict] | None = None, groups: list[ActWebApiModelsGroupsEmbeddedGroup | ActWebApiModelsGroupsEmbeddedGroupDict] | None = None, opportunities: list[ActWebApiModelsOpportunitiesEmbeddedOpportunity | ActWebApiModelsOpportunitiesEmbeddedOpportunityDict] | None = None, attachment: ActWebApiModelsAttachmentsAttachmentVariantCzfkdr | ActWebApiModelsAttachmentsAttachmentVariantCzfkdrDict | None = None, request_options: RequestOptionsOrDict | None = None) -> ApiResult[ActWebApiModelsHistoriesHistory, HistoryPostE2B6CabdErrorBody]</code></summary>
 
 <dl>
 <dd>
@@ -16928,7 +16930,7 @@ match result:
 | <code>contacts</code> | <code>list&#91;[ActWebApiModelsContactsEmbeddedContact](act/models/act_web_api_models_contacts_embedded_contact.py) \| [ActWebApiModelsContactsEmbeddedContactDict](act/models/act_web_api_models_contacts_embedded_contact.py)&#93; \| None</code> | List of contacts that are associated to this history entity.<br>**Default**: <code>None</code> |
 | <code>groups</code> | <code>list&#91;[ActWebApiModelsGroupsEmbeddedGroup](act/models/act_web_api_models_groups_embedded_group.py) \| [ActWebApiModelsGroupsEmbeddedGroupDict](act/models/act_web_api_models_groups_embedded_group.py)&#93; \| None</code> | List a groups that are associated to this history entity.<br>**Default**: <code>None</code> |
 | <code>opportunities</code> | <code>list&#91;[ActWebApiModelsOpportunitiesEmbeddedOpportunity](act/models/act_web_api_models_opportunities_embedded_opportunity.py) \| [ActWebApiModelsOpportunitiesEmbeddedOpportunityDict](act/models/act_web_api_models_opportunities_embedded_opportunity.py)&#93; \| None</code> | List a opportunities that are associated to this history entity.<br>**Default**: <code>None</code> |
-| <code>attachment</code> | <code>[ActWebApiModelsAttachmentsAttachment1](act/models/act_web_api_models_attachments_attachment1.py) \| [ActWebApiModelsAttachmentsAttachment1Dict](act/models/act_web_api_models_attachments_attachment1.py) \| None</code> | Gets the attachment referenced by this history item.<br>**Default**: <code>None</code> |
+| <code>attachment</code> | <code>[ActWebApiModelsAttachmentsAttachmentVariantCzfkdr](act/models/act_web_api_models_attachments_attachment_variant_czfkdr.py) \| [ActWebApiModelsAttachmentsAttachmentVariantCzfkdrDict](act/models/act_web_api_models_attachments_attachment_variant_czfkdr.py) \| None</code> | Gets the attachment referenced by this history item.<br>**Default**: <code>None</code> |
 | <code>request_options</code> | <code>[RequestOptionsOrDict](act/core/request_options.py) \| None</code> | Per-call overrides for this one request, such as a timeout, extra headers, or its retry count and statuses. |
 
 </dd>
@@ -17051,7 +17053,7 @@ Mapped in first-match order -- an earlier row wins over a later range that also 
 </details>
 
 <details>
-<summary><code>def history_put_5_ef99_b3_d(id_template: str, *, format_: FormatOrStr | None = None, id_: str | None = None, record_manager_id: str | None = None, record_manager: str | None = None, create_user_id: str | None = None, create_user_name: str | None = None, edit_user_id: str | None = None, edit_user_name: str | None = None, contact_email: str | None = None, contact_phone: str | None = None, contact_phone_ext: str | None = None, contact_company: str | None = None, is_private: bool | None = None, details: str | None = None, regarding: str | None = None, duration: str | None = None, start_time: RFC3339DateTime | None = None, end_time: RFC3339DateTime | None = None, outlook_id: str | None = None, history_type_id: int | None = None, history_type: ActWebApiModelsHistoriesHistoryType | ActWebApiModelsHistoriesHistoryTypeDict | None = None, created: RFC3339DateTime | None = None, edited: RFC3339DateTime | None = None, companies: list[ActWebApiModelsCompaniesEmbeddedCompany | ActWebApiModelsCompaniesEmbeddedCompanyDict] | None = None, contacts: list[ActWebApiModelsContactsEmbeddedContact | ActWebApiModelsContactsEmbeddedContactDict] | None = None, groups: list[ActWebApiModelsGroupsEmbeddedGroup | ActWebApiModelsGroupsEmbeddedGroupDict] | None = None, opportunities: list[ActWebApiModelsOpportunitiesEmbeddedOpportunity | ActWebApiModelsOpportunitiesEmbeddedOpportunityDict] | None = None, attachment: ActWebApiModelsAttachmentsAttachment1 | ActWebApiModelsAttachmentsAttachment1Dict | None = None, request_options: RequestOptionsOrDict | None = None) -> ApiResult[ActWebApiModelsHistoriesHistory, HistoryPut5Ef99B3DErrorBody]</code></summary>
+<summary><code>def history_put_5_ef99_b3_d(id_template: str, *, format_: FormatOrStr | None = None, id_: str | None = None, record_manager_id: str | None = None, record_manager: str | None = None, create_user_id: str | None = None, create_user_name: str | None = None, edit_user_id: str | None = None, edit_user_name: str | None = None, contact_email: str | None = None, contact_phone: str | None = None, contact_phone_ext: str | None = None, contact_company: str | None = None, is_private: bool | None = None, details: str | None = None, regarding: str | None = None, duration: str | None = None, start_time: RFC3339DateTime | None = None, end_time: RFC3339DateTime | None = None, outlook_id: str | None = None, history_type_id: int | None = None, history_type: ActWebApiModelsHistoriesHistoryType | ActWebApiModelsHistoriesHistoryTypeDict | None = None, created: RFC3339DateTime | None = None, edited: RFC3339DateTime | None = None, companies: list[ActWebApiModelsCompaniesEmbeddedCompany | ActWebApiModelsCompaniesEmbeddedCompanyDict] | None = None, contacts: list[ActWebApiModelsContactsEmbeddedContact | ActWebApiModelsContactsEmbeddedContactDict] | None = None, groups: list[ActWebApiModelsGroupsEmbeddedGroup | ActWebApiModelsGroupsEmbeddedGroupDict] | None = None, opportunities: list[ActWebApiModelsOpportunitiesEmbeddedOpportunity | ActWebApiModelsOpportunitiesEmbeddedOpportunityDict] | None = None, attachment: ActWebApiModelsAttachmentsAttachmentVariantCzfkdr | ActWebApiModelsAttachmentsAttachmentVariantCzfkdrDict | None = None, request_options: RequestOptionsOrDict | None = None) -> ApiResult[ActWebApiModelsHistoriesHistory, HistoryPut5Ef99B3DErrorBody]</code></summary>
 
 <dl>
 <dd>
@@ -17131,7 +17133,7 @@ match result:
 | <code>contacts</code> | <code>list&#91;[ActWebApiModelsContactsEmbeddedContact](act/models/act_web_api_models_contacts_embedded_contact.py) \| [ActWebApiModelsContactsEmbeddedContactDict](act/models/act_web_api_models_contacts_embedded_contact.py)&#93; \| None</code> | List of contacts that are associated to this history entity.<br>**Default**: <code>None</code> |
 | <code>groups</code> | <code>list&#91;[ActWebApiModelsGroupsEmbeddedGroup](act/models/act_web_api_models_groups_embedded_group.py) \| [ActWebApiModelsGroupsEmbeddedGroupDict](act/models/act_web_api_models_groups_embedded_group.py)&#93; \| None</code> | List a groups that are associated to this history entity.<br>**Default**: <code>None</code> |
 | <code>opportunities</code> | <code>list&#91;[ActWebApiModelsOpportunitiesEmbeddedOpportunity](act/models/act_web_api_models_opportunities_embedded_opportunity.py) \| [ActWebApiModelsOpportunitiesEmbeddedOpportunityDict](act/models/act_web_api_models_opportunities_embedded_opportunity.py)&#93; \| None</code> | List a opportunities that are associated to this history entity.<br>**Default**: <code>None</code> |
-| <code>attachment</code> | <code>[ActWebApiModelsAttachmentsAttachment1](act/models/act_web_api_models_attachments_attachment1.py) \| [ActWebApiModelsAttachmentsAttachment1Dict](act/models/act_web_api_models_attachments_attachment1.py) \| None</code> | Gets the attachment referenced by this history item.<br>**Default**: <code>None</code> |
+| <code>attachment</code> | <code>[ActWebApiModelsAttachmentsAttachmentVariantCzfkdr](act/models/act_web_api_models_attachments_attachment_variant_czfkdr.py) \| [ActWebApiModelsAttachmentsAttachmentVariantCzfkdrDict](act/models/act_web_api_models_attachments_attachment_variant_czfkdr.py) \| None</code> | Gets the attachment referenced by this history item.<br>**Default**: <code>None</code> |
 | <code>request_options</code> | <code>[RequestOptionsOrDict](act/core/request_options.py) \| None</code> | Per-call overrides for this one request, such as a timeout, extra headers, or its retry count and statuses. |
 
 </dd>
@@ -17859,7 +17861,7 @@ Mapped in first-match order -- an earlier row wins over a later range that also 
 </details>
 
 <details>
-<summary><code>def import_post_start_import_39_edcfd5(id_: str, *, request_options: RequestOptionsOrDict | None = None) -> ApiResult[Any, ImportPostStartImport39Edcfd5ErrorBody]</code></summary>
+<summary><code>def import_post_start_import_39_edcfd5(id_: str, *, request_options: RequestOptionsOrDict | None = None) -> ApiResult[dict[str, Any], ImportPostStartImport39Edcfd5ErrorBody]</code></summary>
 
 <dl>
 <dd>
@@ -17885,7 +17887,7 @@ Send a `POST` request.
 result = client.import_api.with_raw_response.import_post_start_import_39_edcfd5("some example string")
 match result:
     case Success(payload=payload):
-        ...  # TODO: Handle 'payload' of type Any
+        ...  # TODO: Handle 'payload' of type dict[str, Any]
     case Failure(error=error):
         ...  # TODO: Handle 'error' of type ImportPostStartImport39Edcfd5ErrorBody
 ```
@@ -17896,7 +17898,7 @@ match result:
 result = await async_client.import_api.with_raw_response.import_post_start_import_39_edcfd5("some example string")
 match result:
     case Success(payload=payload):
-        ...  # TODO: Handle 'payload' of type Any
+        ...  # TODO: Handle 'payload' of type dict[str, Any]
     case Failure(error=error):
         ...  # TODO: Handle 'error' of type ImportPostStartImport39Edcfd5ErrorBody
 ```
@@ -17922,9 +17924,9 @@ match result:
 <dl>
 <dd>
 
-**Returns**: <code>[ApiResult](act/core/results.py)&#91;Any, [ImportPostStartImport39Edcfd5ErrorBody](act/errors/import_post_start_import39_edcfd5_error.py)&#93;</code>
+**Returns**: <code>[ApiResult](act/core/results.py)&#91;dict&#91;str, Any&#93;, [ImportPostStartImport39Edcfd5ErrorBody](act/errors/import_post_start_import39_edcfd5_error.py)&#93;</code>
 
-**On `Success`**: `payload` is <code>Any</code> -- OK indicates that the request succeeded and that the requested information is in the response.
+**On `Success`**: `payload` is <code>dict&#91;str, Any&#93;</code> -- OK indicates that the request succeeded and that the requested information is in the response.
 
 **On `Failure`**: `error` is <code>[ImportPostStartImport39Edcfd5ErrorBody](act/errors/import_post_start_import39_edcfd5_error.py)</code>
 
@@ -18237,7 +18239,7 @@ Mapped in first-match order -- an earlier row wins over a later range that also 
 > Source: [MetadataInfo](act/apis/metadata_info.py)
 
 <details>
-<summary><code>def metadata_info_delete_drop_down_list_796_d9_b2_d(id_: str, *, request_options: RequestOptionsOrDict | None = None) -> ApiResult[Any, MetadataInfoDeleteDropDownList796D9B2DErrorBody]</code></summary>
+<summary><code>def metadata_info_delete_drop_down_list_796_d9_b2_d(id_: str, *, request_options: RequestOptionsOrDict | None = None) -> ApiResult[dict[str, Any], MetadataInfoDeleteDropDownList796D9B2DErrorBody]</code></summary>
 
 <dl>
 <dd>
@@ -18263,7 +18265,7 @@ Send a `DELETE` request.
 result = client.metadata_info.with_raw_response.metadata_info_delete_drop_down_list_796_d9_b2_d("some example string")
 match result:
     case Success(payload=payload):
-        ...  # TODO: Handle 'payload' of type Any
+        ...  # TODO: Handle 'payload' of type dict[str, Any]
     case Failure(error=error):
         ...  # TODO: Handle 'error' of type MetadataInfoDeleteDropDownList796D9B2DErrorBody
 ```
@@ -18276,7 +18278,7 @@ result = await async_client.metadata_info.with_raw_response.metadata_info_delete
 )
 match result:
     case Success(payload=payload):
-        ...  # TODO: Handle 'payload' of type Any
+        ...  # TODO: Handle 'payload' of type dict[str, Any]
     case Failure(error=error):
         ...  # TODO: Handle 'error' of type MetadataInfoDeleteDropDownList796D9B2DErrorBody
 ```
@@ -18302,9 +18304,9 @@ match result:
 <dl>
 <dd>
 
-**Returns**: <code>[ApiResult](act/core/results.py)&#91;Any, [MetadataInfoDeleteDropDownList796D9B2DErrorBody](act/errors/metadata_info_delete_drop_down_list796_d9_b2_d_error.py)&#93;</code>
+**Returns**: <code>[ApiResult](act/core/results.py)&#91;dict&#91;str, Any&#93;, [MetadataInfoDeleteDropDownList796D9B2DErrorBody](act/errors/metadata_info_delete_drop_down_list796_d9_b2_d_error.py)&#93;</code>
 
-**On `Success`**: `payload` is <code>Any</code> -- NoContent indicates that the request has been successfully processed and that the response is intentionally blank.
+**On `Success`**: `payload` is <code>dict&#91;str, Any&#93;</code> -- NoContent indicates that the request has been successfully processed and that the response is intentionally blank.
 
 **On `Failure`**: `error` is <code>[MetadataInfoDeleteDropDownList796D9B2DErrorBody](act/errors/metadata_info_delete_drop_down_list796_d9_b2_d_error.py)</code>
 
@@ -18324,7 +18326,7 @@ Mapped in first-match order -- an earlier row wins over a later range that also 
 </details>
 
 <details>
-<summary><code>def metadata_info_delete_field_96_acdbd0(record_type: str, id_: str, *, request_options: RequestOptionsOrDict | None = None) -> ApiResult[Any, MetadataInfoDeleteField96Acdbd0ErrorBody]</code></summary>
+<summary><code>def metadata_info_delete_field_96_acdbd0(record_type: str, id_: str, *, request_options: RequestOptionsOrDict | None = None) -> ApiResult[dict[str, Any], MetadataInfoDeleteField96Acdbd0ErrorBody]</code></summary>
 
 <dl>
 <dd>
@@ -18352,7 +18354,7 @@ result = client.metadata_info.with_raw_response.metadata_info_delete_field_96_ac
 )
 match result:
     case Success(payload=payload):
-        ...  # TODO: Handle 'payload' of type Any
+        ...  # TODO: Handle 'payload' of type dict[str, Any]
     case Failure(error=error):
         ...  # TODO: Handle 'error' of type MetadataInfoDeleteField96Acdbd0ErrorBody
 ```
@@ -18365,7 +18367,7 @@ result = await async_client.metadata_info.with_raw_response.metadata_info_delete
 )
 match result:
     case Success(payload=payload):
-        ...  # TODO: Handle 'payload' of type Any
+        ...  # TODO: Handle 'payload' of type dict[str, Any]
     case Failure(error=error):
         ...  # TODO: Handle 'error' of type MetadataInfoDeleteField96Acdbd0ErrorBody
 ```
@@ -18392,9 +18394,9 @@ match result:
 <dl>
 <dd>
 
-**Returns**: <code>[ApiResult](act/core/results.py)&#91;Any, [MetadataInfoDeleteField96Acdbd0ErrorBody](act/errors/metadata_info_delete_field96_acdbd0_error.py)&#93;</code>
+**Returns**: <code>[ApiResult](act/core/results.py)&#91;dict&#91;str, Any&#93;, [MetadataInfoDeleteField96Acdbd0ErrorBody](act/errors/metadata_info_delete_field96_acdbd0_error.py)&#93;</code>
 
-**On `Success`**: `payload` is <code>Any</code> -- NoContent indicates that the request has been successfully processed and that the response is intentionally blank.
+**On `Success`**: `payload` is <code>dict&#91;str, Any&#93;</code> -- NoContent indicates that the request has been successfully processed and that the response is intentionally blank.
 
 **On `Failure`**: `error` is <code>[MetadataInfoDeleteField96Acdbd0ErrorBody](act/errors/metadata_info_delete_field96_acdbd0_error.py)</code>
 
@@ -18414,7 +18416,7 @@ Mapped in first-match order -- an earlier row wins over a later range that also 
 </details>
 
 <details>
-<summary><code>def metadata_info_delete_table_98_a5268_e(record_type: str, *, request_options: RequestOptionsOrDict | None = None) -> ApiResult[Any, MetadataInfoDeleteTable98A5268EErrorBody]</code></summary>
+<summary><code>def metadata_info_delete_table_98_a5268_e(record_type: str, *, request_options: RequestOptionsOrDict | None = None) -> ApiResult[dict[str, Any], MetadataInfoDeleteTable98A5268EErrorBody]</code></summary>
 
 <dl>
 <dd>
@@ -18440,7 +18442,7 @@ Send a `DELETE` request.
 result = client.metadata_info.with_raw_response.metadata_info_delete_table_98_a5268_e("some example string")
 match result:
     case Success(payload=payload):
-        ...  # TODO: Handle 'payload' of type Any
+        ...  # TODO: Handle 'payload' of type dict[str, Any]
     case Failure(error=error):
         ...  # TODO: Handle 'error' of type MetadataInfoDeleteTable98A5268EErrorBody
 ```
@@ -18451,7 +18453,7 @@ match result:
 result = await async_client.metadata_info.with_raw_response.metadata_info_delete_table_98_a5268_e("some example string")
 match result:
     case Success(payload=payload):
-        ...  # TODO: Handle 'payload' of type Any
+        ...  # TODO: Handle 'payload' of type dict[str, Any]
     case Failure(error=error):
         ...  # TODO: Handle 'error' of type MetadataInfoDeleteTable98A5268EErrorBody
 ```
@@ -18477,9 +18479,9 @@ match result:
 <dl>
 <dd>
 
-**Returns**: <code>[ApiResult](act/core/results.py)&#91;Any, [MetadataInfoDeleteTable98A5268EErrorBody](act/errors/metadata_info_delete_table98_a5268_e_error.py)&#93;</code>
+**Returns**: <code>[ApiResult](act/core/results.py)&#91;dict&#91;str, Any&#93;, [MetadataInfoDeleteTable98A5268EErrorBody](act/errors/metadata_info_delete_table98_a5268_e_error.py)&#93;</code>
 
-**On `Success`**: `payload` is <code>Any</code> -- NoContent indicates that the request has been successfully processed and that the response is intentionally blank.
+**On `Success`**: `payload` is <code>dict&#91;str, Any&#93;</code> -- NoContent indicates that the request has been successfully processed and that the response is intentionally blank.
 
 **On `Failure`**: `error` is <code>[MetadataInfoDeleteTable98A5268EErrorBody](act/errors/metadata_info_delete_table98_a5268_e_error.py)</code>
 
@@ -19803,7 +19805,7 @@ Mapped in first-match order -- an earlier row wins over a later range that also 
 </details>
 
 <details>
-<summary><code>def metadata_info_post_field_ad1_fa9_c5(record_type: str, name: str, type_: Type1ActWebApiMetadataInfoApiOrStr, *, length: int | None = None, precision: int | None = None, scale: int | None = None, default_value: str | None = None, field_format: str | None = None, is_primary: bool | None = None, is_allow_blank: bool | None = None, is_tracked: bool | None = None, change_event: str | None = None, enter_event: str | None = None, leave_event: str | None = None, picklist: ActWebApiModelsMetaDataSchemaAssignPicklist1 | ActWebApiModelsMetaDataSchemaAssignPicklist1Dict | None = None, calculated: ActWebApiModelsMetaDataSchemaFieldBehavior2 | ActWebApiModelsMetaDataSchemaFieldBehavior2Dict | None = None, request_options: RequestOptionsOrDict | None = None) -> ApiResult[ActWebApiModelsMetaDataSchemaNewColumn, MetadataInfoPostFieldAd1Fa9C5ErrorBody]</code></summary>
+<summary><code>def metadata_info_post_field_ad1_fa9_c5(record_type: str, name: str, type_: TypeYesNoOrStr, *, length: int | None = None, precision: int | None = None, scale: int | None = None, default_value: str | None = None, field_format: str | None = None, is_primary: bool | None = None, is_allow_blank: bool | None = None, is_tracked: bool | None = None, change_event: str | None = None, enter_event: str | None = None, leave_event: str | None = None, picklist: ActWebApiModelsMetaDataSchemaAssignPicklistVariantAtrbdf | ActWebApiModelsMetaDataSchemaAssignPicklistVariantAtrbdfDict | None = None, calculated: ActWebApiModelsMetaDataSchemaFieldBehaviorVariantQglvkw | ActWebApiModelsMetaDataSchemaFieldBehaviorVariantQglvkwDict | None = None, request_options: RequestOptionsOrDict | None = None) -> ApiResult[ActWebApiModelsMetaDataSchemaNewColumn, MetadataInfoPostFieldAd1Fa9C5ErrorBody]</code></summary>
 
 <dl>
 <dd>
@@ -19827,7 +19829,7 @@ Send a `POST` request.
 
 ```python
 result = client.metadata_info.with_raw_response.metadata_info_post_field_ad1_fa9_c5(
-    "some example string", "some example string", Type1ActWebApiMetadataInfoApi.YES_NO
+    "some example string", "some example string", TypeYesNo.YES_NO
 )
 match result:
     case Success(payload=payload):
@@ -19840,7 +19842,7 @@ match result:
 
 ```python
 result = await async_client.metadata_info.with_raw_response.metadata_info_post_field_ad1_fa9_c5(
-    "some example string", "some example string", Type1ActWebApiMetadataInfoApi.YES_NO
+    "some example string", "some example string", TypeYesNo.YES_NO
 )
 match result:
     case Success(payload=payload):
@@ -19861,7 +19863,7 @@ match result:
 | --- | --- | --- |
 | <code>record_type</code> | <code>str</code> | Specifies the core mutable record types within the ACT! application (Company, Contact, Group, Opportunity, Product or any custom entity name). |
 | <code>name</code> | <code>str</code> | The database column alias or display name. |
-| <code>type_</code> | <code>[Type1ActWebApiMetadataInfoApiOrStr](act/models/enums/type1_act_web_api_metadata_info_api.py)</code> | The Act! field data type. |
+| <code>type_</code> | <code>[TypeYesNoOrStr](act/models/enums/type_yes_no.py)</code> | The Act! field data type. |
 | <code>length</code> | <code>int \| None</code> | The size of the data type<br>**Default**: <code>None</code> |
 | <code>precision</code> | <code>int \| None</code> | Precision is the number of digits in a number<br>**Default**: <code>None</code> |
 | <code>scale</code> | <code>int \| None</code> | Scale is the number of digits to the right of the decimal point in a number<br>**Default**: <code>None</code> |
@@ -19873,8 +19875,8 @@ match result:
 | <code>change_event</code> | <code>str \| None</code> | Sets up a change event trigger.<br>**Default**: <code>None</code> |
 | <code>enter_event</code> | <code>str \| None</code> | Sets up a change event trigger.<br>**Default**: <code>None</code> |
 | <code>leave_event</code> | <code>str \| None</code> | Sets up a change event trigger.<br>**Default**: <code>None</code> |
-| <code>picklist</code> | <code>[ActWebApiModelsMetaDataSchemaAssignPicklist1](act/models/act_web_api_models_meta_data_schema_assign_picklist1.py) \| [ActWebApiModelsMetaDataSchemaAssignPicklist1Dict](act/models/act_web_api_models_meta_data_schema_assign_picklist1.py) \| None</code> | Provides a drop-down list of the items avaiable for this column<br>**Default**: <code>None</code> |
-| <code>calculated</code> | <code>[ActWebApiModelsMetaDataSchemaFieldBehavior2](act/models/act_web_api_models_meta_data_schema_field_behavior2.py) \| [ActWebApiModelsMetaDataSchemaFieldBehavior2Dict](act/models/act_web_api_models_meta_data_schema_field_behavior2.py) \| None</code> | Calculated Field<br>**Default**: <code>None</code> |
+| <code>picklist</code> | <code>[ActWebApiModelsMetaDataSchemaAssignPicklistVariantAtrbdf](act/models/act_web_api_models_meta_data_schema_assign_picklist_variant_atrbdf.py) \| [ActWebApiModelsMetaDataSchemaAssignPicklistVariantAtrbdfDict](act/models/act_web_api_models_meta_data_schema_assign_picklist_variant_atrbdf.py) \| None</code> | Provides a drop-down list of the items avaiable for this column<br>**Default**: <code>None</code> |
+| <code>calculated</code> | <code>[ActWebApiModelsMetaDataSchemaFieldBehaviorVariantQglvkw](act/models/act_web_api_models_meta_data_schema_field_behavior_variant_qglvkw.py) \| [ActWebApiModelsMetaDataSchemaFieldBehaviorVariantQglvkwDict](act/models/act_web_api_models_meta_data_schema_field_behavior_variant_qglvkw.py) \| None</code> | Calculated Field<br>**Default**: <code>None</code> |
 | <code>request_options</code> | <code>[RequestOptionsOrDict](act/core/request_options.py) \| None</code> | Per-call overrides for this one request, such as a timeout, extra headers, or its retry count and statuses. |
 
 </dd>
@@ -20230,7 +20232,7 @@ Mapped in first-match order -- an earlier row wins over a later range that also 
 > Source: [Notes](act/apis/notes.py)
 
 <details>
-<summary><code>def notes_deprecate_disassociate_note_from_contact_a08_a29_ee(id_: str, contact_id: str, *, request_options: RequestOptionsOrDict | None = None) -> ApiResult[Any, NotesDeprecateDisassociateNoteFromContactA08A29EeErrorBody]</code></summary>
+<summary><code>def notes_deprecate_disassociate_note_from_contact_a08_a29_ee(id_: str, contact_id: str, *, request_options: RequestOptionsOrDict | None = None) -> ApiResult[dict[str, Any], NotesDeprecateDisassociateNoteFromContactA08A29EeErrorBody]</code></summary>
 
 <dl>
 <dd>
@@ -20258,7 +20260,7 @@ result = client.notes.with_raw_response.notes_deprecate_disassociate_note_from_c
 )
 match result:
     case Success(payload=payload):
-        ...  # TODO: Handle 'payload' of type Any
+        ...  # TODO: Handle 'payload' of type dict[str, Any]
     case Failure(error=error):
         ...  # TODO: Handle 'error' of type NotesDeprecateDisassociateNoteFromContactA08A29EeErrorBody
 ```
@@ -20271,7 +20273,7 @@ result = await async_client.notes.with_raw_response.notes_deprecate_disassociate
 )
 match result:
     case Success(payload=payload):
-        ...  # TODO: Handle 'payload' of type Any
+        ...  # TODO: Handle 'payload' of type dict[str, Any]
     case Failure(error=error):
         ...  # TODO: Handle 'error' of type NotesDeprecateDisassociateNoteFromContactA08A29EeErrorBody
 ```
@@ -20298,9 +20300,9 @@ match result:
 <dl>
 <dd>
 
-**Returns**: <code>[ApiResult](act/core/results.py)&#91;Any, [NotesDeprecateDisassociateNoteFromContactA08A29EeErrorBody](act/errors/notes_deprecate_disassociate_note_from_contact_a08_a29_ee_error.py)&#93;</code>
+**Returns**: <code>[ApiResult](act/core/results.py)&#91;dict&#91;str, Any&#93;, [NotesDeprecateDisassociateNoteFromContactA08A29EeErrorBody](act/errors/notes_deprecate_disassociate_note_from_contact_a08_a29_ee_error.py)&#93;</code>
 
-**On `Success`**: `payload` is <code>Any</code> -- NoContent indicates that the request has been successfully processed and that the response is intentionally blank.
+**On `Success`**: `payload` is <code>dict&#91;str, Any&#93;</code> -- NoContent indicates that the request has been successfully processed and that the response is intentionally blank.
 
 **On `Failure`**: `error` is <code>[NotesDeprecateDisassociateNoteFromContactA08A29EeErrorBody](act/errors/notes_deprecate_disassociate_note_from_contact_a08_a29_ee_error.py)</code>
 
@@ -20320,7 +20322,7 @@ Mapped in first-match order -- an earlier row wins over a later range that also 
 </details>
 
 <details>
-<summary><code>def notes_delete_note_from_contact_285_bfdc0(id_: str, contact_id: str, *, request_options: RequestOptionsOrDict | None = None) -> ApiResult[Any, NotesDeleteNoteFromContact285Bfdc0ErrorBody]</code></summary>
+<summary><code>def notes_delete_note_from_contact_285_bfdc0(id_: str, contact_id: str, *, request_options: RequestOptionsOrDict | None = None) -> ApiResult[dict[str, Any], NotesDeleteNoteFromContact285Bfdc0ErrorBody]</code></summary>
 
 <dl>
 <dd>
@@ -20348,7 +20350,7 @@ result = client.notes.with_raw_response.notes_delete_note_from_contact_285_bfdc0
 )
 match result:
     case Success(payload=payload):
-        ...  # TODO: Handle 'payload' of type Any
+        ...  # TODO: Handle 'payload' of type dict[str, Any]
     case Failure(error=error):
         ...  # TODO: Handle 'error' of type NotesDeleteNoteFromContact285Bfdc0ErrorBody
 ```
@@ -20361,7 +20363,7 @@ result = await async_client.notes.with_raw_response.notes_delete_note_from_conta
 )
 match result:
     case Success(payload=payload):
-        ...  # TODO: Handle 'payload' of type Any
+        ...  # TODO: Handle 'payload' of type dict[str, Any]
     case Failure(error=error):
         ...  # TODO: Handle 'error' of type NotesDeleteNoteFromContact285Bfdc0ErrorBody
 ```
@@ -20388,9 +20390,9 @@ match result:
 <dl>
 <dd>
 
-**Returns**: <code>[ApiResult](act/core/results.py)&#91;Any, [NotesDeleteNoteFromContact285Bfdc0ErrorBody](act/errors/notes_delete_note_from_contact285_bfdc0_error.py)&#93;</code>
+**Returns**: <code>[ApiResult](act/core/results.py)&#91;dict&#91;str, Any&#93;, [NotesDeleteNoteFromContact285Bfdc0ErrorBody](act/errors/notes_delete_note_from_contact285_bfdc0_error.py)&#93;</code>
 
-**On `Success`**: `payload` is <code>Any</code> -- NoContent indicates that the request has been successfully processed and that the response is intentionally blank.
+**On `Success`**: `payload` is <code>dict&#91;str, Any&#93;</code> -- NoContent indicates that the request has been successfully processed and that the response is intentionally blank.
 
 **On `Failure`**: `error` is <code>[NotesDeleteNoteFromContact285Bfdc0ErrorBody](act/errors/notes_delete_note_from_contact285_bfdc0_error.py)</code>
 
@@ -20410,7 +20412,7 @@ Mapped in first-match order -- an earlier row wins over a later range that also 
 </details>
 
 <details>
-<summary><code>def notes_delete_158_a8476(id_: str, *, request_options: RequestOptionsOrDict | None = None) -> ApiResult[Any, NotesDelete158A8476ErrorBody]</code></summary>
+<summary><code>def notes_delete_158_a8476(id_: str, *, request_options: RequestOptionsOrDict | None = None) -> ApiResult[dict[str, Any], NotesDelete158A8476ErrorBody]</code></summary>
 
 <dl>
 <dd>
@@ -20436,7 +20438,7 @@ Send a `DELETE` request.
 result = client.notes.with_raw_response.notes_delete_158_a8476("some example string")
 match result:
     case Success(payload=payload):
-        ...  # TODO: Handle 'payload' of type Any
+        ...  # TODO: Handle 'payload' of type dict[str, Any]
     case Failure(error=error):
         ...  # TODO: Handle 'error' of type NotesDelete158A8476ErrorBody
 ```
@@ -20447,7 +20449,7 @@ match result:
 result = await async_client.notes.with_raw_response.notes_delete_158_a8476("some example string")
 match result:
     case Success(payload=payload):
-        ...  # TODO: Handle 'payload' of type Any
+        ...  # TODO: Handle 'payload' of type dict[str, Any]
     case Failure(error=error):
         ...  # TODO: Handle 'error' of type NotesDelete158A8476ErrorBody
 ```
@@ -20473,9 +20475,9 @@ match result:
 <dl>
 <dd>
 
-**Returns**: <code>[ApiResult](act/core/results.py)&#91;Any, [NotesDelete158A8476ErrorBody](act/errors/notes_delete158_a8476_error.py)&#93;</code>
+**Returns**: <code>[ApiResult](act/core/results.py)&#91;dict&#91;str, Any&#93;, [NotesDelete158A8476ErrorBody](act/errors/notes_delete158_a8476_error.py)&#93;</code>
 
-**On `Success`**: `payload` is <code>Any</code> -- NoContent indicates that the request has been successfully processed and that the response is intentionally blank.
+**On `Success`**: `payload` is <code>dict&#91;str, Any&#93;</code> -- NoContent indicates that the request has been successfully processed and that the response is intentionally blank.
 
 **On `Failure`**: `error` is <code>[NotesDelete158A8476ErrorBody](act/errors/notes_delete158_a8476_error.py)</code>
 
@@ -20495,7 +20497,7 @@ Mapped in first-match order -- an earlier row wins over a later range that also 
 </details>
 
 <details>
-<summary><code>def notes_disassociate_note_from_contact_8_feb308_d(id_: str, contact_id: str, *, request_options: RequestOptionsOrDict | None = None) -> ApiResult[Any, NotesDisassociateNoteFromContact8Feb308DErrorBody]</code></summary>
+<summary><code>def notes_disassociate_note_from_contact_8_feb308_d(id_: str, contact_id: str, *, request_options: RequestOptionsOrDict | None = None) -> ApiResult[dict[str, Any], NotesDisassociateNoteFromContact8Feb308DErrorBody]</code></summary>
 
 <dl>
 <dd>
@@ -20523,7 +20525,7 @@ result = client.notes.with_raw_response.notes_disassociate_note_from_contact_8_f
 )
 match result:
     case Success(payload=payload):
-        ...  # TODO: Handle 'payload' of type Any
+        ...  # TODO: Handle 'payload' of type dict[str, Any]
     case Failure(error=error):
         ...  # TODO: Handle 'error' of type NotesDisassociateNoteFromContact8Feb308DErrorBody
 ```
@@ -20536,7 +20538,7 @@ result = await async_client.notes.with_raw_response.notes_disassociate_note_from
 )
 match result:
     case Success(payload=payload):
-        ...  # TODO: Handle 'payload' of type Any
+        ...  # TODO: Handle 'payload' of type dict[str, Any]
     case Failure(error=error):
         ...  # TODO: Handle 'error' of type NotesDisassociateNoteFromContact8Feb308DErrorBody
 ```
@@ -20563,9 +20565,9 @@ match result:
 <dl>
 <dd>
 
-**Returns**: <code>[ApiResult](act/core/results.py)&#91;Any, [NotesDisassociateNoteFromContact8Feb308DErrorBody](act/errors/notes_disassociate_note_from_contact8_feb308_d_error.py)&#93;</code>
+**Returns**: <code>[ApiResult](act/core/results.py)&#91;dict&#91;str, Any&#93;, [NotesDisassociateNoteFromContact8Feb308DErrorBody](act/errors/notes_disassociate_note_from_contact8_feb308_d_error.py)&#93;</code>
 
-**On `Success`**: `payload` is <code>Any</code> -- NoContent indicates that the request has been successfully processed and that the response is intentionally blank.
+**On `Success`**: `payload` is <code>dict&#91;str, Any&#93;</code> -- NoContent indicates that the request has been successfully processed and that the response is intentionally blank.
 
 **On `Failure`**: `error` is <code>[NotesDisassociateNoteFromContact8Feb308DErrorBody](act/errors/notes_disassociate_note_from_contact8_feb308_d_error.py)</code>
 
@@ -20844,7 +20846,7 @@ Mapped in first-match order -- an earlier row wins over a later range that also 
 </details>
 
 <details>
-<summary><code>def notes_get_by_group_032215_ff(id_: str, *, show_for: ShowFor1OrStr | None = None, format_: FormatOrStr | None = None, request_options: RequestOptionsOrDict | None = None) -> ApiResult[list[ActWebApiModelsNotesNote], NotesGetByGroup032215FfErrorBody]</code></summary>
+<summary><code>def notes_get_by_group_032215_ff(id_: str, *, show_for: ShowForNotesGetByGroup032215FfOrStr | None = None, format_: FormatOrStr | None = None, request_options: RequestOptionsOrDict | None = None) -> ApiResult[list[ActWebApiModelsNotesNote], NotesGetByGroup032215FfErrorBody]</code></summary>
 
 <dl>
 <dd>
@@ -20897,7 +20899,7 @@ match result:
 | Name | Type | Description |
 | --- | --- | --- |
 | <code>id_</code> | <code>str</code> | The unique identifier (id) for a given group that is associated with a note. |
-| <code>show_for</code> | <code>[ShowFor1OrStr](act/models/enums/show_for1.py) \| None</code> | Filtering based on associations: 0 = All associations, 1 = Company associations, 2 = Company contact associations.<br>**Default**: <code>None</code> |
+| <code>show_for</code> | <code>[ShowForNotesGetByGroup032215FfOrStr](act/models/enums/show_for_notes_get_by_group032215_ff.py) \| None</code> | Filtering based on associations: 0 = All associations, 1 = Company associations, 2 = Company contact associations.<br>**Default**: <code>None</code> |
 | <code>format_</code> | <code>[FormatOrStr](act/models/enums/format.py) \| None</code> | Specifics different formats that the API can convert the noteText ((RichText (Default), PlainText, and HyperText).<br>**Default**: <code>None</code> |
 | <code>request_options</code> | <code>[RequestOptionsOrDict](act/core/request_options.py) \| None</code> | Per-call overrides for this one request, such as a timeout, extra headers, or its retry count and statuses. |
 
@@ -21274,7 +21276,7 @@ Mapped in first-match order -- an earlier row wins over a later range that also 
 </details>
 
 <details>
-<summary><code>def notes_patch_5_f3_a0_f8_f(id_template: str, *, format_: FormatOrStr | None = None, id_: str | None = None, record_manager: str | None = None, record_manager_id: str | None = None, create_user_id: str | None = None, is_private: bool | None = None, note_text: str | None = None, note_type_id: int | None = None, display_date: RFC3339DateTime | None = None, created: RFC3339DateTime | None = None, edited: RFC3339DateTime | None = None, companies: list[ActWebApiModelsCompaniesEmbeddedCompany | ActWebApiModelsCompaniesEmbeddedCompanyDict] | None = None, contacts: list[ActWebApiModelsContactsEmbeddedContact | ActWebApiModelsContactsEmbeddedContactDict] | None = None, groups: list[ActWebApiModelsGroupsEmbeddedGroup | ActWebApiModelsGroupsEmbeddedGroupDict] | None = None, opportunities: list[ActWebApiModelsOpportunitiesEmbeddedOpportunity | ActWebApiModelsOpportunitiesEmbeddedOpportunityDict] | None = None, attachment: ActWebApiModelsAttachmentsAttachment2 | ActWebApiModelsAttachmentsAttachment2Dict | None = None, request_options: RequestOptionsOrDict | None = None) -> ApiResult[ActWebApiModelsNotesNote, NotesPatch5F3A0F8FErrorBody]</code></summary>
+<summary><code>def notes_patch_5_f3_a0_f8_f(id_template: str, *, format_: FormatOrStr | None = None, id_: str | None = None, record_manager: str | None = None, record_manager_id: str | None = None, create_user_id: str | None = None, is_private: bool | None = None, note_text: str | None = None, note_type_id: int | None = None, display_date: RFC3339DateTime | None = None, created: RFC3339DateTime | None = None, edited: RFC3339DateTime | None = None, companies: list[ActWebApiModelsCompaniesEmbeddedCompany | ActWebApiModelsCompaniesEmbeddedCompanyDict] | None = None, contacts: list[ActWebApiModelsContactsEmbeddedContact | ActWebApiModelsContactsEmbeddedContactDict] | None = None, groups: list[ActWebApiModelsGroupsEmbeddedGroup | ActWebApiModelsGroupsEmbeddedGroupDict] | None = None, opportunities: list[ActWebApiModelsOpportunitiesEmbeddedOpportunity | ActWebApiModelsOpportunitiesEmbeddedOpportunityDict] | None = None, attachment: ActWebApiModelsAttachmentsAttachmentVariantEvjgva | ActWebApiModelsAttachmentsAttachmentVariantEvjgvaDict | None = None, request_options: RequestOptionsOrDict | None = None) -> ApiResult[ActWebApiModelsNotesNote, NotesPatch5F3A0F8FErrorBody]</code></summary>
 
 <dl>
 <dd>
@@ -21343,7 +21345,7 @@ match result:
 | <code>contacts</code> | <code>list&#91;[ActWebApiModelsContactsEmbeddedContact](act/models/act_web_api_models_contacts_embedded_contact.py) \| [ActWebApiModelsContactsEmbeddedContactDict](act/models/act_web_api_models_contacts_embedded_contact.py)&#93; \| None</code> | List of companies that are associated to this note entity.<br>**Default**: <code>None</code> |
 | <code>groups</code> | <code>list&#91;[ActWebApiModelsGroupsEmbeddedGroup](act/models/act_web_api_models_groups_embedded_group.py) \| [ActWebApiModelsGroupsEmbeddedGroupDict](act/models/act_web_api_models_groups_embedded_group.py)&#93; \| None</code> | List a groups that are associated to this note entity.<br>**Default**: <code>None</code> |
 | <code>opportunities</code> | <code>list&#91;[ActWebApiModelsOpportunitiesEmbeddedOpportunity](act/models/act_web_api_models_opportunities_embedded_opportunity.py) \| [ActWebApiModelsOpportunitiesEmbeddedOpportunityDict](act/models/act_web_api_models_opportunities_embedded_opportunity.py)&#93; \| None</code> | List a opportunities that are associated to this note entity.<br>**Default**: <code>None</code> |
-| <code>attachment</code> | <code>[ActWebApiModelsAttachmentsAttachment2](act/models/act_web_api_models_attachments_attachment2.py) \| [ActWebApiModelsAttachmentsAttachment2Dict](act/models/act_web_api_models_attachments_attachment2.py) \| None</code> | Gets the attachment referenced by this note.<br>**Default**: <code>None</code> |
+| <code>attachment</code> | <code>[ActWebApiModelsAttachmentsAttachmentVariantEvjgva](act/models/act_web_api_models_attachments_attachment_variant_evjgva.py) \| [ActWebApiModelsAttachmentsAttachmentVariantEvjgvaDict](act/models/act_web_api_models_attachments_attachment_variant_evjgva.py) \| None</code> | Gets the attachment referenced by this note.<br>**Default**: <code>None</code> |
 | <code>request_options</code> | <code>[RequestOptionsOrDict](act/core/request_options.py) \| None</code> | Per-call overrides for this one request, such as a timeout, extra headers, or its retry count and statuses. |
 
 </dd>
@@ -21376,7 +21378,7 @@ Mapped in first-match order -- an earlier row wins over a later range that also 
 </details>
 
 <details>
-<summary><code>def notes_post_de6_d7616(*, format_: FormatOrStr | None = None, id_: str | None = None, record_manager: str | None = None, record_manager_id: str | None = None, create_user_id: str | None = None, is_private: bool | None = None, note_text: str | None = None, note_type_id: int | None = None, display_date: RFC3339DateTime | None = None, created: RFC3339DateTime | None = None, edited: RFC3339DateTime | None = None, companies: list[ActWebApiModelsCompaniesEmbeddedCompany | ActWebApiModelsCompaniesEmbeddedCompanyDict] | None = None, contacts: list[ActWebApiModelsContactsEmbeddedContact | ActWebApiModelsContactsEmbeddedContactDict] | None = None, groups: list[ActWebApiModelsGroupsEmbeddedGroup | ActWebApiModelsGroupsEmbeddedGroupDict] | None = None, opportunities: list[ActWebApiModelsOpportunitiesEmbeddedOpportunity | ActWebApiModelsOpportunitiesEmbeddedOpportunityDict] | None = None, attachment: ActWebApiModelsAttachmentsAttachment2 | ActWebApiModelsAttachmentsAttachment2Dict | None = None, request_options: RequestOptionsOrDict | None = None) -> ApiResult[ActWebApiModelsNotesNote, NotesPostDe6D7616ErrorBody]</code></summary>
+<summary><code>def notes_post_de6_d7616(*, format_: FormatOrStr | None = None, id_: str | None = None, record_manager: str | None = None, record_manager_id: str | None = None, create_user_id: str | None = None, is_private: bool | None = None, note_text: str | None = None, note_type_id: int | None = None, display_date: RFC3339DateTime | None = None, created: RFC3339DateTime | None = None, edited: RFC3339DateTime | None = None, companies: list[ActWebApiModelsCompaniesEmbeddedCompany | ActWebApiModelsCompaniesEmbeddedCompanyDict] | None = None, contacts: list[ActWebApiModelsContactsEmbeddedContact | ActWebApiModelsContactsEmbeddedContactDict] | None = None, groups: list[ActWebApiModelsGroupsEmbeddedGroup | ActWebApiModelsGroupsEmbeddedGroupDict] | None = None, opportunities: list[ActWebApiModelsOpportunitiesEmbeddedOpportunity | ActWebApiModelsOpportunitiesEmbeddedOpportunityDict] | None = None, attachment: ActWebApiModelsAttachmentsAttachmentVariantEvjgva | ActWebApiModelsAttachmentsAttachmentVariantEvjgvaDict | None = None, request_options: RequestOptionsOrDict | None = None) -> ApiResult[ActWebApiModelsNotesNote, NotesPostDe6D7616ErrorBody]</code></summary>
 
 <dl>
 <dd>
@@ -21443,7 +21445,7 @@ match result:
 | <code>contacts</code> | <code>list&#91;[ActWebApiModelsContactsEmbeddedContact](act/models/act_web_api_models_contacts_embedded_contact.py) \| [ActWebApiModelsContactsEmbeddedContactDict](act/models/act_web_api_models_contacts_embedded_contact.py)&#93; \| None</code> | List of companies that are associated to this note entity.<br>**Default**: <code>None</code> |
 | <code>groups</code> | <code>list&#91;[ActWebApiModelsGroupsEmbeddedGroup](act/models/act_web_api_models_groups_embedded_group.py) \| [ActWebApiModelsGroupsEmbeddedGroupDict](act/models/act_web_api_models_groups_embedded_group.py)&#93; \| None</code> | List a groups that are associated to this note entity.<br>**Default**: <code>None</code> |
 | <code>opportunities</code> | <code>list&#91;[ActWebApiModelsOpportunitiesEmbeddedOpportunity](act/models/act_web_api_models_opportunities_embedded_opportunity.py) \| [ActWebApiModelsOpportunitiesEmbeddedOpportunityDict](act/models/act_web_api_models_opportunities_embedded_opportunity.py)&#93; \| None</code> | List a opportunities that are associated to this note entity.<br>**Default**: <code>None</code> |
-| <code>attachment</code> | <code>[ActWebApiModelsAttachmentsAttachment2](act/models/act_web_api_models_attachments_attachment2.py) \| [ActWebApiModelsAttachmentsAttachment2Dict](act/models/act_web_api_models_attachments_attachment2.py) \| None</code> | Gets the attachment referenced by this note.<br>**Default**: <code>None</code> |
+| <code>attachment</code> | <code>[ActWebApiModelsAttachmentsAttachmentVariantEvjgva](act/models/act_web_api_models_attachments_attachment_variant_evjgva.py) \| [ActWebApiModelsAttachmentsAttachmentVariantEvjgvaDict](act/models/act_web_api_models_attachments_attachment_variant_evjgva.py) \| None</code> | Gets the attachment referenced by this note.<br>**Default**: <code>None</code> |
 | <code>request_options</code> | <code>[RequestOptionsOrDict](act/core/request_options.py) \| None</code> | Per-call overrides for this one request, such as a timeout, extra headers, or its retry count and statuses. |
 
 </dd>
@@ -21566,7 +21568,7 @@ Mapped in first-match order -- an earlier row wins over a later range that also 
 </details>
 
 <details>
-<summary><code>def notes_put_3281_df1_b(id_template: str, *, format_: FormatOrStr | None = None, id_: str | None = None, record_manager: str | None = None, record_manager_id: str | None = None, create_user_id: str | None = None, is_private: bool | None = None, note_text: str | None = None, note_type_id: int | None = None, display_date: RFC3339DateTime | None = None, created: RFC3339DateTime | None = None, edited: RFC3339DateTime | None = None, companies: list[ActWebApiModelsCompaniesEmbeddedCompany | ActWebApiModelsCompaniesEmbeddedCompanyDict] | None = None, contacts: list[ActWebApiModelsContactsEmbeddedContact | ActWebApiModelsContactsEmbeddedContactDict] | None = None, groups: list[ActWebApiModelsGroupsEmbeddedGroup | ActWebApiModelsGroupsEmbeddedGroupDict] | None = None, opportunities: list[ActWebApiModelsOpportunitiesEmbeddedOpportunity | ActWebApiModelsOpportunitiesEmbeddedOpportunityDict] | None = None, attachment: ActWebApiModelsAttachmentsAttachment2 | ActWebApiModelsAttachmentsAttachment2Dict | None = None, request_options: RequestOptionsOrDict | None = None) -> ApiResult[ActWebApiModelsNotesNote, NotesPut3281Df1BErrorBody]</code></summary>
+<summary><code>def notes_put_3281_df1_b(id_template: str, *, format_: FormatOrStr | None = None, id_: str | None = None, record_manager: str | None = None, record_manager_id: str | None = None, create_user_id: str | None = None, is_private: bool | None = None, note_text: str | None = None, note_type_id: int | None = None, display_date: RFC3339DateTime | None = None, created: RFC3339DateTime | None = None, edited: RFC3339DateTime | None = None, companies: list[ActWebApiModelsCompaniesEmbeddedCompany | ActWebApiModelsCompaniesEmbeddedCompanyDict] | None = None, contacts: list[ActWebApiModelsContactsEmbeddedContact | ActWebApiModelsContactsEmbeddedContactDict] | None = None, groups: list[ActWebApiModelsGroupsEmbeddedGroup | ActWebApiModelsGroupsEmbeddedGroupDict] | None = None, opportunities: list[ActWebApiModelsOpportunitiesEmbeddedOpportunity | ActWebApiModelsOpportunitiesEmbeddedOpportunityDict] | None = None, attachment: ActWebApiModelsAttachmentsAttachmentVariantEvjgva | ActWebApiModelsAttachmentsAttachmentVariantEvjgvaDict | None = None, request_options: RequestOptionsOrDict | None = None) -> ApiResult[ActWebApiModelsNotesNote, NotesPut3281Df1BErrorBody]</code></summary>
 
 <dl>
 <dd>
@@ -21634,7 +21636,7 @@ match result:
 | <code>contacts</code> | <code>list&#91;[ActWebApiModelsContactsEmbeddedContact](act/models/act_web_api_models_contacts_embedded_contact.py) \| [ActWebApiModelsContactsEmbeddedContactDict](act/models/act_web_api_models_contacts_embedded_contact.py)&#93; \| None</code> | List of companies that are associated to this note entity.<br>**Default**: <code>None</code> |
 | <code>groups</code> | <code>list&#91;[ActWebApiModelsGroupsEmbeddedGroup](act/models/act_web_api_models_groups_embedded_group.py) \| [ActWebApiModelsGroupsEmbeddedGroupDict](act/models/act_web_api_models_groups_embedded_group.py)&#93; \| None</code> | List a groups that are associated to this note entity.<br>**Default**: <code>None</code> |
 | <code>opportunities</code> | <code>list&#91;[ActWebApiModelsOpportunitiesEmbeddedOpportunity](act/models/act_web_api_models_opportunities_embedded_opportunity.py) \| [ActWebApiModelsOpportunitiesEmbeddedOpportunityDict](act/models/act_web_api_models_opportunities_embedded_opportunity.py)&#93; \| None</code> | List a opportunities that are associated to this note entity.<br>**Default**: <code>None</code> |
-| <code>attachment</code> | <code>[ActWebApiModelsAttachmentsAttachment2](act/models/act_web_api_models_attachments_attachment2.py) \| [ActWebApiModelsAttachmentsAttachment2Dict](act/models/act_web_api_models_attachments_attachment2.py) \| None</code> | Gets the attachment referenced by this note.<br>**Default**: <code>None</code> |
+| <code>attachment</code> | <code>[ActWebApiModelsAttachmentsAttachmentVariantEvjgva](act/models/act_web_api_models_attachments_attachment_variant_evjgva.py) \| [ActWebApiModelsAttachmentsAttachmentVariantEvjgvaDict](act/models/act_web_api_models_attachments_attachment_variant_evjgva.py) \| None</code> | Gets the attachment referenced by this note.<br>**Default**: <code>None</code> |
 | <code>request_options</code> | <code>[RequestOptionsOrDict](act/core/request_options.py) \| None</code> | Per-call overrides for this one request, such as a timeout, extra headers, or its retry count and statuses. |
 
 </dd>
@@ -21671,7 +21673,7 @@ Mapped in first-match order -- an earlier row wins over a later range that also 
 > Source: [Opportunities](act/apis/opportunities.py)
 
 <details>
-<summary><code>def opportunities_delete_associated_opportunities_from_company_041429_a2(company_id: str, *, opportunities: list[str] | None = None, request_options: RequestOptionsOrDict | None = None) -> ApiResult[Any, OpportunitiesDeleteAssociatedOpportunitiesFromCompany041429A2ErrorBody]</code></summary>
+<summary><code>def opportunities_delete_associated_opportunities_from_company_041429_a2(company_id: str, *, opportunities: list[str] | None = None, request_options: RequestOptionsOrDict | None = None) -> ApiResult[dict[str, Any], OpportunitiesDeleteAssociatedOpportunitiesFromCompany041429A2ErrorBody]</code></summary>
 
 <dl>
 <dd>
@@ -21699,7 +21701,7 @@ result = client.opportunities.with_raw_response.opportunities_delete_associated_
 )
 match result:
     case Success(payload=payload):
-        ...  # TODO: Handle 'payload' of type Any
+        ...  # TODO: Handle 'payload' of type dict[str, Any]
     case Failure(error=error):
         ...  # TODO: Handle 'error' of type OpportunitiesDeleteAssociatedOpportunitiesFromCompany041429A2ErrorBody
 ```
@@ -21712,7 +21714,7 @@ result = await async_client.opportunities.with_raw_response.opportunities_delete
 )
 match result:
     case Success(payload=payload):
-        ...  # TODO: Handle 'payload' of type Any
+        ...  # TODO: Handle 'payload' of type dict[str, Any]
     case Failure(error=error):
         ...  # TODO: Handle 'error' of type OpportunitiesDeleteAssociatedOpportunitiesFromCompany041429A2ErrorBody
 ```
@@ -21739,9 +21741,9 @@ match result:
 <dl>
 <dd>
 
-**Returns**: <code>[ApiResult](act/core/results.py)&#91;Any, [OpportunitiesDeleteAssociatedOpportunitiesFromCompany041429A2ErrorBody](act/errors/opportunities_delete_associated_opportunities_from_company041429_a2_error.py)&#93;</code>
+**Returns**: <code>[ApiResult](act/core/results.py)&#91;dict&#91;str, Any&#93;, [OpportunitiesDeleteAssociatedOpportunitiesFromCompany041429A2ErrorBody](act/errors/opportunities_delete_associated_opportunities_from_company041429_a2_error.py)&#93;</code>
 
-**On `Success`**: `payload` is <code>Any</code> -- NoContent indicates that the request has been successfully processed and that the response is intentionally blank.
+**On `Success`**: `payload` is <code>dict&#91;str, Any&#93;</code> -- NoContent indicates that the request has been successfully processed and that the response is intentionally blank.
 
 **On `Failure`**: `error` is <code>[OpportunitiesDeleteAssociatedOpportunitiesFromCompany041429A2ErrorBody](act/errors/opportunities_delete_associated_opportunities_from_company041429_a2_error.py)</code>
 
@@ -21761,7 +21763,7 @@ Mapped in first-match order -- an earlier row wins over a later range that also 
 </details>
 
 <details>
-<summary><code>def opportunities_delete_associated_opportunities_from_company_dbeae28_f(company_id: str, opportunity_id: str, *, request_options: RequestOptionsOrDict | None = None) -> ApiResult[Any, OpportunitiesDeleteAssociatedOpportunitiesFromCompanyDbeae28FErrorBody]</code></summary>
+<summary><code>def opportunities_delete_associated_opportunities_from_company_dbeae28_f(company_id: str, opportunity_id: str, *, request_options: RequestOptionsOrDict | None = None) -> ApiResult[dict[str, Any], OpportunitiesDeleteAssociatedOpportunitiesFromCompanyDbeae28FErrorBody]</code></summary>
 
 <dl>
 <dd>
@@ -21789,7 +21791,7 @@ result = client.opportunities.with_raw_response.opportunities_delete_associated_
 )
 match result:
     case Success(payload=payload):
-        ...  # TODO: Handle 'payload' of type Any
+        ...  # TODO: Handle 'payload' of type dict[str, Any]
     case Failure(error=error):
         ...  # TODO: Handle 'error' of type OpportunitiesDeleteAssociatedOpportunitiesFromCompanyDbeae28FErrorBody
 ```
@@ -21802,7 +21804,7 @@ result = await async_client.opportunities.with_raw_response.opportunities_delete
 )
 match result:
     case Success(payload=payload):
-        ...  # TODO: Handle 'payload' of type Any
+        ...  # TODO: Handle 'payload' of type dict[str, Any]
     case Failure(error=error):
         ...  # TODO: Handle 'error' of type OpportunitiesDeleteAssociatedOpportunitiesFromCompanyDbeae28FErrorBody
 ```
@@ -21829,9 +21831,9 @@ match result:
 <dl>
 <dd>
 
-**Returns**: <code>[ApiResult](act/core/results.py)&#91;Any, [OpportunitiesDeleteAssociatedOpportunitiesFromCompanyDbeae28FErrorBody](act/errors/opportunities_delete_associated_opportunities_from_company_dbeae28_f_error.py)&#93;</code>
+**Returns**: <code>[ApiResult](act/core/results.py)&#91;dict&#91;str, Any&#93;, [OpportunitiesDeleteAssociatedOpportunitiesFromCompanyDbeae28FErrorBody](act/errors/opportunities_delete_associated_opportunities_from_company_dbeae28_f_error.py)&#93;</code>
 
-**On `Success`**: `payload` is <code>Any</code> -- NoContent indicates that the request has been successfully processed and that the response is intentionally blank.
+**On `Success`**: `payload` is <code>dict&#91;str, Any&#93;</code> -- NoContent indicates that the request has been successfully processed and that the response is intentionally blank.
 
 **On `Failure`**: `error` is <code>[OpportunitiesDeleteAssociatedOpportunitiesFromCompanyDbeae28FErrorBody](act/errors/opportunities_delete_associated_opportunities_from_company_dbeae28_f_error.py)</code>
 
@@ -21851,7 +21853,7 @@ Mapped in first-match order -- an earlier row wins over a later range that also 
 </details>
 
 <details>
-<summary><code>def opportunities_delete_associated_opportunities_from_contact_5_c2_f219_c(contact_id: str, opportunity_id: str, *, request_options: RequestOptionsOrDict | None = None) -> ApiResult[Any, OpportunitiesDeleteAssociatedOpportunitiesFromContact5C2F219CErrorBody]</code></summary>
+<summary><code>def opportunities_delete_associated_opportunities_from_contact_5_c2_f219_c(contact_id: str, opportunity_id: str, *, request_options: RequestOptionsOrDict | None = None) -> ApiResult[dict[str, Any], OpportunitiesDeleteAssociatedOpportunitiesFromContact5C2F219CErrorBody]</code></summary>
 
 <dl>
 <dd>
@@ -21879,7 +21881,7 @@ result = client.opportunities.with_raw_response.opportunities_delete_associated_
 )
 match result:
     case Success(payload=payload):
-        ...  # TODO: Handle 'payload' of type Any
+        ...  # TODO: Handle 'payload' of type dict[str, Any]
     case Failure(error=error):
         ...  # TODO: Handle 'error' of type OpportunitiesDeleteAssociatedOpportunitiesFromContact5C2F219CErrorBody
 ```
@@ -21892,7 +21894,7 @@ result = await async_client.opportunities.with_raw_response.opportunities_delete
 )
 match result:
     case Success(payload=payload):
-        ...  # TODO: Handle 'payload' of type Any
+        ...  # TODO: Handle 'payload' of type dict[str, Any]
     case Failure(error=error):
         ...  # TODO: Handle 'error' of type OpportunitiesDeleteAssociatedOpportunitiesFromContact5C2F219CErrorBody
 ```
@@ -21919,9 +21921,9 @@ match result:
 <dl>
 <dd>
 
-**Returns**: <code>[ApiResult](act/core/results.py)&#91;Any, [OpportunitiesDeleteAssociatedOpportunitiesFromContact5C2F219CErrorBody](act/errors/opportunities_delete_associated_opportunities_from_contact5_c2_f219_c_error.py)&#93;</code>
+**Returns**: <code>[ApiResult](act/core/results.py)&#91;dict&#91;str, Any&#93;, [OpportunitiesDeleteAssociatedOpportunitiesFromContact5C2F219CErrorBody](act/errors/opportunities_delete_associated_opportunities_from_contact5_c2_f219_c_error.py)&#93;</code>
 
-**On `Success`**: `payload` is <code>Any</code> -- NoContent indicates that the request has been successfully processed and that the response is intentionally blank.
+**On `Success`**: `payload` is <code>dict&#91;str, Any&#93;</code> -- NoContent indicates that the request has been successfully processed and that the response is intentionally blank.
 
 **On `Failure`**: `error` is <code>[OpportunitiesDeleteAssociatedOpportunitiesFromContact5C2F219CErrorBody](act/errors/opportunities_delete_associated_opportunities_from_contact5_c2_f219_c_error.py)</code>
 
@@ -21941,7 +21943,7 @@ Mapped in first-match order -- an earlier row wins over a later range that also 
 </details>
 
 <details>
-<summary><code>def opportunities_delete_associated_opportunities_from_contact_73_bca205(contact_id: str, *, opportunities: list[str] | None = None, request_options: RequestOptionsOrDict | None = None) -> ApiResult[Any, OpportunitiesDeleteAssociatedOpportunitiesFromContact73Bca205ErrorBody]</code></summary>
+<summary><code>def opportunities_delete_associated_opportunities_from_contact_73_bca205(contact_id: str, *, opportunities: list[str] | None = None, request_options: RequestOptionsOrDict | None = None) -> ApiResult[dict[str, Any], OpportunitiesDeleteAssociatedOpportunitiesFromContact73Bca205ErrorBody]</code></summary>
 
 <dl>
 <dd>
@@ -21969,7 +21971,7 @@ result = client.opportunities.with_raw_response.opportunities_delete_associated_
 )
 match result:
     case Success(payload=payload):
-        ...  # TODO: Handle 'payload' of type Any
+        ...  # TODO: Handle 'payload' of type dict[str, Any]
     case Failure(error=error):
         ...  # TODO: Handle 'error' of type OpportunitiesDeleteAssociatedOpportunitiesFromContact73Bca205ErrorBody
 ```
@@ -21982,7 +21984,7 @@ result = await async_client.opportunities.with_raw_response.opportunities_delete
 )
 match result:
     case Success(payload=payload):
-        ...  # TODO: Handle 'payload' of type Any
+        ...  # TODO: Handle 'payload' of type dict[str, Any]
     case Failure(error=error):
         ...  # TODO: Handle 'error' of type OpportunitiesDeleteAssociatedOpportunitiesFromContact73Bca205ErrorBody
 ```
@@ -22009,9 +22011,9 @@ match result:
 <dl>
 <dd>
 
-**Returns**: <code>[ApiResult](act/core/results.py)&#91;Any, [OpportunitiesDeleteAssociatedOpportunitiesFromContact73Bca205ErrorBody](act/errors/opportunities_delete_associated_opportunities_from_contact73_bca205_error.py)&#93;</code>
+**Returns**: <code>[ApiResult](act/core/results.py)&#91;dict&#91;str, Any&#93;, [OpportunitiesDeleteAssociatedOpportunitiesFromContact73Bca205ErrorBody](act/errors/opportunities_delete_associated_opportunities_from_contact73_bca205_error.py)&#93;</code>
 
-**On `Success`**: `payload` is <code>Any</code> -- NoContent indicates that the request has been successfully processed and that the response is intentionally blank.
+**On `Success`**: `payload` is <code>dict&#91;str, Any&#93;</code> -- NoContent indicates that the request has been successfully processed and that the response is intentionally blank.
 
 **On `Failure`**: `error` is <code>[OpportunitiesDeleteAssociatedOpportunitiesFromContact73Bca205ErrorBody](act/errors/opportunities_delete_associated_opportunities_from_contact73_bca205_error.py)</code>
 
@@ -22211,7 +22213,7 @@ Mapped in first-match order -- an earlier row wins over a later range that also 
 </details>
 
 <details>
-<summary><code>def opportunities_delete_opportunity_process_97684_f2_c(process_id: str, *, request_options: RequestOptionsOrDict | None = None) -> ApiResult[Any, OpportunitiesDeleteOpportunityProcess97684F2CErrorBody]</code></summary>
+<summary><code>def opportunities_delete_opportunity_process_97684_f2_c(process_id: str, *, request_options: RequestOptionsOrDict | None = None) -> ApiResult[dict[str, Any], OpportunitiesDeleteOpportunityProcess97684F2CErrorBody]</code></summary>
 
 <dl>
 <dd>
@@ -22239,7 +22241,7 @@ result = client.opportunities.with_raw_response.opportunities_delete_opportunity
 )
 match result:
     case Success(payload=payload):
-        ...  # TODO: Handle 'payload' of type Any
+        ...  # TODO: Handle 'payload' of type dict[str, Any]
     case Failure(error=error):
         ...  # TODO: Handle 'error' of type OpportunitiesDeleteOpportunityProcess97684F2CErrorBody
 ```
@@ -22252,7 +22254,7 @@ result = await async_client.opportunities.with_raw_response.opportunities_delete
 )
 match result:
     case Success(payload=payload):
-        ...  # TODO: Handle 'payload' of type Any
+        ...  # TODO: Handle 'payload' of type dict[str, Any]
     case Failure(error=error):
         ...  # TODO: Handle 'error' of type OpportunitiesDeleteOpportunityProcess97684F2CErrorBody
 ```
@@ -22278,9 +22280,9 @@ match result:
 <dl>
 <dd>
 
-**Returns**: <code>[ApiResult](act/core/results.py)&#91;Any, [OpportunitiesDeleteOpportunityProcess97684F2CErrorBody](act/errors/opportunities_delete_opportunity_process97684_f2_c_error.py)&#93;</code>
+**Returns**: <code>[ApiResult](act/core/results.py)&#91;dict&#91;str, Any&#93;, [OpportunitiesDeleteOpportunityProcess97684F2CErrorBody](act/errors/opportunities_delete_opportunity_process97684_f2_c_error.py)&#93;</code>
 
-**On `Success`**: `payload` is <code>Any</code> -- NoContent indicates that the request has been successfully processed and that the response is intentionally blank.
+**On `Success`**: `payload` is <code>dict&#91;str, Any&#93;</code> -- NoContent indicates that the request has been successfully processed and that the response is intentionally blank.
 
 **On `Failure`**: `error` is <code>[OpportunitiesDeleteOpportunityProcess97684F2CErrorBody](act/errors/opportunities_delete_opportunity_process97684_f2_c_error.py)</code>
 
@@ -22300,7 +22302,7 @@ Mapped in first-match order -- an earlier row wins over a later range that also 
 </details>
 
 <details>
-<summary><code>def opportunities_delete_opportunity_product_82_b0765_d(opportunity_id: str, product_id: str, *, request_options: RequestOptionsOrDict | None = None) -> ApiResult[Any, OpportunitiesDeleteOpportunityProduct82B0765DErrorBody]</code></summary>
+<summary><code>def opportunities_delete_opportunity_product_82_b0765_d(opportunity_id: str, product_id: str, *, request_options: RequestOptionsOrDict | None = None) -> ApiResult[dict[str, Any], OpportunitiesDeleteOpportunityProduct82B0765DErrorBody]</code></summary>
 
 <dl>
 <dd>
@@ -22328,7 +22330,7 @@ result = client.opportunities.with_raw_response.opportunities_delete_opportunity
 )
 match result:
     case Success(payload=payload):
-        ...  # TODO: Handle 'payload' of type Any
+        ...  # TODO: Handle 'payload' of type dict[str, Any]
     case Failure(error=error):
         ...  # TODO: Handle 'error' of type OpportunitiesDeleteOpportunityProduct82B0765DErrorBody
 ```
@@ -22341,7 +22343,7 @@ result = await async_client.opportunities.with_raw_response.opportunities_delete
 )
 match result:
     case Success(payload=payload):
-        ...  # TODO: Handle 'payload' of type Any
+        ...  # TODO: Handle 'payload' of type dict[str, Any]
     case Failure(error=error):
         ...  # TODO: Handle 'error' of type OpportunitiesDeleteOpportunityProduct82B0765DErrorBody
 ```
@@ -22368,9 +22370,9 @@ match result:
 <dl>
 <dd>
 
-**Returns**: <code>[ApiResult](act/core/results.py)&#91;Any, [OpportunitiesDeleteOpportunityProduct82B0765DErrorBody](act/errors/opportunities_delete_opportunity_product82_b0765_d_error.py)&#93;</code>
+**Returns**: <code>[ApiResult](act/core/results.py)&#91;dict&#91;str, Any&#93;, [OpportunitiesDeleteOpportunityProduct82B0765DErrorBody](act/errors/opportunities_delete_opportunity_product82_b0765_d_error.py)&#93;</code>
 
-**On `Success`**: `payload` is <code>Any</code> -- NoContent indicates that the request has been successfully processed and that the response is intentionally blank.
+**On `Success`**: `payload` is <code>dict&#91;str, Any&#93;</code> -- NoContent indicates that the request has been successfully processed and that the response is intentionally blank.
 
 **On `Failure`**: `error` is <code>[OpportunitiesDeleteOpportunityProduct82B0765DErrorBody](act/errors/opportunities_delete_opportunity_product82_b0765_d_error.py)</code>
 
@@ -22390,7 +22392,7 @@ Mapped in first-match order -- an earlier row wins over a later range that also 
 </details>
 
 <details>
-<summary><code>def opportunities_delete_opportunity_stage_fbc359_ae(stage_id: str, *, request_options: RequestOptionsOrDict | None = None) -> ApiResult[Any, OpportunitiesDeleteOpportunityStageFbc359AeErrorBody]</code></summary>
+<summary><code>def opportunities_delete_opportunity_stage_fbc359_ae(stage_id: str, *, request_options: RequestOptionsOrDict | None = None) -> ApiResult[dict[str, Any], OpportunitiesDeleteOpportunityStageFbc359AeErrorBody]</code></summary>
 
 <dl>
 <dd>
@@ -22416,7 +22418,7 @@ Send a `DELETE` request.
 result = client.opportunities.with_raw_response.opportunities_delete_opportunity_stage_fbc359_ae("some example string")
 match result:
     case Success(payload=payload):
-        ...  # TODO: Handle 'payload' of type Any
+        ...  # TODO: Handle 'payload' of type dict[str, Any]
     case Failure(error=error):
         ...  # TODO: Handle 'error' of type OpportunitiesDeleteOpportunityStageFbc359AeErrorBody
 ```
@@ -22429,7 +22431,7 @@ result = await async_client.opportunities.with_raw_response.opportunities_delete
 )
 match result:
     case Success(payload=payload):
-        ...  # TODO: Handle 'payload' of type Any
+        ...  # TODO: Handle 'payload' of type dict[str, Any]
     case Failure(error=error):
         ...  # TODO: Handle 'error' of type OpportunitiesDeleteOpportunityStageFbc359AeErrorBody
 ```
@@ -22455,9 +22457,9 @@ match result:
 <dl>
 <dd>
 
-**Returns**: <code>[ApiResult](act/core/results.py)&#91;Any, [OpportunitiesDeleteOpportunityStageFbc359AeErrorBody](act/errors/opportunities_delete_opportunity_stage_fbc359_ae_error.py)&#93;</code>
+**Returns**: <code>[ApiResult](act/core/results.py)&#91;dict&#91;str, Any&#93;, [OpportunitiesDeleteOpportunityStageFbc359AeErrorBody](act/errors/opportunities_delete_opportunity_stage_fbc359_ae_error.py)&#93;</code>
 
-**On `Success`**: `payload` is <code>Any</code> -- NoContent indicates that the request has been successfully processed and that the response is intentionally blank.
+**On `Success`**: `payload` is <code>dict&#91;str, Any&#93;</code> -- NoContent indicates that the request has been successfully processed and that the response is intentionally blank.
 
 **On `Failure`**: `error` is <code>[OpportunitiesDeleteOpportunityStageFbc359AeErrorBody](act/errors/opportunities_delete_opportunity_stage_fbc359_ae_error.py)</code>
 
@@ -22477,7 +22479,7 @@ Mapped in first-match order -- an earlier row wins over a later range that also 
 </details>
 
 <details>
-<summary><code>def opportunities_delete_opportunity_c205_c3_a0(opportunity_id: str, *, request_options: RequestOptionsOrDict | None = None) -> ApiResult[Any, OpportunitiesDeleteOpportunityC205C3A0ErrorBody]</code></summary>
+<summary><code>def opportunities_delete_opportunity_c205_c3_a0(opportunity_id: str, *, request_options: RequestOptionsOrDict | None = None) -> ApiResult[dict[str, Any], OpportunitiesDeleteOpportunityC205C3A0ErrorBody]</code></summary>
 
 <dl>
 <dd>
@@ -22503,7 +22505,7 @@ Send a `DELETE` request.
 result = client.opportunities.with_raw_response.opportunities_delete_opportunity_c205_c3_a0("some example string")
 match result:
     case Success(payload=payload):
-        ...  # TODO: Handle 'payload' of type Any
+        ...  # TODO: Handle 'payload' of type dict[str, Any]
     case Failure(error=error):
         ...  # TODO: Handle 'error' of type OpportunitiesDeleteOpportunityC205C3A0ErrorBody
 ```
@@ -22516,7 +22518,7 @@ result = await async_client.opportunities.with_raw_response.opportunities_delete
 )
 match result:
     case Success(payload=payload):
-        ...  # TODO: Handle 'payload' of type Any
+        ...  # TODO: Handle 'payload' of type dict[str, Any]
     case Failure(error=error):
         ...  # TODO: Handle 'error' of type OpportunitiesDeleteOpportunityC205C3A0ErrorBody
 ```
@@ -22542,9 +22544,9 @@ match result:
 <dl>
 <dd>
 
-**Returns**: <code>[ApiResult](act/core/results.py)&#91;Any, [OpportunitiesDeleteOpportunityC205C3A0ErrorBody](act/errors/opportunities_delete_opportunity_c205_c3_a0_error.py)&#93;</code>
+**Returns**: <code>[ApiResult](act/core/results.py)&#91;dict&#91;str, Any&#93;, [OpportunitiesDeleteOpportunityC205C3A0ErrorBody](act/errors/opportunities_delete_opportunity_c205_c3_a0_error.py)&#93;</code>
 
-**On `Success`**: `payload` is <code>Any</code> -- NoContent indicates that the request has been successfully processed and that the response is intentionally blank.
+**On `Success`**: `payload` is <code>dict&#91;str, Any&#93;</code> -- NoContent indicates that the request has been successfully processed and that the response is intentionally blank.
 
 **On `Failure`**: `error` is <code>[OpportunitiesDeleteOpportunityC205C3A0ErrorBody](act/errors/opportunities_delete_opportunity_c205_c3_a0_error.py)</code>
 
@@ -22921,7 +22923,7 @@ Mapped in first-match order -- an earlier row wins over a later range that also 
 </details>
 
 <details>
-<summary><code>def opportunities_get_lookup_bee648_b9(*, request_options: RequestOptionsOrDict | None = None) -> ApiResult[Any, RawError]</code></summary>
+<summary><code>def opportunities_get_lookup_bee648_b9(*, request_options: RequestOptionsOrDict | None = None) -> ApiResult[dict[str, Any], RawError]</code></summary>
 
 <dl>
 <dd>
@@ -22947,7 +22949,7 @@ Send a `GET` request.
 result = client.opportunities.with_raw_response.opportunities_get_lookup_bee648_b9()
 match result:
     case Success(payload=payload):
-        ...  # TODO: Handle 'payload' of type Any
+        ...  # TODO: Handle 'payload' of type dict[str, Any]
     case Failure(error=error):
         ...  # TODO: Handle 'error' of type RawError
 ```
@@ -22958,7 +22960,7 @@ match result:
 result = await async_client.opportunities.with_raw_response.opportunities_get_lookup_bee648_b9()
 match result:
     case Success(payload=payload):
-        ...  # TODO: Handle 'payload' of type Any
+        ...  # TODO: Handle 'payload' of type dict[str, Any]
     case Failure(error=error):
         ...  # TODO: Handle 'error' of type RawError
 ```
@@ -22983,9 +22985,9 @@ match result:
 <dl>
 <dd>
 
-**Returns**: <code>[ApiResult](act/core/results.py)&#91;Any, [RawError](act/core/results.py)&#93;</code>
+**Returns**: <code>[ApiResult](act/core/results.py)&#91;dict&#91;str, Any&#93;, [RawError](act/core/results.py)&#93;</code>
 
-**On `Success`**: `payload` is <code>Any</code> -- OK
+**On `Success`**: `payload` is <code>dict&#91;str, Any&#93;</code> -- OK
 
 **On `Failure`**: `error` is <code>[RawError](act/core/results.py)</code>
 
@@ -24048,7 +24050,7 @@ Mapped in first-match order -- an earlier row wins over a later range that also 
 </details>
 
 <details>
-<summary><code>def opportunities_patch_opportunity_product_647_e55_bb(opportunity_id_template: str, product_id_template: str, *, id_: str | None = None, name: str | None = None, cost: float | None = None, create_date: RFC3339DateTime | None = None, discount: float | None = None, discount_price: float | None = None, edit_date: RFC3339DateTime | None = None, item_number: str | None = None, opportunity_id: str | None = None, price: float | None = None, product_id: str | None = None, quantity: float | None = None, type_: str | None = None, total: float | None = None, is_quickbooks_product: bool | None = None, custom_fields: dict[str, Any] | None = None, created: RFC3339DateTime | None = None, edited: RFC3339DateTime | None = None, edited_by: str | None = None, record_manager: str | None = None, request_options: RequestOptionsOrDict | None = None) -> ApiResult[ActWebApiModelsOpportunitiesOpportunityProduct, OpportunitiesPatchOpportunityProduct647E55BbErrorBody]</code></summary>
+<summary><code>def opportunities_patch_opportunity_product_647_e55_bb(opportunity_id_template: str, product_id_template: str, *, id_: str | None = None, name: str | None = None, cost: float | None = None, create_date: RFC3339DateTime | None = None, discount: float | None = None, discount_price: float | None = None, edit_date: RFC3339DateTime | None = None, item_number: str | None = None, opportunity_id: str | None = None, price: float | None = None, product_id: str | None = None, quantity: float | None = None, type_: str | None = None, total: float | None = None, is_quickbooks_product: bool | None = None, custom_fields: dict[str, dict[str, Any]] | None = None, created: RFC3339DateTime | None = None, edited: RFC3339DateTime | None = None, edited_by: str | None = None, record_manager: str | None = None, request_options: RequestOptionsOrDict | None = None) -> ApiResult[ActWebApiModelsOpportunitiesOpportunityProduct, OpportunitiesPatchOpportunityProduct647E55BbErrorBody]</code></summary>
 
 <dl>
 <dd>
@@ -24121,7 +24123,7 @@ match result:
 | <code>type_</code> | <code>str \| None</code> | The quantity of opportunity products.<br>**Default**: <code>None</code> |
 | <code>total</code> | <code>float \| None</code> | The total pricie of the opportunity product (adjusted price * quantity).<br>**Default**: <code>None</code> |
 | <code>is_quickbooks_product</code> | <code>bool \| None</code> | Define is product linked with Quickbooks Product<br>**Default**: <code>None</code> |
-| <code>custom_fields</code> | <code>dict&#91;str, Any&#93; \| None</code> | Value sent with the request.<br>**Default**: <code>None</code> |
+| <code>custom_fields</code> | <code>dict&#91;str, dict&#91;str, Any&#93;&#93; \| None</code> | Value sent with the request.<br>**Default**: <code>None</code> |
 | <code>created</code> | <code>RFC3339DateTime \| None</code> | Value sent with the request.<br>**Default**: <code>None</code> |
 | <code>edited</code> | <code>RFC3339DateTime \| None</code> | Value sent with the request.<br>**Default**: <code>None</code> |
 | <code>edited_by</code> | <code>str \| None</code> | Value sent with the request.<br>**Default**: <code>None</code> |
@@ -24158,7 +24160,7 @@ Mapped in first-match order -- an earlier row wins over a later range that also 
 </details>
 
 <details>
-<summary><code>def opportunities_patch_opportunity_stage_33_fd1_f55(stage_id: str, *, id_: str | None = None, name: str | None = None, description: str | None = None, probability: int | None = None, number: int | None = None, process: ActWebApiModelsOpportunitiesProcess1 | ActWebApiModelsOpportunitiesProcess1Dict | None = None, request_options: RequestOptionsOrDict | None = None) -> ApiResult[ActWebApiModelsOpportunitiesStageActWebApiOpportunitiesApi, OpportunitiesPatchOpportunityStage33Fd1F55ErrorBody]</code></summary>
+<summary><code>def opportunities_patch_opportunity_stage_33_fd1_f55(stage_id: str, *, id_: str | None = None, name: str | None = None, description: str | None = None, probability: int | None = None, number: int | None = None, process: ActWebApiModelsOpportunitiesProcessVariantAziqqt | ActWebApiModelsOpportunitiesProcessVariantAziqqtDict | None = None, request_options: RequestOptionsOrDict | None = None) -> ApiResult[ActWebApiModelsOpportunitiesStageActWebApiOpportunitiesApi, OpportunitiesPatchOpportunityStage33Fd1F55ErrorBody]</code></summary>
 
 <dl>
 <dd>
@@ -24218,7 +24220,7 @@ match result:
 | <code>description</code> | <code>str \| None</code> | Gets/Sets the description of the stage.<br>**Default**: <code>None</code> |
 | <code>probability</code> | <code>int \| None</code> | Gets/Sets the probability of the stage.<br>**Default**: <code>None</code> |
 | <code>number</code> | <code>int \| None</code> | The order of the stage progresses throw the process lifecycle.<br>**Default**: <code>None</code> |
-| <code>process</code> | <code>[ActWebApiModelsOpportunitiesProcess1](act/models/act_web_api_models_opportunities_process1.py) \| [ActWebApiModelsOpportunitiesProcess1Dict](act/models/act_web_api_models_opportunities_process1.py) \| None</code> | Represents the current process for a given opportunity<br>**Default**: <code>None</code> |
+| <code>process</code> | <code>[ActWebApiModelsOpportunitiesProcessVariantAziqqt](act/models/act_web_api_models_opportunities_process_variant_aziqqt.py) \| [ActWebApiModelsOpportunitiesProcessVariantAziqqtDict](act/models/act_web_api_models_opportunities_process_variant_aziqqt.py) \| None</code> | Represents the current process for a given opportunity<br>**Default**: <code>None</code> |
 | <code>request_options</code> | <code>[RequestOptionsOrDict](act/core/request_options.py) \| None</code> | Per-call overrides for this one request, such as a timeout, extra headers, or its retry count and statuses. |
 
 </dd>
@@ -24251,7 +24253,7 @@ Mapped in first-match order -- an earlier row wins over a later range that also 
 </details>
 
 <details>
-<summary><code>def opportunities_patch_opportunity_254_e3997(opportunity_id: str, *, id_: str | None = None, name: str | None = None, actual_close_date: RFC3339DateTime | None = None, companies: list[ActWebApiModelsCompaniesEmbeddedCompany | ActWebApiModelsCompaniesEmbeddedCompanyDict] | None = None, competitor: str | None = None, contact_names: str | None = None, contacts: list[ActWebApiModelsContactsEmbeddedContact | ActWebApiModelsContactsEmbeddedContactDict] | None = None, creator: str | None = None, days_open: int | None = None, days_in_stage: int | None = None, estimated_close_date: RFC3339DateTime | None = None, stage_start_date: RFC3339DateTime | None = None, gross_margin: float | None = None, groups: list[ActWebApiModelsGroupsEmbeddedGroup | ActWebApiModelsGroupsEmbeddedGroupDict] | None = None, is_private: bool | None = None, acl: str | None = None, open_date: RFC3339DateTime | None = None, probability: int | None = None, product_total: float | None = None, product: str | None = None, reason: str | None = None, source: str | None = None, source_id: str | None = None, stage: ActWebApiModelsOpportunitiesStage1 | ActWebApiModelsOpportunitiesStage1Dict | None = None, status: Status1OrStr | None = None, status_name: str | None = None, import_date: RFC3339DateTime | None = None, total_per_company: float | None = None, total_per_contact: float | None = None, total_per_group: float | None = None, weighted_total: float | None = None, quickbooks_invoice_id: str | None = None, related_entities_resolver: bool | None = None, record_manager_id: str | None = None, custom_fields: dict[str, Any] | None = None, created: RFC3339DateTime | None = None, edited: RFC3339DateTime | None = None, edited_by: str | None = None, record_manager: str | None = None, request_options: RequestOptionsOrDict | None = None) -> ApiResult[ActWebApiModelsOpportunitiesOpportunityActWebApiOpportunitiesApi, OpportunitiesPatchOpportunity254E3997ErrorBody]</code></summary>
+<summary><code>def opportunities_patch_opportunity_254_e3997(opportunity_id: str, *, id_: str | None = None, name: str | None = None, actual_close_date: RFC3339DateTime | None = None, companies: list[ActWebApiModelsCompaniesEmbeddedCompany | ActWebApiModelsCompaniesEmbeddedCompanyDict] | None = None, competitor: str | None = None, contact_names: str | None = None, contacts: list[ActWebApiModelsContactsEmbeddedContact | ActWebApiModelsContactsEmbeddedContactDict] | None = None, creator: str | None = None, days_open: int | None = None, days_in_stage: int | None = None, estimated_close_date: RFC3339DateTime | None = None, stage_start_date: RFC3339DateTime | None = None, gross_margin: float | None = None, groups: list[ActWebApiModelsGroupsEmbeddedGroup | ActWebApiModelsGroupsEmbeddedGroupDict] | None = None, is_private: bool | None = None, acl: str | None = None, open_date: RFC3339DateTime | None = None, probability: int | None = None, product_total: float | None = None, product: str | None = None, reason: str | None = None, source: str | None = None, source_id: str | None = None, stage: ActWebApiModelsOpportunitiesStageVariantVthvwc | ActWebApiModelsOpportunitiesStageVariantVthvwcDict | None = None, status: StatusOpenOrStr | None = None, status_name: str | None = None, import_date: RFC3339DateTime | None = None, total_per_company: float | None = None, total_per_contact: float | None = None, total_per_group: float | None = None, weighted_total: float | None = None, quickbooks_invoice_id: str | None = None, related_entities_resolver: bool | None = None, record_manager_id: str | None = None, custom_fields: dict[str, dict[str, Any]] | None = None, created: RFC3339DateTime | None = None, edited: RFC3339DateTime | None = None, edited_by: str | None = None, record_manager: str | None = None, request_options: RequestOptionsOrDict | None = None) -> ApiResult[ActWebApiModelsOpportunitiesOpportunityActWebApiOpportunitiesApi, OpportunitiesPatchOpportunity254E3997ErrorBody]</code></summary>
 
 <dl>
 <dd>
@@ -24329,8 +24331,8 @@ match result:
 | <code>reason</code> | <code>str \| None</code> | Describes why the opportunity status changed.<br>**Default**: <code>None</code> |
 | <code>source</code> | <code>str \| None</code> | Describes the source of the opportunity.<br>**Default**: <code>None</code> |
 | <code>source_id</code> | <code>str \| None</code> | The external source id for the opportunity<br>**Default**: <code>None</code> |
-| <code>stage</code> | <code>[ActWebApiModelsOpportunitiesStage1](act/models/act_web_api_models_opportunities_stage1.py) \| [ActWebApiModelsOpportunitiesStage1Dict](act/models/act_web_api_models_opportunities_stage1.py) \| None</code> | The stage of the opportunity.<br>**Default**: <code>None</code> |
-| <code>status</code> | <code>[Status1OrStr](act/models/enums/status1.py) \| None</code> | This gets/sets the opportunity status (0 = Open, 1 = Won, 2 = Lost, or 3 = inactive).<br>**Default**: <code>None</code> |
+| <code>stage</code> | <code>[ActWebApiModelsOpportunitiesStageVariantVthvwc](act/models/act_web_api_models_opportunities_stage_variant_vthvwc.py) \| [ActWebApiModelsOpportunitiesStageVariantVthvwcDict](act/models/act_web_api_models_opportunities_stage_variant_vthvwc.py) \| None</code> | The stage of the opportunity.<br>**Default**: <code>None</code> |
+| <code>status</code> | <code>[StatusOpenOrStr](act/models/enums/status_open.py) \| None</code> | This gets/sets the opportunity status (0 = Open, 1 = Won, 2 = Lost, or 3 = inactive).<br>**Default**: <code>None</code> |
 | <code>status_name</code> | <code>str \| None</code> | This displays the opportunity status name (Open, Won, Lost, or inactive).<br>**Default**: <code>None</code> |
 | <code>import_date</code> | <code>RFC3339DateTime \| None</code> | This readonly property displays the date that the opportunity was imported into the system.<br>**Default**: <code>None</code> |
 | <code>total_per_company</code> | <code>float \| None</code> | The average total per associated company.<br>**Default**: <code>None</code> |
@@ -24340,7 +24342,7 @@ match result:
 | <code>quickbooks_invoice_id</code> | <code>str \| None</code> | Quickbooks external Id to match record with quickbooks contact<br>**Default**: <code>None</code> |
 | <code>related_entities_resolver</code> | <code>bool \| None</code> | If true: prevents related entities from serializing.<br>**Default**: <code>None</code> |
 | <code>record_manager_id</code> | <code>str \| None</code> | The record manager.<br>**Default**: <code>None</code> |
-| <code>custom_fields</code> | <code>dict&#91;str, Any&#93; \| None</code> | Value sent with the request.<br>**Default**: <code>None</code> |
+| <code>custom_fields</code> | <code>dict&#91;str, dict&#91;str, Any&#93;&#93; \| None</code> | Value sent with the request.<br>**Default**: <code>None</code> |
 | <code>created</code> | <code>RFC3339DateTime \| None</code> | Value sent with the request.<br>**Default**: <code>None</code> |
 | <code>edited</code> | <code>RFC3339DateTime \| None</code> | Value sent with the request.<br>**Default**: <code>None</code> |
 | <code>edited_by</code> | <code>str \| None</code> | Value sent with the request.<br>**Default**: <code>None</code> |
@@ -24377,7 +24379,7 @@ Mapped in first-match order -- an earlier row wins over a later range that also 
 </details>
 
 <details>
-<summary><code>def opportunities_post_opportunity_process_4_f592_a0_c(*, name: str | None = None, status: Status1ActWebApiOpportunitiesApiOrStr | None = None, description: str | None = None, stages: list[ActWebApiModelsOpportunitiesStageInfo | ActWebApiModelsOpportunitiesStageInfoDict] | None = None, request_options: RequestOptionsOrDict | None = None) -> ApiResult[ActWebApiModelsOpportunitiesProcessRequest, OpportunitiesPostOpportunityProcess4F592A0CErrorBody]</code></summary>
+<summary><code>def opportunities_post_opportunity_process_4_f592_a0_c(*, name: str | None = None, status: StatusVariantHzilgyOrStr | None = None, description: str | None = None, stages: list[ActWebApiModelsOpportunitiesStageInfo | ActWebApiModelsOpportunitiesStageInfoDict] | None = None, request_options: RequestOptionsOrDict | None = None) -> ApiResult[ActWebApiModelsOpportunitiesProcessRequest, OpportunitiesPostOpportunityProcess4F592A0CErrorBody]</code></summary>
 
 <dl>
 <dd>
@@ -24430,7 +24432,7 @@ match result:
 | Name | Type | Description |
 | --- | --- | --- |
 | <code>name</code> | <code>str \| None</code> | The name of the process.<br>**Default**: <code>None</code> |
-| <code>status</code> | <code>[Status1ActWebApiOpportunitiesApiOrStr](act/models/enums/status1_act_web_api_opportunities_api.py) \| None</code> | Value sent with the request.<br>**Default**: <code>None</code> |
+| <code>status</code> | <code>[StatusVariantHzilgyOrStr](act/models/enums/status_variant_hzilgy.py) \| None</code> | Value sent with the request.<br>**Default**: <code>None</code> |
 | <code>description</code> | <code>str \| None</code> | The description of the process.<br>**Default**: <code>None</code> |
 | <code>stages</code> | <code>list&#91;[ActWebApiModelsOpportunitiesStageInfo](act/models/act_web_api_models_opportunities_stage_info.py) \| [ActWebApiModelsOpportunitiesStageInfoDict](act/models/act_web_api_models_opportunities_stage_info.py)&#93; \| None</code> | Customized stages for the new process.<br>**Default**: <code>None</code> |
 | <code>request_options</code> | <code>[RequestOptionsOrDict](act/core/request_options.py) \| None</code> | Per-call overrides for this one request, such as a timeout, extra headers, or its retry count and statuses. |
@@ -24465,7 +24467,7 @@ Mapped in first-match order -- an earlier row wins over a later range that also 
 </details>
 
 <details>
-<summary><code>def opportunities_post_opportunity_product_128_dc173(opportunity_id_template: str, *, id_: str | None = None, name: str | None = None, cost: float | None = None, create_date: RFC3339DateTime | None = None, discount: float | None = None, discount_price: float | None = None, edit_date: RFC3339DateTime | None = None, item_number: str | None = None, opportunity_id: str | None = None, price: float | None = None, product_id: str | None = None, quantity: float | None = None, type_: str | None = None, total: float | None = None, is_quickbooks_product: bool | None = None, custom_fields: dict[str, Any] | None = None, created: RFC3339DateTime | None = None, edited: RFC3339DateTime | None = None, edited_by: str | None = None, record_manager: str | None = None, request_options: RequestOptionsOrDict | None = None) -> ApiResult[ActWebApiModelsOpportunitiesOpportunityProduct, OpportunitiesPostOpportunityProduct128Dc173ErrorBody]</code></summary>
+<summary><code>def opportunities_post_opportunity_product_128_dc173(opportunity_id_template: str, *, id_: str | None = None, name: str | None = None, cost: float | None = None, create_date: RFC3339DateTime | None = None, discount: float | None = None, discount_price: float | None = None, edit_date: RFC3339DateTime | None = None, item_number: str | None = None, opportunity_id: str | None = None, price: float | None = None, product_id: str | None = None, quantity: float | None = None, type_: str | None = None, total: float | None = None, is_quickbooks_product: bool | None = None, custom_fields: dict[str, dict[str, Any]] | None = None, created: RFC3339DateTime | None = None, edited: RFC3339DateTime | None = None, edited_by: str | None = None, record_manager: str | None = None, request_options: RequestOptionsOrDict | None = None) -> ApiResult[ActWebApiModelsOpportunitiesOpportunityProduct, OpportunitiesPostOpportunityProduct128Dc173ErrorBody]</code></summary>
 
 <dl>
 <dd>
@@ -24535,7 +24537,7 @@ match result:
 | <code>type_</code> | <code>str \| None</code> | The quantity of opportunity products.<br>**Default**: <code>None</code> |
 | <code>total</code> | <code>float \| None</code> | The total pricie of the opportunity product (adjusted price * quantity).<br>**Default**: <code>None</code> |
 | <code>is_quickbooks_product</code> | <code>bool \| None</code> | Define is product linked with Quickbooks Product<br>**Default**: <code>None</code> |
-| <code>custom_fields</code> | <code>dict&#91;str, Any&#93; \| None</code> | Value sent with the request.<br>**Default**: <code>None</code> |
+| <code>custom_fields</code> | <code>dict&#91;str, dict&#91;str, Any&#93;&#93; \| None</code> | Value sent with the request.<br>**Default**: <code>None</code> |
 | <code>created</code> | <code>RFC3339DateTime \| None</code> | Value sent with the request.<br>**Default**: <code>None</code> |
 | <code>edited</code> | <code>RFC3339DateTime \| None</code> | Value sent with the request.<br>**Default**: <code>None</code> |
 | <code>edited_by</code> | <code>str \| None</code> | Value sent with the request.<br>**Default**: <code>None</code> |
@@ -24663,7 +24665,7 @@ Mapped in first-match order -- an earlier row wins over a later range that also 
 </details>
 
 <details>
-<summary><code>def opportunities_post_opportunity_a5_efcd6_e(*, id_: str | None = None, name: str | None = None, actual_close_date: RFC3339DateTime | None = None, companies: list[ActWebApiModelsCompaniesEmbeddedCompany | ActWebApiModelsCompaniesEmbeddedCompanyDict] | None = None, competitor: str | None = None, contact_names: str | None = None, contacts: list[ActWebApiModelsContactsEmbeddedContact | ActWebApiModelsContactsEmbeddedContactDict] | None = None, creator: str | None = None, days_open: int | None = None, days_in_stage: int | None = None, estimated_close_date: RFC3339DateTime | None = None, stage_start_date: RFC3339DateTime | None = None, gross_margin: float | None = None, groups: list[ActWebApiModelsGroupsEmbeddedGroup | ActWebApiModelsGroupsEmbeddedGroupDict] | None = None, is_private: bool | None = None, acl: str | None = None, open_date: RFC3339DateTime | None = None, probability: int | None = None, product_total: float | None = None, product: str | None = None, reason: str | None = None, source: str | None = None, source_id: str | None = None, stage: ActWebApiModelsOpportunitiesStage1 | ActWebApiModelsOpportunitiesStage1Dict | None = None, status: Status1OrStr | None = None, status_name: str | None = None, import_date: RFC3339DateTime | None = None, total_per_company: float | None = None, total_per_contact: float | None = None, total_per_group: float | None = None, weighted_total: float | None = None, quickbooks_invoice_id: str | None = None, related_entities_resolver: bool | None = None, record_manager_id: str | None = None, custom_fields: dict[str, Any] | None = None, created: RFC3339DateTime | None = None, edited: RFC3339DateTime | None = None, edited_by: str | None = None, record_manager: str | None = None, request_options: RequestOptionsOrDict | None = None) -> ApiResult[ActWebApiModelsOpportunitiesOpportunityActWebApiOpportunitiesApi, OpportunitiesPostOpportunityA5Efcd6EErrorBody]</code></summary>
+<summary><code>def opportunities_post_opportunity_a5_efcd6_e(*, id_: str | None = None, name: str | None = None, actual_close_date: RFC3339DateTime | None = None, companies: list[ActWebApiModelsCompaniesEmbeddedCompany | ActWebApiModelsCompaniesEmbeddedCompanyDict] | None = None, competitor: str | None = None, contact_names: str | None = None, contacts: list[ActWebApiModelsContactsEmbeddedContact | ActWebApiModelsContactsEmbeddedContactDict] | None = None, creator: str | None = None, days_open: int | None = None, days_in_stage: int | None = None, estimated_close_date: RFC3339DateTime | None = None, stage_start_date: RFC3339DateTime | None = None, gross_margin: float | None = None, groups: list[ActWebApiModelsGroupsEmbeddedGroup | ActWebApiModelsGroupsEmbeddedGroupDict] | None = None, is_private: bool | None = None, acl: str | None = None, open_date: RFC3339DateTime | None = None, probability: int | None = None, product_total: float | None = None, product: str | None = None, reason: str | None = None, source: str | None = None, source_id: str | None = None, stage: ActWebApiModelsOpportunitiesStageVariantVthvwc | ActWebApiModelsOpportunitiesStageVariantVthvwcDict | None = None, status: StatusOpenOrStr | None = None, status_name: str | None = None, import_date: RFC3339DateTime | None = None, total_per_company: float | None = None, total_per_contact: float | None = None, total_per_group: float | None = None, weighted_total: float | None = None, quickbooks_invoice_id: str | None = None, related_entities_resolver: bool | None = None, record_manager_id: str | None = None, custom_fields: dict[str, dict[str, Any]] | None = None, created: RFC3339DateTime | None = None, edited: RFC3339DateTime | None = None, edited_by: str | None = None, record_manager: str | None = None, request_options: RequestOptionsOrDict | None = None) -> ApiResult[ActWebApiModelsOpportunitiesOpportunityActWebApiOpportunitiesApi, OpportunitiesPostOpportunityA5Efcd6EErrorBody]</code></summary>
 
 <dl>
 <dd>
@@ -24738,8 +24740,8 @@ match result:
 | <code>reason</code> | <code>str \| None</code> | Describes why the opportunity status changed.<br>**Default**: <code>None</code> |
 | <code>source</code> | <code>str \| None</code> | Describes the source of the opportunity.<br>**Default**: <code>None</code> |
 | <code>source_id</code> | <code>str \| None</code> | The external source id for the opportunity<br>**Default**: <code>None</code> |
-| <code>stage</code> | <code>[ActWebApiModelsOpportunitiesStage1](act/models/act_web_api_models_opportunities_stage1.py) \| [ActWebApiModelsOpportunitiesStage1Dict](act/models/act_web_api_models_opportunities_stage1.py) \| None</code> | The stage of the opportunity.<br>**Default**: <code>None</code> |
-| <code>status</code> | <code>[Status1OrStr](act/models/enums/status1.py) \| None</code> | This gets/sets the opportunity status (0 = Open, 1 = Won, 2 = Lost, or 3 = inactive).<br>**Default**: <code>None</code> |
+| <code>stage</code> | <code>[ActWebApiModelsOpportunitiesStageVariantVthvwc](act/models/act_web_api_models_opportunities_stage_variant_vthvwc.py) \| [ActWebApiModelsOpportunitiesStageVariantVthvwcDict](act/models/act_web_api_models_opportunities_stage_variant_vthvwc.py) \| None</code> | The stage of the opportunity.<br>**Default**: <code>None</code> |
+| <code>status</code> | <code>[StatusOpenOrStr](act/models/enums/status_open.py) \| None</code> | This gets/sets the opportunity status (0 = Open, 1 = Won, 2 = Lost, or 3 = inactive).<br>**Default**: <code>None</code> |
 | <code>status_name</code> | <code>str \| None</code> | This displays the opportunity status name (Open, Won, Lost, or inactive).<br>**Default**: <code>None</code> |
 | <code>import_date</code> | <code>RFC3339DateTime \| None</code> | This readonly property displays the date that the opportunity was imported into the system.<br>**Default**: <code>None</code> |
 | <code>total_per_company</code> | <code>float \| None</code> | The average total per associated company.<br>**Default**: <code>None</code> |
@@ -24749,7 +24751,7 @@ match result:
 | <code>quickbooks_invoice_id</code> | <code>str \| None</code> | Quickbooks external Id to match record with quickbooks contact<br>**Default**: <code>None</code> |
 | <code>related_entities_resolver</code> | <code>bool \| None</code> | If true: prevents related entities from serializing.<br>**Default**: <code>None</code> |
 | <code>record_manager_id</code> | <code>str \| None</code> | The record manager.<br>**Default**: <code>None</code> |
-| <code>custom_fields</code> | <code>dict&#91;str, Any&#93; \| None</code> | Value sent with the request.<br>**Default**: <code>None</code> |
+| <code>custom_fields</code> | <code>dict&#91;str, dict&#91;str, Any&#93;&#93; \| None</code> | Value sent with the request.<br>**Default**: <code>None</code> |
 | <code>created</code> | <code>RFC3339DateTime \| None</code> | Value sent with the request.<br>**Default**: <code>None</code> |
 | <code>edited</code> | <code>RFC3339DateTime \| None</code> | Value sent with the request.<br>**Default**: <code>None</code> |
 | <code>edited_by</code> | <code>str \| None</code> | Value sent with the request.<br>**Default**: <code>None</code> |
@@ -25512,7 +25514,7 @@ Mapped in first-match order -- an earlier row wins over a later range that also 
 </details>
 
 <details>
-<summary><code>def opportunities_put_opportunity_product_9_e7_ea7_c6(opportunity_id_template: str, product_id_template: str, *, id_: str | None = None, name: str | None = None, cost: float | None = None, create_date: RFC3339DateTime | None = None, discount: float | None = None, discount_price: float | None = None, edit_date: RFC3339DateTime | None = None, item_number: str | None = None, opportunity_id: str | None = None, price: float | None = None, product_id: str | None = None, quantity: float | None = None, type_: str | None = None, total: float | None = None, is_quickbooks_product: bool | None = None, custom_fields: dict[str, Any] | None = None, created: RFC3339DateTime | None = None, edited: RFC3339DateTime | None = None, edited_by: str | None = None, record_manager: str | None = None, request_options: RequestOptionsOrDict | None = None) -> ApiResult[ActWebApiModelsOpportunitiesOpportunityProduct, OpportunitiesPutOpportunityProduct9E7Ea7C6ErrorBody]</code></summary>
+<summary><code>def opportunities_put_opportunity_product_9_e7_ea7_c6(opportunity_id_template: str, product_id_template: str, *, id_: str | None = None, name: str | None = None, cost: float | None = None, create_date: RFC3339DateTime | None = None, discount: float | None = None, discount_price: float | None = None, edit_date: RFC3339DateTime | None = None, item_number: str | None = None, opportunity_id: str | None = None, price: float | None = None, product_id: str | None = None, quantity: float | None = None, type_: str | None = None, total: float | None = None, is_quickbooks_product: bool | None = None, custom_fields: dict[str, dict[str, Any]] | None = None, created: RFC3339DateTime | None = None, edited: RFC3339DateTime | None = None, edited_by: str | None = None, record_manager: str | None = None, request_options: RequestOptionsOrDict | None = None) -> ApiResult[ActWebApiModelsOpportunitiesOpportunityProduct, OpportunitiesPutOpportunityProduct9E7Ea7C6ErrorBody]</code></summary>
 
 <dl>
 <dd>
@@ -25585,7 +25587,7 @@ match result:
 | <code>type_</code> | <code>str \| None</code> | The quantity of opportunity products.<br>**Default**: <code>None</code> |
 | <code>total</code> | <code>float \| None</code> | The total pricie of the opportunity product (adjusted price * quantity).<br>**Default**: <code>None</code> |
 | <code>is_quickbooks_product</code> | <code>bool \| None</code> | Define is product linked with Quickbooks Product<br>**Default**: <code>None</code> |
-| <code>custom_fields</code> | <code>dict&#91;str, Any&#93; \| None</code> | Value sent with the request.<br>**Default**: <code>None</code> |
+| <code>custom_fields</code> | <code>dict&#91;str, dict&#91;str, Any&#93;&#93; \| None</code> | Value sent with the request.<br>**Default**: <code>None</code> |
 | <code>created</code> | <code>RFC3339DateTime \| None</code> | Value sent with the request.<br>**Default**: <code>None</code> |
 | <code>edited</code> | <code>RFC3339DateTime \| None</code> | Value sent with the request.<br>**Default**: <code>None</code> |
 | <code>edited_by</code> | <code>str \| None</code> | Value sent with the request.<br>**Default**: <code>None</code> |
@@ -25622,7 +25624,7 @@ Mapped in first-match order -- an earlier row wins over a later range that also 
 </details>
 
 <details>
-<summary><code>def opportunities_put_opportunity_stage_c1_a3196_d(stage_id: str, *, id_: str | None = None, name: str | None = None, description: str | None = None, probability: int | None = None, number: int | None = None, process: ActWebApiModelsOpportunitiesProcess1 | ActWebApiModelsOpportunitiesProcess1Dict | None = None, request_options: RequestOptionsOrDict | None = None) -> ApiResult[ActWebApiModelsOpportunitiesStageActWebApiOpportunitiesApi, OpportunitiesPutOpportunityStageC1A3196DErrorBody]</code></summary>
+<summary><code>def opportunities_put_opportunity_stage_c1_a3196_d(stage_id: str, *, id_: str | None = None, name: str | None = None, description: str | None = None, probability: int | None = None, number: int | None = None, process: ActWebApiModelsOpportunitiesProcessVariantAziqqt | ActWebApiModelsOpportunitiesProcessVariantAziqqtDict | None = None, request_options: RequestOptionsOrDict | None = None) -> ApiResult[ActWebApiModelsOpportunitiesStageActWebApiOpportunitiesApi, OpportunitiesPutOpportunityStageC1A3196DErrorBody]</code></summary>
 
 <dl>
 <dd>
@@ -25682,7 +25684,7 @@ match result:
 | <code>description</code> | <code>str \| None</code> | Gets/Sets the description of the stage.<br>**Default**: <code>None</code> |
 | <code>probability</code> | <code>int \| None</code> | Gets/Sets the probability of the stage.<br>**Default**: <code>None</code> |
 | <code>number</code> | <code>int \| None</code> | The order of the stage progresses throw the process lifecycle.<br>**Default**: <code>None</code> |
-| <code>process</code> | <code>[ActWebApiModelsOpportunitiesProcess1](act/models/act_web_api_models_opportunities_process1.py) \| [ActWebApiModelsOpportunitiesProcess1Dict](act/models/act_web_api_models_opportunities_process1.py) \| None</code> | Represents the current process for a given opportunity<br>**Default**: <code>None</code> |
+| <code>process</code> | <code>[ActWebApiModelsOpportunitiesProcessVariantAziqqt](act/models/act_web_api_models_opportunities_process_variant_aziqqt.py) \| [ActWebApiModelsOpportunitiesProcessVariantAziqqtDict](act/models/act_web_api_models_opportunities_process_variant_aziqqt.py) \| None</code> | Represents the current process for a given opportunity<br>**Default**: <code>None</code> |
 | <code>request_options</code> | <code>[RequestOptionsOrDict](act/core/request_options.py) \| None</code> | Per-call overrides for this one request, such as a timeout, extra headers, or its retry count and statuses. |
 
 </dd>
@@ -25715,7 +25717,7 @@ Mapped in first-match order -- an earlier row wins over a later range that also 
 </details>
 
 <details>
-<summary><code>def opportunities_put_opportunity_a7_a0_ec30(opportunity_id: str, *, id_: str | None = None, name: str | None = None, actual_close_date: RFC3339DateTime | None = None, companies: list[ActWebApiModelsCompaniesEmbeddedCompany | ActWebApiModelsCompaniesEmbeddedCompanyDict] | None = None, competitor: str | None = None, contact_names: str | None = None, contacts: list[ActWebApiModelsContactsEmbeddedContact | ActWebApiModelsContactsEmbeddedContactDict] | None = None, creator: str | None = None, days_open: int | None = None, days_in_stage: int | None = None, estimated_close_date: RFC3339DateTime | None = None, stage_start_date: RFC3339DateTime | None = None, gross_margin: float | None = None, groups: list[ActWebApiModelsGroupsEmbeddedGroup | ActWebApiModelsGroupsEmbeddedGroupDict] | None = None, is_private: bool | None = None, acl: str | None = None, open_date: RFC3339DateTime | None = None, probability: int | None = None, product_total: float | None = None, product: str | None = None, reason: str | None = None, source: str | None = None, source_id: str | None = None, stage: ActWebApiModelsOpportunitiesStage1 | ActWebApiModelsOpportunitiesStage1Dict | None = None, status: Status1OrStr | None = None, status_name: str | None = None, import_date: RFC3339DateTime | None = None, total_per_company: float | None = None, total_per_contact: float | None = None, total_per_group: float | None = None, weighted_total: float | None = None, quickbooks_invoice_id: str | None = None, related_entities_resolver: bool | None = None, record_manager_id: str | None = None, custom_fields: dict[str, Any] | None = None, created: RFC3339DateTime | None = None, edited: RFC3339DateTime | None = None, edited_by: str | None = None, record_manager: str | None = None, request_options: RequestOptionsOrDict | None = None) -> ApiResult[ActWebApiModelsOpportunitiesOpportunityActWebApiOpportunitiesApi, OpportunitiesPutOpportunityA7A0Ec30ErrorBody]</code></summary>
+<summary><code>def opportunities_put_opportunity_a7_a0_ec30(opportunity_id: str, *, id_: str | None = None, name: str | None = None, actual_close_date: RFC3339DateTime | None = None, companies: list[ActWebApiModelsCompaniesEmbeddedCompany | ActWebApiModelsCompaniesEmbeddedCompanyDict] | None = None, competitor: str | None = None, contact_names: str | None = None, contacts: list[ActWebApiModelsContactsEmbeddedContact | ActWebApiModelsContactsEmbeddedContactDict] | None = None, creator: str | None = None, days_open: int | None = None, days_in_stage: int | None = None, estimated_close_date: RFC3339DateTime | None = None, stage_start_date: RFC3339DateTime | None = None, gross_margin: float | None = None, groups: list[ActWebApiModelsGroupsEmbeddedGroup | ActWebApiModelsGroupsEmbeddedGroupDict] | None = None, is_private: bool | None = None, acl: str | None = None, open_date: RFC3339DateTime | None = None, probability: int | None = None, product_total: float | None = None, product: str | None = None, reason: str | None = None, source: str | None = None, source_id: str | None = None, stage: ActWebApiModelsOpportunitiesStageVariantVthvwc | ActWebApiModelsOpportunitiesStageVariantVthvwcDict | None = None, status: StatusOpenOrStr | None = None, status_name: str | None = None, import_date: RFC3339DateTime | None = None, total_per_company: float | None = None, total_per_contact: float | None = None, total_per_group: float | None = None, weighted_total: float | None = None, quickbooks_invoice_id: str | None = None, related_entities_resolver: bool | None = None, record_manager_id: str | None = None, custom_fields: dict[str, dict[str, Any]] | None = None, created: RFC3339DateTime | None = None, edited: RFC3339DateTime | None = None, edited_by: str | None = None, record_manager: str | None = None, request_options: RequestOptionsOrDict | None = None) -> ApiResult[ActWebApiModelsOpportunitiesOpportunityActWebApiOpportunitiesApi, OpportunitiesPutOpportunityA7A0Ec30ErrorBody]</code></summary>
 
 <dl>
 <dd>
@@ -25793,8 +25795,8 @@ match result:
 | <code>reason</code> | <code>str \| None</code> | Describes why the opportunity status changed.<br>**Default**: <code>None</code> |
 | <code>source</code> | <code>str \| None</code> | Describes the source of the opportunity.<br>**Default**: <code>None</code> |
 | <code>source_id</code> | <code>str \| None</code> | The external source id for the opportunity<br>**Default**: <code>None</code> |
-| <code>stage</code> | <code>[ActWebApiModelsOpportunitiesStage1](act/models/act_web_api_models_opportunities_stage1.py) \| [ActWebApiModelsOpportunitiesStage1Dict](act/models/act_web_api_models_opportunities_stage1.py) \| None</code> | The stage of the opportunity.<br>**Default**: <code>None</code> |
-| <code>status</code> | <code>[Status1OrStr](act/models/enums/status1.py) \| None</code> | This gets/sets the opportunity status (0 = Open, 1 = Won, 2 = Lost, or 3 = inactive).<br>**Default**: <code>None</code> |
+| <code>stage</code> | <code>[ActWebApiModelsOpportunitiesStageVariantVthvwc](act/models/act_web_api_models_opportunities_stage_variant_vthvwc.py) \| [ActWebApiModelsOpportunitiesStageVariantVthvwcDict](act/models/act_web_api_models_opportunities_stage_variant_vthvwc.py) \| None</code> | The stage of the opportunity.<br>**Default**: <code>None</code> |
+| <code>status</code> | <code>[StatusOpenOrStr](act/models/enums/status_open.py) \| None</code> | This gets/sets the opportunity status (0 = Open, 1 = Won, 2 = Lost, or 3 = inactive).<br>**Default**: <code>None</code> |
 | <code>status_name</code> | <code>str \| None</code> | This displays the opportunity status name (Open, Won, Lost, or inactive).<br>**Default**: <code>None</code> |
 | <code>import_date</code> | <code>RFC3339DateTime \| None</code> | This readonly property displays the date that the opportunity was imported into the system.<br>**Default**: <code>None</code> |
 | <code>total_per_company</code> | <code>float \| None</code> | The average total per associated company.<br>**Default**: <code>None</code> |
@@ -25804,7 +25806,7 @@ match result:
 | <code>quickbooks_invoice_id</code> | <code>str \| None</code> | Quickbooks external Id to match record with quickbooks contact<br>**Default**: <code>None</code> |
 | <code>related_entities_resolver</code> | <code>bool \| None</code> | If true: prevents related entities from serializing.<br>**Default**: <code>None</code> |
 | <code>record_manager_id</code> | <code>str \| None</code> | The record manager.<br>**Default**: <code>None</code> |
-| <code>custom_fields</code> | <code>dict&#91;str, Any&#93; \| None</code> | Value sent with the request.<br>**Default**: <code>None</code> |
+| <code>custom_fields</code> | <code>dict&#91;str, dict&#91;str, Any&#93;&#93; \| None</code> | Value sent with the request.<br>**Default**: <code>None</code> |
 | <code>created</code> | <code>RFC3339DateTime \| None</code> | Value sent with the request.<br>**Default**: <code>None</code> |
 | <code>edited</code> | <code>RFC3339DateTime \| None</code> | Value sent with the request.<br>**Default**: <code>None</code> |
 | <code>edited_by</code> | <code>str \| None</code> | Value sent with the request.<br>**Default**: <code>None</code> |
@@ -25845,7 +25847,7 @@ Mapped in first-match order -- an earlier row wins over a later range that also 
 > Source: [Preferences](act/apis/preferences.py)
 
 <details>
-<summary><code>def preferences_delete_preferences_dac20_ccd(id_: str, *, request_options: RequestOptionsOrDict | None = None) -> ApiResult[Any, PreferencesDeletePreferencesDac20CcdErrorBody]</code></summary>
+<summary><code>def preferences_delete_preferences_dac20_ccd(id_: str, *, request_options: RequestOptionsOrDict | None = None) -> ApiResult[dict[str, Any], PreferencesDeletePreferencesDac20CcdErrorBody]</code></summary>
 
 <dl>
 <dd>
@@ -25871,7 +25873,7 @@ Send a `DELETE` request.
 result = client.preferences.with_raw_response.preferences_delete_preferences_dac20_ccd("some example string")
 match result:
     case Success(payload=payload):
-        ...  # TODO: Handle 'payload' of type Any
+        ...  # TODO: Handle 'payload' of type dict[str, Any]
     case Failure(error=error):
         ...  # TODO: Handle 'error' of type PreferencesDeletePreferencesDac20CcdErrorBody
 ```
@@ -25884,7 +25886,7 @@ result = await async_client.preferences.with_raw_response.preferences_delete_pre
 )
 match result:
     case Success(payload=payload):
-        ...  # TODO: Handle 'payload' of type Any
+        ...  # TODO: Handle 'payload' of type dict[str, Any]
     case Failure(error=error):
         ...  # TODO: Handle 'error' of type PreferencesDeletePreferencesDac20CcdErrorBody
 ```
@@ -25910,9 +25912,9 @@ match result:
 <dl>
 <dd>
 
-**Returns**: <code>[ApiResult](act/core/results.py)&#91;Any, [PreferencesDeletePreferencesDac20CcdErrorBody](act/errors/preferences_delete_preferences_dac20_ccd_error.py)&#93;</code>
+**Returns**: <code>[ApiResult](act/core/results.py)&#91;dict&#91;str, Any&#93;, [PreferencesDeletePreferencesDac20CcdErrorBody](act/errors/preferences_delete_preferences_dac20_ccd_error.py)&#93;</code>
 
-**On `Success`**: `payload` is <code>Any</code> -- NoContent indicates that the request has been successfully processed and that the response is intentionally blank.
+**On `Success`**: `payload` is <code>dict&#91;str, Any&#93;</code> -- NoContent indicates that the request has been successfully processed and that the response is intentionally blank.
 
 **On `Failure`**: `error` is <code>[PreferencesDeletePreferencesDac20CcdErrorBody](act/errors/preferences_delete_preferences_dac20_ccd_error.py)</code>
 
@@ -26447,7 +26449,7 @@ Mapped in first-match order -- an earlier row wins over a later range that also 
 </details>
 
 <details>
-<summary><code>def preferences_post_preferences_ac8_ae5_e2(*, id_: str | None = None, name: str | None = None, value: Any | None = None, is_admin: bool | None = None, request_options: RequestOptionsOrDict | None = None) -> ApiResult[ActWebApiModelsUsersPreference, PreferencesPostPreferencesAc8Ae5E2ErrorBody]</code></summary>
+<summary><code>def preferences_post_preferences_ac8_ae5_e2(*, id_: str | None = None, name: str | None = None, value: dict[str, Any] | None = None, is_admin: bool | None = None, request_options: RequestOptionsOrDict | None = None) -> ApiResult[ActWebApiModelsUsersPreference, PreferencesPostPreferencesAc8Ae5E2ErrorBody]</code></summary>
 
 <dl>
 <dd>
@@ -26501,7 +26503,7 @@ match result:
 | --- | --- | --- |
 | <code>id_</code> | <code>str \| None</code> | A base64 representation of the unique identifier (name).<br>**Default**: <code>None</code> |
 | <code>name</code> | <code>str \| None</code> | A unique identifier (key) for this preference.<br>**Default**: <code>None</code> |
-| <code>value</code> | <code>Any \| None</code> | The preference setting.<br>**Default**: <code>None</code> |
+| <code>value</code> | <code>dict&#91;str, Any&#93; \| None</code> | The preference setting.<br>**Default**: <code>None</code> |
 | <code>is_admin</code> | <code>bool \| None</code> | Value sent with the request.<br>**Default**: <code>None</code> |
 | <code>request_options</code> | <code>[RequestOptionsOrDict](act/core/request_options.py) \| None</code> | Per-call overrides for this one request, such as a timeout, extra headers, or its retry count and statuses. |
 
@@ -26712,7 +26714,7 @@ Mapped in first-match order -- an earlier row wins over a later range that also 
 </details>
 
 <details>
-<summary><code>def preferences_put_preferences_6_dbb04_e0(id_template: str, *, id_: str | None = None, name: str | None = None, value: Any | None = None, is_admin: bool | None = None, request_options: RequestOptionsOrDict | None = None) -> ApiResult[ActWebApiModelsUsersPreference, PreferencesPutPreferences6Dbb04E0ErrorBody]</code></summary>
+<summary><code>def preferences_put_preferences_6_dbb04_e0(id_template: str, *, id_: str | None = None, name: str | None = None, value: dict[str, Any] | None = None, is_admin: bool | None = None, request_options: RequestOptionsOrDict | None = None) -> ApiResult[ActWebApiModelsUsersPreference, PreferencesPutPreferences6Dbb04E0ErrorBody]</code></summary>
 
 <dl>
 <dd>
@@ -26767,7 +26769,7 @@ match result:
 | <code>id_template</code> | <code>str</code> | Value sent with the request. |
 | <code>id_</code> | <code>str \| None</code> | A base64 representation of the unique identifier (name).<br>**Default**: <code>None</code> |
 | <code>name</code> | <code>str \| None</code> | A unique identifier (key) for this preference.<br>**Default**: <code>None</code> |
-| <code>value</code> | <code>Any \| None</code> | The preference setting.<br>**Default**: <code>None</code> |
+| <code>value</code> | <code>dict&#91;str, Any&#93; \| None</code> | The preference setting.<br>**Default**: <code>None</code> |
 | <code>is_admin</code> | <code>bool \| None</code> | Value sent with the request.<br>**Default**: <code>None</code> |
 | <code>request_options</code> | <code>[RequestOptionsOrDict](act/core/request_options.py) \| None</code> | Per-call overrides for this one request, such as a timeout, extra headers, or its retry count and statuses. |
 
@@ -26894,7 +26896,7 @@ Mapped in first-match order -- an earlier row wins over a later range that also 
 > Source: [Products](act/apis/products.py)
 
 <details>
-<summary><code>def products_delete_8_eb4_a086(id_: str, *, request_options: RequestOptionsOrDict | None = None) -> ApiResult[Any, ProductsDelete8Eb4A086ErrorBody]</code></summary>
+<summary><code>def products_delete_8_eb4_a086(id_: str, *, request_options: RequestOptionsOrDict | None = None) -> ApiResult[dict[str, Any], ProductsDelete8Eb4A086ErrorBody]</code></summary>
 
 <dl>
 <dd>
@@ -26920,7 +26922,7 @@ Send a `DELETE` request.
 result = client.products.with_raw_response.products_delete_8_eb4_a086("some example string")
 match result:
     case Success(payload=payload):
-        ...  # TODO: Handle 'payload' of type Any
+        ...  # TODO: Handle 'payload' of type dict[str, Any]
     case Failure(error=error):
         ...  # TODO: Handle 'error' of type ProductsDelete8Eb4A086ErrorBody
 ```
@@ -26931,7 +26933,7 @@ match result:
 result = await async_client.products.with_raw_response.products_delete_8_eb4_a086("some example string")
 match result:
     case Success(payload=payload):
-        ...  # TODO: Handle 'payload' of type Any
+        ...  # TODO: Handle 'payload' of type dict[str, Any]
     case Failure(error=error):
         ...  # TODO: Handle 'error' of type ProductsDelete8Eb4A086ErrorBody
 ```
@@ -26957,9 +26959,9 @@ match result:
 <dl>
 <dd>
 
-**Returns**: <code>[ApiResult](act/core/results.py)&#91;Any, [ProductsDelete8Eb4A086ErrorBody](act/errors/products_delete8_eb4_a086_error.py)&#93;</code>
+**Returns**: <code>[ApiResult](act/core/results.py)&#91;dict&#91;str, Any&#93;, [ProductsDelete8Eb4A086ErrorBody](act/errors/products_delete8_eb4_a086_error.py)&#93;</code>
 
-**On `Success`**: `payload` is <code>Any</code> -- NoContent indicates that the request has been successfully processed and that the response is intentionally blank.
+**On `Success`**: `payload` is <code>dict&#91;str, Any&#93;</code> -- NoContent indicates that the request has been successfully processed and that the response is intentionally blank.
 
 **On `Failure`**: `error` is <code>[ProductsDelete8Eb4A086ErrorBody](act/errors/products_delete8_eb4_a086_error.py)</code>
 
@@ -27427,7 +27429,7 @@ Mapped in first-match order -- an earlier row wins over a later range that also 
 > Source: [SecondaryContacts](act/apis/secondary_contacts.py)
 
 <details>
-<summary><code>def secondary_contacts_delete_33369209(contact_id: str, id_: str, *, request_options: RequestOptionsOrDict | None = None) -> ApiResult[Any, SecondaryContactsDelete33369209ErrorBody]</code></summary>
+<summary><code>def secondary_contacts_delete_33369209(contact_id: str, id_: str, *, request_options: RequestOptionsOrDict | None = None) -> ApiResult[dict[str, Any], SecondaryContactsDelete33369209ErrorBody]</code></summary>
 
 <dl>
 <dd>
@@ -27455,7 +27457,7 @@ result = client.secondary_contacts.with_raw_response.secondary_contacts_delete_3
 )
 match result:
     case Success(payload=payload):
-        ...  # TODO: Handle 'payload' of type Any
+        ...  # TODO: Handle 'payload' of type dict[str, Any]
     case Failure(error=error):
         ...  # TODO: Handle 'error' of type SecondaryContactsDelete33369209ErrorBody
 ```
@@ -27468,7 +27470,7 @@ result = await async_client.secondary_contacts.with_raw_response.secondary_conta
 )
 match result:
     case Success(payload=payload):
-        ...  # TODO: Handle 'payload' of type Any
+        ...  # TODO: Handle 'payload' of type dict[str, Any]
     case Failure(error=error):
         ...  # TODO: Handle 'error' of type SecondaryContactsDelete33369209ErrorBody
 ```
@@ -27495,9 +27497,9 @@ match result:
 <dl>
 <dd>
 
-**Returns**: <code>[ApiResult](act/core/results.py)&#91;Any, [SecondaryContactsDelete33369209ErrorBody](act/errors/secondary_contacts_delete33369209_error.py)&#93;</code>
+**Returns**: <code>[ApiResult](act/core/results.py)&#91;dict&#91;str, Any&#93;, [SecondaryContactsDelete33369209ErrorBody](act/errors/secondary_contacts_delete33369209_error.py)&#93;</code>
 
-**On `Success`**: `payload` is <code>Any</code> -- NoContent indicates that the request has been successfully processed and that the response is intentionally blank.
+**On `Success`**: `payload` is <code>dict&#91;str, Any&#93;</code> -- NoContent indicates that the request has been successfully processed and that the response is intentionally blank.
 
 **On `Failure`**: `error` is <code>[SecondaryContactsDelete33369209ErrorBody](act/errors/secondary_contacts_delete33369209_error.py)</code>
 
@@ -27517,7 +27519,7 @@ Mapped in first-match order -- an earlier row wins over a later range that also 
 </details>
 
 <details>
-<summary><code>def secondary_contacts_get_5_ae7_c09_d(contact_id: str, id_: str, *, phone_format: PhoneFormatOrStr | None = None, request_options: RequestOptionsOrDict | None = None) -> ApiResult[ActWebApiModelsContactsContactActWebApiSecondaryContactsApi, SecondaryContactsGet5Ae7C09DErrorBody]</code></summary>
+<summary><code>def secondary_contacts_get_5_ae7_c09_d(contact_id: str, id_: str, *, phone_format: PhoneFormatOrStr | None = None, request_options: RequestOptionsOrDict | None = None) -> ApiResult[ActWebApiModelsContactsContactActWebApiContactsApi, SecondaryContactsGet5Ae7C09DErrorBody]</code></summary>
 
 <dl>
 <dd>
@@ -27545,7 +27547,7 @@ result = client.secondary_contacts.with_raw_response.secondary_contacts_get_5_ae
 )
 match result:
     case Success(payload=payload):
-        ...  # TODO: Handle 'payload' of type ActWebApiModelsContactsContactActWebApiSecondaryContactsApi
+        ...  # TODO: Handle 'payload' of type ActWebApiModelsContactsContactActWebApiContactsApi
     case Failure(error=error):
         ...  # TODO: Handle 'error' of type SecondaryContactsGet5Ae7C09DErrorBody
 ```
@@ -27558,7 +27560,7 @@ result = await async_client.secondary_contacts.with_raw_response.secondary_conta
 )
 match result:
     case Success(payload=payload):
-        ...  # TODO: Handle 'payload' of type ActWebApiModelsContactsContactActWebApiSecondaryContactsApi
+        ...  # TODO: Handle 'payload' of type ActWebApiModelsContactsContactActWebApiContactsApi
     case Failure(error=error):
         ...  # TODO: Handle 'error' of type SecondaryContactsGet5Ae7C09DErrorBody
 ```
@@ -27586,9 +27588,9 @@ match result:
 <dl>
 <dd>
 
-**Returns**: <code>[ApiResult](act/core/results.py)&#91;[ActWebApiModelsContactsContactActWebApiSecondaryContactsApi](act/models/act_web_api_models_contacts_contact_act_web_api_secondary_contacts_api.py), [SecondaryContactsGet5Ae7C09DErrorBody](act/errors/secondary_contacts_get5_ae7_c09_d_error.py)&#93;</code>
+**Returns**: <code>[ApiResult](act/core/results.py)&#91;[ActWebApiModelsContactsContactActWebApiContactsApi](act/models/act_web_api_models_contacts_contact_act_web_api_contacts_api.py), [SecondaryContactsGet5Ae7C09DErrorBody](act/errors/secondary_contacts_get5_ae7_c09_d_error.py)&#93;</code>
 
-**On `Success`**: `payload` is <code>[ActWebApiModelsContactsContactActWebApiSecondaryContactsApi](act/models/act_web_api_models_contacts_contact_act_web_api_secondary_contacts_api.py)</code> -- OK indicates that the request succeeded and that the requested information is in the response.
+**On `Success`**: `payload` is <code>[ActWebApiModelsContactsContactActWebApiContactsApi](act/models/act_web_api_models_contacts_contact_act_web_api_contacts_api.py)</code> -- OK indicates that the request succeeded and that the requested information is in the response.
 
 **On `Failure`**: `error` is <code>[SecondaryContactsGet5Ae7C09DErrorBody](act/errors/secondary_contacts_get5_ae7_c09_d_error.py)</code>
 
@@ -27608,7 +27610,7 @@ Mapped in first-match order -- an earlier row wins over a later range that also 
 </details>
 
 <details>
-<summary><code>def secondary_contacts_get_cd9_bb980(contact_id: str, *, phone_format: PhoneFormatOrStr | None = None, request_options: RequestOptionsOrDict | None = None) -> ApiResult[list[ActWebApiModelsContactsContactActWebApiSecondaryContactsApi], SecondaryContactsGetCd9Bb980ErrorBody]</code></summary>
+<summary><code>def secondary_contacts_get_cd9_bb980(contact_id: str, *, phone_format: PhoneFormatOrStr | None = None, request_options: RequestOptionsOrDict | None = None) -> ApiResult[list[ActWebApiModelsContactsContactActWebApiContactsApi], SecondaryContactsGetCd9Bb980ErrorBody]</code></summary>
 
 <dl>
 <dd>
@@ -27634,7 +27636,7 @@ Send a `GET` request.
 result = client.secondary_contacts.with_raw_response.secondary_contacts_get_cd9_bb980("some example string")
 match result:
     case Success(payload=payload):
-        ...  # TODO: Handle 'payload' of type list[ActWebApiModelsContactsContactActWebApiSecondaryContactsApi]
+        ...  # TODO: Handle 'payload' of type list[ActWebApiModelsContactsContactActWebApiContactsApi]
     case Failure(error=error):
         ...  # TODO: Handle 'error' of type SecondaryContactsGetCd9Bb980ErrorBody
 ```
@@ -27645,7 +27647,7 @@ match result:
 result = await async_client.secondary_contacts.with_raw_response.secondary_contacts_get_cd9_bb980("some example string")
 match result:
     case Success(payload=payload):
-        ...  # TODO: Handle 'payload' of type list[ActWebApiModelsContactsContactActWebApiSecondaryContactsApi]
+        ...  # TODO: Handle 'payload' of type list[ActWebApiModelsContactsContactActWebApiContactsApi]
     case Failure(error=error):
         ...  # TODO: Handle 'error' of type SecondaryContactsGetCd9Bb980ErrorBody
 ```
@@ -27672,9 +27674,9 @@ match result:
 <dl>
 <dd>
 
-**Returns**: <code>[ApiResult](act/core/results.py)&#91;list&#91;[ActWebApiModelsContactsContactActWebApiSecondaryContactsApi](act/models/act_web_api_models_contacts_contact_act_web_api_secondary_contacts_api.py)&#93;, [SecondaryContactsGetCd9Bb980ErrorBody](act/errors/secondary_contacts_get_cd9_bb980_error.py)&#93;</code>
+**Returns**: <code>[ApiResult](act/core/results.py)&#91;list&#91;[ActWebApiModelsContactsContactActWebApiContactsApi](act/models/act_web_api_models_contacts_contact_act_web_api_contacts_api.py)&#93;, [SecondaryContactsGetCd9Bb980ErrorBody](act/errors/secondary_contacts_get_cd9_bb980_error.py)&#93;</code>
 
-**On `Success`**: `payload` is <code>list&#91;[ActWebApiModelsContactsContactActWebApiSecondaryContactsApi](act/models/act_web_api_models_contacts_contact_act_web_api_secondary_contacts_api.py)&#93;</code> -- OK indicates that the request succeeded and that the requested information is in the response.
+**On `Success`**: `payload` is <code>list&#91;[ActWebApiModelsContactsContactActWebApiContactsApi](act/models/act_web_api_models_contacts_contact_act_web_api_contacts_api.py)&#93;</code> -- OK indicates that the request succeeded and that the requested information is in the response.
 
 **On `Failure`**: `error` is <code>[SecondaryContactsGetCd9Bb980ErrorBody](act/errors/secondary_contacts_get_cd9_bb980_error.py)</code>
 
@@ -27694,7 +27696,7 @@ Mapped in first-match order -- an earlier row wins over a later range that also 
 </details>
 
 <details>
-<summary><code>def secondary_contacts_patch_29_cc2_e85(contact_id: str, id_template: str, *, phone_format: PhoneFormatOrStr | None = None, id_: str | None = None, id_status: str | None = None, is_user: bool | None = None, company: str | None = None, department: str | None = None, company_id: str | None = None, contact_type: str | None = None, name_prefix: str | None = None, first_name: str | None = None, middle_name: str | None = None, last_name: str | None = None, name_suffix: str | None = None, full_name: str | None = None, is_favorite: bool | None = None, is_imported: bool | None = None, import_date: RFC3339DateTime | None = None, is_private: bool | None = None, acl: str | None = None, last_results: str | None = None, last_email: RFC3339DateTime | None = None, last_attempt: RFC3339DateTime | None = None, last_reach: RFC3339DateTime | None = None, last_meeting: RFC3339DateTime | None = None, last_letter_sent: RFC3339DateTime | None = None, messenger_id: str | None = None, referred_by: str | None = None, salutation: str | None = None, job_title: str | None = None, ama_score: int | None = None, email_address: str | None = None, alt_email_address: str | None = None, personal_email_address: str | None = None, website: str | None = None, birthday: RFC3339DateTime | None = None, business_address: ActWebApiModelsAddress1ActWebApiSecondaryContactsApi | ActWebApiModelsAddress1ActWebApiSecondaryContactsApiDict | None = None, business_phone: str | None = None, business_extension: str | None = None, business_country_code: int | None = None, business_mask_format: str | None = None, mobile_phone: str | None = None, mobile_extension: str | None = None, mobile_country_code: int | None = None, mobile_mask_format: str | None = None, fax_phone: str | None = None, fax_extension: str | None = None, fax_country_code: int | None = None, fax_mask_format: str | None = None, home_address: ActWebApiModelsAddress2ActWebApiSecondaryContactsApi | ActWebApiModelsAddress2ActWebApiSecondaryContactsApiDict | None = None, home_phone: str | None = None, home_extension: str | None = None, home_country_code: int | None = None, home_mask_format: str | None = None, alternate_phone: str | None = None, alternate_extension: str | None = None, alternate_country_code: int | None = None, alternate_mask_format: str | None = None, pager_phone: str | None = None, pager_extension: str | None = None, pager_country_code: int | None = None, pager_mask_format: str | None = None, aem_opt_out: bool | None = None, aem_bounce_back: bool | None = None, record_manager_id: str | None = None, quickbooks_id: str | None = None, nylas_contact_id: str | None = None, custom_fields: dict[str, Any] | None = None, created: RFC3339DateTime | None = None, edited: RFC3339DateTime | None = None, edited_by: str | None = None, record_manager: str | None = None, request_options: RequestOptionsOrDict | None = None) -> ApiResult[ActWebApiModelsContactsContactActWebApiSecondaryContactsApi, SecondaryContactsPatch29Cc2E85ErrorBody]</code></summary>
+<summary><code>def secondary_contacts_patch_29_cc2_e85(contact_id: str, id_template: str, *, phone_format: PhoneFormatOrStr | None = None, id_: str | None = None, id_status: str | None = None, is_user: bool | None = None, company: str | None = None, department: str | None = None, company_id: str | None = None, contact_type: str | None = None, name_prefix: str | None = None, first_name: str | None = None, middle_name: str | None = None, last_name: str | None = None, name_suffix: str | None = None, full_name: str | None = None, is_favorite: bool | None = None, is_imported: bool | None = None, import_date: RFC3339DateTime | None = None, is_private: bool | None = None, acl: str | None = None, last_results: str | None = None, last_email: RFC3339DateTime | None = None, last_attempt: RFC3339DateTime | None = None, last_reach: RFC3339DateTime | None = None, last_meeting: RFC3339DateTime | None = None, last_letter_sent: RFC3339DateTime | None = None, messenger_id: str | None = None, referred_by: str | None = None, salutation: str | None = None, job_title: str | None = None, ama_score: int | None = None, email_address: str | None = None, alt_email_address: str | None = None, personal_email_address: str | None = None, website: str | None = None, birthday: RFC3339DateTime | None = None, business_address: ActWebApiModelsAddressVariantHnjfvw | ActWebApiModelsAddressVariantHnjfvwDict | None = None, business_phone: str | None = None, business_extension: str | None = None, business_country_code: int | None = None, business_mask_format: str | None = None, mobile_phone: str | None = None, mobile_extension: str | None = None, mobile_country_code: int | None = None, mobile_mask_format: str | None = None, fax_phone: str | None = None, fax_extension: str | None = None, fax_country_code: int | None = None, fax_mask_format: str | None = None, home_address: ActWebApiModelsAddressVariantBhwthg | ActWebApiModelsAddressVariantBhwthgDict | None = None, home_phone: str | None = None, home_extension: str | None = None, home_country_code: int | None = None, home_mask_format: str | None = None, alternate_phone: str | None = None, alternate_extension: str | None = None, alternate_country_code: int | None = None, alternate_mask_format: str | None = None, pager_phone: str | None = None, pager_extension: str | None = None, pager_country_code: int | None = None, pager_mask_format: str | None = None, aem_opt_out: bool | None = None, aem_bounce_back: bool | None = None, record_manager_id: str | None = None, quickbooks_id: str | None = None, nylas_contact_id: str | None = None, custom_fields: dict[str, dict[str, Any]] | None = None, created: RFC3339DateTime | None = None, edited: RFC3339DateTime | None = None, edited_by: str | None = None, record_manager: str | None = None, request_options: RequestOptionsOrDict | None = None) -> ApiResult[ActWebApiModelsContactsContactActWebApiContactsApi, SecondaryContactsPatch29Cc2E85ErrorBody]</code></summary>
 
 <dl>
 <dd>
@@ -27722,7 +27724,7 @@ result = client.secondary_contacts.with_raw_response.secondary_contacts_patch_29
 )
 match result:
     case Success(payload=payload):
-        ...  # TODO: Handle 'payload' of type ActWebApiModelsContactsContactActWebApiSecondaryContactsApi
+        ...  # TODO: Handle 'payload' of type ActWebApiModelsContactsContactActWebApiContactsApi
     case Failure(error=error):
         ...  # TODO: Handle 'error' of type SecondaryContactsPatch29Cc2E85ErrorBody
 ```
@@ -27735,7 +27737,7 @@ result = await async_client.secondary_contacts.with_raw_response.secondary_conta
 )
 match result:
     case Success(payload=payload):
-        ...  # TODO: Handle 'payload' of type ActWebApiModelsContactsContactActWebApiSecondaryContactsApi
+        ...  # TODO: Handle 'payload' of type ActWebApiModelsContactsContactActWebApiContactsApi
     case Failure(error=error):
         ...  # TODO: Handle 'error' of type SecondaryContactsPatch29Cc2E85ErrorBody
 ```
@@ -27787,7 +27789,7 @@ match result:
 | <code>personal_email_address</code> | <code>str \| None</code> | A unique electronic address that an individual can be contacted.<br>**Default**: <code>None</code> |
 | <code>website</code> | <code>str \| None</code> | The contact's web site.<br>**Default**: <code>None</code> |
 | <code>birthday</code> | <code>RFC3339DateTime \| None</code> | The anniversary of the day on which a person was born.<br>**Default**: <code>None</code> |
-| <code>business_address</code> | <code>[ActWebApiModelsAddress1ActWebApiSecondaryContactsApi](act/models/act_web_api_models_address1_act_web_api_secondary_contacts_api.py) \| [ActWebApiModelsAddress1ActWebApiSecondaryContactsApiDict](act/models/act_web_api_models_address1_act_web_api_secondary_contacts_api.py) \| None</code> | The contact's business address.<br>**Default**: <code>None</code> |
+| <code>business_address</code> | <code>[ActWebApiModelsAddressVariantHnjfvw](act/models/act_web_api_models_address_variant_hnjfvw.py) \| [ActWebApiModelsAddressVariantHnjfvwDict](act/models/act_web_api_models_address_variant_hnjfvw.py) \| None</code> | The contact's business address.<br>**Default**: <code>None</code> |
 | <code>business_phone</code> | <code>str \| None</code> | The contact's business phone number.<br>**Default**: <code>None</code> |
 | <code>business_extension</code> | <code>str \| None</code> | The contact's business phone number extension.<br>**Default**: <code>None</code> |
 | <code>business_country_code</code> | <code>int \| None</code> | The contact's business phone country code.<br>**Default**: <code>None</code> |
@@ -27800,7 +27802,7 @@ match result:
 | <code>fax_extension</code> | <code>str \| None</code> | The contact's fax phone number extension.<br>**Default**: <code>None</code> |
 | <code>fax_country_code</code> | <code>int \| None</code> | The contact's fax phone country code.<br>**Default**: <code>None</code> |
 | <code>fax_mask_format</code> | <code>str \| None</code> | The contact's fax phone mask format.<br>**Default**: <code>None</code> |
-| <code>home_address</code> | <code>[ActWebApiModelsAddress2ActWebApiSecondaryContactsApi](act/models/act_web_api_models_address2_act_web_api_secondary_contacts_api.py) \| [ActWebApiModelsAddress2ActWebApiSecondaryContactsApiDict](act/models/act_web_api_models_address2_act_web_api_secondary_contacts_api.py) \| None</code> | The contact's home address.<br>**Default**: <code>None</code> |
+| <code>home_address</code> | <code>[ActWebApiModelsAddressVariantBhwthg](act/models/act_web_api_models_address_variant_bhwthg.py) \| [ActWebApiModelsAddressVariantBhwthgDict](act/models/act_web_api_models_address_variant_bhwthg.py) \| None</code> | The contact's home address.<br>**Default**: <code>None</code> |
 | <code>home_phone</code> | <code>str \| None</code> | The contact's home phone number.<br>**Default**: <code>None</code> |
 | <code>home_extension</code> | <code>str \| None</code> | The contact's home phone extension.<br>**Default**: <code>None</code> |
 | <code>home_country_code</code> | <code>int \| None</code> | The contact's home phone country code.<br>**Default**: <code>None</code> |
@@ -27818,7 +27820,7 @@ match result:
 | <code>record_manager_id</code> | <code>str \| None</code> | The record manager.<br>**Default**: <code>None</code> |
 | <code>quickbooks_id</code> | <code>str \| None</code> | Quickbooks external Id to match record with quickbooks contact<br>**Default**: <code>None</code> |
 | <code>nylas_contact_id</code> | <code>str \| None</code> | Nylas contact Id to match record with a contact<br>**Default**: <code>None</code> |
-| <code>custom_fields</code> | <code>dict&#91;str, Any&#93; \| None</code> | Value sent with the request.<br>**Default**: <code>None</code> |
+| <code>custom_fields</code> | <code>dict&#91;str, dict&#91;str, Any&#93;&#93; \| None</code> | Value sent with the request.<br>**Default**: <code>None</code> |
 | <code>created</code> | <code>RFC3339DateTime \| None</code> | Value sent with the request.<br>**Default**: <code>None</code> |
 | <code>edited</code> | <code>RFC3339DateTime \| None</code> | Value sent with the request.<br>**Default**: <code>None</code> |
 | <code>edited_by</code> | <code>str \| None</code> | Value sent with the request.<br>**Default**: <code>None</code> |
@@ -27833,9 +27835,9 @@ match result:
 <dl>
 <dd>
 
-**Returns**: <code>[ApiResult](act/core/results.py)&#91;[ActWebApiModelsContactsContactActWebApiSecondaryContactsApi](act/models/act_web_api_models_contacts_contact_act_web_api_secondary_contacts_api.py), [SecondaryContactsPatch29Cc2E85ErrorBody](act/errors/secondary_contacts_patch29_cc2_e85_error.py)&#93;</code>
+**Returns**: <code>[ApiResult](act/core/results.py)&#91;[ActWebApiModelsContactsContactActWebApiContactsApi](act/models/act_web_api_models_contacts_contact_act_web_api_contacts_api.py), [SecondaryContactsPatch29Cc2E85ErrorBody](act/errors/secondary_contacts_patch29_cc2_e85_error.py)&#93;</code>
 
-**On `Success`**: `payload` is <code>[ActWebApiModelsContactsContactActWebApiSecondaryContactsApi](act/models/act_web_api_models_contacts_contact_act_web_api_secondary_contacts_api.py)</code> -- OK indicates that the request succeeded and that the requested information is in the response.
+**On `Success`**: `payload` is <code>[ActWebApiModelsContactsContactActWebApiContactsApi](act/models/act_web_api_models_contacts_contact_act_web_api_contacts_api.py)</code> -- OK indicates that the request succeeded and that the requested information is in the response.
 
 **On `Failure`**: `error` is <code>[SecondaryContactsPatch29Cc2E85ErrorBody](act/errors/secondary_contacts_patch29_cc2_e85_error.py)</code>
 
@@ -27855,7 +27857,7 @@ Mapped in first-match order -- an earlier row wins over a later range that also 
 </details>
 
 <details>
-<summary><code>def secondary_contacts_post_c7_cbe102(contact_id: str, *, phone_format: PhoneFormatOrStr | None = None, id_: str | None = None, id_status: str | None = None, is_user: bool | None = None, company: str | None = None, department: str | None = None, company_id: str | None = None, contact_type: str | None = None, name_prefix: str | None = None, first_name: str | None = None, middle_name: str | None = None, last_name: str | None = None, name_suffix: str | None = None, full_name: str | None = None, is_favorite: bool | None = None, is_imported: bool | None = None, import_date: RFC3339DateTime | None = None, is_private: bool | None = None, acl: str | None = None, last_results: str | None = None, last_email: RFC3339DateTime | None = None, last_attempt: RFC3339DateTime | None = None, last_reach: RFC3339DateTime | None = None, last_meeting: RFC3339DateTime | None = None, last_letter_sent: RFC3339DateTime | None = None, messenger_id: str | None = None, referred_by: str | None = None, salutation: str | None = None, job_title: str | None = None, ama_score: int | None = None, email_address: str | None = None, alt_email_address: str | None = None, personal_email_address: str | None = None, website: str | None = None, birthday: RFC3339DateTime | None = None, business_address: ActWebApiModelsAddress1ActWebApiSecondaryContactsApi | ActWebApiModelsAddress1ActWebApiSecondaryContactsApiDict | None = None, business_phone: str | None = None, business_extension: str | None = None, business_country_code: int | None = None, business_mask_format: str | None = None, mobile_phone: str | None = None, mobile_extension: str | None = None, mobile_country_code: int | None = None, mobile_mask_format: str | None = None, fax_phone: str | None = None, fax_extension: str | None = None, fax_country_code: int | None = None, fax_mask_format: str | None = None, home_address: ActWebApiModelsAddress2ActWebApiSecondaryContactsApi | ActWebApiModelsAddress2ActWebApiSecondaryContactsApiDict | None = None, home_phone: str | None = None, home_extension: str | None = None, home_country_code: int | None = None, home_mask_format: str | None = None, alternate_phone: str | None = None, alternate_extension: str | None = None, alternate_country_code: int | None = None, alternate_mask_format: str | None = None, pager_phone: str | None = None, pager_extension: str | None = None, pager_country_code: int | None = None, pager_mask_format: str | None = None, aem_opt_out: bool | None = None, aem_bounce_back: bool | None = None, record_manager_id: str | None = None, quickbooks_id: str | None = None, nylas_contact_id: str | None = None, custom_fields: dict[str, Any] | None = None, created: RFC3339DateTime | None = None, edited: RFC3339DateTime | None = None, edited_by: str | None = None, record_manager: str | None = None, request_options: RequestOptionsOrDict | None = None) -> ApiResult[ActWebApiModelsContactsContactActWebApiSecondaryContactsApi, SecondaryContactsPostC7Cbe102ErrorBody]</code></summary>
+<summary><code>def secondary_contacts_post_c7_cbe102(contact_id: str, *, phone_format: PhoneFormatOrStr | None = None, id_: str | None = None, id_status: str | None = None, is_user: bool | None = None, company: str | None = None, department: str | None = None, company_id: str | None = None, contact_type: str | None = None, name_prefix: str | None = None, first_name: str | None = None, middle_name: str | None = None, last_name: str | None = None, name_suffix: str | None = None, full_name: str | None = None, is_favorite: bool | None = None, is_imported: bool | None = None, import_date: RFC3339DateTime | None = None, is_private: bool | None = None, acl: str | None = None, last_results: str | None = None, last_email: RFC3339DateTime | None = None, last_attempt: RFC3339DateTime | None = None, last_reach: RFC3339DateTime | None = None, last_meeting: RFC3339DateTime | None = None, last_letter_sent: RFC3339DateTime | None = None, messenger_id: str | None = None, referred_by: str | None = None, salutation: str | None = None, job_title: str | None = None, ama_score: int | None = None, email_address: str | None = None, alt_email_address: str | None = None, personal_email_address: str | None = None, website: str | None = None, birthday: RFC3339DateTime | None = None, business_address: ActWebApiModelsAddressVariantHnjfvw | ActWebApiModelsAddressVariantHnjfvwDict | None = None, business_phone: str | None = None, business_extension: str | None = None, business_country_code: int | None = None, business_mask_format: str | None = None, mobile_phone: str | None = None, mobile_extension: str | None = None, mobile_country_code: int | None = None, mobile_mask_format: str | None = None, fax_phone: str | None = None, fax_extension: str | None = None, fax_country_code: int | None = None, fax_mask_format: str | None = None, home_address: ActWebApiModelsAddressVariantBhwthg | ActWebApiModelsAddressVariantBhwthgDict | None = None, home_phone: str | None = None, home_extension: str | None = None, home_country_code: int | None = None, home_mask_format: str | None = None, alternate_phone: str | None = None, alternate_extension: str | None = None, alternate_country_code: int | None = None, alternate_mask_format: str | None = None, pager_phone: str | None = None, pager_extension: str | None = None, pager_country_code: int | None = None, pager_mask_format: str | None = None, aem_opt_out: bool | None = None, aem_bounce_back: bool | None = None, record_manager_id: str | None = None, quickbooks_id: str | None = None, nylas_contact_id: str | None = None, custom_fields: dict[str, dict[str, Any]] | None = None, created: RFC3339DateTime | None = None, edited: RFC3339DateTime | None = None, edited_by: str | None = None, record_manager: str | None = None, request_options: RequestOptionsOrDict | None = None) -> ApiResult[ActWebApiModelsContactsContactActWebApiContactsApi, SecondaryContactsPostC7Cbe102ErrorBody]</code></summary>
 
 <dl>
 <dd>
@@ -27881,7 +27883,7 @@ Send a `POST` request.
 result = client.secondary_contacts.with_raw_response.secondary_contacts_post_c7_cbe102("some example string")
 match result:
     case Success(payload=payload):
-        ...  # TODO: Handle 'payload' of type ActWebApiModelsContactsContactActWebApiSecondaryContactsApi
+        ...  # TODO: Handle 'payload' of type ActWebApiModelsContactsContactActWebApiContactsApi
     case Failure(error=error):
         ...  # TODO: Handle 'error' of type SecondaryContactsPostC7Cbe102ErrorBody
 ```
@@ -27894,7 +27896,7 @@ result = await async_client.secondary_contacts.with_raw_response.secondary_conta
 )
 match result:
     case Success(payload=payload):
-        ...  # TODO: Handle 'payload' of type ActWebApiModelsContactsContactActWebApiSecondaryContactsApi
+        ...  # TODO: Handle 'payload' of type ActWebApiModelsContactsContactActWebApiContactsApi
     case Failure(error=error):
         ...  # TODO: Handle 'error' of type SecondaryContactsPostC7Cbe102ErrorBody
 ```
@@ -27945,7 +27947,7 @@ match result:
 | <code>personal_email_address</code> | <code>str \| None</code> | A unique electronic address that an individual can be contacted.<br>**Default**: <code>None</code> |
 | <code>website</code> | <code>str \| None</code> | The contact's web site.<br>**Default**: <code>None</code> |
 | <code>birthday</code> | <code>RFC3339DateTime \| None</code> | The anniversary of the day on which a person was born.<br>**Default**: <code>None</code> |
-| <code>business_address</code> | <code>[ActWebApiModelsAddress1ActWebApiSecondaryContactsApi](act/models/act_web_api_models_address1_act_web_api_secondary_contacts_api.py) \| [ActWebApiModelsAddress1ActWebApiSecondaryContactsApiDict](act/models/act_web_api_models_address1_act_web_api_secondary_contacts_api.py) \| None</code> | The contact's business address.<br>**Default**: <code>None</code> |
+| <code>business_address</code> | <code>[ActWebApiModelsAddressVariantHnjfvw](act/models/act_web_api_models_address_variant_hnjfvw.py) \| [ActWebApiModelsAddressVariantHnjfvwDict](act/models/act_web_api_models_address_variant_hnjfvw.py) \| None</code> | The contact's business address.<br>**Default**: <code>None</code> |
 | <code>business_phone</code> | <code>str \| None</code> | The contact's business phone number.<br>**Default**: <code>None</code> |
 | <code>business_extension</code> | <code>str \| None</code> | The contact's business phone number extension.<br>**Default**: <code>None</code> |
 | <code>business_country_code</code> | <code>int \| None</code> | The contact's business phone country code.<br>**Default**: <code>None</code> |
@@ -27958,7 +27960,7 @@ match result:
 | <code>fax_extension</code> | <code>str \| None</code> | The contact's fax phone number extension.<br>**Default**: <code>None</code> |
 | <code>fax_country_code</code> | <code>int \| None</code> | The contact's fax phone country code.<br>**Default**: <code>None</code> |
 | <code>fax_mask_format</code> | <code>str \| None</code> | The contact's fax phone mask format.<br>**Default**: <code>None</code> |
-| <code>home_address</code> | <code>[ActWebApiModelsAddress2ActWebApiSecondaryContactsApi](act/models/act_web_api_models_address2_act_web_api_secondary_contacts_api.py) \| [ActWebApiModelsAddress2ActWebApiSecondaryContactsApiDict](act/models/act_web_api_models_address2_act_web_api_secondary_contacts_api.py) \| None</code> | The contact's home address.<br>**Default**: <code>None</code> |
+| <code>home_address</code> | <code>[ActWebApiModelsAddressVariantBhwthg](act/models/act_web_api_models_address_variant_bhwthg.py) \| [ActWebApiModelsAddressVariantBhwthgDict](act/models/act_web_api_models_address_variant_bhwthg.py) \| None</code> | The contact's home address.<br>**Default**: <code>None</code> |
 | <code>home_phone</code> | <code>str \| None</code> | The contact's home phone number.<br>**Default**: <code>None</code> |
 | <code>home_extension</code> | <code>str \| None</code> | The contact's home phone extension.<br>**Default**: <code>None</code> |
 | <code>home_country_code</code> | <code>int \| None</code> | The contact's home phone country code.<br>**Default**: <code>None</code> |
@@ -27976,7 +27978,7 @@ match result:
 | <code>record_manager_id</code> | <code>str \| None</code> | The record manager.<br>**Default**: <code>None</code> |
 | <code>quickbooks_id</code> | <code>str \| None</code> | Quickbooks external Id to match record with quickbooks contact<br>**Default**: <code>None</code> |
 | <code>nylas_contact_id</code> | <code>str \| None</code> | Nylas contact Id to match record with a contact<br>**Default**: <code>None</code> |
-| <code>custom_fields</code> | <code>dict&#91;str, Any&#93; \| None</code> | Value sent with the request.<br>**Default**: <code>None</code> |
+| <code>custom_fields</code> | <code>dict&#91;str, dict&#91;str, Any&#93;&#93; \| None</code> | Value sent with the request.<br>**Default**: <code>None</code> |
 | <code>created</code> | <code>RFC3339DateTime \| None</code> | Value sent with the request.<br>**Default**: <code>None</code> |
 | <code>edited</code> | <code>RFC3339DateTime \| None</code> | Value sent with the request.<br>**Default**: <code>None</code> |
 | <code>edited_by</code> | <code>str \| None</code> | Value sent with the request.<br>**Default**: <code>None</code> |
@@ -27991,9 +27993,9 @@ match result:
 <dl>
 <dd>
 
-**Returns**: <code>[ApiResult](act/core/results.py)&#91;[ActWebApiModelsContactsContactActWebApiSecondaryContactsApi](act/models/act_web_api_models_contacts_contact_act_web_api_secondary_contacts_api.py), [SecondaryContactsPostC7Cbe102ErrorBody](act/errors/secondary_contacts_post_c7_cbe102_error.py)&#93;</code>
+**Returns**: <code>[ApiResult](act/core/results.py)&#91;[ActWebApiModelsContactsContactActWebApiContactsApi](act/models/act_web_api_models_contacts_contact_act_web_api_contacts_api.py), [SecondaryContactsPostC7Cbe102ErrorBody](act/errors/secondary_contacts_post_c7_cbe102_error.py)&#93;</code>
 
-**On `Success`**: `payload` is <code>[ActWebApiModelsContactsContactActWebApiSecondaryContactsApi](act/models/act_web_api_models_contacts_contact_act_web_api_secondary_contacts_api.py)</code> -- Created indicates that the request resulted in a new resource created before the response was sent.
+**On `Success`**: `payload` is <code>[ActWebApiModelsContactsContactActWebApiContactsApi](act/models/act_web_api_models_contacts_contact_act_web_api_contacts_api.py)</code> -- Created indicates that the request resulted in a new resource created before the response was sent.
 
 **On `Failure`**: `error` is <code>[SecondaryContactsPostC7Cbe102ErrorBody](act/errors/secondary_contacts_post_c7_cbe102_error.py)</code>
 
@@ -28013,7 +28015,7 @@ Mapped in first-match order -- an earlier row wins over a later range that also 
 </details>
 
 <details>
-<summary><code>def secondary_contacts_put_promote_baf24408(contact_id: str, id_: str, *, request_options: RequestOptionsOrDict | None = None) -> ApiResult[Any, SecondaryContactsPutPromoteBaf24408ErrorBody]</code></summary>
+<summary><code>def secondary_contacts_put_promote_baf24408(contact_id: str, id_: str, *, request_options: RequestOptionsOrDict | None = None) -> ApiResult[dict[str, Any], SecondaryContactsPutPromoteBaf24408ErrorBody]</code></summary>
 
 <dl>
 <dd>
@@ -28041,7 +28043,7 @@ result = client.secondary_contacts.with_raw_response.secondary_contacts_put_prom
 )
 match result:
     case Success(payload=payload):
-        ...  # TODO: Handle 'payload' of type Any
+        ...  # TODO: Handle 'payload' of type dict[str, Any]
     case Failure(error=error):
         ...  # TODO: Handle 'error' of type SecondaryContactsPutPromoteBaf24408ErrorBody
 ```
@@ -28054,7 +28056,7 @@ result = await async_client.secondary_contacts.with_raw_response.secondary_conta
 )
 match result:
     case Success(payload=payload):
-        ...  # TODO: Handle 'payload' of type Any
+        ...  # TODO: Handle 'payload' of type dict[str, Any]
     case Failure(error=error):
         ...  # TODO: Handle 'error' of type SecondaryContactsPutPromoteBaf24408ErrorBody
 ```
@@ -28081,9 +28083,9 @@ match result:
 <dl>
 <dd>
 
-**Returns**: <code>[ApiResult](act/core/results.py)&#91;Any, [SecondaryContactsPutPromoteBaf24408ErrorBody](act/errors/secondary_contacts_put_promote_baf24408_error.py)&#93;</code>
+**Returns**: <code>[ApiResult](act/core/results.py)&#91;dict&#91;str, Any&#93;, [SecondaryContactsPutPromoteBaf24408ErrorBody](act/errors/secondary_contacts_put_promote_baf24408_error.py)&#93;</code>
 
-**On `Success`**: `payload` is <code>Any</code> -- OK indicates that the request succeeded and that the requested information is in the response.
+**On `Success`**: `payload` is <code>dict&#91;str, Any&#93;</code> -- OK indicates that the request succeeded and that the requested information is in the response.
 
 **On `Failure`**: `error` is <code>[SecondaryContactsPutPromoteBaf24408ErrorBody](act/errors/secondary_contacts_put_promote_baf24408_error.py)</code>
 
@@ -28103,7 +28105,7 @@ Mapped in first-match order -- an earlier row wins over a later range that also 
 </details>
 
 <details>
-<summary><code>def secondary_contacts_put_5975_aaf3(contact_id: str, id_template: str, *, phone_format: PhoneFormatOrStr | None = None, id_: str | None = None, id_status: str | None = None, is_user: bool | None = None, company: str | None = None, department: str | None = None, company_id: str | None = None, contact_type: str | None = None, name_prefix: str | None = None, first_name: str | None = None, middle_name: str | None = None, last_name: str | None = None, name_suffix: str | None = None, full_name: str | None = None, is_favorite: bool | None = None, is_imported: bool | None = None, import_date: RFC3339DateTime | None = None, is_private: bool | None = None, acl: str | None = None, last_results: str | None = None, last_email: RFC3339DateTime | None = None, last_attempt: RFC3339DateTime | None = None, last_reach: RFC3339DateTime | None = None, last_meeting: RFC3339DateTime | None = None, last_letter_sent: RFC3339DateTime | None = None, messenger_id: str | None = None, referred_by: str | None = None, salutation: str | None = None, job_title: str | None = None, ama_score: int | None = None, email_address: str | None = None, alt_email_address: str | None = None, personal_email_address: str | None = None, website: str | None = None, birthday: RFC3339DateTime | None = None, business_address: ActWebApiModelsAddress1ActWebApiSecondaryContactsApi | ActWebApiModelsAddress1ActWebApiSecondaryContactsApiDict | None = None, business_phone: str | None = None, business_extension: str | None = None, business_country_code: int | None = None, business_mask_format: str | None = None, mobile_phone: str | None = None, mobile_extension: str | None = None, mobile_country_code: int | None = None, mobile_mask_format: str | None = None, fax_phone: str | None = None, fax_extension: str | None = None, fax_country_code: int | None = None, fax_mask_format: str | None = None, home_address: ActWebApiModelsAddress2ActWebApiSecondaryContactsApi | ActWebApiModelsAddress2ActWebApiSecondaryContactsApiDict | None = None, home_phone: str | None = None, home_extension: str | None = None, home_country_code: int | None = None, home_mask_format: str | None = None, alternate_phone: str | None = None, alternate_extension: str | None = None, alternate_country_code: int | None = None, alternate_mask_format: str | None = None, pager_phone: str | None = None, pager_extension: str | None = None, pager_country_code: int | None = None, pager_mask_format: str | None = None, aem_opt_out: bool | None = None, aem_bounce_back: bool | None = None, record_manager_id: str | None = None, quickbooks_id: str | None = None, nylas_contact_id: str | None = None, custom_fields: dict[str, Any] | None = None, created: RFC3339DateTime | None = None, edited: RFC3339DateTime | None = None, edited_by: str | None = None, record_manager: str | None = None, request_options: RequestOptionsOrDict | None = None) -> ApiResult[ActWebApiModelsContactsContactActWebApiSecondaryContactsApi, SecondaryContactsPut5975Aaf3ErrorBody]</code></summary>
+<summary><code>def secondary_contacts_put_5975_aaf3(contact_id: str, id_template: str, *, phone_format: PhoneFormatOrStr | None = None, id_: str | None = None, id_status: str | None = None, is_user: bool | None = None, company: str | None = None, department: str | None = None, company_id: str | None = None, contact_type: str | None = None, name_prefix: str | None = None, first_name: str | None = None, middle_name: str | None = None, last_name: str | None = None, name_suffix: str | None = None, full_name: str | None = None, is_favorite: bool | None = None, is_imported: bool | None = None, import_date: RFC3339DateTime | None = None, is_private: bool | None = None, acl: str | None = None, last_results: str | None = None, last_email: RFC3339DateTime | None = None, last_attempt: RFC3339DateTime | None = None, last_reach: RFC3339DateTime | None = None, last_meeting: RFC3339DateTime | None = None, last_letter_sent: RFC3339DateTime | None = None, messenger_id: str | None = None, referred_by: str | None = None, salutation: str | None = None, job_title: str | None = None, ama_score: int | None = None, email_address: str | None = None, alt_email_address: str | None = None, personal_email_address: str | None = None, website: str | None = None, birthday: RFC3339DateTime | None = None, business_address: ActWebApiModelsAddressVariantHnjfvw | ActWebApiModelsAddressVariantHnjfvwDict | None = None, business_phone: str | None = None, business_extension: str | None = None, business_country_code: int | None = None, business_mask_format: str | None = None, mobile_phone: str | None = None, mobile_extension: str | None = None, mobile_country_code: int | None = None, mobile_mask_format: str | None = None, fax_phone: str | None = None, fax_extension: str | None = None, fax_country_code: int | None = None, fax_mask_format: str | None = None, home_address: ActWebApiModelsAddressVariantBhwthg | ActWebApiModelsAddressVariantBhwthgDict | None = None, home_phone: str | None = None, home_extension: str | None = None, home_country_code: int | None = None, home_mask_format: str | None = None, alternate_phone: str | None = None, alternate_extension: str | None = None, alternate_country_code: int | None = None, alternate_mask_format: str | None = None, pager_phone: str | None = None, pager_extension: str | None = None, pager_country_code: int | None = None, pager_mask_format: str | None = None, aem_opt_out: bool | None = None, aem_bounce_back: bool | None = None, record_manager_id: str | None = None, quickbooks_id: str | None = None, nylas_contact_id: str | None = None, custom_fields: dict[str, dict[str, Any]] | None = None, created: RFC3339DateTime | None = None, edited: RFC3339DateTime | None = None, edited_by: str | None = None, record_manager: str | None = None, request_options: RequestOptionsOrDict | None = None) -> ApiResult[ActWebApiModelsContactsContactActWebApiContactsApi, SecondaryContactsPut5975Aaf3ErrorBody]</code></summary>
 
 <dl>
 <dd>
@@ -28131,7 +28133,7 @@ result = client.secondary_contacts.with_raw_response.secondary_contacts_put_5975
 )
 match result:
     case Success(payload=payload):
-        ...  # TODO: Handle 'payload' of type ActWebApiModelsContactsContactActWebApiSecondaryContactsApi
+        ...  # TODO: Handle 'payload' of type ActWebApiModelsContactsContactActWebApiContactsApi
     case Failure(error=error):
         ...  # TODO: Handle 'error' of type SecondaryContactsPut5975Aaf3ErrorBody
 ```
@@ -28144,7 +28146,7 @@ result = await async_client.secondary_contacts.with_raw_response.secondary_conta
 )
 match result:
     case Success(payload=payload):
-        ...  # TODO: Handle 'payload' of type ActWebApiModelsContactsContactActWebApiSecondaryContactsApi
+        ...  # TODO: Handle 'payload' of type ActWebApiModelsContactsContactActWebApiContactsApi
     case Failure(error=error):
         ...  # TODO: Handle 'error' of type SecondaryContactsPut5975Aaf3ErrorBody
 ```
@@ -28196,7 +28198,7 @@ match result:
 | <code>personal_email_address</code> | <code>str \| None</code> | A unique electronic address that an individual can be contacted.<br>**Default**: <code>None</code> |
 | <code>website</code> | <code>str \| None</code> | The contact's web site.<br>**Default**: <code>None</code> |
 | <code>birthday</code> | <code>RFC3339DateTime \| None</code> | The anniversary of the day on which a person was born.<br>**Default**: <code>None</code> |
-| <code>business_address</code> | <code>[ActWebApiModelsAddress1ActWebApiSecondaryContactsApi](act/models/act_web_api_models_address1_act_web_api_secondary_contacts_api.py) \| [ActWebApiModelsAddress1ActWebApiSecondaryContactsApiDict](act/models/act_web_api_models_address1_act_web_api_secondary_contacts_api.py) \| None</code> | The contact's business address.<br>**Default**: <code>None</code> |
+| <code>business_address</code> | <code>[ActWebApiModelsAddressVariantHnjfvw](act/models/act_web_api_models_address_variant_hnjfvw.py) \| [ActWebApiModelsAddressVariantHnjfvwDict](act/models/act_web_api_models_address_variant_hnjfvw.py) \| None</code> | The contact's business address.<br>**Default**: <code>None</code> |
 | <code>business_phone</code> | <code>str \| None</code> | The contact's business phone number.<br>**Default**: <code>None</code> |
 | <code>business_extension</code> | <code>str \| None</code> | The contact's business phone number extension.<br>**Default**: <code>None</code> |
 | <code>business_country_code</code> | <code>int \| None</code> | The contact's business phone country code.<br>**Default**: <code>None</code> |
@@ -28209,7 +28211,7 @@ match result:
 | <code>fax_extension</code> | <code>str \| None</code> | The contact's fax phone number extension.<br>**Default**: <code>None</code> |
 | <code>fax_country_code</code> | <code>int \| None</code> | The contact's fax phone country code.<br>**Default**: <code>None</code> |
 | <code>fax_mask_format</code> | <code>str \| None</code> | The contact's fax phone mask format.<br>**Default**: <code>None</code> |
-| <code>home_address</code> | <code>[ActWebApiModelsAddress2ActWebApiSecondaryContactsApi](act/models/act_web_api_models_address2_act_web_api_secondary_contacts_api.py) \| [ActWebApiModelsAddress2ActWebApiSecondaryContactsApiDict](act/models/act_web_api_models_address2_act_web_api_secondary_contacts_api.py) \| None</code> | The contact's home address.<br>**Default**: <code>None</code> |
+| <code>home_address</code> | <code>[ActWebApiModelsAddressVariantBhwthg](act/models/act_web_api_models_address_variant_bhwthg.py) \| [ActWebApiModelsAddressVariantBhwthgDict](act/models/act_web_api_models_address_variant_bhwthg.py) \| None</code> | The contact's home address.<br>**Default**: <code>None</code> |
 | <code>home_phone</code> | <code>str \| None</code> | The contact's home phone number.<br>**Default**: <code>None</code> |
 | <code>home_extension</code> | <code>str \| None</code> | The contact's home phone extension.<br>**Default**: <code>None</code> |
 | <code>home_country_code</code> | <code>int \| None</code> | The contact's home phone country code.<br>**Default**: <code>None</code> |
@@ -28227,7 +28229,7 @@ match result:
 | <code>record_manager_id</code> | <code>str \| None</code> | The record manager.<br>**Default**: <code>None</code> |
 | <code>quickbooks_id</code> | <code>str \| None</code> | Quickbooks external Id to match record with quickbooks contact<br>**Default**: <code>None</code> |
 | <code>nylas_contact_id</code> | <code>str \| None</code> | Nylas contact Id to match record with a contact<br>**Default**: <code>None</code> |
-| <code>custom_fields</code> | <code>dict&#91;str, Any&#93; \| None</code> | Value sent with the request.<br>**Default**: <code>None</code> |
+| <code>custom_fields</code> | <code>dict&#91;str, dict&#91;str, Any&#93;&#93; \| None</code> | Value sent with the request.<br>**Default**: <code>None</code> |
 | <code>created</code> | <code>RFC3339DateTime \| None</code> | Value sent with the request.<br>**Default**: <code>None</code> |
 | <code>edited</code> | <code>RFC3339DateTime \| None</code> | Value sent with the request.<br>**Default**: <code>None</code> |
 | <code>edited_by</code> | <code>str \| None</code> | Value sent with the request.<br>**Default**: <code>None</code> |
@@ -28242,9 +28244,9 @@ match result:
 <dl>
 <dd>
 
-**Returns**: <code>[ApiResult](act/core/results.py)&#91;[ActWebApiModelsContactsContactActWebApiSecondaryContactsApi](act/models/act_web_api_models_contacts_contact_act_web_api_secondary_contacts_api.py), [SecondaryContactsPut5975Aaf3ErrorBody](act/errors/secondary_contacts_put5975_aaf3_error.py)&#93;</code>
+**Returns**: <code>[ApiResult](act/core/results.py)&#91;[ActWebApiModelsContactsContactActWebApiContactsApi](act/models/act_web_api_models_contacts_contact_act_web_api_contacts_api.py), [SecondaryContactsPut5975Aaf3ErrorBody](act/errors/secondary_contacts_put5975_aaf3_error.py)&#93;</code>
 
-**On `Success`**: `payload` is <code>[ActWebApiModelsContactsContactActWebApiSecondaryContactsApi](act/models/act_web_api_models_contacts_contact_act_web_api_secondary_contacts_api.py)</code> -- OK indicates that the request succeeded and that the requested information is in the response.
+**On `Success`**: `payload` is <code>[ActWebApiModelsContactsContactActWebApiContactsApi](act/models/act_web_api_models_contacts_contact_act_web_api_contacts_api.py)</code> -- OK indicates that the request succeeded and that the requested information is in the response.
 
 **On `Failure`**: `error` is <code>[SecondaryContactsPut5975Aaf3ErrorBody](act/errors/secondary_contacts_put5975_aaf3_error.py)</code>
 
@@ -28268,7 +28270,7 @@ Mapped in first-match order -- an earlier row wins over a later range that also 
 > Source: [SupplementalFiles](act/apis/supplemental_files.py)
 
 <details>
-<summary><code>def supplemental_files_delete_by_activity_6_e842025(id_: str, *, request_options: RequestOptionsOrDict | None = None) -> ApiResult[Any, SupplementalFilesDeleteByActivity6E842025ErrorBody]</code></summary>
+<summary><code>def supplemental_files_delete_by_activity_6_e842025(id_: str, *, request_options: RequestOptionsOrDict | None = None) -> ApiResult[dict[str, Any], SupplementalFilesDeleteByActivity6E842025ErrorBody]</code></summary>
 
 <dl>
 <dd>
@@ -28296,7 +28298,7 @@ result = client.supplemental_files.with_raw_response.supplemental_files_delete_b
 )
 match result:
     case Success(payload=payload):
-        ...  # TODO: Handle 'payload' of type Any
+        ...  # TODO: Handle 'payload' of type dict[str, Any]
     case Failure(error=error):
         ...  # TODO: Handle 'error' of type SupplementalFilesDeleteByActivity6E842025ErrorBody
 ```
@@ -28309,7 +28311,7 @@ result = await async_client.supplemental_files.with_raw_response.supplemental_fi
 )
 match result:
     case Success(payload=payload):
-        ...  # TODO: Handle 'payload' of type Any
+        ...  # TODO: Handle 'payload' of type dict[str, Any]
     case Failure(error=error):
         ...  # TODO: Handle 'error' of type SupplementalFilesDeleteByActivity6E842025ErrorBody
 ```
@@ -28335,9 +28337,9 @@ match result:
 <dl>
 <dd>
 
-**Returns**: <code>[ApiResult](act/core/results.py)&#91;Any, [SupplementalFilesDeleteByActivity6E842025ErrorBody](act/errors/supplemental_files_delete_by_activity6_e842025_error.py)&#93;</code>
+**Returns**: <code>[ApiResult](act/core/results.py)&#91;dict&#91;str, Any&#93;, [SupplementalFilesDeleteByActivity6E842025ErrorBody](act/errors/supplemental_files_delete_by_activity6_e842025_error.py)&#93;</code>
 
-**On `Success`**: `payload` is <code>Any</code> -- NoContent indicates that the request has been successfully processed and that the response is intentionally blank.
+**On `Success`**: `payload` is <code>dict&#91;str, Any&#93;</code> -- NoContent indicates that the request has been successfully processed and that the response is intentionally blank.
 
 **On `Failure`**: `error` is <code>[SupplementalFilesDeleteByActivity6E842025ErrorBody](act/errors/supplemental_files_delete_by_activity6_e842025_error.py)</code>
 
@@ -28357,7 +28359,7 @@ Mapped in first-match order -- an earlier row wins over a later range that also 
 </details>
 
 <details>
-<summary><code>def supplemental_files_delete_by_document_d3_d6_ec90(id_: str, *, request_options: RequestOptionsOrDict | None = None) -> ApiResult[Any, SupplementalFilesDeleteByDocumentD3D6Ec90ErrorBody]</code></summary>
+<summary><code>def supplemental_files_delete_by_document_d3_d6_ec90(id_: str, *, request_options: RequestOptionsOrDict | None = None) -> ApiResult[dict[str, Any], SupplementalFilesDeleteByDocumentD3D6Ec90ErrorBody]</code></summary>
 
 <dl>
 <dd>
@@ -28385,7 +28387,7 @@ result = client.supplemental_files.with_raw_response.supplemental_files_delete_b
 )
 match result:
     case Success(payload=payload):
-        ...  # TODO: Handle 'payload' of type Any
+        ...  # TODO: Handle 'payload' of type dict[str, Any]
     case Failure(error=error):
         ...  # TODO: Handle 'error' of type SupplementalFilesDeleteByDocumentD3D6Ec90ErrorBody
 ```
@@ -28398,7 +28400,7 @@ result = await async_client.supplemental_files.with_raw_response.supplemental_fi
 )
 match result:
     case Success(payload=payload):
-        ...  # TODO: Handle 'payload' of type Any
+        ...  # TODO: Handle 'payload' of type dict[str, Any]
     case Failure(error=error):
         ...  # TODO: Handle 'error' of type SupplementalFilesDeleteByDocumentD3D6Ec90ErrorBody
 ```
@@ -28424,9 +28426,9 @@ match result:
 <dl>
 <dd>
 
-**Returns**: <code>[ApiResult](act/core/results.py)&#91;Any, [SupplementalFilesDeleteByDocumentD3D6Ec90ErrorBody](act/errors/supplemental_files_delete_by_document_d3_d6_ec90_error.py)&#93;</code>
+**Returns**: <code>[ApiResult](act/core/results.py)&#91;dict&#91;str, Any&#93;, [SupplementalFilesDeleteByDocumentD3D6Ec90ErrorBody](act/errors/supplemental_files_delete_by_document_d3_d6_ec90_error.py)&#93;</code>
 
-**On `Success`**: `payload` is <code>Any</code> -- NoContent indicates that the request has been successfully processed and that the response is intentionally blank.
+**On `Success`**: `payload` is <code>dict&#91;str, Any&#93;</code> -- NoContent indicates that the request has been successfully processed and that the response is intentionally blank.
 
 **On `Failure`**: `error` is <code>[SupplementalFilesDeleteByDocumentD3D6Ec90ErrorBody](act/errors/supplemental_files_delete_by_document_d3_d6_ec90_error.py)</code>
 
@@ -28446,7 +28448,7 @@ Mapped in first-match order -- an earlier row wins over a later range that also 
 </details>
 
 <details>
-<summary><code>def supplemental_files_delete_by_history_a660565_d(id_: str, *, request_options: RequestOptionsOrDict | None = None) -> ApiResult[Any, SupplementalFilesDeleteByHistoryA660565DErrorBody]</code></summary>
+<summary><code>def supplemental_files_delete_by_history_a660565_d(id_: str, *, request_options: RequestOptionsOrDict | None = None) -> ApiResult[dict[str, Any], SupplementalFilesDeleteByHistoryA660565DErrorBody]</code></summary>
 
 <dl>
 <dd>
@@ -28474,7 +28476,7 @@ result = client.supplemental_files.with_raw_response.supplemental_files_delete_b
 )
 match result:
     case Success(payload=payload):
-        ...  # TODO: Handle 'payload' of type Any
+        ...  # TODO: Handle 'payload' of type dict[str, Any]
     case Failure(error=error):
         ...  # TODO: Handle 'error' of type SupplementalFilesDeleteByHistoryA660565DErrorBody
 ```
@@ -28487,7 +28489,7 @@ result = await async_client.supplemental_files.with_raw_response.supplemental_fi
 )
 match result:
     case Success(payload=payload):
-        ...  # TODO: Handle 'payload' of type Any
+        ...  # TODO: Handle 'payload' of type dict[str, Any]
     case Failure(error=error):
         ...  # TODO: Handle 'error' of type SupplementalFilesDeleteByHistoryA660565DErrorBody
 ```
@@ -28513,9 +28515,9 @@ match result:
 <dl>
 <dd>
 
-**Returns**: <code>[ApiResult](act/core/results.py)&#91;Any, [SupplementalFilesDeleteByHistoryA660565DErrorBody](act/errors/supplemental_files_delete_by_history_a660565_d_error.py)&#93;</code>
+**Returns**: <code>[ApiResult](act/core/results.py)&#91;dict&#91;str, Any&#93;, [SupplementalFilesDeleteByHistoryA660565DErrorBody](act/errors/supplemental_files_delete_by_history_a660565_d_error.py)&#93;</code>
 
-**On `Success`**: `payload` is <code>Any</code> -- NoContent indicates that the request has been successfully processed and that the response is intentionally blank.
+**On `Success`**: `payload` is <code>dict&#91;str, Any&#93;</code> -- NoContent indicates that the request has been successfully processed and that the response is intentionally blank.
 
 **On `Failure`**: `error` is <code>[SupplementalFilesDeleteByHistoryA660565DErrorBody](act/errors/supplemental_files_delete_by_history_a660565_d_error.py)</code>
 
@@ -28535,7 +28537,7 @@ Mapped in first-match order -- an earlier row wins over a later range that also 
 </details>
 
 <details>
-<summary><code>def supplemental_files_delete_by_note_6_c96060_f(id_: str, *, request_options: RequestOptionsOrDict | None = None) -> ApiResult[Any, SupplementalFilesDeleteByNote6C96060FErrorBody]</code></summary>
+<summary><code>def supplemental_files_delete_by_note_6_c96060_f(id_: str, *, request_options: RequestOptionsOrDict | None = None) -> ApiResult[dict[str, Any], SupplementalFilesDeleteByNote6C96060FErrorBody]</code></summary>
 
 <dl>
 <dd>
@@ -28561,7 +28563,7 @@ Send a `DELETE` request.
 result = client.supplemental_files.with_raw_response.supplemental_files_delete_by_note_6_c96060_f("some example string")
 match result:
     case Success(payload=payload):
-        ...  # TODO: Handle 'payload' of type Any
+        ...  # TODO: Handle 'payload' of type dict[str, Any]
     case Failure(error=error):
         ...  # TODO: Handle 'error' of type SupplementalFilesDeleteByNote6C96060FErrorBody
 ```
@@ -28574,7 +28576,7 @@ result = await async_client.supplemental_files.with_raw_response.supplemental_fi
 )
 match result:
     case Success(payload=payload):
-        ...  # TODO: Handle 'payload' of type Any
+        ...  # TODO: Handle 'payload' of type dict[str, Any]
     case Failure(error=error):
         ...  # TODO: Handle 'error' of type SupplementalFilesDeleteByNote6C96060FErrorBody
 ```
@@ -28600,9 +28602,9 @@ match result:
 <dl>
 <dd>
 
-**Returns**: <code>[ApiResult](act/core/results.py)&#91;Any, [SupplementalFilesDeleteByNote6C96060FErrorBody](act/errors/supplemental_files_delete_by_note6_c96060_f_error.py)&#93;</code>
+**Returns**: <code>[ApiResult](act/core/results.py)&#91;dict&#91;str, Any&#93;, [SupplementalFilesDeleteByNote6C96060FErrorBody](act/errors/supplemental_files_delete_by_note6_c96060_f_error.py)&#93;</code>
 
-**On `Success`**: `payload` is <code>Any</code> -- NoContent indicates that the request has been successfully processed and that the response is intentionally blank.
+**On `Success`**: `payload` is <code>dict&#91;str, Any&#93;</code> -- NoContent indicates that the request has been successfully processed and that the response is intentionally blank.
 
 **On `Failure`**: `error` is <code>[SupplementalFilesDeleteByNote6C96060FErrorBody](act/errors/supplemental_files_delete_by_note6_c96060_f_error.py)</code>
 
@@ -28622,7 +28624,7 @@ Mapped in first-match order -- an earlier row wins over a later range that also 
 </details>
 
 <details>
-<summary><code>def supplemental_files_get_by_activity_cf24_b225(id_: str, *, request_options: RequestOptionsOrDict | None = None) -> ApiResult[Any, SupplementalFilesGetByActivityCf24B225ErrorBody]</code></summary>
+<summary><code>def supplemental_files_get_by_activity_cf24_b225(id_: str, *, request_options: RequestOptionsOrDict | None = None) -> ApiResult[dict[str, Any], SupplementalFilesGetByActivityCf24B225ErrorBody]</code></summary>
 
 <dl>
 <dd>
@@ -28648,7 +28650,7 @@ Send a `GET` request.
 result = client.supplemental_files.with_raw_response.supplemental_files_get_by_activity_cf24_b225("some example string")
 match result:
     case Success(payload=payload):
-        ...  # TODO: Handle 'payload' of type Any
+        ...  # TODO: Handle 'payload' of type dict[str, Any]
     case Failure(error=error):
         ...  # TODO: Handle 'error' of type SupplementalFilesGetByActivityCf24B225ErrorBody
 ```
@@ -28661,7 +28663,7 @@ result = await async_client.supplemental_files.with_raw_response.supplemental_fi
 )
 match result:
     case Success(payload=payload):
-        ...  # TODO: Handle 'payload' of type Any
+        ...  # TODO: Handle 'payload' of type dict[str, Any]
     case Failure(error=error):
         ...  # TODO: Handle 'error' of type SupplementalFilesGetByActivityCf24B225ErrorBody
 ```
@@ -28687,9 +28689,9 @@ match result:
 <dl>
 <dd>
 
-**Returns**: <code>[ApiResult](act/core/results.py)&#91;Any, [SupplementalFilesGetByActivityCf24B225ErrorBody](act/errors/supplemental_files_get_by_activity_cf24_b225_error.py)&#93;</code>
+**Returns**: <code>[ApiResult](act/core/results.py)&#91;dict&#91;str, Any&#93;, [SupplementalFilesGetByActivityCf24B225ErrorBody](act/errors/supplemental_files_get_by_activity_cf24_b225_error.py)&#93;</code>
 
-**On `Success`**: `payload` is <code>Any</code> -- OK indicates that the request succeeded and that the requested information is in the response.
+**On `Success`**: `payload` is <code>dict&#91;str, Any&#93;</code> -- OK indicates that the request succeeded and that the requested information is in the response.
 
 **On `Failure`**: `error` is <code>[SupplementalFilesGetByActivityCf24B225ErrorBody](act/errors/supplemental_files_get_by_activity_cf24_b225_error.py)</code>
 
@@ -28709,7 +28711,7 @@ Mapped in first-match order -- an earlier row wins over a later range that also 
 </details>
 
 <details>
-<summary><code>def supplemental_files_get_by_document_969374_c4(id_: str, *, request_options: RequestOptionsOrDict | None = None) -> ApiResult[Any, SupplementalFilesGetByDocument969374C4ErrorBody]</code></summary>
+<summary><code>def supplemental_files_get_by_document_969374_c4(id_: str, *, request_options: RequestOptionsOrDict | None = None) -> ApiResult[dict[str, Any], SupplementalFilesGetByDocument969374C4ErrorBody]</code></summary>
 
 <dl>
 <dd>
@@ -28735,7 +28737,7 @@ Send a `GET` request.
 result = client.supplemental_files.with_raw_response.supplemental_files_get_by_document_969374_c4("some example string")
 match result:
     case Success(payload=payload):
-        ...  # TODO: Handle 'payload' of type Any
+        ...  # TODO: Handle 'payload' of type dict[str, Any]
     case Failure(error=error):
         ...  # TODO: Handle 'error' of type SupplementalFilesGetByDocument969374C4ErrorBody
 ```
@@ -28748,7 +28750,7 @@ result = await async_client.supplemental_files.with_raw_response.supplemental_fi
 )
 match result:
     case Success(payload=payload):
-        ...  # TODO: Handle 'payload' of type Any
+        ...  # TODO: Handle 'payload' of type dict[str, Any]
     case Failure(error=error):
         ...  # TODO: Handle 'error' of type SupplementalFilesGetByDocument969374C4ErrorBody
 ```
@@ -28774,9 +28776,9 @@ match result:
 <dl>
 <dd>
 
-**Returns**: <code>[ApiResult](act/core/results.py)&#91;Any, [SupplementalFilesGetByDocument969374C4ErrorBody](act/errors/supplemental_files_get_by_document969374_c4_error.py)&#93;</code>
+**Returns**: <code>[ApiResult](act/core/results.py)&#91;dict&#91;str, Any&#93;, [SupplementalFilesGetByDocument969374C4ErrorBody](act/errors/supplemental_files_get_by_document969374_c4_error.py)&#93;</code>
 
-**On `Success`**: `payload` is <code>Any</code> -- OK indicates that the request succeeded and that the requested information is in the response.
+**On `Success`**: `payload` is <code>dict&#91;str, Any&#93;</code> -- OK indicates that the request succeeded and that the requested information is in the response.
 
 **On `Failure`**: `error` is <code>[SupplementalFilesGetByDocument969374C4ErrorBody](act/errors/supplemental_files_get_by_document969374_c4_error.py)</code>
 
@@ -28796,7 +28798,7 @@ Mapped in first-match order -- an earlier row wins over a later range that also 
 </details>
 
 <details>
-<summary><code>def supplemental_files_get_by_history_c6_fd6_d97(id_: str, *, request_options: RequestOptionsOrDict | None = None) -> ApiResult[Any, SupplementalFilesGetByHistoryC6Fd6D97ErrorBody]</code></summary>
+<summary><code>def supplemental_files_get_by_history_c6_fd6_d97(id_: str, *, request_options: RequestOptionsOrDict | None = None) -> ApiResult[dict[str, Any], SupplementalFilesGetByHistoryC6Fd6D97ErrorBody]</code></summary>
 
 <dl>
 <dd>
@@ -28822,7 +28824,7 @@ Send a `GET` request.
 result = client.supplemental_files.with_raw_response.supplemental_files_get_by_history_c6_fd6_d97("some example string")
 match result:
     case Success(payload=payload):
-        ...  # TODO: Handle 'payload' of type Any
+        ...  # TODO: Handle 'payload' of type dict[str, Any]
     case Failure(error=error):
         ...  # TODO: Handle 'error' of type SupplementalFilesGetByHistoryC6Fd6D97ErrorBody
 ```
@@ -28835,7 +28837,7 @@ result = await async_client.supplemental_files.with_raw_response.supplemental_fi
 )
 match result:
     case Success(payload=payload):
-        ...  # TODO: Handle 'payload' of type Any
+        ...  # TODO: Handle 'payload' of type dict[str, Any]
     case Failure(error=error):
         ...  # TODO: Handle 'error' of type SupplementalFilesGetByHistoryC6Fd6D97ErrorBody
 ```
@@ -28861,9 +28863,9 @@ match result:
 <dl>
 <dd>
 
-**Returns**: <code>[ApiResult](act/core/results.py)&#91;Any, [SupplementalFilesGetByHistoryC6Fd6D97ErrorBody](act/errors/supplemental_files_get_by_history_c6_fd6_d97_error.py)&#93;</code>
+**Returns**: <code>[ApiResult](act/core/results.py)&#91;dict&#91;str, Any&#93;, [SupplementalFilesGetByHistoryC6Fd6D97ErrorBody](act/errors/supplemental_files_get_by_history_c6_fd6_d97_error.py)&#93;</code>
 
-**On `Success`**: `payload` is <code>Any</code> -- OK indicates that the request succeeded and that the requested information is in the response.
+**On `Success`**: `payload` is <code>dict&#91;str, Any&#93;</code> -- OK indicates that the request succeeded and that the requested information is in the response.
 
 **On `Failure`**: `error` is <code>[SupplementalFilesGetByHistoryC6Fd6D97ErrorBody](act/errors/supplemental_files_get_by_history_c6_fd6_d97_error.py)</code>
 
@@ -28883,7 +28885,7 @@ Mapped in first-match order -- an earlier row wins over a later range that also 
 </details>
 
 <details>
-<summary><code>def supplemental_files_get_by_note_e6495_e1_b(id_: str, *, request_options: RequestOptionsOrDict | None = None) -> ApiResult[Any, SupplementalFilesGetByNoteE6495E1BErrorBody]</code></summary>
+<summary><code>def supplemental_files_get_by_note_e6495_e1_b(id_: str, *, request_options: RequestOptionsOrDict | None = None) -> ApiResult[dict[str, Any], SupplementalFilesGetByNoteE6495E1BErrorBody]</code></summary>
 
 <dl>
 <dd>
@@ -28909,7 +28911,7 @@ Send a `GET` request.
 result = client.supplemental_files.with_raw_response.supplemental_files_get_by_note_e6495_e1_b("some example string")
 match result:
     case Success(payload=payload):
-        ...  # TODO: Handle 'payload' of type Any
+        ...  # TODO: Handle 'payload' of type dict[str, Any]
     case Failure(error=error):
         ...  # TODO: Handle 'error' of type SupplementalFilesGetByNoteE6495E1BErrorBody
 ```
@@ -28922,7 +28924,7 @@ result = await async_client.supplemental_files.with_raw_response.supplemental_fi
 )
 match result:
     case Success(payload=payload):
-        ...  # TODO: Handle 'payload' of type Any
+        ...  # TODO: Handle 'payload' of type dict[str, Any]
     case Failure(error=error):
         ...  # TODO: Handle 'error' of type SupplementalFilesGetByNoteE6495E1BErrorBody
 ```
@@ -28948,9 +28950,9 @@ match result:
 <dl>
 <dd>
 
-**Returns**: <code>[ApiResult](act/core/results.py)&#91;Any, [SupplementalFilesGetByNoteE6495E1BErrorBody](act/errors/supplemental_files_get_by_note_e6495_e1_b_error.py)&#93;</code>
+**Returns**: <code>[ApiResult](act/core/results.py)&#91;dict&#91;str, Any&#93;, [SupplementalFilesGetByNoteE6495E1BErrorBody](act/errors/supplemental_files_get_by_note_e6495_e1_b_error.py)&#93;</code>
 
-**On `Success`**: `payload` is <code>Any</code> -- OK indicates that the request succeeded and that the requested information is in the response.
+**On `Success`**: `payload` is <code>dict&#91;str, Any&#93;</code> -- OK indicates that the request succeeded and that the requested information is in the response.
 
 **On `Failure`**: `error` is <code>[SupplementalFilesGetByNoteE6495E1BErrorBody](act/errors/supplemental_files_get_by_note_e6495_e1_b_error.py)</code>
 
@@ -28970,7 +28972,7 @@ Mapped in first-match order -- an earlier row wins over a later range that also 
 </details>
 
 <details>
-<summary><code>def supplemental_files_get_layout_definition_b202_bfc9(filename: str, *, request_options: RequestOptionsOrDict | None = None) -> ApiResult[Any, SupplementalFilesGetLayoutDefinitionB202Bfc9ErrorBody]</code></summary>
+<summary><code>def supplemental_files_get_layout_definition_b202_bfc9(filename: str, *, request_options: RequestOptionsOrDict | None = None) -> ApiResult[dict[str, Any], SupplementalFilesGetLayoutDefinitionB202Bfc9ErrorBody]</code></summary>
 
 <dl>
 <dd>
@@ -28998,7 +29000,7 @@ result = client.supplemental_files.with_raw_response.supplemental_files_get_layo
 )
 match result:
     case Success(payload=payload):
-        ...  # TODO: Handle 'payload' of type Any
+        ...  # TODO: Handle 'payload' of type dict[str, Any]
     case Failure(error=error):
         ...  # TODO: Handle 'error' of type SupplementalFilesGetLayoutDefinitionB202Bfc9ErrorBody
 ```
@@ -29011,7 +29013,7 @@ result = await async_client.supplemental_files.with_raw_response.supplemental_fi
 )
 match result:
     case Success(payload=payload):
-        ...  # TODO: Handle 'payload' of type Any
+        ...  # TODO: Handle 'payload' of type dict[str, Any]
     case Failure(error=error):
         ...  # TODO: Handle 'error' of type SupplementalFilesGetLayoutDefinitionB202Bfc9ErrorBody
 ```
@@ -29037,9 +29039,9 @@ match result:
 <dl>
 <dd>
 
-**Returns**: <code>[ApiResult](act/core/results.py)&#91;Any, [SupplementalFilesGetLayoutDefinitionB202Bfc9ErrorBody](act/errors/supplemental_files_get_layout_definition_b202_bfc9_error.py)&#93;</code>
+**Returns**: <code>[ApiResult](act/core/results.py)&#91;dict&#91;str, Any&#93;, [SupplementalFilesGetLayoutDefinitionB202Bfc9ErrorBody](act/errors/supplemental_files_get_layout_definition_b202_bfc9_error.py)&#93;</code>
 
-**On `Success`**: `payload` is <code>Any</code> -- OK indicates that the request succeeded and that the requested information is in the response.
+**On `Success`**: `payload` is <code>dict&#91;str, Any&#93;</code> -- OK indicates that the request succeeded and that the requested information is in the response.
 
 **On `Failure`**: `error` is <code>[SupplementalFilesGetLayoutDefinitionB202Bfc9ErrorBody](act/errors/supplemental_files_get_layout_definition_b202_bfc9_error.py)</code>
 
@@ -29143,7 +29145,7 @@ Mapped in first-match order -- an earlier row wins over a later range that also 
 </details>
 
 <details>
-<summary><code>def supplemental_files_get_upload_status_a24_af9_d4(id_: str, *, request_options: RequestOptionsOrDict | None = None) -> ApiResult[Any, SupplementalFilesGetUploadStatusA24Af9D4ErrorBody]</code></summary>
+<summary><code>def supplemental_files_get_upload_status_a24_af9_d4(id_: str, *, request_options: RequestOptionsOrDict | None = None) -> ApiResult[dict[str, Any], SupplementalFilesGetUploadStatusA24Af9D4ErrorBody]</code></summary>
 
 <dl>
 <dd>
@@ -29171,7 +29173,7 @@ result = client.supplemental_files.with_raw_response.supplemental_files_get_uplo
 )
 match result:
     case Success(payload=payload):
-        ...  # TODO: Handle 'payload' of type Any
+        ...  # TODO: Handle 'payload' of type dict[str, Any]
     case Failure(error=error):
         ...  # TODO: Handle 'error' of type SupplementalFilesGetUploadStatusA24Af9D4ErrorBody
 ```
@@ -29184,7 +29186,7 @@ result = await async_client.supplemental_files.with_raw_response.supplemental_fi
 )
 match result:
     case Success(payload=payload):
-        ...  # TODO: Handle 'payload' of type Any
+        ...  # TODO: Handle 'payload' of type dict[str, Any]
     case Failure(error=error):
         ...  # TODO: Handle 'error' of type SupplementalFilesGetUploadStatusA24Af9D4ErrorBody
 ```
@@ -29210,9 +29212,9 @@ match result:
 <dl>
 <dd>
 
-**Returns**: <code>[ApiResult](act/core/results.py)&#91;Any, [SupplementalFilesGetUploadStatusA24Af9D4ErrorBody](act/errors/supplemental_files_get_upload_status_a24_af9_d4_error.py)&#93;</code>
+**Returns**: <code>[ApiResult](act/core/results.py)&#91;dict&#91;str, Any&#93;, [SupplementalFilesGetUploadStatusA24Af9D4ErrorBody](act/errors/supplemental_files_get_upload_status_a24_af9_d4_error.py)&#93;</code>
 
-**On `Success`**: `payload` is <code>Any</code> -- OK indicates that the request succeeded and that the requested information is in the response.
+**On `Success`**: `payload` is <code>dict&#91;str, Any&#93;</code> -- OK indicates that the request succeeded and that the requested information is in the response.
 
 **On `Failure`**: `error` is <code>[SupplementalFilesGetUploadStatusA24Af9D4ErrorBody](act/errors/supplemental_files_get_upload_status_a24_af9_d4_error.py)</code>
 
@@ -29676,7 +29678,7 @@ Mapped in first-match order -- an earlier row wins over a later range that also 
 > Source: [SyncData](act/apis/sync_data.py)
 
 <details>
-<summary><code>def sync_data_post_refresh_email_integarion_cache_480299_e9(*, request_options: RequestOptionsOrDict | None = None) -> ApiResult[Any, SyncDataPostRefreshEmailIntegarionCache480299E9ErrorBody]</code></summary>
+<summary><code>def sync_data_post_refresh_email_integarion_cache_480299_e9(*, request_options: RequestOptionsOrDict | None = None) -> ApiResult[dict[str, Any], SyncDataPostRefreshEmailIntegarionCache480299E9ErrorBody]</code></summary>
 
 <dl>
 <dd>
@@ -29702,7 +29704,7 @@ Send a `POST` request.
 result = client.sync_data.with_raw_response.sync_data_post_refresh_email_integarion_cache_480299_e9()
 match result:
     case Success(payload=payload):
-        ...  # TODO: Handle 'payload' of type Any
+        ...  # TODO: Handle 'payload' of type dict[str, Any]
     case Failure(error=error):
         ...  # TODO: Handle 'error' of type SyncDataPostRefreshEmailIntegarionCache480299E9ErrorBody
 ```
@@ -29713,7 +29715,7 @@ match result:
 result = await async_client.sync_data.with_raw_response.sync_data_post_refresh_email_integarion_cache_480299_e9()
 match result:
     case Success(payload=payload):
-        ...  # TODO: Handle 'payload' of type Any
+        ...  # TODO: Handle 'payload' of type dict[str, Any]
     case Failure(error=error):
         ...  # TODO: Handle 'error' of type SyncDataPostRefreshEmailIntegarionCache480299E9ErrorBody
 ```
@@ -29738,9 +29740,9 @@ match result:
 <dl>
 <dd>
 
-**Returns**: <code>[ApiResult](act/core/results.py)&#91;Any, [SyncDataPostRefreshEmailIntegarionCache480299E9ErrorBody](act/errors/sync_data_post_refresh_email_integarion_cache480299_e9_error.py)&#93;</code>
+**Returns**: <code>[ApiResult](act/core/results.py)&#91;dict&#91;str, Any&#93;, [SyncDataPostRefreshEmailIntegarionCache480299E9ErrorBody](act/errors/sync_data_post_refresh_email_integarion_cache480299_e9_error.py)&#93;</code>
 
-**On `Success`**: `payload` is <code>Any</code> -- Created indicates that the request resulted in a new resource created for non-authenticated user before the response was sent.
+**On `Success`**: `payload` is <code>dict&#91;str, Any&#93;</code> -- Created indicates that the request resulted in a new resource created for non-authenticated user before the response was sent.
 
 **On `Failure`**: `error` is <code>[SyncDataPostRefreshEmailIntegarionCache480299E9ErrorBody](act/errors/sync_data_post_refresh_email_integarion_cache480299_e9_error.py)</code>
 
@@ -30455,7 +30457,7 @@ Mapped in first-match order -- an earlier row wins over a later range that also 
 > Source: [TaskTypes](act/apis/task_types.py)
 
 <details>
-<summary><code>def task_types_delete_aa10_e002(id_: int, *, request_options: RequestOptionsOrDict | None = None) -> ApiResult[Any, TaskTypesDeleteAa10E002ErrorBody]</code></summary>
+<summary><code>def task_types_delete_aa10_e002(id_: int, *, request_options: RequestOptionsOrDict | None = None) -> ApiResult[dict[str, Any], TaskTypesDeleteAa10E002ErrorBody]</code></summary>
 
 <dl>
 <dd>
@@ -30481,7 +30483,7 @@ Send a `DELETE` request.
 result = client.task_types.with_raw_response.task_types_delete_aa10_e002(1)
 match result:
     case Success(payload=payload):
-        ...  # TODO: Handle 'payload' of type Any
+        ...  # TODO: Handle 'payload' of type dict[str, Any]
     case Failure(error=error):
         ...  # TODO: Handle 'error' of type TaskTypesDeleteAa10E002ErrorBody
 ```
@@ -30492,7 +30494,7 @@ match result:
 result = await async_client.task_types.with_raw_response.task_types_delete_aa10_e002(1)
 match result:
     case Success(payload=payload):
-        ...  # TODO: Handle 'payload' of type Any
+        ...  # TODO: Handle 'payload' of type dict[str, Any]
     case Failure(error=error):
         ...  # TODO: Handle 'error' of type TaskTypesDeleteAa10E002ErrorBody
 ```
@@ -30518,9 +30520,9 @@ match result:
 <dl>
 <dd>
 
-**Returns**: <code>[ApiResult](act/core/results.py)&#91;Any, [TaskTypesDeleteAa10E002ErrorBody](act/errors/task_types_delete_aa10_e002_error.py)&#93;</code>
+**Returns**: <code>[ApiResult](act/core/results.py)&#91;dict&#91;str, Any&#93;, [TaskTypesDeleteAa10E002ErrorBody](act/errors/task_types_delete_aa10_e002_error.py)&#93;</code>
 
-**On `Success`**: `payload` is <code>Any</code> -- NoContent indicates that the request has been successfully processed and that the response is intentionally blank.
+**On `Success`**: `payload` is <code>dict&#91;str, Any&#93;</code> -- NoContent indicates that the request has been successfully processed and that the response is intentionally blank.
 
 **On `Failure`**: `error` is <code>[TaskTypesDeleteAa10E002ErrorBody](act/errors/task_types_delete_aa10_e002_error.py)</code>
 
@@ -31168,7 +31170,7 @@ Mapped in first-match order -- an earlier row wins over a later range that also 
 > Source: [Tasks](act/apis/tasks.py)
 
 <details>
-<summary><code>def tasks_delete_associated_tasks_from_contact_b922_c336(contact_id: str, task_id: str, *, request_options: RequestOptionsOrDict | None = None) -> ApiResult[Any, TasksDeleteAssociatedTasksFromContactB922C336ErrorBody]</code></summary>
+<summary><code>def tasks_delete_associated_tasks_from_contact_b922_c336(contact_id: str, task_id: str, *, request_options: RequestOptionsOrDict | None = None) -> ApiResult[dict[str, Any], TasksDeleteAssociatedTasksFromContactB922C336ErrorBody]</code></summary>
 
 <dl>
 <dd>
@@ -31196,7 +31198,7 @@ result = client.tasks.with_raw_response.tasks_delete_associated_tasks_from_conta
 )
 match result:
     case Success(payload=payload):
-        ...  # TODO: Handle 'payload' of type Any
+        ...  # TODO: Handle 'payload' of type dict[str, Any]
     case Failure(error=error):
         ...  # TODO: Handle 'error' of type TasksDeleteAssociatedTasksFromContactB922C336ErrorBody
 ```
@@ -31209,7 +31211,7 @@ result = await async_client.tasks.with_raw_response.tasks_delete_associated_task
 )
 match result:
     case Success(payload=payload):
-        ...  # TODO: Handle 'payload' of type Any
+        ...  # TODO: Handle 'payload' of type dict[str, Any]
     case Failure(error=error):
         ...  # TODO: Handle 'error' of type TasksDeleteAssociatedTasksFromContactB922C336ErrorBody
 ```
@@ -31236,9 +31238,9 @@ match result:
 <dl>
 <dd>
 
-**Returns**: <code>[ApiResult](act/core/results.py)&#91;Any, [TasksDeleteAssociatedTasksFromContactB922C336ErrorBody](act/errors/tasks_delete_associated_tasks_from_contact_b922_c336_error.py)&#93;</code>
+**Returns**: <code>[ApiResult](act/core/results.py)&#91;dict&#91;str, Any&#93;, [TasksDeleteAssociatedTasksFromContactB922C336ErrorBody](act/errors/tasks_delete_associated_tasks_from_contact_b922_c336_error.py)&#93;</code>
 
-**On `Success`**: `payload` is <code>Any</code> -- NoContent indicates that the request has been successfully processed and that the response is intentionally blank.
+**On `Success`**: `payload` is <code>dict&#91;str, Any&#93;</code> -- NoContent indicates that the request has been successfully processed and that the response is intentionally blank.
 
 **On `Failure`**: `error` is <code>[TasksDeleteAssociatedTasksFromContactB922C336ErrorBody](act/errors/tasks_delete_associated_tasks_from_contact_b922_c336_error.py)</code>
 
@@ -31258,7 +31260,7 @@ Mapped in first-match order -- an earlier row wins over a later range that also 
 </details>
 
 <details>
-<summary><code>def tasks_delete_clear_task_3_dc85_a04(task_id: str, *, request_options: RequestOptionsOrDict | None = None) -> ApiResult[Any, TasksDeleteClearTask3Dc85A04ErrorBody]</code></summary>
+<summary><code>def tasks_delete_clear_task_3_dc85_a04(task_id: str, *, request_options: RequestOptionsOrDict | None = None) -> ApiResult[dict[str, Any], TasksDeleteClearTask3Dc85A04ErrorBody]</code></summary>
 
 <dl>
 <dd>
@@ -31284,7 +31286,7 @@ Send a `DELETE` request.
 result = client.tasks.with_raw_response.tasks_delete_clear_task_3_dc85_a04("some example string")
 match result:
     case Success(payload=payload):
-        ...  # TODO: Handle 'payload' of type Any
+        ...  # TODO: Handle 'payload' of type dict[str, Any]
     case Failure(error=error):
         ...  # TODO: Handle 'error' of type TasksDeleteClearTask3Dc85A04ErrorBody
 ```
@@ -31295,7 +31297,7 @@ match result:
 result = await async_client.tasks.with_raw_response.tasks_delete_clear_task_3_dc85_a04("some example string")
 match result:
     case Success(payload=payload):
-        ...  # TODO: Handle 'payload' of type Any
+        ...  # TODO: Handle 'payload' of type dict[str, Any]
     case Failure(error=error):
         ...  # TODO: Handle 'error' of type TasksDeleteClearTask3Dc85A04ErrorBody
 ```
@@ -31321,9 +31323,9 @@ match result:
 <dl>
 <dd>
 
-**Returns**: <code>[ApiResult](act/core/results.py)&#91;Any, [TasksDeleteClearTask3Dc85A04ErrorBody](act/errors/tasks_delete_clear_task3_dc85_a04_error.py)&#93;</code>
+**Returns**: <code>[ApiResult](act/core/results.py)&#91;dict&#91;str, Any&#93;, [TasksDeleteClearTask3Dc85A04ErrorBody](act/errors/tasks_delete_clear_task3_dc85_a04_error.py)&#93;</code>
 
-**On `Success`**: `payload` is <code>Any</code> -- NoContent indicates that the request has been successfully processed and that the response is intentionally blank.
+**On `Success`**: `payload` is <code>dict&#91;str, Any&#93;</code> -- NoContent indicates that the request has been successfully processed and that the response is intentionally blank.
 
 **On `Failure`**: `error` is <code>[TasksDeleteClearTask3Dc85A04ErrorBody](act/errors/tasks_delete_clear_task3_dc85_a04_error.py)</code>
 
@@ -31343,7 +31345,7 @@ Mapped in first-match order -- an earlier row wins over a later range that also 
 </details>
 
 <details>
-<summary><code>def tasks_delete_clear_task_e382_b558(*, tasks: list[str] | None = None, request_options: RequestOptionsOrDict | None = None) -> ApiResult[Any, TasksDeleteClearTaskE382B558ErrorBody]</code></summary>
+<summary><code>def tasks_delete_clear_task_e382_b558(*, tasks: list[str] | None = None, request_options: RequestOptionsOrDict | None = None) -> ApiResult[dict[str, Any], TasksDeleteClearTaskE382B558ErrorBody]</code></summary>
 
 <dl>
 <dd>
@@ -31369,7 +31371,7 @@ Send a `DELETE` request.
 result = client.tasks.with_raw_response.tasks_delete_clear_task_e382_b558()
 match result:
     case Success(payload=payload):
-        ...  # TODO: Handle 'payload' of type Any
+        ...  # TODO: Handle 'payload' of type dict[str, Any]
     case Failure(error=error):
         ...  # TODO: Handle 'error' of type TasksDeleteClearTaskE382B558ErrorBody
 ```
@@ -31380,7 +31382,7 @@ match result:
 result = await async_client.tasks.with_raw_response.tasks_delete_clear_task_e382_b558()
 match result:
     case Success(payload=payload):
-        ...  # TODO: Handle 'payload' of type Any
+        ...  # TODO: Handle 'payload' of type dict[str, Any]
     case Failure(error=error):
         ...  # TODO: Handle 'error' of type TasksDeleteClearTaskE382B558ErrorBody
 ```
@@ -31406,9 +31408,9 @@ match result:
 <dl>
 <dd>
 
-**Returns**: <code>[ApiResult](act/core/results.py)&#91;Any, [TasksDeleteClearTaskE382B558ErrorBody](act/errors/tasks_delete_clear_task_e382_b558_error.py)&#93;</code>
+**Returns**: <code>[ApiResult](act/core/results.py)&#91;dict&#91;str, Any&#93;, [TasksDeleteClearTaskE382B558ErrorBody](act/errors/tasks_delete_clear_task_e382_b558_error.py)&#93;</code>
 
-**On `Success`**: `payload` is <code>Any</code> -- NoContent indicates that the request has been successfully processed and that the response is intentionally blank.
+**On `Success`**: `payload` is <code>dict&#91;str, Any&#93;</code> -- NoContent indicates that the request has been successfully processed and that the response is intentionally blank.
 
 **On `Failure`**: `error` is <code>[TasksDeleteClearTaskE382B558ErrorBody](act/errors/tasks_delete_clear_task_e382_b558_error.py)</code>
 
@@ -31428,7 +31430,7 @@ Mapped in first-match order -- an earlier row wins over a later range that also 
 </details>
 
 <details>
-<summary><code>def tasks_delete_recurring_tasks_82_deae6_f(recurring_id: str, *, request_options: RequestOptionsOrDict | None = None) -> ApiResult[Any, TasksDeleteRecurringTasks82Deae6FErrorBody]</code></summary>
+<summary><code>def tasks_delete_recurring_tasks_82_deae6_f(recurring_id: str, *, request_options: RequestOptionsOrDict | None = None) -> ApiResult[dict[str, Any], TasksDeleteRecurringTasks82Deae6FErrorBody]</code></summary>
 
 <dl>
 <dd>
@@ -31454,7 +31456,7 @@ This will not remove activities that were part of the series and were reschedule
 result = client.tasks.with_raw_response.tasks_delete_recurring_tasks_82_deae6_f("some example string")
 match result:
     case Success(payload=payload):
-        ...  # TODO: Handle 'payload' of type Any
+        ...  # TODO: Handle 'payload' of type dict[str, Any]
     case Failure(error=error):
         ...  # TODO: Handle 'error' of type TasksDeleteRecurringTasks82Deae6FErrorBody
 ```
@@ -31465,7 +31467,7 @@ match result:
 result = await async_client.tasks.with_raw_response.tasks_delete_recurring_tasks_82_deae6_f("some example string")
 match result:
     case Success(payload=payload):
-        ...  # TODO: Handle 'payload' of type Any
+        ...  # TODO: Handle 'payload' of type dict[str, Any]
     case Failure(error=error):
         ...  # TODO: Handle 'error' of type TasksDeleteRecurringTasks82Deae6FErrorBody
 ```
@@ -31491,9 +31493,9 @@ match result:
 <dl>
 <dd>
 
-**Returns**: <code>[ApiResult](act/core/results.py)&#91;Any, [TasksDeleteRecurringTasks82Deae6FErrorBody](act/errors/tasks_delete_recurring_tasks82_deae6_f_error.py)&#93;</code>
+**Returns**: <code>[ApiResult](act/core/results.py)&#91;dict&#91;str, Any&#93;, [TasksDeleteRecurringTasks82Deae6FErrorBody](act/errors/tasks_delete_recurring_tasks82_deae6_f_error.py)&#93;</code>
 
-**On `Success`**: `payload` is <code>Any</code> -- NoContent indicates that the request has been successfully processed and that the response is intentionally blank.
+**On `Success`**: `payload` is <code>dict&#91;str, Any&#93;</code> -- NoContent indicates that the request has been successfully processed and that the response is intentionally blank.
 
 **On `Failure`**: `error` is <code>[TasksDeleteRecurringTasks82Deae6FErrorBody](act/errors/tasks_delete_recurring_tasks82_deae6_f_error.py)</code>
 
@@ -31513,7 +31515,7 @@ Mapped in first-match order -- an earlier row wins over a later range that also 
 </details>
 
 <details>
-<summary><code>def tasks_delete_task_79_c0_b39_f(task_id: str, *, request_options: RequestOptionsOrDict | None = None) -> ApiResult[Any, TasksDeleteTask79C0B39FErrorBody]</code></summary>
+<summary><code>def tasks_delete_task_79_c0_b39_f(task_id: str, *, request_options: RequestOptionsOrDict | None = None) -> ApiResult[dict[str, Any], TasksDeleteTask79C0B39FErrorBody]</code></summary>
 
 <dl>
 <dd>
@@ -31539,7 +31541,7 @@ Send a `DELETE` request.
 result = client.tasks.with_raw_response.tasks_delete_task_79_c0_b39_f("some example string")
 match result:
     case Success(payload=payload):
-        ...  # TODO: Handle 'payload' of type Any
+        ...  # TODO: Handle 'payload' of type dict[str, Any]
     case Failure(error=error):
         ...  # TODO: Handle 'error' of type TasksDeleteTask79C0B39FErrorBody
 ```
@@ -31550,7 +31552,7 @@ match result:
 result = await async_client.tasks.with_raw_response.tasks_delete_task_79_c0_b39_f("some example string")
 match result:
     case Success(payload=payload):
-        ...  # TODO: Handle 'payload' of type Any
+        ...  # TODO: Handle 'payload' of type dict[str, Any]
     case Failure(error=error):
         ...  # TODO: Handle 'error' of type TasksDeleteTask79C0B39FErrorBody
 ```
@@ -31576,9 +31578,9 @@ match result:
 <dl>
 <dd>
 
-**Returns**: <code>[ApiResult](act/core/results.py)&#91;Any, [TasksDeleteTask79C0B39FErrorBody](act/errors/tasks_delete_task79_c0_b39_f_error.py)&#93;</code>
+**Returns**: <code>[ApiResult](act/core/results.py)&#91;dict&#91;str, Any&#93;, [TasksDeleteTask79C0B39FErrorBody](act/errors/tasks_delete_task79_c0_b39_f_error.py)&#93;</code>
 
-**On `Success`**: `payload` is <code>Any</code> -- NoContent indicates that the request has been successfully processed and that the response is intentionally blank.
+**On `Success`**: `payload` is <code>dict&#91;str, Any&#93;</code> -- NoContent indicates that the request has been successfully processed and that the response is intentionally blank.
 
 **On `Failure`**: `error` is <code>[TasksDeleteTask79C0B39FErrorBody](act/errors/tasks_delete_task79_c0_b39_f_error.py)</code>
 
@@ -31598,7 +31600,7 @@ Mapped in first-match order -- an earlier row wins over a later range that also 
 </details>
 
 <details>
-<summary><code>def tasks_delete_tasks_1_fef77_b8(*, tasks: list[str] | None = None, request_options: RequestOptionsOrDict | None = None) -> ApiResult[Any, TasksDeleteTasks1Fef77B8ErrorBody]</code></summary>
+<summary><code>def tasks_delete_tasks_1_fef77_b8(*, tasks: list[str] | None = None, request_options: RequestOptionsOrDict | None = None) -> ApiResult[dict[str, Any], TasksDeleteTasks1Fef77B8ErrorBody]</code></summary>
 
 <dl>
 <dd>
@@ -31624,7 +31626,7 @@ Send a `DELETE` request.
 result = client.tasks.with_raw_response.tasks_delete_tasks_1_fef77_b8()
 match result:
     case Success(payload=payload):
-        ...  # TODO: Handle 'payload' of type Any
+        ...  # TODO: Handle 'payload' of type dict[str, Any]
     case Failure(error=error):
         ...  # TODO: Handle 'error' of type TasksDeleteTasks1Fef77B8ErrorBody
 ```
@@ -31635,7 +31637,7 @@ match result:
 result = await async_client.tasks.with_raw_response.tasks_delete_tasks_1_fef77_b8()
 match result:
     case Success(payload=payload):
-        ...  # TODO: Handle 'payload' of type Any
+        ...  # TODO: Handle 'payload' of type dict[str, Any]
     case Failure(error=error):
         ...  # TODO: Handle 'error' of type TasksDeleteTasks1Fef77B8ErrorBody
 ```
@@ -31661,9 +31663,9 @@ match result:
 <dl>
 <dd>
 
-**Returns**: <code>[ApiResult](act/core/results.py)&#91;Any, [TasksDeleteTasks1Fef77B8ErrorBody](act/errors/tasks_delete_tasks1_fef77_b8_error.py)&#93;</code>
+**Returns**: <code>[ApiResult](act/core/results.py)&#91;dict&#91;str, Any&#93;, [TasksDeleteTasks1Fef77B8ErrorBody](act/errors/tasks_delete_tasks1_fef77_b8_error.py)&#93;</code>
 
-**On `Success`**: `payload` is <code>Any</code> -- NoContent indicates that the request has been successfully processed and that the response is intentionally blank.
+**On `Success`**: `payload` is <code>dict&#91;str, Any&#93;</code> -- NoContent indicates that the request has been successfully processed and that the response is intentionally blank.
 
 **On `Failure`**: `error` is <code>[TasksDeleteTasks1Fef77B8ErrorBody](act/errors/tasks_delete_tasks1_fef77_b8_error.py)</code>
 
@@ -32036,7 +32038,7 @@ Mapped in first-match order -- an earlier row wins over a later range that also 
 </details>
 
 <details>
-<summary><code>def tasks_get_recurring_tasks_662_bb41_b(*, format_: FormatOrStr | None = None, restriction: RestrictionOrStr | None = None, filter_by: FilterByOrStr | None = None, request_options: RequestOptionsOrDict | None = None) -> ApiResult[list[ActWebApiModelsActivitiesActivitySeriesActWebApiTasksApi], TasksGetRecurringTasks662Bb41BErrorBody]</code></summary>
+<summary><code>def tasks_get_recurring_tasks_662_bb41_b(*, format_: FormatOrStr | None = None, restriction: RestrictionOrStr | None = None, filter_by: FilterByOrStr | None = None, request_options: RequestOptionsOrDict | None = None) -> ApiResult[list[ActWebApiModelsActivitiesActivitySeries], TasksGetRecurringTasks662Bb41BErrorBody]</code></summary>
 
 <dl>
 <dd>
@@ -32062,7 +32064,7 @@ Send a `GET` request.
 result = client.tasks.with_raw_response.tasks_get_recurring_tasks_662_bb41_b()
 match result:
     case Success(payload=payload):
-        ...  # TODO: Handle 'payload' of type list[ActWebApiModelsActivitiesActivitySeriesActWebApiTasksApi]
+        ...  # TODO: Handle 'payload' of type list[ActWebApiModelsActivitiesActivitySeries]
     case Failure(error=error):
         ...  # TODO: Handle 'error' of type TasksGetRecurringTasks662Bb41BErrorBody
 ```
@@ -32073,7 +32075,7 @@ match result:
 result = await async_client.tasks.with_raw_response.tasks_get_recurring_tasks_662_bb41_b()
 match result:
     case Success(payload=payload):
-        ...  # TODO: Handle 'payload' of type list[ActWebApiModelsActivitiesActivitySeriesActWebApiTasksApi]
+        ...  # TODO: Handle 'payload' of type list[ActWebApiModelsActivitiesActivitySeries]
     case Failure(error=error):
         ...  # TODO: Handle 'error' of type TasksGetRecurringTasks662Bb41BErrorBody
 ```
@@ -32101,9 +32103,9 @@ match result:
 <dl>
 <dd>
 
-**Returns**: <code>[ApiResult](act/core/results.py)&#91;list&#91;[ActWebApiModelsActivitiesActivitySeriesActWebApiTasksApi](act/models/act_web_api_models_activities_activity_series_act_web_api_tasks_api.py)&#93;, [TasksGetRecurringTasks662Bb41BErrorBody](act/errors/tasks_get_recurring_tasks662_bb41_b_error.py)&#93;</code>
+**Returns**: <code>[ApiResult](act/core/results.py)&#91;list&#91;[ActWebApiModelsActivitiesActivitySeries](act/models/act_web_api_models_activities_activity_series.py)&#93;, [TasksGetRecurringTasks662Bb41BErrorBody](act/errors/tasks_get_recurring_tasks662_bb41_b_error.py)&#93;</code>
 
-**On `Success`**: `payload` is <code>list&#91;[ActWebApiModelsActivitiesActivitySeriesActWebApiTasksApi](act/models/act_web_api_models_activities_activity_series_act_web_api_tasks_api.py)&#93;</code> -- OK indicates that the request succeeded and that the requested information is in the response.
+**On `Success`**: `payload` is <code>list&#91;[ActWebApiModelsActivitiesActivitySeries](act/models/act_web_api_models_activities_activity_series.py)&#93;</code> -- OK indicates that the request succeeded and that the requested information is in the response.
 
 **On `Failure`**: `error` is <code>[TasksGetRecurringTasks662Bb41BErrorBody](act/errors/tasks_get_recurring_tasks662_bb41_b_error.py)</code>
 
@@ -32123,7 +32125,7 @@ Mapped in first-match order -- an earlier row wins over a later range that also 
 </details>
 
 <details>
-<summary><code>def tasks_get_recurring_tasks_6_d8_fb44_e(recurring_id: str, *, format_: FormatOrStr | None = None, request_options: RequestOptionsOrDict | None = None) -> ApiResult[ActWebApiModelsActivitiesActivitySeriesActWebApiTasksApi, TasksGetRecurringTasks6D8Fb44EErrorBody]</code></summary>
+<summary><code>def tasks_get_recurring_tasks_6_d8_fb44_e(recurring_id: str, *, format_: FormatOrStr | None = None, request_options: RequestOptionsOrDict | None = None) -> ApiResult[ActWebApiModelsActivitiesActivitySeries, TasksGetRecurringTasks6D8Fb44EErrorBody]</code></summary>
 
 <dl>
 <dd>
@@ -32149,7 +32151,7 @@ Send a `GET` request.
 result = client.tasks.with_raw_response.tasks_get_recurring_tasks_6_d8_fb44_e("some example string")
 match result:
     case Success(payload=payload):
-        ...  # TODO: Handle 'payload' of type ActWebApiModelsActivitiesActivitySeriesActWebApiTasksApi
+        ...  # TODO: Handle 'payload' of type ActWebApiModelsActivitiesActivitySeries
     case Failure(error=error):
         ...  # TODO: Handle 'error' of type TasksGetRecurringTasks6D8Fb44EErrorBody
 ```
@@ -32160,7 +32162,7 @@ match result:
 result = await async_client.tasks.with_raw_response.tasks_get_recurring_tasks_6_d8_fb44_e("some example string")
 match result:
     case Success(payload=payload):
-        ...  # TODO: Handle 'payload' of type ActWebApiModelsActivitiesActivitySeriesActWebApiTasksApi
+        ...  # TODO: Handle 'payload' of type ActWebApiModelsActivitiesActivitySeries
     case Failure(error=error):
         ...  # TODO: Handle 'error' of type TasksGetRecurringTasks6D8Fb44EErrorBody
 ```
@@ -32187,9 +32189,9 @@ match result:
 <dl>
 <dd>
 
-**Returns**: <code>[ApiResult](act/core/results.py)&#91;[ActWebApiModelsActivitiesActivitySeriesActWebApiTasksApi](act/models/act_web_api_models_activities_activity_series_act_web_api_tasks_api.py), [TasksGetRecurringTasks6D8Fb44EErrorBody](act/errors/tasks_get_recurring_tasks6_d8_fb44_e_error.py)&#93;</code>
+**Returns**: <code>[ApiResult](act/core/results.py)&#91;[ActWebApiModelsActivitiesActivitySeries](act/models/act_web_api_models_activities_activity_series.py), [TasksGetRecurringTasks6D8Fb44EErrorBody](act/errors/tasks_get_recurring_tasks6_d8_fb44_e_error.py)&#93;</code>
 
-**On `Success`**: `payload` is <code>[ActWebApiModelsActivitiesActivitySeriesActWebApiTasksApi](act/models/act_web_api_models_activities_activity_series_act_web_api_tasks_api.py)</code> -- OK indicates that the request succeeded and that the requested information is in the response.
+**On `Success`**: `payload` is <code>[ActWebApiModelsActivitiesActivitySeries](act/models/act_web_api_models_activities_activity_series.py)</code> -- OK indicates that the request succeeded and that the requested information is in the response.
 
 **On `Failure`**: `error` is <code>[TasksGetRecurringTasks6D8Fb44EErrorBody](act/errors/tasks_get_recurring_tasks6_d8_fb44_e_error.py)</code>
 
@@ -32719,7 +32721,7 @@ Mapped in first-match order -- an earlier row wins over a later range that also 
 </details>
 
 <details>
-<summary><code>def tasks_patch_recurring_tasks_ae95_dd6_c(recurring_id: str, *, format_: FormatOrStr | None = None, id_: str | None = None, is_cleared: bool | None = None, is_alarm_cleared: bool | None = None, is_alarmed: bool | None = None, lead_minutes: int | None = None, alarm_due: str | None = None, original_time: RFC3339DateTime | None = None, start_time: RFC3339DateTime | None = None, end_time: RFC3339DateTime | None = None, external_id: str | None = None, calendar_uid: str | None = None, duration: str | None = None, duration_display: str | None = None, location: str | None = None, is_timeless: bool | None = None, is_all_day: bool | None = None, is_private: bool | None = None, is_recurring: bool | None = None, activity_priority_id: int | None = None, activity_priority_name: str | None = None, activity_type_id: int | None = None, activity_type_name: str | None = None, attachment: ActWebApiModelsAttachmentsAttachment1ActWebApiTasksApi | ActWebApiModelsAttachmentsAttachment1ActWebApiTasksApiDict | None = None, banner_color: str | None = None, details: str | None = None, subject: str | None = None, recur_spec: ActWebApiModelsActivitiesRecurSpec2 | ActWebApiModelsActivitiesRecurSpec2Dict | None = None, created: RFC3339DateTime | None = None, edited: RFC3339DateTime | None = None, scheduled_by_id: str | None = None, scheduled_by: str | None = None, scheduled_for_id: str | None = None, scheduled_for: str | None = None, scheduled_with_company: str | None = None, scheduled_with_email: str | None = None, scheduled_with_phone: str | None = None, scheduled_with_phone_ext: str | None = None, companies: list[ActWebApiModelsCompaniesEmbeddedCompany | ActWebApiModelsCompaniesEmbeddedCompanyDict] | None = None, contacts: list[ActWebApiModelsActivitiesEmbededActivityContact | ActWebApiModelsActivitiesEmbededActivityContactDict] | None = None, groups: list[ActWebApiModelsGroupsEmbeddedGroup | ActWebApiModelsGroupsEmbeddedGroupDict] | None = None, opportunities: list[ActWebApiModelsOpportunitiesEmbeddedOpportunity | ActWebApiModelsOpportunitiesEmbeddedOpportunityDict] | None = None, request_options: RequestOptionsOrDict | None = None) -> ApiResult[ActWebApiModelsActivitiesActivitySeriesActWebApiTasksApi, TasksPatchRecurringTasksAe95Dd6CErrorBody]</code></summary>
+<summary><code>def tasks_patch_recurring_tasks_ae95_dd6_c(recurring_id: str, *, format_: FormatOrStr | None = None, id_: str | None = None, is_cleared: bool | None = None, is_alarm_cleared: bool | None = None, is_alarmed: bool | None = None, lead_minutes: int | None = None, alarm_due: str | None = None, original_time: RFC3339DateTime | None = None, start_time: RFC3339DateTime | None = None, end_time: RFC3339DateTime | None = None, external_id: str | None = None, calendar_uid: str | None = None, duration: str | None = None, duration_display: str | None = None, location: str | None = None, is_timeless: bool | None = None, is_all_day: bool | None = None, is_private: bool | None = None, is_recurring: bool | None = None, activity_priority_id: int | None = None, activity_priority_name: str | None = None, activity_type_id: int | None = None, activity_type_name: str | None = None, attachment: ActWebApiModelsAttachmentsAttachmentVariantEvjgva | ActWebApiModelsAttachmentsAttachmentVariantEvjgvaDict | None = None, banner_color: str | None = None, details: str | None = None, subject: str | None = None, recur_spec: ActWebApiModelsActivitiesRecurSpecVariantVdwzqe | ActWebApiModelsActivitiesRecurSpecVariantVdwzqeDict | None = None, created: RFC3339DateTime | None = None, edited: RFC3339DateTime | None = None, scheduled_by_id: str | None = None, scheduled_by: str | None = None, scheduled_for_id: str | None = None, scheduled_for: str | None = None, scheduled_with_company: str | None = None, scheduled_with_email: str | None = None, scheduled_with_phone: str | None = None, scheduled_with_phone_ext: str | None = None, companies: list[ActWebApiModelsCompaniesEmbeddedCompany | ActWebApiModelsCompaniesEmbeddedCompanyDict] | None = None, contacts: list[ActWebApiModelsActivitiesEmbededActivityContact | ActWebApiModelsActivitiesEmbededActivityContactDict] | None = None, groups: list[ActWebApiModelsGroupsEmbeddedGroup | ActWebApiModelsGroupsEmbeddedGroupDict] | None = None, opportunities: list[ActWebApiModelsOpportunitiesEmbeddedOpportunity | ActWebApiModelsOpportunitiesEmbeddedOpportunityDict] | None = None, request_options: RequestOptionsOrDict | None = None) -> ApiResult[ActWebApiModelsActivitiesActivitySeries, TasksPatchRecurringTasksAe95Dd6CErrorBody]</code></summary>
 
 <dl>
 <dd>
@@ -32745,7 +32747,7 @@ Send a `PATCH` request.
 result = client.tasks.with_raw_response.tasks_patch_recurring_tasks_ae95_dd6_c("some example string")
 match result:
     case Success(payload=payload):
-        ...  # TODO: Handle 'payload' of type ActWebApiModelsActivitiesActivitySeriesActWebApiTasksApi
+        ...  # TODO: Handle 'payload' of type ActWebApiModelsActivitiesActivitySeries
     case Failure(error=error):
         ...  # TODO: Handle 'error' of type TasksPatchRecurringTasksAe95Dd6CErrorBody
 ```
@@ -32756,7 +32758,7 @@ match result:
 result = await async_client.tasks.with_raw_response.tasks_patch_recurring_tasks_ae95_dd6_c("some example string")
 match result:
     case Success(payload=payload):
-        ...  # TODO: Handle 'payload' of type ActWebApiModelsActivitiesActivitySeriesActWebApiTasksApi
+        ...  # TODO: Handle 'payload' of type ActWebApiModelsActivitiesActivitySeries
     case Failure(error=error):
         ...  # TODO: Handle 'error' of type TasksPatchRecurringTasksAe95Dd6CErrorBody
 ```
@@ -32795,11 +32797,11 @@ match result:
 | <code>activity_priority_name</code> | <code>str \| None</code> | Displays the priority of the activity.<br>**Default**: <code>None</code> |
 | <code>activity_type_id</code> | <code>int \| None</code> | Displays the type of the activity.<br>**Default**: <code>None</code> |
 | <code>activity_type_name</code> | <code>str \| None</code> | Displays the type of the activity.<br>**Default**: <code>None</code> |
-| <code>attachment</code> | <code>[ActWebApiModelsAttachmentsAttachment1ActWebApiTasksApi](act/models/act_web_api_models_attachments_attachment1_act_web_api_tasks_api.py) \| [ActWebApiModelsAttachmentsAttachment1ActWebApiTasksApiDict](act/models/act_web_api_models_attachments_attachment1_act_web_api_tasks_api.py) \| None</code> | Gets the attachment referenced by this note.<br>**Default**: <code>None</code> |
+| <code>attachment</code> | <code>[ActWebApiModelsAttachmentsAttachmentVariantEvjgva](act/models/act_web_api_models_attachments_attachment_variant_evjgva.py) \| [ActWebApiModelsAttachmentsAttachmentVariantEvjgvaDict](act/models/act_web_api_models_attachments_attachment_variant_evjgva.py) \| None</code> | Gets the attachment referenced by this note.<br>**Default**: <code>None</code> |
 | <code>banner_color</code> | <code>str \| None</code> | The banner color.<br>**Default**: <code>None</code> |
 | <code>details</code> | <code>str \| None</code> | Additional detailed information about the activity.<br>**Default**: <code>None</code> |
 | <code>subject</code> | <code>str \| None</code> | A description of the action to be completed.<br>**Default**: <code>None</code> |
-| <code>recur_spec</code> | <code>[ActWebApiModelsActivitiesRecurSpec2](act/models/act_web_api_models_activities_recur_spec2.py) \| [ActWebApiModelsActivitiesRecurSpec2Dict](act/models/act_web_api_models_activities_recur_spec2.py) \| None</code> | The recurrence pattern for the activity.<br>**Default**: <code>None</code> |
+| <code>recur_spec</code> | <code>[ActWebApiModelsActivitiesRecurSpecVariantVdwzqe](act/models/act_web_api_models_activities_recur_spec_variant_vdwzqe.py) \| [ActWebApiModelsActivitiesRecurSpecVariantVdwzqeDict](act/models/act_web_api_models_activities_recur_spec_variant_vdwzqe.py) \| None</code> | The recurrence pattern for the activity.<br>**Default**: <code>None</code> |
 | <code>created</code> | <code>RFC3339DateTime \| None</code> | The date and time the activity was created.<br>**Default**: <code>None</code> |
 | <code>edited</code> | <code>RFC3339DateTime \| None</code> | The date and time the activity was last updated.<br>**Default**: <code>None</code> |
 | <code>scheduled_by_id</code> | <code>str \| None</code> | The id of the activity's organizer.<br>**Default**: <code>None</code> |
@@ -32824,9 +32826,9 @@ match result:
 <dl>
 <dd>
 
-**Returns**: <code>[ApiResult](act/core/results.py)&#91;[ActWebApiModelsActivitiesActivitySeriesActWebApiTasksApi](act/models/act_web_api_models_activities_activity_series_act_web_api_tasks_api.py), [TasksPatchRecurringTasksAe95Dd6CErrorBody](act/errors/tasks_patch_recurring_tasks_ae95_dd6_c_error.py)&#93;</code>
+**Returns**: <code>[ApiResult](act/core/results.py)&#91;[ActWebApiModelsActivitiesActivitySeries](act/models/act_web_api_models_activities_activity_series.py), [TasksPatchRecurringTasksAe95Dd6CErrorBody](act/errors/tasks_patch_recurring_tasks_ae95_dd6_c_error.py)&#93;</code>
 
-**On `Success`**: `payload` is <code>[ActWebApiModelsActivitiesActivitySeriesActWebApiTasksApi](act/models/act_web_api_models_activities_activity_series_act_web_api_tasks_api.py)</code> -- OK indicates that the request succeeded and that the requested information is in the response.
+**On `Success`**: `payload` is <code>[ActWebApiModelsActivitiesActivitySeries](act/models/act_web_api_models_activities_activity_series.py)</code> -- OK indicates that the request succeeded and that the requested information is in the response.
 
 **On `Failure`**: `error` is <code>[TasksPatchRecurringTasksAe95Dd6CErrorBody](act/errors/tasks_patch_recurring_tasks_ae95_dd6_c_error.py)</code>
 
@@ -32846,7 +32848,7 @@ Mapped in first-match order -- an earlier row wins over a later range that also 
 </details>
 
 <details>
-<summary><code>def tasks_patch_tasks_419_eca90(task_id: str, *, format_: FormatOrStr | None = None, id_: str | None = None, is_cleared: bool | None = None, is_alarm_cleared: bool | None = None, is_alarmed: bool | None = None, lead_minutes: int | None = None, alarm_due: str | None = None, series_id: str | None = None, original_time: RFC3339DateTime | None = None, start_time: RFC3339DateTime | None = None, end_time: RFC3339DateTime | None = None, duration: str | None = None, external_id: str | None = None, calendar_uid: str | None = None, accessor_id: str | None = None, location: str | None = None, is_timeless: bool | None = None, is_all_day: bool | None = None, is_private: bool | None = None, is_recurring: bool | None = None, activity_priority_id: int | None = None, activity_priority_name: str | None = None, activity_type_id: int | None = None, activity_type_name: str | None = None, attachment: ActWebApiModelsAttachmentsAttachment1ActWebApiTasksApi | ActWebApiModelsAttachmentsAttachment1ActWebApiTasksApiDict | None = None, banner_color: str | None = None, details: str | None = None, subject: str | None = None, recur_spec: ActWebApiModelsActivitiesRecurSpec2 | ActWebApiModelsActivitiesRecurSpec2Dict | None = None, created: RFC3339DateTime | None = None, edited: RFC3339DateTime | None = None, scheduled_by_id: str | None = None, scheduled_by: str | None = None, scheduled_for_id: str | None = None, scheduled_for: str | None = None, scheduled_with_company: str | None = None, scheduled_with_email: str | None = None, scheduled_with_phone: str | None = None, scheduled_with_phone_ext: str | None = None, companies: list[ActWebApiModelsCompaniesEmbeddedCompany | ActWebApiModelsCompaniesEmbeddedCompanyDict] | None = None, contacts: list[ActWebApiModelsActivitiesEmbededActivityContact | ActWebApiModelsActivitiesEmbededActivityContactDict] | None = None, groups: list[ActWebApiModelsGroupsEmbeddedGroup | ActWebApiModelsGroupsEmbeddedGroupDict] | None = None, opportunities: list[ActWebApiModelsOpportunitiesEmbeddedOpportunity | ActWebApiModelsOpportunitiesEmbeddedOpportunityDict] | None = None, request_options: RequestOptionsOrDict | None = None) -> ApiResult[ActWebApiModelsActivitiesActivityOccurrence, TasksPatchTasks419Eca90ErrorBody]</code></summary>
+<summary><code>def tasks_patch_tasks_419_eca90(task_id: str, *, format_: FormatOrStr | None = None, id_: str | None = None, is_cleared: bool | None = None, is_alarm_cleared: bool | None = None, is_alarmed: bool | None = None, lead_minutes: int | None = None, alarm_due: str | None = None, series_id: str | None = None, original_time: RFC3339DateTime | None = None, start_time: RFC3339DateTime | None = None, end_time: RFC3339DateTime | None = None, duration: str | None = None, external_id: str | None = None, calendar_uid: str | None = None, accessor_id: str | None = None, location: str | None = None, is_timeless: bool | None = None, is_all_day: bool | None = None, is_private: bool | None = None, is_recurring: bool | None = None, activity_priority_id: int | None = None, activity_priority_name: str | None = None, activity_type_id: int | None = None, activity_type_name: str | None = None, attachment: ActWebApiModelsAttachmentsAttachmentVariantEvjgva | ActWebApiModelsAttachmentsAttachmentVariantEvjgvaDict | None = None, banner_color: str | None = None, details: str | None = None, subject: str | None = None, recur_spec: ActWebApiModelsActivitiesRecurSpecVariantVdwzqe | ActWebApiModelsActivitiesRecurSpecVariantVdwzqeDict | None = None, created: RFC3339DateTime | None = None, edited: RFC3339DateTime | None = None, scheduled_by_id: str | None = None, scheduled_by: str | None = None, scheduled_for_id: str | None = None, scheduled_for: str | None = None, scheduled_with_company: str | None = None, scheduled_with_email: str | None = None, scheduled_with_phone: str | None = None, scheduled_with_phone_ext: str | None = None, companies: list[ActWebApiModelsCompaniesEmbeddedCompany | ActWebApiModelsCompaniesEmbeddedCompanyDict] | None = None, contacts: list[ActWebApiModelsActivitiesEmbededActivityContact | ActWebApiModelsActivitiesEmbededActivityContactDict] | None = None, groups: list[ActWebApiModelsGroupsEmbeddedGroup | ActWebApiModelsGroupsEmbeddedGroupDict] | None = None, opportunities: list[ActWebApiModelsOpportunitiesEmbeddedOpportunity | ActWebApiModelsOpportunitiesEmbeddedOpportunityDict] | None = None, request_options: RequestOptionsOrDict | None = None) -> ApiResult[ActWebApiModelsActivitiesActivityOccurrence, TasksPatchTasks419Eca90ErrorBody]</code></summary>
 
 <dl>
 <dd>
@@ -32923,11 +32925,11 @@ match result:
 | <code>activity_priority_name</code> | <code>str \| None</code> | Displays the priority of the activity.<br>**Default**: <code>None</code> |
 | <code>activity_type_id</code> | <code>int \| None</code> | Displays the type of the activity.<br>**Default**: <code>None</code> |
 | <code>activity_type_name</code> | <code>str \| None</code> | Displays the type of the activity.<br>**Default**: <code>None</code> |
-| <code>attachment</code> | <code>[ActWebApiModelsAttachmentsAttachment1ActWebApiTasksApi](act/models/act_web_api_models_attachments_attachment1_act_web_api_tasks_api.py) \| [ActWebApiModelsAttachmentsAttachment1ActWebApiTasksApiDict](act/models/act_web_api_models_attachments_attachment1_act_web_api_tasks_api.py) \| None</code> | Gets the attachment referenced by this note.<br>**Default**: <code>None</code> |
+| <code>attachment</code> | <code>[ActWebApiModelsAttachmentsAttachmentVariantEvjgva](act/models/act_web_api_models_attachments_attachment_variant_evjgva.py) \| [ActWebApiModelsAttachmentsAttachmentVariantEvjgvaDict](act/models/act_web_api_models_attachments_attachment_variant_evjgva.py) \| None</code> | Gets the attachment referenced by this note.<br>**Default**: <code>None</code> |
 | <code>banner_color</code> | <code>str \| None</code> | The banner color.<br>**Default**: <code>None</code> |
 | <code>details</code> | <code>str \| None</code> | Additional detailed information about the activity.<br>**Default**: <code>None</code> |
 | <code>subject</code> | <code>str \| None</code> | A description of the action to be completed.<br>**Default**: <code>None</code> |
-| <code>recur_spec</code> | <code>[ActWebApiModelsActivitiesRecurSpec2](act/models/act_web_api_models_activities_recur_spec2.py) \| [ActWebApiModelsActivitiesRecurSpec2Dict](act/models/act_web_api_models_activities_recur_spec2.py) \| None</code> | The recurrence pattern for the activity.<br>**Default**: <code>None</code> |
+| <code>recur_spec</code> | <code>[ActWebApiModelsActivitiesRecurSpecVariantVdwzqe](act/models/act_web_api_models_activities_recur_spec_variant_vdwzqe.py) \| [ActWebApiModelsActivitiesRecurSpecVariantVdwzqeDict](act/models/act_web_api_models_activities_recur_spec_variant_vdwzqe.py) \| None</code> | The recurrence pattern for the activity.<br>**Default**: <code>None</code> |
 | <code>created</code> | <code>RFC3339DateTime \| None</code> | The date and time the activity was created.<br>**Default**: <code>None</code> |
 | <code>edited</code> | <code>RFC3339DateTime \| None</code> | The date and time the activity was last updated.<br>**Default**: <code>None</code> |
 | <code>scheduled_by_id</code> | <code>str \| None</code> | The id of the activity's organizer.<br>**Default**: <code>None</code> |
@@ -32974,7 +32976,7 @@ Mapped in first-match order -- an earlier row wins over a later range that also 
 </details>
 
 <details>
-<summary><code>def tasks_post_recurring_task_6_d08_c5_a4(*, format_: FormatOrStr | None = None, id_: str | None = None, is_cleared: bool | None = None, is_alarm_cleared: bool | None = None, is_alarmed: bool | None = None, lead_minutes: int | None = None, alarm_due: str | None = None, original_time: RFC3339DateTime | None = None, start_time: RFC3339DateTime | None = None, end_time: RFC3339DateTime | None = None, external_id: str | None = None, calendar_uid: str | None = None, duration: str | None = None, duration_display: str | None = None, location: str | None = None, is_timeless: bool | None = None, is_all_day: bool | None = None, is_private: bool | None = None, is_recurring: bool | None = None, activity_priority_id: int | None = None, activity_priority_name: str | None = None, activity_type_id: int | None = None, activity_type_name: str | None = None, attachment: ActWebApiModelsAttachmentsAttachment1ActWebApiTasksApi | ActWebApiModelsAttachmentsAttachment1ActWebApiTasksApiDict | None = None, banner_color: str | None = None, details: str | None = None, subject: str | None = None, recur_spec: ActWebApiModelsActivitiesRecurSpec2 | ActWebApiModelsActivitiesRecurSpec2Dict | None = None, created: RFC3339DateTime | None = None, edited: RFC3339DateTime | None = None, scheduled_by_id: str | None = None, scheduled_by: str | None = None, scheduled_for_id: str | None = None, scheduled_for: str | None = None, scheduled_with_company: str | None = None, scheduled_with_email: str | None = None, scheduled_with_phone: str | None = None, scheduled_with_phone_ext: str | None = None, companies: list[ActWebApiModelsCompaniesEmbeddedCompany | ActWebApiModelsCompaniesEmbeddedCompanyDict] | None = None, contacts: list[ActWebApiModelsActivitiesEmbededActivityContact | ActWebApiModelsActivitiesEmbededActivityContactDict] | None = None, groups: list[ActWebApiModelsGroupsEmbeddedGroup | ActWebApiModelsGroupsEmbeddedGroupDict] | None = None, opportunities: list[ActWebApiModelsOpportunitiesEmbeddedOpportunity | ActWebApiModelsOpportunitiesEmbeddedOpportunityDict] | None = None, request_options: RequestOptionsOrDict | None = None) -> ApiResult[ActWebApiModelsActivitiesActivitySeriesActWebApiTasksApi, TasksPostRecurringTask6D08C5A4ErrorBody]</code></summary>
+<summary><code>def tasks_post_recurring_task_6_d08_c5_a4(*, format_: FormatOrStr | None = None, id_: str | None = None, is_cleared: bool | None = None, is_alarm_cleared: bool | None = None, is_alarmed: bool | None = None, lead_minutes: int | None = None, alarm_due: str | None = None, original_time: RFC3339DateTime | None = None, start_time: RFC3339DateTime | None = None, end_time: RFC3339DateTime | None = None, external_id: str | None = None, calendar_uid: str | None = None, duration: str | None = None, duration_display: str | None = None, location: str | None = None, is_timeless: bool | None = None, is_all_day: bool | None = None, is_private: bool | None = None, is_recurring: bool | None = None, activity_priority_id: int | None = None, activity_priority_name: str | None = None, activity_type_id: int | None = None, activity_type_name: str | None = None, attachment: ActWebApiModelsAttachmentsAttachmentVariantEvjgva | ActWebApiModelsAttachmentsAttachmentVariantEvjgvaDict | None = None, banner_color: str | None = None, details: str | None = None, subject: str | None = None, recur_spec: ActWebApiModelsActivitiesRecurSpecVariantVdwzqe | ActWebApiModelsActivitiesRecurSpecVariantVdwzqeDict | None = None, created: RFC3339DateTime | None = None, edited: RFC3339DateTime | None = None, scheduled_by_id: str | None = None, scheduled_by: str | None = None, scheduled_for_id: str | None = None, scheduled_for: str | None = None, scheduled_with_company: str | None = None, scheduled_with_email: str | None = None, scheduled_with_phone: str | None = None, scheduled_with_phone_ext: str | None = None, companies: list[ActWebApiModelsCompaniesEmbeddedCompany | ActWebApiModelsCompaniesEmbeddedCompanyDict] | None = None, contacts: list[ActWebApiModelsActivitiesEmbededActivityContact | ActWebApiModelsActivitiesEmbededActivityContactDict] | None = None, groups: list[ActWebApiModelsGroupsEmbeddedGroup | ActWebApiModelsGroupsEmbeddedGroupDict] | None = None, opportunities: list[ActWebApiModelsOpportunitiesEmbeddedOpportunity | ActWebApiModelsOpportunitiesEmbeddedOpportunityDict] | None = None, request_options: RequestOptionsOrDict | None = None) -> ApiResult[ActWebApiModelsActivitiesActivitySeries, TasksPostRecurringTask6D08C5A4ErrorBody]</code></summary>
 
 <dl>
 <dd>
@@ -33000,7 +33002,7 @@ Send a `POST` request.
 result = client.tasks.with_raw_response.tasks_post_recurring_task_6_d08_c5_a4()
 match result:
     case Success(payload=payload):
-        ...  # TODO: Handle 'payload' of type ActWebApiModelsActivitiesActivitySeriesActWebApiTasksApi
+        ...  # TODO: Handle 'payload' of type ActWebApiModelsActivitiesActivitySeries
     case Failure(error=error):
         ...  # TODO: Handle 'error' of type TasksPostRecurringTask6D08C5A4ErrorBody
 ```
@@ -33011,7 +33013,7 @@ match result:
 result = await async_client.tasks.with_raw_response.tasks_post_recurring_task_6_d08_c5_a4()
 match result:
     case Success(payload=payload):
-        ...  # TODO: Handle 'payload' of type ActWebApiModelsActivitiesActivitySeriesActWebApiTasksApi
+        ...  # TODO: Handle 'payload' of type ActWebApiModelsActivitiesActivitySeries
     case Failure(error=error):
         ...  # TODO: Handle 'error' of type TasksPostRecurringTask6D08C5A4ErrorBody
 ```
@@ -33049,11 +33051,11 @@ match result:
 | <code>activity_priority_name</code> | <code>str \| None</code> | Displays the priority of the activity.<br>**Default**: <code>None</code> |
 | <code>activity_type_id</code> | <code>int \| None</code> | Displays the type of the activity.<br>**Default**: <code>None</code> |
 | <code>activity_type_name</code> | <code>str \| None</code> | Displays the type of the activity.<br>**Default**: <code>None</code> |
-| <code>attachment</code> | <code>[ActWebApiModelsAttachmentsAttachment1ActWebApiTasksApi](act/models/act_web_api_models_attachments_attachment1_act_web_api_tasks_api.py) \| [ActWebApiModelsAttachmentsAttachment1ActWebApiTasksApiDict](act/models/act_web_api_models_attachments_attachment1_act_web_api_tasks_api.py) \| None</code> | Gets the attachment referenced by this note.<br>**Default**: <code>None</code> |
+| <code>attachment</code> | <code>[ActWebApiModelsAttachmentsAttachmentVariantEvjgva](act/models/act_web_api_models_attachments_attachment_variant_evjgva.py) \| [ActWebApiModelsAttachmentsAttachmentVariantEvjgvaDict](act/models/act_web_api_models_attachments_attachment_variant_evjgva.py) \| None</code> | Gets the attachment referenced by this note.<br>**Default**: <code>None</code> |
 | <code>banner_color</code> | <code>str \| None</code> | The banner color.<br>**Default**: <code>None</code> |
 | <code>details</code> | <code>str \| None</code> | Additional detailed information about the activity.<br>**Default**: <code>None</code> |
 | <code>subject</code> | <code>str \| None</code> | A description of the action to be completed.<br>**Default**: <code>None</code> |
-| <code>recur_spec</code> | <code>[ActWebApiModelsActivitiesRecurSpec2](act/models/act_web_api_models_activities_recur_spec2.py) \| [ActWebApiModelsActivitiesRecurSpec2Dict](act/models/act_web_api_models_activities_recur_spec2.py) \| None</code> | The recurrence pattern for the activity.<br>**Default**: <code>None</code> |
+| <code>recur_spec</code> | <code>[ActWebApiModelsActivitiesRecurSpecVariantVdwzqe](act/models/act_web_api_models_activities_recur_spec_variant_vdwzqe.py) \| [ActWebApiModelsActivitiesRecurSpecVariantVdwzqeDict](act/models/act_web_api_models_activities_recur_spec_variant_vdwzqe.py) \| None</code> | The recurrence pattern for the activity.<br>**Default**: <code>None</code> |
 | <code>created</code> | <code>RFC3339DateTime \| None</code> | The date and time the activity was created.<br>**Default**: <code>None</code> |
 | <code>edited</code> | <code>RFC3339DateTime \| None</code> | The date and time the activity was last updated.<br>**Default**: <code>None</code> |
 | <code>scheduled_by_id</code> | <code>str \| None</code> | The id of the activity's organizer.<br>**Default**: <code>None</code> |
@@ -33078,9 +33080,9 @@ match result:
 <dl>
 <dd>
 
-**Returns**: <code>[ApiResult](act/core/results.py)&#91;[ActWebApiModelsActivitiesActivitySeriesActWebApiTasksApi](act/models/act_web_api_models_activities_activity_series_act_web_api_tasks_api.py), [TasksPostRecurringTask6D08C5A4ErrorBody](act/errors/tasks_post_recurring_task6_d08_c5_a4_error.py)&#93;</code>
+**Returns**: <code>[ApiResult](act/core/results.py)&#91;[ActWebApiModelsActivitiesActivitySeries](act/models/act_web_api_models_activities_activity_series.py), [TasksPostRecurringTask6D08C5A4ErrorBody](act/errors/tasks_post_recurring_task6_d08_c5_a4_error.py)&#93;</code>
 
-**On `Success`**: `payload` is <code>[ActWebApiModelsActivitiesActivitySeriesActWebApiTasksApi](act/models/act_web_api_models_activities_activity_series_act_web_api_tasks_api.py)</code> -- Created indicates that the request resulted in a new resource created before the response was sent.
+**On `Success`**: `payload` is <code>[ActWebApiModelsActivitiesActivitySeries](act/models/act_web_api_models_activities_activity_series.py)</code> -- Created indicates that the request resulted in a new resource created before the response was sent.
 
 **On `Failure`**: `error` is <code>[TasksPostRecurringTask6D08C5A4ErrorBody](act/errors/tasks_post_recurring_task6_d08_c5_a4_error.py)</code>
 
@@ -33100,7 +33102,7 @@ Mapped in first-match order -- an earlier row wins over a later range that also 
 </details>
 
 <details>
-<summary><code>def tasks_post_scheduled_for_activity_8_c8_b84_e3(user_id: str, *, format_: FormatOrStr | None = None, id_: str | None = None, is_cleared: bool | None = None, is_alarm_cleared: bool | None = None, is_alarmed: bool | None = None, lead_minutes: int | None = None, alarm_due: str | None = None, series_id: str | None = None, original_time: RFC3339DateTime | None = None, start_time: RFC3339DateTime | None = None, end_time: RFC3339DateTime | None = None, duration: str | None = None, external_id: str | None = None, calendar_uid: str | None = None, accessor_id: str | None = None, location: str | None = None, is_timeless: bool | None = None, is_all_day: bool | None = None, is_private: bool | None = None, is_recurring: bool | None = None, activity_priority_id: int | None = None, activity_priority_name: str | None = None, activity_type_id: int | None = None, activity_type_name: str | None = None, attachment: ActWebApiModelsAttachmentsAttachment1ActWebApiTasksApi | ActWebApiModelsAttachmentsAttachment1ActWebApiTasksApiDict | None = None, banner_color: str | None = None, details: str | None = None, subject: str | None = None, recur_spec: ActWebApiModelsActivitiesRecurSpec2 | ActWebApiModelsActivitiesRecurSpec2Dict | None = None, created: RFC3339DateTime | None = None, edited: RFC3339DateTime | None = None, scheduled_by_id: str | None = None, scheduled_by: str | None = None, scheduled_for_id: str | None = None, scheduled_for: str | None = None, scheduled_with_company: str | None = None, scheduled_with_email: str | None = None, scheduled_with_phone: str | None = None, scheduled_with_phone_ext: str | None = None, companies: list[ActWebApiModelsCompaniesEmbeddedCompany | ActWebApiModelsCompaniesEmbeddedCompanyDict] | None = None, contacts: list[ActWebApiModelsActivitiesEmbededActivityContact | ActWebApiModelsActivitiesEmbededActivityContactDict] | None = None, groups: list[ActWebApiModelsGroupsEmbeddedGroup | ActWebApiModelsGroupsEmbeddedGroupDict] | None = None, opportunities: list[ActWebApiModelsOpportunitiesEmbeddedOpportunity | ActWebApiModelsOpportunitiesEmbeddedOpportunityDict] | None = None, request_options: RequestOptionsOrDict | None = None) -> ApiResult[ActWebApiModelsActivitiesActivityOccurrence, TasksPostScheduledForActivity8C8B84E3ErrorBody]</code></summary>
+<summary><code>def tasks_post_scheduled_for_activity_8_c8_b84_e3(user_id: str, *, format_: FormatOrStr | None = None, id_: str | None = None, is_cleared: bool | None = None, is_alarm_cleared: bool | None = None, is_alarmed: bool | None = None, lead_minutes: int | None = None, alarm_due: str | None = None, series_id: str | None = None, original_time: RFC3339DateTime | None = None, start_time: RFC3339DateTime | None = None, end_time: RFC3339DateTime | None = None, duration: str | None = None, external_id: str | None = None, calendar_uid: str | None = None, accessor_id: str | None = None, location: str | None = None, is_timeless: bool | None = None, is_all_day: bool | None = None, is_private: bool | None = None, is_recurring: bool | None = None, activity_priority_id: int | None = None, activity_priority_name: str | None = None, activity_type_id: int | None = None, activity_type_name: str | None = None, attachment: ActWebApiModelsAttachmentsAttachmentVariantEvjgva | ActWebApiModelsAttachmentsAttachmentVariantEvjgvaDict | None = None, banner_color: str | None = None, details: str | None = None, subject: str | None = None, recur_spec: ActWebApiModelsActivitiesRecurSpecVariantVdwzqe | ActWebApiModelsActivitiesRecurSpecVariantVdwzqeDict | None = None, created: RFC3339DateTime | None = None, edited: RFC3339DateTime | None = None, scheduled_by_id: str | None = None, scheduled_by: str | None = None, scheduled_for_id: str | None = None, scheduled_for: str | None = None, scheduled_with_company: str | None = None, scheduled_with_email: str | None = None, scheduled_with_phone: str | None = None, scheduled_with_phone_ext: str | None = None, companies: list[ActWebApiModelsCompaniesEmbeddedCompany | ActWebApiModelsCompaniesEmbeddedCompanyDict] | None = None, contacts: list[ActWebApiModelsActivitiesEmbededActivityContact | ActWebApiModelsActivitiesEmbededActivityContactDict] | None = None, groups: list[ActWebApiModelsGroupsEmbeddedGroup | ActWebApiModelsGroupsEmbeddedGroupDict] | None = None, opportunities: list[ActWebApiModelsOpportunitiesEmbeddedOpportunity | ActWebApiModelsOpportunitiesEmbeddedOpportunityDict] | None = None, request_options: RequestOptionsOrDict | None = None) -> ApiResult[ActWebApiModelsActivitiesActivityOccurrence, TasksPostScheduledForActivity8C8B84E3ErrorBody]</code></summary>
 
 <dl>
 <dd>
@@ -33177,11 +33179,11 @@ match result:
 | <code>activity_priority_name</code> | <code>str \| None</code> | Displays the priority of the activity.<br>**Default**: <code>None</code> |
 | <code>activity_type_id</code> | <code>int \| None</code> | Displays the type of the activity.<br>**Default**: <code>None</code> |
 | <code>activity_type_name</code> | <code>str \| None</code> | Displays the type of the activity.<br>**Default**: <code>None</code> |
-| <code>attachment</code> | <code>[ActWebApiModelsAttachmentsAttachment1ActWebApiTasksApi](act/models/act_web_api_models_attachments_attachment1_act_web_api_tasks_api.py) \| [ActWebApiModelsAttachmentsAttachment1ActWebApiTasksApiDict](act/models/act_web_api_models_attachments_attachment1_act_web_api_tasks_api.py) \| None</code> | Gets the attachment referenced by this note.<br>**Default**: <code>None</code> |
+| <code>attachment</code> | <code>[ActWebApiModelsAttachmentsAttachmentVariantEvjgva](act/models/act_web_api_models_attachments_attachment_variant_evjgva.py) \| [ActWebApiModelsAttachmentsAttachmentVariantEvjgvaDict](act/models/act_web_api_models_attachments_attachment_variant_evjgva.py) \| None</code> | Gets the attachment referenced by this note.<br>**Default**: <code>None</code> |
 | <code>banner_color</code> | <code>str \| None</code> | The banner color.<br>**Default**: <code>None</code> |
 | <code>details</code> | <code>str \| None</code> | Additional detailed information about the activity.<br>**Default**: <code>None</code> |
 | <code>subject</code> | <code>str \| None</code> | A description of the action to be completed.<br>**Default**: <code>None</code> |
-| <code>recur_spec</code> | <code>[ActWebApiModelsActivitiesRecurSpec2](act/models/act_web_api_models_activities_recur_spec2.py) \| [ActWebApiModelsActivitiesRecurSpec2Dict](act/models/act_web_api_models_activities_recur_spec2.py) \| None</code> | The recurrence pattern for the activity.<br>**Default**: <code>None</code> |
+| <code>recur_spec</code> | <code>[ActWebApiModelsActivitiesRecurSpecVariantVdwzqe](act/models/act_web_api_models_activities_recur_spec_variant_vdwzqe.py) \| [ActWebApiModelsActivitiesRecurSpecVariantVdwzqeDict](act/models/act_web_api_models_activities_recur_spec_variant_vdwzqe.py) \| None</code> | The recurrence pattern for the activity.<br>**Default**: <code>None</code> |
 | <code>created</code> | <code>RFC3339DateTime \| None</code> | The date and time the activity was created.<br>**Default**: <code>None</code> |
 | <code>edited</code> | <code>RFC3339DateTime \| None</code> | The date and time the activity was last updated.<br>**Default**: <code>None</code> |
 | <code>scheduled_by_id</code> | <code>str \| None</code> | The id of the activity's organizer.<br>**Default**: <code>None</code> |
@@ -33228,7 +33230,7 @@ Mapped in first-match order -- an earlier row wins over a later range that also 
 </details>
 
 <details>
-<summary><code>def tasks_post_tasks_87_e31868(*, format_: FormatOrStr | None = None, id_: str | None = None, is_cleared: bool | None = None, is_alarm_cleared: bool | None = None, is_alarmed: bool | None = None, lead_minutes: int | None = None, alarm_due: str | None = None, series_id: str | None = None, original_time: RFC3339DateTime | None = None, start_time: RFC3339DateTime | None = None, end_time: RFC3339DateTime | None = None, duration: str | None = None, external_id: str | None = None, calendar_uid: str | None = None, accessor_id: str | None = None, location: str | None = None, is_timeless: bool | None = None, is_all_day: bool | None = None, is_private: bool | None = None, is_recurring: bool | None = None, activity_priority_id: int | None = None, activity_priority_name: str | None = None, activity_type_id: int | None = None, activity_type_name: str | None = None, attachment: ActWebApiModelsAttachmentsAttachment1ActWebApiTasksApi | ActWebApiModelsAttachmentsAttachment1ActWebApiTasksApiDict | None = None, banner_color: str | None = None, details: str | None = None, subject: str | None = None, recur_spec: ActWebApiModelsActivitiesRecurSpec2 | ActWebApiModelsActivitiesRecurSpec2Dict | None = None, created: RFC3339DateTime | None = None, edited: RFC3339DateTime | None = None, scheduled_by_id: str | None = None, scheduled_by: str | None = None, scheduled_for_id: str | None = None, scheduled_for: str | None = None, scheduled_with_company: str | None = None, scheduled_with_email: str | None = None, scheduled_with_phone: str | None = None, scheduled_with_phone_ext: str | None = None, companies: list[ActWebApiModelsCompaniesEmbeddedCompany | ActWebApiModelsCompaniesEmbeddedCompanyDict] | None = None, contacts: list[ActWebApiModelsActivitiesEmbededActivityContact | ActWebApiModelsActivitiesEmbededActivityContactDict] | None = None, groups: list[ActWebApiModelsGroupsEmbeddedGroup | ActWebApiModelsGroupsEmbeddedGroupDict] | None = None, opportunities: list[ActWebApiModelsOpportunitiesEmbeddedOpportunity | ActWebApiModelsOpportunitiesEmbeddedOpportunityDict] | None = None, request_options: RequestOptionsOrDict | None = None) -> ApiResult[ActWebApiModelsActivitiesActivityOccurrence, TasksPostTasks87E31868ErrorBody]</code></summary>
+<summary><code>def tasks_post_tasks_87_e31868(*, format_: FormatOrStr | None = None, id_: str | None = None, is_cleared: bool | None = None, is_alarm_cleared: bool | None = None, is_alarmed: bool | None = None, lead_minutes: int | None = None, alarm_due: str | None = None, series_id: str | None = None, original_time: RFC3339DateTime | None = None, start_time: RFC3339DateTime | None = None, end_time: RFC3339DateTime | None = None, duration: str | None = None, external_id: str | None = None, calendar_uid: str | None = None, accessor_id: str | None = None, location: str | None = None, is_timeless: bool | None = None, is_all_day: bool | None = None, is_private: bool | None = None, is_recurring: bool | None = None, activity_priority_id: int | None = None, activity_priority_name: str | None = None, activity_type_id: int | None = None, activity_type_name: str | None = None, attachment: ActWebApiModelsAttachmentsAttachmentVariantEvjgva | ActWebApiModelsAttachmentsAttachmentVariantEvjgvaDict | None = None, banner_color: str | None = None, details: str | None = None, subject: str | None = None, recur_spec: ActWebApiModelsActivitiesRecurSpecVariantVdwzqe | ActWebApiModelsActivitiesRecurSpecVariantVdwzqeDict | None = None, created: RFC3339DateTime | None = None, edited: RFC3339DateTime | None = None, scheduled_by_id: str | None = None, scheduled_by: str | None = None, scheduled_for_id: str | None = None, scheduled_for: str | None = None, scheduled_with_company: str | None = None, scheduled_with_email: str | None = None, scheduled_with_phone: str | None = None, scheduled_with_phone_ext: str | None = None, companies: list[ActWebApiModelsCompaniesEmbeddedCompany | ActWebApiModelsCompaniesEmbeddedCompanyDict] | None = None, contacts: list[ActWebApiModelsActivitiesEmbededActivityContact | ActWebApiModelsActivitiesEmbededActivityContactDict] | None = None, groups: list[ActWebApiModelsGroupsEmbeddedGroup | ActWebApiModelsGroupsEmbeddedGroupDict] | None = None, opportunities: list[ActWebApiModelsOpportunitiesEmbeddedOpportunity | ActWebApiModelsOpportunitiesEmbeddedOpportunityDict] | None = None, request_options: RequestOptionsOrDict | None = None) -> ApiResult[ActWebApiModelsActivitiesActivityOccurrence, TasksPostTasks87E31868ErrorBody]</code></summary>
 
 <dl>
 <dd>
@@ -33304,11 +33306,11 @@ match result:
 | <code>activity_priority_name</code> | <code>str \| None</code> | Displays the priority of the activity.<br>**Default**: <code>None</code> |
 | <code>activity_type_id</code> | <code>int \| None</code> | Displays the type of the activity.<br>**Default**: <code>None</code> |
 | <code>activity_type_name</code> | <code>str \| None</code> | Displays the type of the activity.<br>**Default**: <code>None</code> |
-| <code>attachment</code> | <code>[ActWebApiModelsAttachmentsAttachment1ActWebApiTasksApi](act/models/act_web_api_models_attachments_attachment1_act_web_api_tasks_api.py) \| [ActWebApiModelsAttachmentsAttachment1ActWebApiTasksApiDict](act/models/act_web_api_models_attachments_attachment1_act_web_api_tasks_api.py) \| None</code> | Gets the attachment referenced by this note.<br>**Default**: <code>None</code> |
+| <code>attachment</code> | <code>[ActWebApiModelsAttachmentsAttachmentVariantEvjgva](act/models/act_web_api_models_attachments_attachment_variant_evjgva.py) \| [ActWebApiModelsAttachmentsAttachmentVariantEvjgvaDict](act/models/act_web_api_models_attachments_attachment_variant_evjgva.py) \| None</code> | Gets the attachment referenced by this note.<br>**Default**: <code>None</code> |
 | <code>banner_color</code> | <code>str \| None</code> | The banner color.<br>**Default**: <code>None</code> |
 | <code>details</code> | <code>str \| None</code> | Additional detailed information about the activity.<br>**Default**: <code>None</code> |
 | <code>subject</code> | <code>str \| None</code> | A description of the action to be completed.<br>**Default**: <code>None</code> |
-| <code>recur_spec</code> | <code>[ActWebApiModelsActivitiesRecurSpec2](act/models/act_web_api_models_activities_recur_spec2.py) \| [ActWebApiModelsActivitiesRecurSpec2Dict](act/models/act_web_api_models_activities_recur_spec2.py) \| None</code> | The recurrence pattern for the activity.<br>**Default**: <code>None</code> |
+| <code>recur_spec</code> | <code>[ActWebApiModelsActivitiesRecurSpecVariantVdwzqe](act/models/act_web_api_models_activities_recur_spec_variant_vdwzqe.py) \| [ActWebApiModelsActivitiesRecurSpecVariantVdwzqeDict](act/models/act_web_api_models_activities_recur_spec_variant_vdwzqe.py) \| None</code> | The recurrence pattern for the activity.<br>**Default**: <code>None</code> |
 | <code>created</code> | <code>RFC3339DateTime \| None</code> | The date and time the activity was created.<br>**Default**: <code>None</code> |
 | <code>edited</code> | <code>RFC3339DateTime \| None</code> | The date and time the activity was last updated.<br>**Default**: <code>None</code> |
 | <code>scheduled_by_id</code> | <code>str \| None</code> | The id of the activity's organizer.<br>**Default**: <code>None</code> |
@@ -33445,7 +33447,7 @@ Mapped in first-match order -- an earlier row wins over a later range that also 
 </details>
 
 <details>
-<summary><code>def tasks_put_clear_all_task_alarms_bfab9_d20(*, request_options: RequestOptionsOrDict | None = None) -> ApiResult[Any, TasksPutClearAllTaskAlarmsBfab9D20ErrorBody]</code></summary>
+<summary><code>def tasks_put_clear_all_task_alarms_bfab9_d20(*, request_options: RequestOptionsOrDict | None = None) -> ApiResult[dict[str, Any], TasksPutClearAllTaskAlarmsBfab9D20ErrorBody]</code></summary>
 
 <dl>
 <dd>
@@ -33471,7 +33473,7 @@ Send a `PUT` request.
 result = client.tasks.with_raw_response.tasks_put_clear_all_task_alarms_bfab9_d20()
 match result:
     case Success(payload=payload):
-        ...  # TODO: Handle 'payload' of type Any
+        ...  # TODO: Handle 'payload' of type dict[str, Any]
     case Failure(error=error):
         ...  # TODO: Handle 'error' of type TasksPutClearAllTaskAlarmsBfab9D20ErrorBody
 ```
@@ -33482,7 +33484,7 @@ match result:
 result = await async_client.tasks.with_raw_response.tasks_put_clear_all_task_alarms_bfab9_d20()
 match result:
     case Success(payload=payload):
-        ...  # TODO: Handle 'payload' of type Any
+        ...  # TODO: Handle 'payload' of type dict[str, Any]
     case Failure(error=error):
         ...  # TODO: Handle 'error' of type TasksPutClearAllTaskAlarmsBfab9D20ErrorBody
 ```
@@ -33507,9 +33509,9 @@ match result:
 <dl>
 <dd>
 
-**Returns**: <code>[ApiResult](act/core/results.py)&#91;Any, [TasksPutClearAllTaskAlarmsBfab9D20ErrorBody](act/errors/tasks_put_clear_all_task_alarms_bfab9_d20_error.py)&#93;</code>
+**Returns**: <code>[ApiResult](act/core/results.py)&#91;dict&#91;str, Any&#93;, [TasksPutClearAllTaskAlarmsBfab9D20ErrorBody](act/errors/tasks_put_clear_all_task_alarms_bfab9_d20_error.py)&#93;</code>
 
-**On `Success`**: `payload` is <code>Any</code> -- NoContent indicates that the request has been successfully processed and that the response is intentionally blank.
+**On `Success`**: `payload` is <code>dict&#91;str, Any&#93;</code> -- NoContent indicates that the request has been successfully processed and that the response is intentionally blank.
 
 **On `Failure`**: `error` is <code>[TasksPutClearAllTaskAlarmsBfab9D20ErrorBody](act/errors/tasks_put_clear_all_task_alarms_bfab9_d20_error.py)</code>
 
@@ -33529,7 +33531,7 @@ Mapped in first-match order -- an earlier row wins over a later range that also 
 </details>
 
 <details>
-<summary><code>def tasks_put_clear_task_alarms_multi_6_d1600_dd(*, ids: list[str] | None = None, request_options: RequestOptionsOrDict | None = None) -> ApiResult[Any, TasksPutClearTaskAlarmsMulti6D1600DdErrorBody]</code></summary>
+<summary><code>def tasks_put_clear_task_alarms_multi_6_d1600_dd(*, ids: list[str] | None = None, request_options: RequestOptionsOrDict | None = None) -> ApiResult[dict[str, Any], TasksPutClearTaskAlarmsMulti6D1600DdErrorBody]</code></summary>
 
 <dl>
 <dd>
@@ -33555,7 +33557,7 @@ Send a `PUT` request.
 result = client.tasks.with_raw_response.tasks_put_clear_task_alarms_multi_6_d1600_dd()
 match result:
     case Success(payload=payload):
-        ...  # TODO: Handle 'payload' of type Any
+        ...  # TODO: Handle 'payload' of type dict[str, Any]
     case Failure(error=error):
         ...  # TODO: Handle 'error' of type TasksPutClearTaskAlarmsMulti6D1600DdErrorBody
 ```
@@ -33566,7 +33568,7 @@ match result:
 result = await async_client.tasks.with_raw_response.tasks_put_clear_task_alarms_multi_6_d1600_dd()
 match result:
     case Success(payload=payload):
-        ...  # TODO: Handle 'payload' of type Any
+        ...  # TODO: Handle 'payload' of type dict[str, Any]
     case Failure(error=error):
         ...  # TODO: Handle 'error' of type TasksPutClearTaskAlarmsMulti6D1600DdErrorBody
 ```
@@ -33592,9 +33594,9 @@ match result:
 <dl>
 <dd>
 
-**Returns**: <code>[ApiResult](act/core/results.py)&#91;Any, [TasksPutClearTaskAlarmsMulti6D1600DdErrorBody](act/errors/tasks_put_clear_task_alarms_multi6_d1600_dd_error.py)&#93;</code>
+**Returns**: <code>[ApiResult](act/core/results.py)&#91;dict&#91;str, Any&#93;, [TasksPutClearTaskAlarmsMulti6D1600DdErrorBody](act/errors/tasks_put_clear_task_alarms_multi6_d1600_dd_error.py)&#93;</code>
 
-**On `Success`**: `payload` is <code>Any</code> -- NoContent indicates that the request has been successfully processed and that the response is intentionally blank.
+**On `Success`**: `payload` is <code>dict&#91;str, Any&#93;</code> -- NoContent indicates that the request has been successfully processed and that the response is intentionally blank.
 
 **On `Failure`**: `error` is <code>[TasksPutClearTaskAlarmsMulti6D1600DdErrorBody](act/errors/tasks_put_clear_task_alarms_multi6_d1600_dd_error.py)</code>
 
@@ -34043,7 +34045,7 @@ Mapped in first-match order -- an earlier row wins over a later range that also 
 </details>
 
 <details>
-<summary><code>def tasks_put_mark_all_task_snooze_alarms_read_25_db106_b(*, request_options: RequestOptionsOrDict | None = None) -> ApiResult[Any, TasksPutMarkAllTaskSnoozeAlarmsRead25Db106BErrorBody]</code></summary>
+<summary><code>def tasks_put_mark_all_task_snooze_alarms_read_25_db106_b(*, request_options: RequestOptionsOrDict | None = None) -> ApiResult[dict[str, Any], TasksPutMarkAllTaskSnoozeAlarmsRead25Db106BErrorBody]</code></summary>
 
 <dl>
 <dd>
@@ -34069,7 +34071,7 @@ Send a `PUT` request.
 result = client.tasks.with_raw_response.tasks_put_mark_all_task_snooze_alarms_read_25_db106_b()
 match result:
     case Success(payload=payload):
-        ...  # TODO: Handle 'payload' of type Any
+        ...  # TODO: Handle 'payload' of type dict[str, Any]
     case Failure(error=error):
         ...  # TODO: Handle 'error' of type TasksPutMarkAllTaskSnoozeAlarmsRead25Db106BErrorBody
 ```
@@ -34080,7 +34082,7 @@ match result:
 result = await async_client.tasks.with_raw_response.tasks_put_mark_all_task_snooze_alarms_read_25_db106_b()
 match result:
     case Success(payload=payload):
-        ...  # TODO: Handle 'payload' of type Any
+        ...  # TODO: Handle 'payload' of type dict[str, Any]
     case Failure(error=error):
         ...  # TODO: Handle 'error' of type TasksPutMarkAllTaskSnoozeAlarmsRead25Db106BErrorBody
 ```
@@ -34105,9 +34107,9 @@ match result:
 <dl>
 <dd>
 
-**Returns**: <code>[ApiResult](act/core/results.py)&#91;Any, [TasksPutMarkAllTaskSnoozeAlarmsRead25Db106BErrorBody](act/errors/tasks_put_mark_all_task_snooze_alarms_read25_db106_b_error.py)&#93;</code>
+**Returns**: <code>[ApiResult](act/core/results.py)&#91;dict&#91;str, Any&#93;, [TasksPutMarkAllTaskSnoozeAlarmsRead25Db106BErrorBody](act/errors/tasks_put_mark_all_task_snooze_alarms_read25_db106_b_error.py)&#93;</code>
 
-**On `Success`**: `payload` is <code>Any</code> -- NoContent indicates that the request has been successfully processed and that the response is intentionally blank.
+**On `Success`**: `payload` is <code>dict&#91;str, Any&#93;</code> -- NoContent indicates that the request has been successfully processed and that the response is intentionally blank.
 
 **On `Failure`**: `error` is <code>[TasksPutMarkAllTaskSnoozeAlarmsRead25Db106BErrorBody](act/errors/tasks_put_mark_all_task_snooze_alarms_read25_db106_b_error.py)</code>
 
@@ -34127,7 +34129,7 @@ Mapped in first-match order -- an earlier row wins over a later range that also 
 </details>
 
 <details>
-<summary><code>def tasks_put_mark_task_snooze_alarms_read_3_a2_bcc86(*, activity_ids: list[str] | None = None, request_options: RequestOptionsOrDict | None = None) -> ApiResult[Any, TasksPutMarkTaskSnoozeAlarmsRead3A2Bcc86ErrorBody]</code></summary>
+<summary><code>def tasks_put_mark_task_snooze_alarms_read_3_a2_bcc86(*, activity_ids: list[str] | None = None, request_options: RequestOptionsOrDict | None = None) -> ApiResult[dict[str, Any], TasksPutMarkTaskSnoozeAlarmsRead3A2Bcc86ErrorBody]</code></summary>
 
 <dl>
 <dd>
@@ -34153,7 +34155,7 @@ Send a `PUT` request.
 result = client.tasks.with_raw_response.tasks_put_mark_task_snooze_alarms_read_3_a2_bcc86()
 match result:
     case Success(payload=payload):
-        ...  # TODO: Handle 'payload' of type Any
+        ...  # TODO: Handle 'payload' of type dict[str, Any]
     case Failure(error=error):
         ...  # TODO: Handle 'error' of type TasksPutMarkTaskSnoozeAlarmsRead3A2Bcc86ErrorBody
 ```
@@ -34164,7 +34166,7 @@ match result:
 result = await async_client.tasks.with_raw_response.tasks_put_mark_task_snooze_alarms_read_3_a2_bcc86()
 match result:
     case Success(payload=payload):
-        ...  # TODO: Handle 'payload' of type Any
+        ...  # TODO: Handle 'payload' of type dict[str, Any]
     case Failure(error=error):
         ...  # TODO: Handle 'error' of type TasksPutMarkTaskSnoozeAlarmsRead3A2Bcc86ErrorBody
 ```
@@ -34190,9 +34192,9 @@ match result:
 <dl>
 <dd>
 
-**Returns**: <code>[ApiResult](act/core/results.py)&#91;Any, [TasksPutMarkTaskSnoozeAlarmsRead3A2Bcc86ErrorBody](act/errors/tasks_put_mark_task_snooze_alarms_read3_a2_bcc86_error.py)&#93;</code>
+**Returns**: <code>[ApiResult](act/core/results.py)&#91;dict&#91;str, Any&#93;, [TasksPutMarkTaskSnoozeAlarmsRead3A2Bcc86ErrorBody](act/errors/tasks_put_mark_task_snooze_alarms_read3_a2_bcc86_error.py)&#93;</code>
 
-**On `Success`**: `payload` is <code>Any</code> -- NoContent indicates that the request has been successfully processed and that the response is intentionally blank.
+**On `Success`**: `payload` is <code>dict&#91;str, Any&#93;</code> -- NoContent indicates that the request has been successfully processed and that the response is intentionally blank.
 
 **On `Failure`**: `error` is <code>[TasksPutMarkTaskSnoozeAlarmsRead3A2Bcc86ErrorBody](act/errors/tasks_put_mark_task_snooze_alarms_read3_a2_bcc86_error.py)</code>
 
@@ -34212,7 +34214,7 @@ Mapped in first-match order -- an earlier row wins over a later range that also 
 </details>
 
 <details>
-<summary><code>def tasks_put_recurring_task_0777_aa11(recurring_id: str, *, format_: FormatOrStr | None = None, id_: str | None = None, is_cleared: bool | None = None, is_alarm_cleared: bool | None = None, is_alarmed: bool | None = None, lead_minutes: int | None = None, alarm_due: str | None = None, original_time: RFC3339DateTime | None = None, start_time: RFC3339DateTime | None = None, end_time: RFC3339DateTime | None = None, external_id: str | None = None, calendar_uid: str | None = None, duration: str | None = None, duration_display: str | None = None, location: str | None = None, is_timeless: bool | None = None, is_all_day: bool | None = None, is_private: bool | None = None, is_recurring: bool | None = None, activity_priority_id: int | None = None, activity_priority_name: str | None = None, activity_type_id: int | None = None, activity_type_name: str | None = None, attachment: ActWebApiModelsAttachmentsAttachment1ActWebApiTasksApi | ActWebApiModelsAttachmentsAttachment1ActWebApiTasksApiDict | None = None, banner_color: str | None = None, details: str | None = None, subject: str | None = None, recur_spec: ActWebApiModelsActivitiesRecurSpec2 | ActWebApiModelsActivitiesRecurSpec2Dict | None = None, created: RFC3339DateTime | None = None, edited: RFC3339DateTime | None = None, scheduled_by_id: str | None = None, scheduled_by: str | None = None, scheduled_for_id: str | None = None, scheduled_for: str | None = None, scheduled_with_company: str | None = None, scheduled_with_email: str | None = None, scheduled_with_phone: str | None = None, scheduled_with_phone_ext: str | None = None, companies: list[ActWebApiModelsCompaniesEmbeddedCompany | ActWebApiModelsCompaniesEmbeddedCompanyDict] | None = None, contacts: list[ActWebApiModelsActivitiesEmbededActivityContact | ActWebApiModelsActivitiesEmbededActivityContactDict] | None = None, groups: list[ActWebApiModelsGroupsEmbeddedGroup | ActWebApiModelsGroupsEmbeddedGroupDict] | None = None, opportunities: list[ActWebApiModelsOpportunitiesEmbeddedOpportunity | ActWebApiModelsOpportunitiesEmbeddedOpportunityDict] | None = None, request_options: RequestOptionsOrDict | None = None) -> ApiResult[ActWebApiModelsActivitiesActivitySeriesActWebApiTasksApi, TasksPutRecurringTask0777Aa11ErrorBody]</code></summary>
+<summary><code>def tasks_put_recurring_task_0777_aa11(recurring_id: str, *, format_: FormatOrStr | None = None, id_: str | None = None, is_cleared: bool | None = None, is_alarm_cleared: bool | None = None, is_alarmed: bool | None = None, lead_minutes: int | None = None, alarm_due: str | None = None, original_time: RFC3339DateTime | None = None, start_time: RFC3339DateTime | None = None, end_time: RFC3339DateTime | None = None, external_id: str | None = None, calendar_uid: str | None = None, duration: str | None = None, duration_display: str | None = None, location: str | None = None, is_timeless: bool | None = None, is_all_day: bool | None = None, is_private: bool | None = None, is_recurring: bool | None = None, activity_priority_id: int | None = None, activity_priority_name: str | None = None, activity_type_id: int | None = None, activity_type_name: str | None = None, attachment: ActWebApiModelsAttachmentsAttachmentVariantEvjgva | ActWebApiModelsAttachmentsAttachmentVariantEvjgvaDict | None = None, banner_color: str | None = None, details: str | None = None, subject: str | None = None, recur_spec: ActWebApiModelsActivitiesRecurSpecVariantVdwzqe | ActWebApiModelsActivitiesRecurSpecVariantVdwzqeDict | None = None, created: RFC3339DateTime | None = None, edited: RFC3339DateTime | None = None, scheduled_by_id: str | None = None, scheduled_by: str | None = None, scheduled_for_id: str | None = None, scheduled_for: str | None = None, scheduled_with_company: str | None = None, scheduled_with_email: str | None = None, scheduled_with_phone: str | None = None, scheduled_with_phone_ext: str | None = None, companies: list[ActWebApiModelsCompaniesEmbeddedCompany | ActWebApiModelsCompaniesEmbeddedCompanyDict] | None = None, contacts: list[ActWebApiModelsActivitiesEmbededActivityContact | ActWebApiModelsActivitiesEmbededActivityContactDict] | None = None, groups: list[ActWebApiModelsGroupsEmbeddedGroup | ActWebApiModelsGroupsEmbeddedGroupDict] | None = None, opportunities: list[ActWebApiModelsOpportunitiesEmbeddedOpportunity | ActWebApiModelsOpportunitiesEmbeddedOpportunityDict] | None = None, request_options: RequestOptionsOrDict | None = None) -> ApiResult[ActWebApiModelsActivitiesActivitySeries, TasksPutRecurringTask0777Aa11ErrorBody]</code></summary>
 
 <dl>
 <dd>
@@ -34238,7 +34240,7 @@ Send a `PUT` request.
 result = client.tasks.with_raw_response.tasks_put_recurring_task_0777_aa11("some example string")
 match result:
     case Success(payload=payload):
-        ...  # TODO: Handle 'payload' of type ActWebApiModelsActivitiesActivitySeriesActWebApiTasksApi
+        ...  # TODO: Handle 'payload' of type ActWebApiModelsActivitiesActivitySeries
     case Failure(error=error):
         ...  # TODO: Handle 'error' of type TasksPutRecurringTask0777Aa11ErrorBody
 ```
@@ -34249,7 +34251,7 @@ match result:
 result = await async_client.tasks.with_raw_response.tasks_put_recurring_task_0777_aa11("some example string")
 match result:
     case Success(payload=payload):
-        ...  # TODO: Handle 'payload' of type ActWebApiModelsActivitiesActivitySeriesActWebApiTasksApi
+        ...  # TODO: Handle 'payload' of type ActWebApiModelsActivitiesActivitySeries
     case Failure(error=error):
         ...  # TODO: Handle 'error' of type TasksPutRecurringTask0777Aa11ErrorBody
 ```
@@ -34288,11 +34290,11 @@ match result:
 | <code>activity_priority_name</code> | <code>str \| None</code> | Displays the priority of the activity.<br>**Default**: <code>None</code> |
 | <code>activity_type_id</code> | <code>int \| None</code> | Displays the type of the activity.<br>**Default**: <code>None</code> |
 | <code>activity_type_name</code> | <code>str \| None</code> | Displays the type of the activity.<br>**Default**: <code>None</code> |
-| <code>attachment</code> | <code>[ActWebApiModelsAttachmentsAttachment1ActWebApiTasksApi](act/models/act_web_api_models_attachments_attachment1_act_web_api_tasks_api.py) \| [ActWebApiModelsAttachmentsAttachment1ActWebApiTasksApiDict](act/models/act_web_api_models_attachments_attachment1_act_web_api_tasks_api.py) \| None</code> | Gets the attachment referenced by this note.<br>**Default**: <code>None</code> |
+| <code>attachment</code> | <code>[ActWebApiModelsAttachmentsAttachmentVariantEvjgva](act/models/act_web_api_models_attachments_attachment_variant_evjgva.py) \| [ActWebApiModelsAttachmentsAttachmentVariantEvjgvaDict](act/models/act_web_api_models_attachments_attachment_variant_evjgva.py) \| None</code> | Gets the attachment referenced by this note.<br>**Default**: <code>None</code> |
 | <code>banner_color</code> | <code>str \| None</code> | The banner color.<br>**Default**: <code>None</code> |
 | <code>details</code> | <code>str \| None</code> | Additional detailed information about the activity.<br>**Default**: <code>None</code> |
 | <code>subject</code> | <code>str \| None</code> | A description of the action to be completed.<br>**Default**: <code>None</code> |
-| <code>recur_spec</code> | <code>[ActWebApiModelsActivitiesRecurSpec2](act/models/act_web_api_models_activities_recur_spec2.py) \| [ActWebApiModelsActivitiesRecurSpec2Dict](act/models/act_web_api_models_activities_recur_spec2.py) \| None</code> | The recurrence pattern for the activity.<br>**Default**: <code>None</code> |
+| <code>recur_spec</code> | <code>[ActWebApiModelsActivitiesRecurSpecVariantVdwzqe](act/models/act_web_api_models_activities_recur_spec_variant_vdwzqe.py) \| [ActWebApiModelsActivitiesRecurSpecVariantVdwzqeDict](act/models/act_web_api_models_activities_recur_spec_variant_vdwzqe.py) \| None</code> | The recurrence pattern for the activity.<br>**Default**: <code>None</code> |
 | <code>created</code> | <code>RFC3339DateTime \| None</code> | The date and time the activity was created.<br>**Default**: <code>None</code> |
 | <code>edited</code> | <code>RFC3339DateTime \| None</code> | The date and time the activity was last updated.<br>**Default**: <code>None</code> |
 | <code>scheduled_by_id</code> | <code>str \| None</code> | The id of the activity's organizer.<br>**Default**: <code>None</code> |
@@ -34317,9 +34319,9 @@ match result:
 <dl>
 <dd>
 
-**Returns**: <code>[ApiResult](act/core/results.py)&#91;[ActWebApiModelsActivitiesActivitySeriesActWebApiTasksApi](act/models/act_web_api_models_activities_activity_series_act_web_api_tasks_api.py), [TasksPutRecurringTask0777Aa11ErrorBody](act/errors/tasks_put_recurring_task0777_aa11_error.py)&#93;</code>
+**Returns**: <code>[ApiResult](act/core/results.py)&#91;[ActWebApiModelsActivitiesActivitySeries](act/models/act_web_api_models_activities_activity_series.py), [TasksPutRecurringTask0777Aa11ErrorBody](act/errors/tasks_put_recurring_task0777_aa11_error.py)&#93;</code>
 
-**On `Success`**: `payload` is <code>[ActWebApiModelsActivitiesActivitySeriesActWebApiTasksApi](act/models/act_web_api_models_activities_activity_series_act_web_api_tasks_api.py)</code> -- OK indicates that the request succeeded and that the requested information is in the response.
+**On `Success`**: `payload` is <code>[ActWebApiModelsActivitiesActivitySeries](act/models/act_web_api_models_activities_activity_series.py)</code> -- OK indicates that the request succeeded and that the requested information is in the response.
 
 **On `Failure`**: `error` is <code>[TasksPutRecurringTask0777Aa11ErrorBody](act/errors/tasks_put_recurring_task0777_aa11_error.py)</code>
 
@@ -34339,7 +34341,7 @@ Mapped in first-match order -- an earlier row wins over a later range that also 
 </details>
 
 <details>
-<summary><code>def tasks_put_scheduled_for_activity_625_fbbdc(task_id: str, user_id: str, *, request_options: RequestOptionsOrDict | None = None) -> ApiResult[Any, TasksPutScheduledForActivity625FbbdcErrorBody]</code></summary>
+<summary><code>def tasks_put_scheduled_for_activity_625_fbbdc(task_id: str, user_id: str, *, request_options: RequestOptionsOrDict | None = None) -> ApiResult[dict[str, Any], TasksPutScheduledForActivity625FbbdcErrorBody]</code></summary>
 
 <dl>
 <dd>
@@ -34367,7 +34369,7 @@ result = client.tasks.with_raw_response.tasks_put_scheduled_for_activity_625_fbb
 )
 match result:
     case Success(payload=payload):
-        ...  # TODO: Handle 'payload' of type Any
+        ...  # TODO: Handle 'payload' of type dict[str, Any]
     case Failure(error=error):
         ...  # TODO: Handle 'error' of type TasksPutScheduledForActivity625FbbdcErrorBody
 ```
@@ -34380,7 +34382,7 @@ result = await async_client.tasks.with_raw_response.tasks_put_scheduled_for_acti
 )
 match result:
     case Success(payload=payload):
-        ...  # TODO: Handle 'payload' of type Any
+        ...  # TODO: Handle 'payload' of type dict[str, Any]
     case Failure(error=error):
         ...  # TODO: Handle 'error' of type TasksPutScheduledForActivity625FbbdcErrorBody
 ```
@@ -34407,9 +34409,9 @@ match result:
 <dl>
 <dd>
 
-**Returns**: <code>[ApiResult](act/core/results.py)&#91;Any, [TasksPutScheduledForActivity625FbbdcErrorBody](act/errors/tasks_put_scheduled_for_activity625_fbbdc_error.py)&#93;</code>
+**Returns**: <code>[ApiResult](act/core/results.py)&#91;dict&#91;str, Any&#93;, [TasksPutScheduledForActivity625FbbdcErrorBody](act/errors/tasks_put_scheduled_for_activity625_fbbdc_error.py)&#93;</code>
 
-**On `Success`**: `payload` is <code>Any</code> -- NoContent indicates that the request has been successfully processed and that the response is intentionally blank.
+**On `Success`**: `payload` is <code>dict&#91;str, Any&#93;</code> -- NoContent indicates that the request has been successfully processed and that the response is intentionally blank.
 
 **On `Failure`**: `error` is <code>[TasksPutScheduledForActivity625FbbdcErrorBody](act/errors/tasks_put_scheduled_for_activity625_fbbdc_error.py)</code>
 
@@ -34429,7 +34431,7 @@ Mapped in first-match order -- an earlier row wins over a later range that also 
 </details>
 
 <details>
-<summary><code>def tasks_put_snooze_task_alarms_0_badf053(*, activity_ids: list[str] | None = None, snooze_minutes: int | None = None, request_options: RequestOptionsOrDict | None = None) -> ApiResult[Any, TasksPutSnoozeTaskAlarms0Badf053ErrorBody]</code></summary>
+<summary><code>def tasks_put_snooze_task_alarms_0_badf053(*, activity_ids: list[str] | None = None, snooze_minutes: int | None = None, request_options: RequestOptionsOrDict | None = None) -> ApiResult[dict[str, Any], TasksPutSnoozeTaskAlarms0Badf053ErrorBody]</code></summary>
 
 <dl>
 <dd>
@@ -34455,7 +34457,7 @@ Send a `PUT` request.
 result = client.tasks.with_raw_response.tasks_put_snooze_task_alarms_0_badf053()
 match result:
     case Success(payload=payload):
-        ...  # TODO: Handle 'payload' of type Any
+        ...  # TODO: Handle 'payload' of type dict[str, Any]
     case Failure(error=error):
         ...  # TODO: Handle 'error' of type TasksPutSnoozeTaskAlarms0Badf053ErrorBody
 ```
@@ -34466,7 +34468,7 @@ match result:
 result = await async_client.tasks.with_raw_response.tasks_put_snooze_task_alarms_0_badf053()
 match result:
     case Success(payload=payload):
-        ...  # TODO: Handle 'payload' of type Any
+        ...  # TODO: Handle 'payload' of type dict[str, Any]
     case Failure(error=error):
         ...  # TODO: Handle 'error' of type TasksPutSnoozeTaskAlarms0Badf053ErrorBody
 ```
@@ -34493,9 +34495,9 @@ match result:
 <dl>
 <dd>
 
-**Returns**: <code>[ApiResult](act/core/results.py)&#91;Any, [TasksPutSnoozeTaskAlarms0Badf053ErrorBody](act/errors/tasks_put_snooze_task_alarms0_badf053_error.py)&#93;</code>
+**Returns**: <code>[ApiResult](act/core/results.py)&#91;dict&#91;str, Any&#93;, [TasksPutSnoozeTaskAlarms0Badf053ErrorBody](act/errors/tasks_put_snooze_task_alarms0_badf053_error.py)&#93;</code>
 
-**On `Success`**: `payload` is <code>Any</code> -- NoContent indicates that the request has been successfully processed and that the response is intentionally blank.
+**On `Success`**: `payload` is <code>dict&#91;str, Any&#93;</code> -- NoContent indicates that the request has been successfully processed and that the response is intentionally blank.
 
 **On `Failure`**: `error` is <code>[TasksPutSnoozeTaskAlarms0Badf053ErrorBody](act/errors/tasks_put_snooze_task_alarms0_badf053_error.py)</code>
 
@@ -34515,7 +34517,7 @@ Mapped in first-match order -- an earlier row wins over a later range that also 
 </details>
 
 <details>
-<summary><code>def tasks_put_tasks_f1_b2_c288(task_id: str, *, format_: FormatOrStr | None = None, id_: str | None = None, is_cleared: bool | None = None, is_alarm_cleared: bool | None = None, is_alarmed: bool | None = None, lead_minutes: int | None = None, alarm_due: str | None = None, series_id: str | None = None, original_time: RFC3339DateTime | None = None, start_time: RFC3339DateTime | None = None, end_time: RFC3339DateTime | None = None, duration: str | None = None, external_id: str | None = None, calendar_uid: str | None = None, accessor_id: str | None = None, location: str | None = None, is_timeless: bool | None = None, is_all_day: bool | None = None, is_private: bool | None = None, is_recurring: bool | None = None, activity_priority_id: int | None = None, activity_priority_name: str | None = None, activity_type_id: int | None = None, activity_type_name: str | None = None, attachment: ActWebApiModelsAttachmentsAttachment1ActWebApiTasksApi | ActWebApiModelsAttachmentsAttachment1ActWebApiTasksApiDict | None = None, banner_color: str | None = None, details: str | None = None, subject: str | None = None, recur_spec: ActWebApiModelsActivitiesRecurSpec2 | ActWebApiModelsActivitiesRecurSpec2Dict | None = None, created: RFC3339DateTime | None = None, edited: RFC3339DateTime | None = None, scheduled_by_id: str | None = None, scheduled_by: str | None = None, scheduled_for_id: str | None = None, scheduled_for: str | None = None, scheduled_with_company: str | None = None, scheduled_with_email: str | None = None, scheduled_with_phone: str | None = None, scheduled_with_phone_ext: str | None = None, companies: list[ActWebApiModelsCompaniesEmbeddedCompany | ActWebApiModelsCompaniesEmbeddedCompanyDict] | None = None, contacts: list[ActWebApiModelsActivitiesEmbededActivityContact | ActWebApiModelsActivitiesEmbededActivityContactDict] | None = None, groups: list[ActWebApiModelsGroupsEmbeddedGroup | ActWebApiModelsGroupsEmbeddedGroupDict] | None = None, opportunities: list[ActWebApiModelsOpportunitiesEmbeddedOpportunity | ActWebApiModelsOpportunitiesEmbeddedOpportunityDict] | None = None, request_options: RequestOptionsOrDict | None = None) -> ApiResult[ActWebApiModelsActivitiesActivityOccurrence, TasksPutTasksF1B2C288ErrorBody]</code></summary>
+<summary><code>def tasks_put_tasks_f1_b2_c288(task_id: str, *, format_: FormatOrStr | None = None, id_: str | None = None, is_cleared: bool | None = None, is_alarm_cleared: bool | None = None, is_alarmed: bool | None = None, lead_minutes: int | None = None, alarm_due: str | None = None, series_id: str | None = None, original_time: RFC3339DateTime | None = None, start_time: RFC3339DateTime | None = None, end_time: RFC3339DateTime | None = None, duration: str | None = None, external_id: str | None = None, calendar_uid: str | None = None, accessor_id: str | None = None, location: str | None = None, is_timeless: bool | None = None, is_all_day: bool | None = None, is_private: bool | None = None, is_recurring: bool | None = None, activity_priority_id: int | None = None, activity_priority_name: str | None = None, activity_type_id: int | None = None, activity_type_name: str | None = None, attachment: ActWebApiModelsAttachmentsAttachmentVariantEvjgva | ActWebApiModelsAttachmentsAttachmentVariantEvjgvaDict | None = None, banner_color: str | None = None, details: str | None = None, subject: str | None = None, recur_spec: ActWebApiModelsActivitiesRecurSpecVariantVdwzqe | ActWebApiModelsActivitiesRecurSpecVariantVdwzqeDict | None = None, created: RFC3339DateTime | None = None, edited: RFC3339DateTime | None = None, scheduled_by_id: str | None = None, scheduled_by: str | None = None, scheduled_for_id: str | None = None, scheduled_for: str | None = None, scheduled_with_company: str | None = None, scheduled_with_email: str | None = None, scheduled_with_phone: str | None = None, scheduled_with_phone_ext: str | None = None, companies: list[ActWebApiModelsCompaniesEmbeddedCompany | ActWebApiModelsCompaniesEmbeddedCompanyDict] | None = None, contacts: list[ActWebApiModelsActivitiesEmbededActivityContact | ActWebApiModelsActivitiesEmbededActivityContactDict] | None = None, groups: list[ActWebApiModelsGroupsEmbeddedGroup | ActWebApiModelsGroupsEmbeddedGroupDict] | None = None, opportunities: list[ActWebApiModelsOpportunitiesEmbeddedOpportunity | ActWebApiModelsOpportunitiesEmbeddedOpportunityDict] | None = None, request_options: RequestOptionsOrDict | None = None) -> ApiResult[ActWebApiModelsActivitiesActivityOccurrence, TasksPutTasksF1B2C288ErrorBody]</code></summary>
 
 <dl>
 <dd>
@@ -34592,11 +34594,11 @@ match result:
 | <code>activity_priority_name</code> | <code>str \| None</code> | Displays the priority of the activity.<br>**Default**: <code>None</code> |
 | <code>activity_type_id</code> | <code>int \| None</code> | Displays the type of the activity.<br>**Default**: <code>None</code> |
 | <code>activity_type_name</code> | <code>str \| None</code> | Displays the type of the activity.<br>**Default**: <code>None</code> |
-| <code>attachment</code> | <code>[ActWebApiModelsAttachmentsAttachment1ActWebApiTasksApi](act/models/act_web_api_models_attachments_attachment1_act_web_api_tasks_api.py) \| [ActWebApiModelsAttachmentsAttachment1ActWebApiTasksApiDict](act/models/act_web_api_models_attachments_attachment1_act_web_api_tasks_api.py) \| None</code> | Gets the attachment referenced by this note.<br>**Default**: <code>None</code> |
+| <code>attachment</code> | <code>[ActWebApiModelsAttachmentsAttachmentVariantEvjgva](act/models/act_web_api_models_attachments_attachment_variant_evjgva.py) \| [ActWebApiModelsAttachmentsAttachmentVariantEvjgvaDict](act/models/act_web_api_models_attachments_attachment_variant_evjgva.py) \| None</code> | Gets the attachment referenced by this note.<br>**Default**: <code>None</code> |
 | <code>banner_color</code> | <code>str \| None</code> | The banner color.<br>**Default**: <code>None</code> |
 | <code>details</code> | <code>str \| None</code> | Additional detailed information about the activity.<br>**Default**: <code>None</code> |
 | <code>subject</code> | <code>str \| None</code> | A description of the action to be completed.<br>**Default**: <code>None</code> |
-| <code>recur_spec</code> | <code>[ActWebApiModelsActivitiesRecurSpec2](act/models/act_web_api_models_activities_recur_spec2.py) \| [ActWebApiModelsActivitiesRecurSpec2Dict](act/models/act_web_api_models_activities_recur_spec2.py) \| None</code> | The recurrence pattern for the activity.<br>**Default**: <code>None</code> |
+| <code>recur_spec</code> | <code>[ActWebApiModelsActivitiesRecurSpecVariantVdwzqe](act/models/act_web_api_models_activities_recur_spec_variant_vdwzqe.py) \| [ActWebApiModelsActivitiesRecurSpecVariantVdwzqeDict](act/models/act_web_api_models_activities_recur_spec_variant_vdwzqe.py) \| None</code> | The recurrence pattern for the activity.<br>**Default**: <code>None</code> |
 | <code>created</code> | <code>RFC3339DateTime \| None</code> | The date and time the activity was created.<br>**Default**: <code>None</code> |
 | <code>edited</code> | <code>RFC3339DateTime \| None</code> | The date and time the activity was last updated.<br>**Default**: <code>None</code> |
 | <code>scheduled_by_id</code> | <code>str \| None</code> | The id of the activity's organizer.<br>**Default**: <code>None</code> |
@@ -34647,7 +34649,7 @@ Mapped in first-match order -- an earlier row wins over a later range that also 
 > Source: [Teams](act/apis/teams.py)
 
 <details>
-<summary><code>def teams_delete_271736_ca(id_: str, *, request_options: RequestOptionsOrDict | None = None) -> ApiResult[Any, TeamsDelete271736CaErrorBody]</code></summary>
+<summary><code>def teams_delete_271736_ca(id_: str, *, request_options: RequestOptionsOrDict | None = None) -> ApiResult[dict[str, Any], TeamsDelete271736CaErrorBody]</code></summary>
 
 <dl>
 <dd>
@@ -34673,7 +34675,7 @@ Send a `DELETE` request.
 result = client.teams.with_raw_response.teams_delete_271736_ca("some example string")
 match result:
     case Success(payload=payload):
-        ...  # TODO: Handle 'payload' of type Any
+        ...  # TODO: Handle 'payload' of type dict[str, Any]
     case Failure(error=error):
         ...  # TODO: Handle 'error' of type TeamsDelete271736CaErrorBody
 ```
@@ -34684,7 +34686,7 @@ match result:
 result = await async_client.teams.with_raw_response.teams_delete_271736_ca("some example string")
 match result:
     case Success(payload=payload):
-        ...  # TODO: Handle 'payload' of type Any
+        ...  # TODO: Handle 'payload' of type dict[str, Any]
     case Failure(error=error):
         ...  # TODO: Handle 'error' of type TeamsDelete271736CaErrorBody
 ```
@@ -34710,9 +34712,9 @@ match result:
 <dl>
 <dd>
 
-**Returns**: <code>[ApiResult](act/core/results.py)&#91;Any, [TeamsDelete271736CaErrorBody](act/errors/teams_delete271736_ca_error.py)&#93;</code>
+**Returns**: <code>[ApiResult](act/core/results.py)&#91;dict&#91;str, Any&#93;, [TeamsDelete271736CaErrorBody](act/errors/teams_delete271736_ca_error.py)&#93;</code>
 
-**On `Success`**: `payload` is <code>Any</code> -- NoContent indicates that the request has been successfully processed and that the response is intentionally blank.
+**On `Success`**: `payload` is <code>dict&#91;str, Any&#93;</code> -- NoContent indicates that the request has been successfully processed and that the response is intentionally blank.
 
 **On `Failure`**: `error` is <code>[TeamsDelete271736CaErrorBody](act/errors/teams_delete271736_ca_error.py)</code>
 
@@ -35256,7 +35258,7 @@ Mapped in first-match order -- an earlier row wins over a later range that also 
 > Source: [Users](act/apis/users.py)
 
 <details>
-<summary><code>def users_delete_analytic_configuration_view_definitions_bde9_ad07(id_: str, *, request_options: RequestOptionsOrDict | None = None) -> ApiResult[Any, UsersDeleteAnalyticConfigurationViewDefinitionsBde9Ad07ErrorBody]</code></summary>
+<summary><code>def users_delete_analytic_configuration_view_definitions_bde9_ad07(id_: str, *, request_options: RequestOptionsOrDict | None = None) -> ApiResult[dict[str, Any], UsersDeleteAnalyticConfigurationViewDefinitionsBde9Ad07ErrorBody]</code></summary>
 
 <dl>
 <dd>
@@ -35284,7 +35286,7 @@ result = client.users.with_raw_response.users_delete_analytic_configuration_view
 )
 match result:
     case Success(payload=payload):
-        ...  # TODO: Handle 'payload' of type Any
+        ...  # TODO: Handle 'payload' of type dict[str, Any]
     case Failure(error=error):
         ...  # TODO: Handle 'error' of type UsersDeleteAnalyticConfigurationViewDefinitionsBde9Ad07ErrorBody
 ```
@@ -35297,7 +35299,7 @@ result = await async_client.users.with_raw_response.users_delete_analytic_config
 )
 match result:
     case Success(payload=payload):
-        ...  # TODO: Handle 'payload' of type Any
+        ...  # TODO: Handle 'payload' of type dict[str, Any]
     case Failure(error=error):
         ...  # TODO: Handle 'error' of type UsersDeleteAnalyticConfigurationViewDefinitionsBde9Ad07ErrorBody
 ```
@@ -35323,9 +35325,9 @@ match result:
 <dl>
 <dd>
 
-**Returns**: <code>[ApiResult](act/core/results.py)&#91;Any, [UsersDeleteAnalyticConfigurationViewDefinitionsBde9Ad07ErrorBody](act/errors/users_delete_analytic_configuration_view_definitions_bde9_ad07_error.py)&#93;</code>
+**Returns**: <code>[ApiResult](act/core/results.py)&#91;dict&#91;str, Any&#93;, [UsersDeleteAnalyticConfigurationViewDefinitionsBde9Ad07ErrorBody](act/errors/users_delete_analytic_configuration_view_definitions_bde9_ad07_error.py)&#93;</code>
 
-**On `Success`**: `payload` is <code>Any</code> -- OK
+**On `Success`**: `payload` is <code>dict&#91;str, Any&#93;</code> -- OK
 
 **On `Failure`**: `error` is <code>[UsersDeleteAnalyticConfigurationViewDefinitionsBde9Ad07ErrorBody](act/errors/users_delete_analytic_configuration_view_definitions_bde9_ad07_error.py)</code>
 
@@ -35345,7 +35347,7 @@ Mapped in first-match order -- an earlier row wins over a later range that also 
 </details>
 
 <details>
-<summary><code>def users_delete_and_contact_6643_f4_aa(id_: str, *, request_options: RequestOptionsOrDict | None = None) -> ApiResult[Any, UsersDeleteAndContact6643F4AaErrorBody]</code></summary>
+<summary><code>def users_delete_and_contact_6643_f4_aa(id_: str, *, request_options: RequestOptionsOrDict | None = None) -> ApiResult[dict[str, Any], UsersDeleteAndContact6643F4AaErrorBody]</code></summary>
 
 <dl>
 <dd>
@@ -35371,7 +35373,7 @@ Send a `DELETE` request.
 result = client.users.with_raw_response.users_delete_and_contact_6643_f4_aa("some example string")
 match result:
     case Success(payload=payload):
-        ...  # TODO: Handle 'payload' of type Any
+        ...  # TODO: Handle 'payload' of type dict[str, Any]
     case Failure(error=error):
         ...  # TODO: Handle 'error' of type UsersDeleteAndContact6643F4AaErrorBody
 ```
@@ -35382,7 +35384,7 @@ match result:
 result = await async_client.users.with_raw_response.users_delete_and_contact_6643_f4_aa("some example string")
 match result:
     case Success(payload=payload):
-        ...  # TODO: Handle 'payload' of type Any
+        ...  # TODO: Handle 'payload' of type dict[str, Any]
     case Failure(error=error):
         ...  # TODO: Handle 'error' of type UsersDeleteAndContact6643F4AaErrorBody
 ```
@@ -35408,9 +35410,9 @@ match result:
 <dl>
 <dd>
 
-**Returns**: <code>[ApiResult](act/core/results.py)&#91;Any, [UsersDeleteAndContact6643F4AaErrorBody](act/errors/users_delete_and_contact6643_f4_aa_error.py)&#93;</code>
+**Returns**: <code>[ApiResult](act/core/results.py)&#91;dict&#91;str, Any&#93;, [UsersDeleteAndContact6643F4AaErrorBody](act/errors/users_delete_and_contact6643_f4_aa_error.py)&#93;</code>
 
-**On `Success`**: `payload` is <code>Any</code> -- NoContent indicates that the request has been successfully processed and that the response is intentionally blank.
+**On `Success`**: `payload` is <code>dict&#91;str, Any&#93;</code> -- NoContent indicates that the request has been successfully processed and that the response is intentionally blank.
 
 **On `Failure`**: `error` is <code>[UsersDeleteAndContact6643F4AaErrorBody](act/errors/users_delete_and_contact6643_f4_aa_error.py)</code>
 
@@ -35430,7 +35432,7 @@ Mapped in first-match order -- an earlier row wins over a later range that also 
 </details>
 
 <details>
-<summary><code>def users_delete_3_c7_f08_ed(id_: str, *, reassign_to: str | None = None, remove_contact: bool | None = None, request_options: RequestOptionsOrDict | None = None) -> ApiResult[Any, UsersDelete3C7F08EdErrorBody]</code></summary>
+<summary><code>def users_delete_3_c7_f08_ed(id_: str, *, reassign_to: str | None = None, remove_contact: bool | None = None, request_options: RequestOptionsOrDict | None = None) -> ApiResult[dict[str, Any], UsersDelete3C7F08EdErrorBody]</code></summary>
 
 <dl>
 <dd>
@@ -35456,7 +35458,7 @@ Send a `DELETE` request.
 result = client.users.with_raw_response.users_delete_3_c7_f08_ed("some example string")
 match result:
     case Success(payload=payload):
-        ...  # TODO: Handle 'payload' of type Any
+        ...  # TODO: Handle 'payload' of type dict[str, Any]
     case Failure(error=error):
         ...  # TODO: Handle 'error' of type UsersDelete3C7F08EdErrorBody
 ```
@@ -35467,7 +35469,7 @@ match result:
 result = await async_client.users.with_raw_response.users_delete_3_c7_f08_ed("some example string")
 match result:
     case Success(payload=payload):
-        ...  # TODO: Handle 'payload' of type Any
+        ...  # TODO: Handle 'payload' of type dict[str, Any]
     case Failure(error=error):
         ...  # TODO: Handle 'error' of type UsersDelete3C7F08EdErrorBody
 ```
@@ -35495,9 +35497,9 @@ match result:
 <dl>
 <dd>
 
-**Returns**: <code>[ApiResult](act/core/results.py)&#91;Any, [UsersDelete3C7F08EdErrorBody](act/errors/users_delete3_c7_f08_ed_error.py)&#93;</code>
+**Returns**: <code>[ApiResult](act/core/results.py)&#91;dict&#91;str, Any&#93;, [UsersDelete3C7F08EdErrorBody](act/errors/users_delete3_c7_f08_ed_error.py)&#93;</code>
 
-**On `Success`**: `payload` is <code>Any</code> -- NoContent indicates that the request has been successfully processed and that the response is intentionally blank.
+**On `Success`**: `payload` is <code>dict&#91;str, Any&#93;</code> -- NoContent indicates that the request has been successfully processed and that the response is intentionally blank.
 
 **On `Failure`**: `error` is <code>[UsersDelete3C7F08EdErrorBody](act/errors/users_delete3_c7_f08_ed_error.py)</code>
 
@@ -36556,7 +36558,7 @@ Mapped in first-match order -- an earlier row wins over a later range that also 
 </details>
 
 <details>
-<summary><code>def users_put_analytic_configuration_view_definitions_676_a59_fa(id_: str, *, user_id: str | None = None, definition: str | None = None, request_options: RequestOptionsOrDict | None = None) -> ApiResult[Any, UsersPutAnalyticConfigurationViewDefinitions676A59FaErrorBody]</code></summary>
+<summary><code>def users_put_analytic_configuration_view_definitions_676_a59_fa(id_: str, *, user_id: str | None = None, definition: str | None = None, request_options: RequestOptionsOrDict | None = None) -> ApiResult[dict[str, Any], UsersPutAnalyticConfigurationViewDefinitions676A59FaErrorBody]</code></summary>
 
 <dl>
 <dd>
@@ -36584,7 +36586,7 @@ result = client.users.with_raw_response.users_put_analytic_configuration_view_de
 )
 match result:
     case Success(payload=payload):
-        ...  # TODO: Handle 'payload' of type Any
+        ...  # TODO: Handle 'payload' of type dict[str, Any]
     case Failure(error=error):
         ...  # TODO: Handle 'error' of type UsersPutAnalyticConfigurationViewDefinitions676A59FaErrorBody
 ```
@@ -36597,7 +36599,7 @@ result = await async_client.users.with_raw_response.users_put_analytic_configura
 )
 match result:
     case Success(payload=payload):
-        ...  # TODO: Handle 'payload' of type Any
+        ...  # TODO: Handle 'payload' of type dict[str, Any]
     case Failure(error=error):
         ...  # TODO: Handle 'error' of type UsersPutAnalyticConfigurationViewDefinitions676A59FaErrorBody
 ```
@@ -36625,9 +36627,9 @@ match result:
 <dl>
 <dd>
 
-**Returns**: <code>[ApiResult](act/core/results.py)&#91;Any, [UsersPutAnalyticConfigurationViewDefinitions676A59FaErrorBody](act/errors/users_put_analytic_configuration_view_definitions676_a59_fa_error.py)&#93;</code>
+**Returns**: <code>[ApiResult](act/core/results.py)&#91;dict&#91;str, Any&#93;, [UsersPutAnalyticConfigurationViewDefinitions676A59FaErrorBody](act/errors/users_put_analytic_configuration_view_definitions676_a59_fa_error.py)&#93;</code>
 
-**On `Success`**: `payload` is <code>Any</code> -- OK
+**On `Success`**: `payload` is <code>dict&#91;str, Any&#93;</code> -- OK
 
 **On `Failure`**: `error` is <code>[UsersPutAnalyticConfigurationViewDefinitions676A59FaErrorBody](act/errors/users_put_analytic_configuration_view_definitions676_a59_fa_error.py)</code>
 
@@ -36647,7 +36649,7 @@ Mapped in first-match order -- an earlier row wins over a later range that also 
 </details>
 
 <details>
-<summary><code>def users_put_opportunity_pipeline_view_settings_cb26_e079(user_id_template: str, *, user_id: str | None = None, settings_definition: str | None = None, request_options: RequestOptionsOrDict | None = None) -> ApiResult[Any, UsersPutOpportunityPipelineViewSettingsCb26E079ErrorBody]</code></summary>
+<summary><code>def users_put_opportunity_pipeline_view_settings_cb26_e079(user_id_template: str, *, user_id: str | None = None, settings_definition: str | None = None, request_options: RequestOptionsOrDict | None = None) -> ApiResult[dict[str, Any], UsersPutOpportunityPipelineViewSettingsCb26E079ErrorBody]</code></summary>
 
 <dl>
 <dd>
@@ -36673,7 +36675,7 @@ Send a `PUT` request.
 result = client.users.with_raw_response.users_put_opportunity_pipeline_view_settings_cb26_e079("some example string")
 match result:
     case Success(payload=payload):
-        ...  # TODO: Handle 'payload' of type Any
+        ...  # TODO: Handle 'payload' of type dict[str, Any]
     case Failure(error=error):
         ...  # TODO: Handle 'error' of type UsersPutOpportunityPipelineViewSettingsCb26E079ErrorBody
 ```
@@ -36686,7 +36688,7 @@ result = await async_client.users.with_raw_response.users_put_opportunity_pipeli
 )
 match result:
     case Success(payload=payload):
-        ...  # TODO: Handle 'payload' of type Any
+        ...  # TODO: Handle 'payload' of type dict[str, Any]
     case Failure(error=error):
         ...  # TODO: Handle 'error' of type UsersPutOpportunityPipelineViewSettingsCb26E079ErrorBody
 ```
@@ -36714,9 +36716,9 @@ match result:
 <dl>
 <dd>
 
-**Returns**: <code>[ApiResult](act/core/results.py)&#91;Any, [UsersPutOpportunityPipelineViewSettingsCb26E079ErrorBody](act/errors/users_put_opportunity_pipeline_view_settings_cb26_e079_error.py)&#93;</code>
+**Returns**: <code>[ApiResult](act/core/results.py)&#91;dict&#91;str, Any&#93;, [UsersPutOpportunityPipelineViewSettingsCb26E079ErrorBody](act/errors/users_put_opportunity_pipeline_view_settings_cb26_e079_error.py)&#93;</code>
 
-**On `Success`**: `payload` is <code>Any</code> -- OK
+**On `Success`**: `payload` is <code>dict&#91;str, Any&#93;</code> -- OK
 
 **On `Failure`**: `error` is <code>[UsersPutOpportunityPipelineViewSettingsCb26E079ErrorBody](act/errors/users_put_opportunity_pipeline_view_settings_cb26_e079_error.py)</code>
 
@@ -36740,7 +36742,7 @@ Mapped in first-match order -- an earlier row wins over a later range that also 
 > Source: [WebhooksApi](act/apis/webhooks_api.py)
 
 <details>
-<summary><code>def webhooks_continue_511537_a0(id_: str, *, request_options: RequestOptionsOrDict | None = None) -> ApiResult[Any, WebhooksContinue511537A0ErrorBody]</code></summary>
+<summary><code>def webhooks_continue_511537_a0(id_: str, *, request_options: RequestOptionsOrDict | None = None) -> ApiResult[dict[str, Any], WebhooksContinue511537A0ErrorBody]</code></summary>
 
 <dl>
 <dd>
@@ -36766,7 +36768,7 @@ Send a `PUT` request.
 result = client.webhooks_api.with_raw_response.webhooks_continue_511537_a0("some example string")
 match result:
     case Success(payload=payload):
-        ...  # TODO: Handle 'payload' of type Any
+        ...  # TODO: Handle 'payload' of type dict[str, Any]
     case Failure(error=error):
         ...  # TODO: Handle 'error' of type WebhooksContinue511537A0ErrorBody
 ```
@@ -36777,7 +36779,7 @@ match result:
 result = await async_client.webhooks_api.with_raw_response.webhooks_continue_511537_a0("some example string")
 match result:
     case Success(payload=payload):
-        ...  # TODO: Handle 'payload' of type Any
+        ...  # TODO: Handle 'payload' of type dict[str, Any]
     case Failure(error=error):
         ...  # TODO: Handle 'error' of type WebhooksContinue511537A0ErrorBody
 ```
@@ -36803,9 +36805,9 @@ match result:
 <dl>
 <dd>
 
-**Returns**: <code>[ApiResult](act/core/results.py)&#91;Any, [WebhooksContinue511537A0ErrorBody](act/errors/webhooks_continue511537_a0_error.py)&#93;</code>
+**Returns**: <code>[ApiResult](act/core/results.py)&#91;dict&#91;str, Any&#93;, [WebhooksContinue511537A0ErrorBody](act/errors/webhooks_continue511537_a0_error.py)&#93;</code>
 
-**On `Success`**: `payload` is <code>Any</code> -- NoContent indicates that the request has been successfully processed and that the response is intentionally blank.
+**On `Success`**: `payload` is <code>dict&#91;str, Any&#93;</code> -- NoContent indicates that the request has been successfully processed and that the response is intentionally blank.
 
 **On `Failure`**: `error` is <code>[WebhooksContinue511537A0ErrorBody](act/errors/webhooks_continue511537_a0_error.py)</code>
 
@@ -36825,7 +36827,7 @@ Mapped in first-match order -- an earlier row wins over a later range that also 
 </details>
 
 <details>
-<summary><code>def webhooks_delete_649_f8293(id_: str, *, request_options: RequestOptionsOrDict | None = None) -> ApiResult[Any, WebhooksDelete649F8293ErrorBody]</code></summary>
+<summary><code>def webhooks_delete_649_f8293(id_: str, *, request_options: RequestOptionsOrDict | None = None) -> ApiResult[dict[str, Any], WebhooksDelete649F8293ErrorBody]</code></summary>
 
 <dl>
 <dd>
@@ -36851,7 +36853,7 @@ Send a `DELETE` request.
 result = client.webhooks_api.with_raw_response.webhooks_delete_649_f8293("some example string")
 match result:
     case Success(payload=payload):
-        ...  # TODO: Handle 'payload' of type Any
+        ...  # TODO: Handle 'payload' of type dict[str, Any]
     case Failure(error=error):
         ...  # TODO: Handle 'error' of type WebhooksDelete649F8293ErrorBody
 ```
@@ -36862,7 +36864,7 @@ match result:
 result = await async_client.webhooks_api.with_raw_response.webhooks_delete_649_f8293("some example string")
 match result:
     case Success(payload=payload):
-        ...  # TODO: Handle 'payload' of type Any
+        ...  # TODO: Handle 'payload' of type dict[str, Any]
     case Failure(error=error):
         ...  # TODO: Handle 'error' of type WebhooksDelete649F8293ErrorBody
 ```
@@ -36888,9 +36890,9 @@ match result:
 <dl>
 <dd>
 
-**Returns**: <code>[ApiResult](act/core/results.py)&#91;Any, [WebhooksDelete649F8293ErrorBody](act/errors/webhooks_delete649_f8293_error.py)&#93;</code>
+**Returns**: <code>[ApiResult](act/core/results.py)&#91;dict&#91;str, Any&#93;, [WebhooksDelete649F8293ErrorBody](act/errors/webhooks_delete649_f8293_error.py)&#93;</code>
 
-**On `Success`**: `payload` is <code>Any</code> -- NoContent indicates that the request has been successfully processed and that the response is intentionally blank.
+**On `Success`**: `payload` is <code>dict&#91;str, Any&#93;</code> -- NoContent indicates that the request has been successfully processed and that the response is intentionally blank.
 
 **On `Failure`**: `error` is <code>[WebhooksDelete649F8293ErrorBody](act/errors/webhooks_delete649_f8293_error.py)</code>
 
@@ -37444,7 +37446,7 @@ Mapped in first-match order -- an earlier row wins over a later range that also 
 </details>
 
 <details>
-<summary><code>def webhooks_suspend_a12_b132_d(id_: str, *, request_options: RequestOptionsOrDict | None = None) -> ApiResult[Any, WebhooksSuspendA12B132DErrorBody]</code></summary>
+<summary><code>def webhooks_suspend_a12_b132_d(id_: str, *, request_options: RequestOptionsOrDict | None = None) -> ApiResult[dict[str, Any], WebhooksSuspendA12B132DErrorBody]</code></summary>
 
 <dl>
 <dd>
@@ -37470,7 +37472,7 @@ Send a `PUT` request.
 result = client.webhooks_api.with_raw_response.webhooks_suspend_a12_b132_d("some example string")
 match result:
     case Success(payload=payload):
-        ...  # TODO: Handle 'payload' of type Any
+        ...  # TODO: Handle 'payload' of type dict[str, Any]
     case Failure(error=error):
         ...  # TODO: Handle 'error' of type WebhooksSuspendA12B132DErrorBody
 ```
@@ -37481,7 +37483,7 @@ match result:
 result = await async_client.webhooks_api.with_raw_response.webhooks_suspend_a12_b132_d("some example string")
 match result:
     case Success(payload=payload):
-        ...  # TODO: Handle 'payload' of type Any
+        ...  # TODO: Handle 'payload' of type dict[str, Any]
     case Failure(error=error):
         ...  # TODO: Handle 'error' of type WebhooksSuspendA12B132DErrorBody
 ```
@@ -37507,9 +37509,9 @@ match result:
 <dl>
 <dd>
 
-**Returns**: <code>[ApiResult](act/core/results.py)&#91;Any, [WebhooksSuspendA12B132DErrorBody](act/errors/webhooks_suspend_a12_b132_d_error.py)&#93;</code>
+**Returns**: <code>[ApiResult](act/core/results.py)&#91;dict&#91;str, Any&#93;, [WebhooksSuspendA12B132DErrorBody](act/errors/webhooks_suspend_a12_b132_d_error.py)&#93;</code>
 
-**On `Success`**: `payload` is <code>Any</code> -- NoContent indicates that the request has been successfully processed and that the response is intentionally blank.
+**On `Success`**: `payload` is <code>dict&#91;str, Any&#93;</code> -- NoContent indicates that the request has been successfully processed and that the response is intentionally blank.
 
 **On `Failure`**: `error` is <code>[WebhooksSuspendA12B132DErrorBody](act/errors/webhooks_suspend_a12_b132_d_error.py)</code>
 

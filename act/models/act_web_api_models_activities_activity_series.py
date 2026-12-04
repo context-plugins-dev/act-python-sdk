@@ -8,13 +8,13 @@ from .act_web_api_models_activities_embeded_activity_contact import (
     ActWebApiModelsActivitiesEmbededActivityContact,
     ActWebApiModelsActivitiesEmbededActivityContactDict,
 )
-from .act_web_api_models_activities_recur_spec2 import (
-    ActWebApiModelsActivitiesRecurSpec2,
-    ActWebApiModelsActivitiesRecurSpec2Dict,
+from .act_web_api_models_activities_recur_spec_variant_vdwzqe import (
+    ActWebApiModelsActivitiesRecurSpecVariantVdwzqe,
+    ActWebApiModelsActivitiesRecurSpecVariantVdwzqeDict,
 )
-from .act_web_api_models_attachments_attachment2 import (
-    ActWebApiModelsAttachmentsAttachment2,
-    ActWebApiModelsAttachmentsAttachment2Dict,
+from .act_web_api_models_attachments_attachment_variant_evjgva import (
+    ActWebApiModelsAttachmentsAttachmentVariantEvjgva,
+    ActWebApiModelsAttachmentsAttachmentVariantEvjgvaDict,
 )
 from .act_web_api_models_companies_embedded_company import (
     ActWebApiModelsCompaniesEmbeddedCompany,
@@ -90,7 +90,7 @@ class ActWebApiModelsActivitiesActivitySeries(SdkBaseModel):
     activity_type_name: Optional[str] = Field(default=UNSET, alias="activityTypeName")
     """Displays the type of the activity."""
 
-    attachment: Optional[ActWebApiModelsAttachmentsAttachment2] = UNSET
+    attachment: Optional[ActWebApiModelsAttachmentsAttachmentVariantEvjgva] = UNSET
     """Gets the attachment referenced by this note."""
 
     banner_color: Optional[str] = Field(default=UNSET, alias="bannerColor")
@@ -102,7 +102,7 @@ class ActWebApiModelsActivitiesActivitySeries(SdkBaseModel):
     subject: Optional[str] = UNSET
     """A description of the action to be completed."""
 
-    recur_spec: Optional[ActWebApiModelsActivitiesRecurSpec2] = Field(default=UNSET, alias="recurSpec")
+    recur_spec: Optional[ActWebApiModelsActivitiesRecurSpecVariantVdwzqe] = Field(default=UNSET, alias="recurSpec")
     """The recurrence pattern for the activity."""
 
     created: Optional[RFC3339DateTime] = UNSET
@@ -174,11 +174,11 @@ class ActWebApiModelsActivitiesActivitySeriesDict(TypedDict):
     activity_priority_name: NotRequired[str]
     activity_type_id: NotRequired[int]
     activity_type_name: NotRequired[str]
-    attachment: NotRequired[ActWebApiModelsAttachmentsAttachment2Dict]
+    attachment: NotRequired[ActWebApiModelsAttachmentsAttachmentVariantEvjgvaDict]
     banner_color: NotRequired[str]
     details: NotRequired[str]
     subject: NotRequired[str]
-    recur_spec: NotRequired[ActWebApiModelsActivitiesRecurSpec2Dict]
+    recur_spec: NotRequired[ActWebApiModelsActivitiesRecurSpecVariantVdwzqeDict]
     created: NotRequired[RFC3339DateTime]
     edited: NotRequired[RFC3339DateTime]
     scheduled_by_id: NotRequired[str]

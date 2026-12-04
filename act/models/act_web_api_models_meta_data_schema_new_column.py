@@ -4,22 +4,22 @@ from pydantic import Field
 from typing_extensions import NotRequired, TypedDict
 
 from ..core import UNSET, Optional, SdkBaseModel
-from .act_web_api_models_meta_data_schema_assign_picklist1 import (
-    ActWebApiModelsMetaDataSchemaAssignPicklist1,
-    ActWebApiModelsMetaDataSchemaAssignPicklist1Dict,
+from .act_web_api_models_meta_data_schema_assign_picklist_variant_atrbdf import (
+    ActWebApiModelsMetaDataSchemaAssignPicklistVariantAtrbdf,
+    ActWebApiModelsMetaDataSchemaAssignPicklistVariantAtrbdfDict,
 )
-from .act_web_api_models_meta_data_schema_field_behavior2 import (
-    ActWebApiModelsMetaDataSchemaFieldBehavior2,
-    ActWebApiModelsMetaDataSchemaFieldBehavior2Dict,
+from .act_web_api_models_meta_data_schema_field_behavior_variant_qglvkw import (
+    ActWebApiModelsMetaDataSchemaFieldBehaviorVariantQglvkw,
+    ActWebApiModelsMetaDataSchemaFieldBehaviorVariantQglvkwDict,
 )
-from .enums.type1_act_web_api_metadata_info_api import Type1ActWebApiMetadataInfoApiOrStr
+from .enums.type_yes_no import TypeYesNoOrStr
 
 
 class ActWebApiModelsMetaDataSchemaNewColumn(SdkBaseModel):
     name: str
     """The database column alias or display name."""
 
-    type_: Type1ActWebApiMetadataInfoApiOrStr = Field(alias="type")
+    type_: TypeYesNoOrStr = Field(alias="type")
     """The Act! field data type."""
 
     length: Optional[int] = UNSET
@@ -55,16 +55,16 @@ class ActWebApiModelsMetaDataSchemaNewColumn(SdkBaseModel):
     leave_event: Optional[str] = Field(default=UNSET, alias="leaveEvent")
     """Sets up a change event trigger."""
 
-    picklist: Optional[ActWebApiModelsMetaDataSchemaAssignPicklist1] = UNSET
+    picklist: Optional[ActWebApiModelsMetaDataSchemaAssignPicklistVariantAtrbdf] = UNSET
     """Provides a drop-down list of the items avaiable for this column"""
 
-    calculated: Optional[ActWebApiModelsMetaDataSchemaFieldBehavior2] = UNSET
+    calculated: Optional[ActWebApiModelsMetaDataSchemaFieldBehaviorVariantQglvkw] = UNSET
     """Calculated Field"""
 
 
 class ActWebApiModelsMetaDataSchemaNewColumnDict(TypedDict):
     name: str
-    type_: Type1ActWebApiMetadataInfoApiOrStr
+    type_: TypeYesNoOrStr
     length: NotRequired[int]
     precision: NotRequired[int]
     scale: NotRequired[int]
@@ -76,5 +76,5 @@ class ActWebApiModelsMetaDataSchemaNewColumnDict(TypedDict):
     change_event: NotRequired[str]
     enter_event: NotRequired[str]
     leave_event: NotRequired[str]
-    picklist: NotRequired[ActWebApiModelsMetaDataSchemaAssignPicklist1Dict]
-    calculated: NotRequired[ActWebApiModelsMetaDataSchemaFieldBehavior2Dict]
+    picklist: NotRequired[ActWebApiModelsMetaDataSchemaAssignPicklistVariantAtrbdfDict]
+    calculated: NotRequired[ActWebApiModelsMetaDataSchemaFieldBehaviorVariantQglvkwDict]

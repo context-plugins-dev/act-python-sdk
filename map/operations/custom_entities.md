@@ -12,8 +12,8 @@ Each `###` block is one operation and assumes `sdk-map.md` is loaded: blocks omi
 - **Signature**: `def custom_entities_delete_b426_ab4_b(entity_name: str, id_: str, *, request_options: RequestOptionsOrDict | None = None)`
   - required, positional: `entity_name`, `id_`
 - **Params**: `entity_name` — path `entityName` · `id_` — path `id`
-- **Returns (parsed)**: `Any`
-- **Returns (raw)**: `ApiResult[Any, CustomEntitiesDeleteB426Ab4BErrorBody]`
+- **Returns (parsed)**: `dict[str, Any]`
+- **Returns (raw)**: `ApiResult[dict[str, Any], CustomEntitiesDeleteB426Ab4BErrorBody]`
 - **Error**: `CustomEntitiesDeleteB426Ab4BErrorBody` — **Case A (typed)**
 - **Error arms**: `RawError` [400, 401, 404, 500, anything unmapped]
 
@@ -56,7 +56,7 @@ Each `###` block is one operation and assumes `sdk-map.md` is loaded: blocks omi
 ### client.custom_entities.custom_entities_post_4_be499_f1
 
 - **Route**: `POST /api/custom/entities/{entityName}`
-- **Signature**: `def custom_entities_post_4_be499_f1(entity_name: str, body: dict[str, Any], *, request_options: RequestOptionsOrDict | None = None)`
+- **Signature**: `def custom_entities_post_4_be499_f1(entity_name: str, body: dict[str, dict[str, Any]], *, request_options: RequestOptionsOrDict | None = None)`
   - required, positional: `entity_name`, `body`
 - **Params**: `entity_name` — path `entityName` · `body` — JSON body
 - **Returns (parsed)**: `ActWebApiModelsCustomEntity`
@@ -72,7 +72,7 @@ Each `###` block is one operation and assumes `sdk-map.md` is loaded: blocks omi
 ### client.custom_entities.custom_entities_put_e2_ee1_d22
 
 - **Route**: `PUT /api/custom/entities/{entityName}/{id}`
-- **Signature**: `def custom_entities_put_e2_ee1_d22(entity_name: str, id_: str, body: dict[str, Any], *, request_options: RequestOptionsOrDict | None = None)`
+- **Signature**: `def custom_entities_put_e2_ee1_d22(entity_name: str, id_: str, body: dict[str, dict[str, Any]], *, request_options: RequestOptionsOrDict | None = None)`
   - required, positional: `entity_name`, `id_`, `body`
 - **Params**: `entity_name` — path `entityName` · `id_` — path `id` · `body` — JSON body
 - **Returns (parsed)**: `ActWebApiModelsCustomEntity`

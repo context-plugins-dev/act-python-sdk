@@ -90,7 +90,7 @@ class SupplementalFiles:
 
     def supplemental_files_delete_by_activity_6_e842025(
         self, id_: str, *, request_options: RequestOptionsOrDict | None = None
-    ) -> Any:
+    ) -> dict[str, Any]:
         """Send a ``DELETE`` request.
 
         Args:
@@ -117,7 +117,7 @@ class SupplementalFiles:
 
     def supplemental_files_delete_by_document_d3_d6_ec90(
         self, id_: str, *, request_options: RequestOptionsOrDict | None = None
-    ) -> Any:
+    ) -> dict[str, Any]:
         """Send a ``DELETE`` request.
 
         Args:
@@ -144,7 +144,7 @@ class SupplementalFiles:
 
     def supplemental_files_delete_by_history_a660565_d(
         self, id_: str, *, request_options: RequestOptionsOrDict | None = None
-    ) -> Any:
+    ) -> dict[str, Any]:
         """Send a ``DELETE`` request.
 
         Args:
@@ -168,7 +168,7 @@ class SupplementalFiles:
 
     def supplemental_files_delete_by_note_6_c96060_f(
         self, id_: str, *, request_options: RequestOptionsOrDict | None = None
-    ) -> Any:
+    ) -> dict[str, Any]:
         """Send a ``DELETE`` request.
 
         Args:
@@ -193,7 +193,7 @@ class SupplementalFiles:
 
     def supplemental_files_get_by_activity_cf24_b225(
         self, id_: str, *, request_options: RequestOptionsOrDict | None = None
-    ) -> Any:
+    ) -> dict[str, Any]:
         """Send a ``GET`` request.
 
         Args:
@@ -216,7 +216,7 @@ class SupplementalFiles:
 
     def supplemental_files_get_by_document_969374_c4(
         self, id_: str, *, request_options: RequestOptionsOrDict | None = None
-    ) -> Any:
+    ) -> dict[str, Any]:
         """Send a ``GET`` request.
 
         Args:
@@ -239,7 +239,7 @@ class SupplementalFiles:
 
     def supplemental_files_get_by_history_c6_fd6_d97(
         self, id_: str, *, request_options: RequestOptionsOrDict | None = None
-    ) -> Any:
+    ) -> dict[str, Any]:
         """Send a ``GET`` request.
 
         Args:
@@ -262,7 +262,7 @@ class SupplementalFiles:
 
     def supplemental_files_get_by_note_e6495_e1_b(
         self, id_: str, *, request_options: RequestOptionsOrDict | None = None
-    ) -> Any:
+    ) -> dict[str, Any]:
         """Send a ``GET`` request.
 
         Args:
@@ -285,7 +285,7 @@ class SupplementalFiles:
 
     def supplemental_files_get_layout_definition_b202_bfc9(
         self, filename: str, *, request_options: RequestOptionsOrDict | None = None
-    ) -> Any:
+    ) -> dict[str, Any]:
         """Send a ``GET`` request.
 
         Args:
@@ -332,7 +332,7 @@ class SupplementalFiles:
 
     def supplemental_files_get_upload_status_a24_af9_d4(
         self, id_: str, *, request_options: RequestOptionsOrDict | None = None
-    ) -> Any:
+    ) -> dict[str, Any]:
         """Send a ``GET`` request.
 
         Args:
@@ -507,7 +507,7 @@ class AsyncSupplementalFiles:
 
     async def supplemental_files_delete_by_activity_6_e842025(
         self, id_: str, *, request_options: AsyncRequestOptionsOrDict | None = None
-    ) -> Any:
+    ) -> dict[str, Any]:
         """Send a ``DELETE`` request.
 
         Args:
@@ -534,7 +534,7 @@ class AsyncSupplementalFiles:
 
     async def supplemental_files_delete_by_document_d3_d6_ec90(
         self, id_: str, *, request_options: AsyncRequestOptionsOrDict | None = None
-    ) -> Any:
+    ) -> dict[str, Any]:
         """Send a ``DELETE`` request.
 
         Args:
@@ -561,7 +561,7 @@ class AsyncSupplementalFiles:
 
     async def supplemental_files_delete_by_history_a660565_d(
         self, id_: str, *, request_options: AsyncRequestOptionsOrDict | None = None
-    ) -> Any:
+    ) -> dict[str, Any]:
         """Send a ``DELETE`` request.
 
         Args:
@@ -587,7 +587,7 @@ class AsyncSupplementalFiles:
 
     async def supplemental_files_delete_by_note_6_c96060_f(
         self, id_: str, *, request_options: AsyncRequestOptionsOrDict | None = None
-    ) -> Any:
+    ) -> dict[str, Any]:
         """Send a ``DELETE`` request.
 
         Args:
@@ -614,7 +614,7 @@ class AsyncSupplementalFiles:
 
     async def supplemental_files_get_by_activity_cf24_b225(
         self, id_: str, *, request_options: AsyncRequestOptionsOrDict | None = None
-    ) -> Any:
+    ) -> dict[str, Any]:
         """Send a ``GET`` request.
 
         Args:
@@ -639,7 +639,7 @@ class AsyncSupplementalFiles:
 
     async def supplemental_files_get_by_document_969374_c4(
         self, id_: str, *, request_options: AsyncRequestOptionsOrDict | None = None
-    ) -> Any:
+    ) -> dict[str, Any]:
         """Send a ``GET`` request.
 
         Args:
@@ -664,7 +664,7 @@ class AsyncSupplementalFiles:
 
     async def supplemental_files_get_by_history_c6_fd6_d97(
         self, id_: str, *, request_options: AsyncRequestOptionsOrDict | None = None
-    ) -> Any:
+    ) -> dict[str, Any]:
         """Send a ``GET`` request.
 
         Args:
@@ -689,7 +689,7 @@ class AsyncSupplementalFiles:
 
     async def supplemental_files_get_by_note_e6495_e1_b(
         self, id_: str, *, request_options: AsyncRequestOptionsOrDict | None = None
-    ) -> Any:
+    ) -> dict[str, Any]:
         """Send a ``GET`` request.
 
         Args:
@@ -714,7 +714,7 @@ class AsyncSupplementalFiles:
 
     async def supplemental_files_get_layout_definition_b202_bfc9(
         self, filename: str, *, request_options: AsyncRequestOptionsOrDict | None = None
-    ) -> Any:
+    ) -> dict[str, Any]:
         """Send a ``GET`` request.
 
         Args:
@@ -761,7 +761,7 @@ class AsyncSupplementalFiles:
 
     async def supplemental_files_get_upload_status_a24_af9_d4(
         self, id_: str, *, request_options: AsyncRequestOptionsOrDict | None = None
-    ) -> Any:
+    ) -> dict[str, Any]:
         """Send a ``GET`` request.
 
         Args:
@@ -933,7 +933,7 @@ class AsyncSupplementalFiles:
 class SupplementalFilesWithRawResponse(BaseRawResponse[RawClient, Server]):
     def supplemental_files_delete_by_activity_6_e842025(
         self, id_: str, *, request_options: RequestOptionsOrDict | None = None
-    ) -> ApiResult[Any, SupplementalFilesDeleteByActivity6E842025ErrorBody]:
+    ) -> ApiResult[dict[str, Any], SupplementalFilesDeleteByActivity6E842025ErrorBody]:
         """Send a ``DELETE`` request.
 
         Args:
@@ -948,14 +948,14 @@ class SupplementalFilesWithRawResponse(BaseRawResponse[RawClient, Server]):
             url_template=self._server.default("/api/attachments/activities/{id}"),
             path_params=[param[str]("id", id_)],
             headers=[param[UUID]("Idempotency-Key", uuid4())],
-            decoder=json_decoder[Any],
+            decoder=json_decoder[dict[str, Any]],
             error_mapper=supplemental_files_delete_by_activity6_e842025_error_mapper,
             request_options=request_options,
         )
 
     def supplemental_files_delete_by_document_d3_d6_ec90(
         self, id_: str, *, request_options: RequestOptionsOrDict | None = None
-    ) -> ApiResult[Any, SupplementalFilesDeleteByDocumentD3D6Ec90ErrorBody]:
+    ) -> ApiResult[dict[str, Any], SupplementalFilesDeleteByDocumentD3D6Ec90ErrorBody]:
         """Send a ``DELETE`` request.
 
         Args:
@@ -970,14 +970,14 @@ class SupplementalFilesWithRawResponse(BaseRawResponse[RawClient, Server]):
             url_template=self._server.default("/api/attachments/documents/{id}"),
             path_params=[param[str]("id", id_)],
             headers=[param[UUID]("Idempotency-Key", uuid4())],
-            decoder=json_decoder[Any],
+            decoder=json_decoder[dict[str, Any]],
             error_mapper=supplemental_files_delete_by_document_d3_d6_ec90_error_mapper,
             request_options=request_options,
         )
 
     def supplemental_files_delete_by_history_a660565_d(
         self, id_: str, *, request_options: RequestOptionsOrDict | None = None
-    ) -> ApiResult[Any, SupplementalFilesDeleteByHistoryA660565DErrorBody]:
+    ) -> ApiResult[dict[str, Any], SupplementalFilesDeleteByHistoryA660565DErrorBody]:
         """Send a ``DELETE`` request.
 
         Args:
@@ -992,14 +992,14 @@ class SupplementalFilesWithRawResponse(BaseRawResponse[RawClient, Server]):
             url_template=self._server.default("/api/attachments/history/{id}"),
             path_params=[param[str]("id", id_)],
             headers=[param[UUID]("Idempotency-Key", uuid4())],
-            decoder=json_decoder[Any],
+            decoder=json_decoder[dict[str, Any]],
             error_mapper=supplemental_files_delete_by_history_a660565_d_error_mapper,
             request_options=request_options,
         )
 
     def supplemental_files_delete_by_note_6_c96060_f(
         self, id_: str, *, request_options: RequestOptionsOrDict | None = None
-    ) -> ApiResult[Any, SupplementalFilesDeleteByNote6C96060FErrorBody]:
+    ) -> ApiResult[dict[str, Any], SupplementalFilesDeleteByNote6C96060FErrorBody]:
         """Send a ``DELETE`` request.
 
         Args:
@@ -1014,14 +1014,14 @@ class SupplementalFilesWithRawResponse(BaseRawResponse[RawClient, Server]):
             url_template=self._server.default("/api/attachments/notes/{id}"),
             path_params=[param[str]("id", id_)],
             headers=[param[UUID]("Idempotency-Key", uuid4())],
-            decoder=json_decoder[Any],
+            decoder=json_decoder[dict[str, Any]],
             error_mapper=supplemental_files_delete_by_note6_c96060_f_error_mapper,
             request_options=request_options,
         )
 
     def supplemental_files_get_by_activity_cf24_b225(
         self, id_: str, *, request_options: RequestOptionsOrDict | None = None
-    ) -> ApiResult[Any, SupplementalFilesGetByActivityCf24B225ErrorBody]:
+    ) -> ApiResult[dict[str, Any], SupplementalFilesGetByActivityCf24B225ErrorBody]:
         """Send a ``GET`` request.
 
         Args:
@@ -1035,14 +1035,14 @@ class SupplementalFilesWithRawResponse(BaseRawResponse[RawClient, Server]):
             http_method="GET",
             url_template=self._server.default("/api/attachments/activities/{id}"),
             path_params=[param[str]("id", id_)],
-            decoder=json_decoder[Any],
+            decoder=json_decoder[dict[str, Any]],
             error_mapper=supplemental_files_get_by_activity_cf24_b225_error_mapper,
             request_options=request_options,
         )
 
     def supplemental_files_get_by_document_969374_c4(
         self, id_: str, *, request_options: RequestOptionsOrDict | None = None
-    ) -> ApiResult[Any, SupplementalFilesGetByDocument969374C4ErrorBody]:
+    ) -> ApiResult[dict[str, Any], SupplementalFilesGetByDocument969374C4ErrorBody]:
         """Send a ``GET`` request.
 
         Args:
@@ -1056,14 +1056,14 @@ class SupplementalFilesWithRawResponse(BaseRawResponse[RawClient, Server]):
             http_method="GET",
             url_template=self._server.default("/api/attachments/documents/{id}"),
             path_params=[param[str]("id", id_)],
-            decoder=json_decoder[Any],
+            decoder=json_decoder[dict[str, Any]],
             error_mapper=supplemental_files_get_by_document969374_c4_error_mapper,
             request_options=request_options,
         )
 
     def supplemental_files_get_by_history_c6_fd6_d97(
         self, id_: str, *, request_options: RequestOptionsOrDict | None = None
-    ) -> ApiResult[Any, SupplementalFilesGetByHistoryC6Fd6D97ErrorBody]:
+    ) -> ApiResult[dict[str, Any], SupplementalFilesGetByHistoryC6Fd6D97ErrorBody]:
         """Send a ``GET`` request.
 
         Args:
@@ -1077,14 +1077,14 @@ class SupplementalFilesWithRawResponse(BaseRawResponse[RawClient, Server]):
             http_method="GET",
             url_template=self._server.default("/api/attachments/history/{id}"),
             path_params=[param[str]("id", id_)],
-            decoder=json_decoder[Any],
+            decoder=json_decoder[dict[str, Any]],
             error_mapper=supplemental_files_get_by_history_c6_fd6_d97_error_mapper,
             request_options=request_options,
         )
 
     def supplemental_files_get_by_note_e6495_e1_b(
         self, id_: str, *, request_options: RequestOptionsOrDict | None = None
-    ) -> ApiResult[Any, SupplementalFilesGetByNoteE6495E1BErrorBody]:
+    ) -> ApiResult[dict[str, Any], SupplementalFilesGetByNoteE6495E1BErrorBody]:
         """Send a ``GET`` request.
 
         Args:
@@ -1098,14 +1098,14 @@ class SupplementalFilesWithRawResponse(BaseRawResponse[RawClient, Server]):
             http_method="GET",
             url_template=self._server.default("/api/attachments/notes/{id}"),
             path_params=[param[str]("id", id_)],
-            decoder=json_decoder[Any],
+            decoder=json_decoder[dict[str, Any]],
             error_mapper=supplemental_files_get_by_note_e6495_e1_b_error_mapper,
             request_options=request_options,
         )
 
     def supplemental_files_get_layout_definition_b202_bfc9(
         self, filename: str, *, request_options: RequestOptionsOrDict | None = None
-    ) -> ApiResult[Any, SupplementalFilesGetLayoutDefinitionB202Bfc9ErrorBody]:
+    ) -> ApiResult[dict[str, Any], SupplementalFilesGetLayoutDefinitionB202Bfc9ErrorBody]:
         """Send a ``GET`` request.
 
         Args:
@@ -1119,7 +1119,7 @@ class SupplementalFilesWithRawResponse(BaseRawResponse[RawClient, Server]):
             http_method="GET",
             url_template=self._server.default("/api/layouts/{filename}"),
             path_params=[param[str]("filename", filename)],
-            decoder=json_decoder[Any],
+            decoder=json_decoder[dict[str, Any]],
             error_mapper=supplemental_files_get_layout_definition_b202_bfc9_error_mapper,
             request_options=request_options,
         )
@@ -1147,7 +1147,7 @@ class SupplementalFilesWithRawResponse(BaseRawResponse[RawClient, Server]):
 
     def supplemental_files_get_upload_status_a24_af9_d4(
         self, id_: str, *, request_options: RequestOptionsOrDict | None = None
-    ) -> ApiResult[Any, SupplementalFilesGetUploadStatusA24Af9D4ErrorBody]:
+    ) -> ApiResult[dict[str, Any], SupplementalFilesGetUploadStatusA24Af9D4ErrorBody]:
         """Send a ``GET`` request.
 
         Args:
@@ -1161,7 +1161,7 @@ class SupplementalFilesWithRawResponse(BaseRawResponse[RawClient, Server]):
             http_method="GET",
             url_template=self._server.default("/api/attachments/{id}/upload-status"),
             path_params=[param[str]("id", id_)],
-            decoder=json_decoder[Any],
+            decoder=json_decoder[dict[str, Any]],
             error_mapper=supplemental_files_get_upload_status_a24_af9_d4_error_mapper,
             request_options=request_options,
         )
@@ -1278,7 +1278,7 @@ class SupplementalFilesWithRawResponse(BaseRawResponse[RawClient, Server]):
 class AsyncSupplementalFilesWithRawResponse(BaseRawResponse[AsyncRawClient, Server]):
     async def supplemental_files_delete_by_activity_6_e842025(
         self, id_: str, *, request_options: AsyncRequestOptionsOrDict | None = None
-    ) -> ApiResult[Any, SupplementalFilesDeleteByActivity6E842025ErrorBody]:
+    ) -> ApiResult[dict[str, Any], SupplementalFilesDeleteByActivity6E842025ErrorBody]:
         """Send a ``DELETE`` request.
 
         Args:
@@ -1293,14 +1293,14 @@ class AsyncSupplementalFilesWithRawResponse(BaseRawResponse[AsyncRawClient, Serv
             url_template=self._server.default("/api/attachments/activities/{id}"),
             path_params=[param[str]("id", id_)],
             headers=[param[UUID]("Idempotency-Key", uuid4())],
-            decoder=async_json_decoder[Any],
+            decoder=async_json_decoder[dict[str, Any]],
             error_mapper=supplemental_files_delete_by_activity6_e842025_error_mapper,
             request_options=request_options,
         )
 
     async def supplemental_files_delete_by_document_d3_d6_ec90(
         self, id_: str, *, request_options: AsyncRequestOptionsOrDict | None = None
-    ) -> ApiResult[Any, SupplementalFilesDeleteByDocumentD3D6Ec90ErrorBody]:
+    ) -> ApiResult[dict[str, Any], SupplementalFilesDeleteByDocumentD3D6Ec90ErrorBody]:
         """Send a ``DELETE`` request.
 
         Args:
@@ -1315,14 +1315,14 @@ class AsyncSupplementalFilesWithRawResponse(BaseRawResponse[AsyncRawClient, Serv
             url_template=self._server.default("/api/attachments/documents/{id}"),
             path_params=[param[str]("id", id_)],
             headers=[param[UUID]("Idempotency-Key", uuid4())],
-            decoder=async_json_decoder[Any],
+            decoder=async_json_decoder[dict[str, Any]],
             error_mapper=supplemental_files_delete_by_document_d3_d6_ec90_error_mapper,
             request_options=request_options,
         )
 
     async def supplemental_files_delete_by_history_a660565_d(
         self, id_: str, *, request_options: AsyncRequestOptionsOrDict | None = None
-    ) -> ApiResult[Any, SupplementalFilesDeleteByHistoryA660565DErrorBody]:
+    ) -> ApiResult[dict[str, Any], SupplementalFilesDeleteByHistoryA660565DErrorBody]:
         """Send a ``DELETE`` request.
 
         Args:
@@ -1337,14 +1337,14 @@ class AsyncSupplementalFilesWithRawResponse(BaseRawResponse[AsyncRawClient, Serv
             url_template=self._server.default("/api/attachments/history/{id}"),
             path_params=[param[str]("id", id_)],
             headers=[param[UUID]("Idempotency-Key", uuid4())],
-            decoder=async_json_decoder[Any],
+            decoder=async_json_decoder[dict[str, Any]],
             error_mapper=supplemental_files_delete_by_history_a660565_d_error_mapper,
             request_options=request_options,
         )
 
     async def supplemental_files_delete_by_note_6_c96060_f(
         self, id_: str, *, request_options: AsyncRequestOptionsOrDict | None = None
-    ) -> ApiResult[Any, SupplementalFilesDeleteByNote6C96060FErrorBody]:
+    ) -> ApiResult[dict[str, Any], SupplementalFilesDeleteByNote6C96060FErrorBody]:
         """Send a ``DELETE`` request.
 
         Args:
@@ -1359,14 +1359,14 @@ class AsyncSupplementalFilesWithRawResponse(BaseRawResponse[AsyncRawClient, Serv
             url_template=self._server.default("/api/attachments/notes/{id}"),
             path_params=[param[str]("id", id_)],
             headers=[param[UUID]("Idempotency-Key", uuid4())],
-            decoder=async_json_decoder[Any],
+            decoder=async_json_decoder[dict[str, Any]],
             error_mapper=supplemental_files_delete_by_note6_c96060_f_error_mapper,
             request_options=request_options,
         )
 
     async def supplemental_files_get_by_activity_cf24_b225(
         self, id_: str, *, request_options: AsyncRequestOptionsOrDict | None = None
-    ) -> ApiResult[Any, SupplementalFilesGetByActivityCf24B225ErrorBody]:
+    ) -> ApiResult[dict[str, Any], SupplementalFilesGetByActivityCf24B225ErrorBody]:
         """Send a ``GET`` request.
 
         Args:
@@ -1380,14 +1380,14 @@ class AsyncSupplementalFilesWithRawResponse(BaseRawResponse[AsyncRawClient, Serv
             http_method="GET",
             url_template=self._server.default("/api/attachments/activities/{id}"),
             path_params=[param[str]("id", id_)],
-            decoder=async_json_decoder[Any],
+            decoder=async_json_decoder[dict[str, Any]],
             error_mapper=supplemental_files_get_by_activity_cf24_b225_error_mapper,
             request_options=request_options,
         )
 
     async def supplemental_files_get_by_document_969374_c4(
         self, id_: str, *, request_options: AsyncRequestOptionsOrDict | None = None
-    ) -> ApiResult[Any, SupplementalFilesGetByDocument969374C4ErrorBody]:
+    ) -> ApiResult[dict[str, Any], SupplementalFilesGetByDocument969374C4ErrorBody]:
         """Send a ``GET`` request.
 
         Args:
@@ -1401,14 +1401,14 @@ class AsyncSupplementalFilesWithRawResponse(BaseRawResponse[AsyncRawClient, Serv
             http_method="GET",
             url_template=self._server.default("/api/attachments/documents/{id}"),
             path_params=[param[str]("id", id_)],
-            decoder=async_json_decoder[Any],
+            decoder=async_json_decoder[dict[str, Any]],
             error_mapper=supplemental_files_get_by_document969374_c4_error_mapper,
             request_options=request_options,
         )
 
     async def supplemental_files_get_by_history_c6_fd6_d97(
         self, id_: str, *, request_options: AsyncRequestOptionsOrDict | None = None
-    ) -> ApiResult[Any, SupplementalFilesGetByHistoryC6Fd6D97ErrorBody]:
+    ) -> ApiResult[dict[str, Any], SupplementalFilesGetByHistoryC6Fd6D97ErrorBody]:
         """Send a ``GET`` request.
 
         Args:
@@ -1422,14 +1422,14 @@ class AsyncSupplementalFilesWithRawResponse(BaseRawResponse[AsyncRawClient, Serv
             http_method="GET",
             url_template=self._server.default("/api/attachments/history/{id}"),
             path_params=[param[str]("id", id_)],
-            decoder=async_json_decoder[Any],
+            decoder=async_json_decoder[dict[str, Any]],
             error_mapper=supplemental_files_get_by_history_c6_fd6_d97_error_mapper,
             request_options=request_options,
         )
 
     async def supplemental_files_get_by_note_e6495_e1_b(
         self, id_: str, *, request_options: AsyncRequestOptionsOrDict | None = None
-    ) -> ApiResult[Any, SupplementalFilesGetByNoteE6495E1BErrorBody]:
+    ) -> ApiResult[dict[str, Any], SupplementalFilesGetByNoteE6495E1BErrorBody]:
         """Send a ``GET`` request.
 
         Args:
@@ -1443,14 +1443,14 @@ class AsyncSupplementalFilesWithRawResponse(BaseRawResponse[AsyncRawClient, Serv
             http_method="GET",
             url_template=self._server.default("/api/attachments/notes/{id}"),
             path_params=[param[str]("id", id_)],
-            decoder=async_json_decoder[Any],
+            decoder=async_json_decoder[dict[str, Any]],
             error_mapper=supplemental_files_get_by_note_e6495_e1_b_error_mapper,
             request_options=request_options,
         )
 
     async def supplemental_files_get_layout_definition_b202_bfc9(
         self, filename: str, *, request_options: AsyncRequestOptionsOrDict | None = None
-    ) -> ApiResult[Any, SupplementalFilesGetLayoutDefinitionB202Bfc9ErrorBody]:
+    ) -> ApiResult[dict[str, Any], SupplementalFilesGetLayoutDefinitionB202Bfc9ErrorBody]:
         """Send a ``GET`` request.
 
         Args:
@@ -1464,7 +1464,7 @@ class AsyncSupplementalFilesWithRawResponse(BaseRawResponse[AsyncRawClient, Serv
             http_method="GET",
             url_template=self._server.default("/api/layouts/{filename}"),
             path_params=[param[str]("filename", filename)],
-            decoder=async_json_decoder[Any],
+            decoder=async_json_decoder[dict[str, Any]],
             error_mapper=supplemental_files_get_layout_definition_b202_bfc9_error_mapper,
             request_options=request_options,
         )
@@ -1492,7 +1492,7 @@ class AsyncSupplementalFilesWithRawResponse(BaseRawResponse[AsyncRawClient, Serv
 
     async def supplemental_files_get_upload_status_a24_af9_d4(
         self, id_: str, *, request_options: AsyncRequestOptionsOrDict | None = None
-    ) -> ApiResult[Any, SupplementalFilesGetUploadStatusA24Af9D4ErrorBody]:
+    ) -> ApiResult[dict[str, Any], SupplementalFilesGetUploadStatusA24Af9D4ErrorBody]:
         """Send a ``GET`` request.
 
         Args:
@@ -1506,7 +1506,7 @@ class AsyncSupplementalFilesWithRawResponse(BaseRawResponse[AsyncRawClient, Serv
             http_method="GET",
             url_template=self._server.default("/api/attachments/{id}/upload-status"),
             path_params=[param[str]("id", id_)],
-            decoder=async_json_decoder[Any],
+            decoder=async_json_decoder[dict[str, Any]],
             error_mapper=supplemental_files_get_upload_status_a24_af9_d4_error_mapper,
             request_options=request_options,
         )

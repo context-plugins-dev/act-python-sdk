@@ -4,9 +4,9 @@ from pydantic import Field
 from typing_extensions import NotRequired, TypedDict
 
 from ..core import UNSET, Optional, RFC3339DateTime, SdkBaseModel
-from .act_web_api_models_attachments_attachment2 import (
-    ActWebApiModelsAttachmentsAttachment2,
-    ActWebApiModelsAttachmentsAttachment2Dict,
+from .act_web_api_models_attachments_attachment_variant_evjgva import (
+    ActWebApiModelsAttachmentsAttachmentVariantEvjgva,
+    ActWebApiModelsAttachmentsAttachmentVariantEvjgvaDict,
 )
 from .act_web_api_models_companies_embedded_company import (
     ActWebApiModelsCompaniesEmbeddedCompany,
@@ -54,7 +54,7 @@ class ActWebApiModelsNotesNote(SdkBaseModel):
     opportunities: Optional[list[ActWebApiModelsOpportunitiesEmbeddedOpportunity]] = UNSET
     """List a opportunities that are associated to this note entity."""
 
-    attachment: Optional[ActWebApiModelsAttachmentsAttachment2] = UNSET
+    attachment: Optional[ActWebApiModelsAttachmentsAttachmentVariantEvjgva] = UNSET
     """Gets the attachment referenced by this note."""
 
 
@@ -73,4 +73,4 @@ class ActWebApiModelsNotesNoteDict(TypedDict):
     contacts: NotRequired[list[ActWebApiModelsContactsEmbeddedContactDict]]
     groups: NotRequired[list[ActWebApiModelsGroupsEmbeddedGroupDict]]
     opportunities: NotRequired[list[ActWebApiModelsOpportunitiesEmbeddedOpportunityDict]]
-    attachment: NotRequired[ActWebApiModelsAttachmentsAttachment2Dict]
+    attachment: NotRequired[ActWebApiModelsAttachmentsAttachmentVariantEvjgvaDict]

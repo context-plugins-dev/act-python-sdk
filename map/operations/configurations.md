@@ -10,8 +10,8 @@ Each `###` block is one operation and assumes `sdk-map.md` is loaded: blocks omi
 
 - **Route**: `DELETE /api/analytics/definitions/insight-views`
 - **Signature**: `def configurations_delete_analytic_configuration_insight_view_definitions_49_fef34_f(*, request_options: RequestOptionsOrDict | None = None)`
-- **Returns (parsed)**: `Any`
-- **Returns (raw)**: `ApiResult[Any, ConfigurationsDeleteAnalyticConfigurationInsightViewDefinitions49Fef34FErrorBody]`
+- **Returns (parsed)**: `dict[str, Any]`
+- **Returns (raw)**: `ApiResult[dict[str, Any], ConfigurationsDeleteAnalyticConfigurationInsightViewDefinitions49Fef34FErrorBody]`
 - **Error**: `ConfigurationsDeleteAnalyticConfigurationInsightViewDefinitions49Fef34FErrorBody` — **Case A (typed)**
 - **Error arms**: `RawError` [400, 401, 500, anything unmapped]
 
@@ -23,8 +23,8 @@ Each `###` block is one operation and assumes `sdk-map.md` is loaded: blocks omi
 
 - **Route**: `DELETE /api/analytics/definitions/myact-views`
 - **Signature**: `def configurations_delete_analytic_configuration_my_act_view_definitions_09_b0834_e(*, request_options: RequestOptionsOrDict | None = None)`
-- **Returns (parsed)**: `Any`
-- **Returns (raw)**: `ApiResult[Any, ConfigurationsDeleteAnalyticConfigurationMyActViewDefinitions09B0834EErrorBody]`
+- **Returns (parsed)**: `dict[str, Any]`
+- **Returns (raw)**: `ApiResult[dict[str, Any], ConfigurationsDeleteAnalyticConfigurationMyActViewDefinitions09B0834EErrorBody]`
 - **Error**: `ConfigurationsDeleteAnalyticConfigurationMyActViewDefinitions09B0834EErrorBody` — **Case A (typed)**
 - **Error arms**: `RawError` [400, 401, 500, anything unmapped]
 
@@ -95,8 +95,8 @@ Each `###` block is one operation and assumes `sdk-map.md` is loaded: blocks omi
 - **Route**: `PUT /api/analytics/definitions/insight-views`
 - **Signature**: `def configurations_put_analytic_configuration_insight_view_definitions_d6450485(*, user_id: str | None = None, definition: str | None = None, request_options: RequestOptionsOrDict | None = None)`
 - **Params**: `user_id` — form field `userId` · `definition` — form field
-- **Returns (parsed)**: `Any`
-- **Returns (raw)**: `ApiResult[Any, ConfigurationsPutAnalyticConfigurationInsightViewDefinitionsD6450485ErrorBody]`
+- **Returns (parsed)**: `dict[str, Any]`
+- **Returns (raw)**: `ApiResult[dict[str, Any], ConfigurationsPutAnalyticConfigurationInsightViewDefinitionsD6450485ErrorBody]`
 - **Error**: `ConfigurationsPutAnalyticConfigurationInsightViewDefinitionsD6450485ErrorBody` — **Case A (typed)**
 - **Error arms**: `RawError` [400, 401, 500, anything unmapped]
 
@@ -110,8 +110,8 @@ Each `###` block is one operation and assumes `sdk-map.md` is loaded: blocks omi
 - **Signature**: `def configurations_put_analytic_configuration_kpi_view_definitions_7_f2_f92_d8(name: str, *, user_id: str | None = None, definition: str | None = None, request_options: RequestOptionsOrDict | None = None)`
   - required, positional: `name`
 - **Params**: `name` — path · `user_id` — form field `userId` · `definition` — form field
-- **Returns (parsed)**: `Any`
-- **Returns (raw)**: `ApiResult[Any, ConfigurationsPutAnalyticConfigurationKpiViewDefinitions7F2F92D8ErrorBody]`
+- **Returns (parsed)**: `dict[str, Any]`
+- **Returns (raw)**: `ApiResult[dict[str, Any], ConfigurationsPutAnalyticConfigurationKpiViewDefinitions7F2F92D8ErrorBody]`
 - **Error**: `ConfigurationsPutAnalyticConfigurationKpiViewDefinitions7F2F92D8ErrorBody` — **Case A (typed)**
 - **Error arms**: `RawError` [400, 401, 500, anything unmapped]
 
@@ -124,8 +124,8 @@ Each `###` block is one operation and assumes `sdk-map.md` is loaded: blocks omi
 - **Route**: `PUT /api/analytics/definitions/myact-views`
 - **Signature**: `def configurations_put_analytic_configuration_my_act_view_definitions_63_cd19_dc(*, user_id: str | None = None, definition: str | None = None, request_options: RequestOptionsOrDict | None = None)`
 - **Params**: `user_id` — form field `userId` · `definition` — form field
-- **Returns (parsed)**: `Any`
-- **Returns (raw)**: `ApiResult[Any, ConfigurationsPutAnalyticConfigurationMyActViewDefinitions63Cd19DcErrorBody]`
+- **Returns (parsed)**: `dict[str, Any]`
+- **Returns (raw)**: `ApiResult[dict[str, Any], ConfigurationsPutAnalyticConfigurationMyActViewDefinitions63Cd19DcErrorBody]`
 - **Error**: `ConfigurationsPutAnalyticConfigurationMyActViewDefinitions63Cd19DcErrorBody` — **Case A (typed)**
 - **Error arms**: `RawError` [400, 401, 500, anything unmapped]
 
@@ -138,8 +138,8 @@ Each `###` block is one operation and assumes `sdk-map.md` is loaded: blocks omi
 - **Route**: `PUT /api/analytics/settings/opportunity-pipeline`
 - **Signature**: `def configurations_put_analytic_configuration_opportunity_pipeline_view_settings_6_b0_fe79_a(*, user_id: str | None = None, settings_definition: str | None = None, request_options: RequestOptionsOrDict | None = None)`
 - **Params**: `user_id` — form field `userId` · `settings_definition` — form field `settingsDefinition`
-- **Returns (parsed)**: `Any`
-- **Returns (raw)**: `ApiResult[Any, ConfigurationsPutAnalyticConfigurationOpportunityPipelineViewSettings6B0Fe79AErrorBody]`
+- **Returns (parsed)**: `dict[str, Any]`
+- **Returns (raw)**: `ApiResult[dict[str, Any], ConfigurationsPutAnalyticConfigurationOpportunityPipelineViewSettings6B0Fe79AErrorBody]`
 - **Error**: `ConfigurationsPutAnalyticConfigurationOpportunityPipelineViewSettings6B0Fe79AErrorBody` — **Case A (typed)**
 - **Error arms**: `RawError` [400, 401, 500, anything unmapped]
 

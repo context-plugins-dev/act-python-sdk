@@ -4,7 +4,7 @@ from pydantic import Field
 from typing_extensions import NotRequired, TypedDict
 
 from ..core import UNSET, Optional, SdkBaseModel
-from .enums.type1 import Type1OrStr
+from .enums.type_act_web_api_models_users_accessor import TypeActWebApiModelsUsersAccessorOrStr
 
 
 class ActWebApiModelsUsersAccessor(SdkBaseModel):
@@ -13,7 +13,7 @@ class ActWebApiModelsUsersAccessor(SdkBaseModel):
     id: Optional[str] = UNSET
     """Unique identifier for the accessor/user id"""
 
-    type_: Optional[Type1OrStr] = Field(default=UNSET, alias="type")
+    type_: Optional[TypeActWebApiModelsUsersAccessorOrStr] = Field(default=UNSET, alias="type")
     """The type of accessor (User = 1 or Team = 2)"""
 
     name: Optional[str] = UNSET
@@ -22,5 +22,5 @@ class ActWebApiModelsUsersAccessor(SdkBaseModel):
 
 class ActWebApiModelsUsersAccessorDict(TypedDict):
     id: NotRequired[str]
-    type_: NotRequired[Type1OrStr]
+    type_: NotRequired[TypeActWebApiModelsUsersAccessorOrStr]
     name: NotRequired[str]

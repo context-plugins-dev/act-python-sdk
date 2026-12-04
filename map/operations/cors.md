@@ -12,8 +12,8 @@ Each `###` block is one operation and assumes `sdk-map.md` is loaded: blocks omi
 - **Signature**: `def cors_delete_allowed_cors_origin_c0_a842_d5(id_: str, *, request_options: RequestOptionsOrDict | None = None)`
   - required, positional: `id_`
 - **Params**: `id_` — path `id`
-- **Returns (parsed)**: `Any`
-- **Returns (raw)**: `ApiResult[Any, CorsDeleteAllowedCorsOriginC0A842D5ErrorBody]`
+- **Returns (parsed)**: `dict[str, Any]`
+- **Returns (raw)**: `ApiResult[dict[str, Any], CorsDeleteAllowedCorsOriginC0A842D5ErrorBody]`
 - **Error**: `CorsDeleteAllowedCorsOriginC0A842D5ErrorBody` — **Case A (typed)**
 - **Error arms**: `RawError` [401, 404, 500, anything unmapped]
 

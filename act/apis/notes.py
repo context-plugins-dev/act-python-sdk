@@ -63,9 +63,9 @@ from ..errors.notes_put_contact_in_note_e698_d4_d1_error import (
     NotesPutContactInNoteE698D4D1ErrorBody,
     notes_put_contact_in_note_e698_d4_d1_error_mapper,
 )
-from ..models.act_web_api_models_attachments_attachment2 import (
-    ActWebApiModelsAttachmentsAttachment2,
-    ActWebApiModelsAttachmentsAttachment2Dict,
+from ..models.act_web_api_models_attachments_attachment_variant_evjgva import (
+    ActWebApiModelsAttachmentsAttachmentVariantEvjgva,
+    ActWebApiModelsAttachmentsAttachmentVariantEvjgvaDict,
 )
 from ..models.act_web_api_models_companies_embedded_company import (
     ActWebApiModelsCompaniesEmbeddedCompany,
@@ -86,7 +86,7 @@ from ..models.act_web_api_models_opportunities_embedded_opportunity import (
 )
 from ..models.enums.format import FormatOrStr
 from ..models.enums.show_for import ShowForOrStr
-from ..models.enums.show_for1 import ShowFor1OrStr
+from ..models.enums.show_for_notes_get_by_group032215_ff import ShowForNotesGetByGroup032215FfOrStr
 from ..server.server import Server
 
 
@@ -96,7 +96,7 @@ class Notes:
 
     def notes_deprecate_disassociate_note_from_contact_a08_a29_ee(
         self, id_: str, contact_id: str, *, request_options: RequestOptionsOrDict | None = None
-    ) -> Any:
+    ) -> dict[str, Any]:
         """Send a ``POST`` request.
 
         Args:
@@ -123,7 +123,7 @@ class Notes:
 
     def notes_delete_note_from_contact_285_bfdc0(
         self, id_: str, contact_id: str, *, request_options: RequestOptionsOrDict | None = None
-    ) -> Any:
+    ) -> dict[str, Any]:
         """Send a ``DELETE`` request.
 
         Args:
@@ -148,7 +148,9 @@ class Notes:
             ),
         )
 
-    def notes_delete_158_a8476(self, id_: str, *, request_options: RequestOptionsOrDict | None = None) -> Any:
+    def notes_delete_158_a8476(
+        self, id_: str, *, request_options: RequestOptionsOrDict | None = None
+    ) -> dict[str, Any]:
         """Send a ``DELETE`` request.
 
         Args:
@@ -170,7 +172,7 @@ class Notes:
 
     def notes_disassociate_note_from_contact_8_feb308_d(
         self, id_: str, contact_id: str, *, request_options: RequestOptionsOrDict | None = None
-    ) -> Any:
+    ) -> dict[str, Any]:
         """Send a ``DELETE`` request.
 
         Args:
@@ -287,7 +289,7 @@ class Notes:
         self,
         id_: str,
         *,
-        show_for: ShowFor1OrStr | None = None,
+        show_for: ShowForNotesGetByGroup032215FfOrStr | None = None,
         format_: FormatOrStr | None = None,
         request_options: RequestOptionsOrDict | None = None,
     ) -> list[ActWebApiModelsNotesNote]:
@@ -444,7 +446,11 @@ class Notes:
             list[ActWebApiModelsOpportunitiesEmbeddedOpportunity | ActWebApiModelsOpportunitiesEmbeddedOpportunityDict]
             | None
         ) = None,
-        attachment: ActWebApiModelsAttachmentsAttachment2 | ActWebApiModelsAttachmentsAttachment2Dict | None = None,
+        attachment: (
+            ActWebApiModelsAttachmentsAttachmentVariantEvjgva
+            | ActWebApiModelsAttachmentsAttachmentVariantEvjgvaDict
+            | None
+        ) = None,
         request_options: RequestOptionsOrDict | None = None,
     ) -> ActWebApiModelsNotesNote:
         """NoteTypeID is optional. If not supplied, the existing note type is preserved. Passing an invalid NoteTypeID
@@ -530,7 +536,11 @@ class Notes:
             list[ActWebApiModelsOpportunitiesEmbeddedOpportunity | ActWebApiModelsOpportunitiesEmbeddedOpportunityDict]
             | None
         ) = None,
-        attachment: ActWebApiModelsAttachmentsAttachment2 | ActWebApiModelsAttachmentsAttachment2Dict | None = None,
+        attachment: (
+            ActWebApiModelsAttachmentsAttachmentVariantEvjgva
+            | ActWebApiModelsAttachmentsAttachmentVariantEvjgvaDict
+            | None
+        ) = None,
         request_options: RequestOptionsOrDict | None = None,
     ) -> ActWebApiModelsNotesNote:
         """NoteTypeID is optional. If not supplied, it defaults to 100 (General).
@@ -640,7 +650,11 @@ class Notes:
             list[ActWebApiModelsOpportunitiesEmbeddedOpportunity | ActWebApiModelsOpportunitiesEmbeddedOpportunityDict]
             | None
         ) = None,
-        attachment: ActWebApiModelsAttachmentsAttachment2 | ActWebApiModelsAttachmentsAttachment2Dict | None = None,
+        attachment: (
+            ActWebApiModelsAttachmentsAttachmentVariantEvjgva
+            | ActWebApiModelsAttachmentsAttachmentVariantEvjgvaDict
+            | None
+        ) = None,
         request_options: RequestOptionsOrDict | None = None,
     ) -> ActWebApiModelsNotesNote:
         """Send a ``PUT`` request.
@@ -711,7 +725,7 @@ class AsyncNotes:
 
     async def notes_deprecate_disassociate_note_from_contact_a08_a29_ee(
         self, id_: str, contact_id: str, *, request_options: AsyncRequestOptionsOrDict | None = None
-    ) -> Any:
+    ) -> dict[str, Any]:
         """Send a ``POST`` request.
 
         Args:
@@ -738,7 +752,7 @@ class AsyncNotes:
 
     async def notes_delete_note_from_contact_285_bfdc0(
         self, id_: str, contact_id: str, *, request_options: AsyncRequestOptionsOrDict | None = None
-    ) -> Any:
+    ) -> dict[str, Any]:
         """Send a ``DELETE`` request.
 
         Args:
@@ -765,7 +779,7 @@ class AsyncNotes:
 
     async def notes_delete_158_a8476(
         self, id_: str, *, request_options: AsyncRequestOptionsOrDict | None = None
-    ) -> Any:
+    ) -> dict[str, Any]:
         """Send a ``DELETE`` request.
 
         Args:
@@ -787,7 +801,7 @@ class AsyncNotes:
 
     async def notes_disassociate_note_from_contact_8_feb308_d(
         self, id_: str, contact_id: str, *, request_options: AsyncRequestOptionsOrDict | None = None
-    ) -> Any:
+    ) -> dict[str, Any]:
         """Send a ``DELETE`` request.
 
         Args:
@@ -904,7 +918,7 @@ class AsyncNotes:
         self,
         id_: str,
         *,
-        show_for: ShowFor1OrStr | None = None,
+        show_for: ShowForNotesGetByGroup032215FfOrStr | None = None,
         format_: FormatOrStr | None = None,
         request_options: AsyncRequestOptionsOrDict | None = None,
     ) -> list[ActWebApiModelsNotesNote]:
@@ -1063,7 +1077,11 @@ class AsyncNotes:
             list[ActWebApiModelsOpportunitiesEmbeddedOpportunity | ActWebApiModelsOpportunitiesEmbeddedOpportunityDict]
             | None
         ) = None,
-        attachment: ActWebApiModelsAttachmentsAttachment2 | ActWebApiModelsAttachmentsAttachment2Dict | None = None,
+        attachment: (
+            ActWebApiModelsAttachmentsAttachmentVariantEvjgva
+            | ActWebApiModelsAttachmentsAttachmentVariantEvjgvaDict
+            | None
+        ) = None,
         request_options: AsyncRequestOptionsOrDict | None = None,
     ) -> ActWebApiModelsNotesNote:
         """NoteTypeID is optional. If not supplied, the existing note type is preserved. Passing an invalid NoteTypeID
@@ -1149,7 +1167,11 @@ class AsyncNotes:
             list[ActWebApiModelsOpportunitiesEmbeddedOpportunity | ActWebApiModelsOpportunitiesEmbeddedOpportunityDict]
             | None
         ) = None,
-        attachment: ActWebApiModelsAttachmentsAttachment2 | ActWebApiModelsAttachmentsAttachment2Dict | None = None,
+        attachment: (
+            ActWebApiModelsAttachmentsAttachmentVariantEvjgva
+            | ActWebApiModelsAttachmentsAttachmentVariantEvjgvaDict
+            | None
+        ) = None,
         request_options: AsyncRequestOptionsOrDict | None = None,
     ) -> ActWebApiModelsNotesNote:
         """NoteTypeID is optional. If not supplied, it defaults to 100 (General).
@@ -1259,7 +1281,11 @@ class AsyncNotes:
             list[ActWebApiModelsOpportunitiesEmbeddedOpportunity | ActWebApiModelsOpportunitiesEmbeddedOpportunityDict]
             | None
         ) = None,
-        attachment: ActWebApiModelsAttachmentsAttachment2 | ActWebApiModelsAttachmentsAttachment2Dict | None = None,
+        attachment: (
+            ActWebApiModelsAttachmentsAttachmentVariantEvjgva
+            | ActWebApiModelsAttachmentsAttachmentVariantEvjgvaDict
+            | None
+        ) = None,
         request_options: AsyncRequestOptionsOrDict | None = None,
     ) -> ActWebApiModelsNotesNote:
         """Send a ``PUT`` request.
@@ -1327,7 +1353,7 @@ class AsyncNotes:
 class NotesWithRawResponse(BaseRawResponse[RawClient, Server]):
     def notes_deprecate_disassociate_note_from_contact_a08_a29_ee(
         self, id_: str, contact_id: str, *, request_options: RequestOptionsOrDict | None = None
-    ) -> ApiResult[Any, NotesDeprecateDisassociateNoteFromContactA08A29EeErrorBody]:
+    ) -> ApiResult[dict[str, Any], NotesDeprecateDisassociateNoteFromContactA08A29EeErrorBody]:
         """Send a ``POST`` request.
 
         Args:
@@ -1343,14 +1369,14 @@ class NotesWithRawResponse(BaseRawResponse[RawClient, Server]):
             url_template=self._server.default("/api/notes/{id}/contacts/{contactId}"),
             path_params=[param[str]("id", id_), param[str]("contactId", contact_id)],
             headers=[param[UUID]("Idempotency-Key", uuid4())],
-            decoder=json_decoder[Any],
+            decoder=json_decoder[dict[str, Any]],
             error_mapper=notes_deprecate_disassociate_note_from_contact_a08_a29_ee_error_mapper,
             request_options=request_options,
         )
 
     def notes_delete_note_from_contact_285_bfdc0(
         self, id_: str, contact_id: str, *, request_options: RequestOptionsOrDict | None = None
-    ) -> ApiResult[Any, NotesDeleteNoteFromContact285Bfdc0ErrorBody]:
+    ) -> ApiResult[dict[str, Any], NotesDeleteNoteFromContact285Bfdc0ErrorBody]:
         """Send a ``DELETE`` request.
 
         Args:
@@ -1366,14 +1392,14 @@ class NotesWithRawResponse(BaseRawResponse[RawClient, Server]):
             url_template=self._server.default("/api/contacts/{contactId}/notes/{id}"),
             path_params=[param[str]("id", id_), param[str]("contactId", contact_id)],
             headers=[param[UUID]("Idempotency-Key", uuid4())],
-            decoder=json_decoder[Any],
+            decoder=json_decoder[dict[str, Any]],
             error_mapper=notes_delete_note_from_contact285_bfdc0_error_mapper,
             request_options=request_options,
         )
 
     def notes_delete_158_a8476(
         self, id_: str, *, request_options: RequestOptionsOrDict | None = None
-    ) -> ApiResult[Any, NotesDelete158A8476ErrorBody]:
+    ) -> ApiResult[dict[str, Any], NotesDelete158A8476ErrorBody]:
         """Send a ``DELETE`` request.
 
         Args:
@@ -1388,14 +1414,14 @@ class NotesWithRawResponse(BaseRawResponse[RawClient, Server]):
             url_template=self._server.default("/api/notes/{id}"),
             path_params=[param[str]("id", id_)],
             headers=[param[UUID]("Idempotency-Key", uuid4())],
-            decoder=json_decoder[Any],
+            decoder=json_decoder[dict[str, Any]],
             error_mapper=notes_delete158_a8476_error_mapper,
             request_options=request_options,
         )
 
     def notes_disassociate_note_from_contact_8_feb308_d(
         self, id_: str, contact_id: str, *, request_options: RequestOptionsOrDict | None = None
-    ) -> ApiResult[Any, NotesDisassociateNoteFromContact8Feb308DErrorBody]:
+    ) -> ApiResult[dict[str, Any], NotesDisassociateNoteFromContact8Feb308DErrorBody]:
         """Send a ``DELETE`` request.
 
         Args:
@@ -1411,7 +1437,7 @@ class NotesWithRawResponse(BaseRawResponse[RawClient, Server]):
             url_template=self._server.default("/api/notes/{id}/contacts/{contactId}"),
             path_params=[param[str]("id", id_), param[str]("contactId", contact_id)],
             headers=[param[UUID]("Idempotency-Key", uuid4())],
-            decoder=json_decoder[Any],
+            decoder=json_decoder[dict[str, Any]],
             error_mapper=notes_disassociate_note_from_contact8_feb308_d_error_mapper,
             request_options=request_options,
         )
@@ -1442,7 +1468,8 @@ class NotesWithRawResponse(BaseRawResponse[RawClient, Server]):
             url_template=self._server.default("/api/companies/{id}/notes"),
             path_params=[param[str]("id", id_)],
             query_params=[
-                param[ShowForOrStr | None]("showFor", show_for), param[FormatOrStr | None]("format", format_)
+                param[ShowForOrStr | None]("showFor", show_for),
+                param[FormatOrStr | None]("format", format_),
             ],
             decoder=json_decoder[list[ActWebApiModelsNotesNote]],
             error_mapper=notes_get_by_companies_afa93_dff_error_mapper,
@@ -1501,7 +1528,7 @@ class NotesWithRawResponse(BaseRawResponse[RawClient, Server]):
         self,
         id_: str,
         *,
-        show_for: ShowFor1OrStr | None = None,
+        show_for: ShowForNotesGetByGroup032215FfOrStr | None = None,
         format_: FormatOrStr | None = None,
         request_options: RequestOptionsOrDict | None = None,
     ) -> ApiResult[list[ActWebApiModelsNotesNote], NotesGetByGroup032215FfErrorBody]:
@@ -1523,7 +1550,8 @@ class NotesWithRawResponse(BaseRawResponse[RawClient, Server]):
             url_template=self._server.default("/api/groups/{id}/notes"),
             path_params=[param[str]("id", id_)],
             query_params=[
-                param[ShowFor1OrStr | None]("showFor", show_for), param[FormatOrStr | None]("format", format_)
+                param[ShowForNotesGetByGroup032215FfOrStr | None]("showFor", show_for),
+                param[FormatOrStr | None]("format", format_),
             ],
             decoder=json_decoder[list[ActWebApiModelsNotesNote]],
             error_mapper=notes_get_by_group032215_ff_error_mapper,
@@ -1650,7 +1678,11 @@ class NotesWithRawResponse(BaseRawResponse[RawClient, Server]):
             list[ActWebApiModelsOpportunitiesEmbeddedOpportunity | ActWebApiModelsOpportunitiesEmbeddedOpportunityDict]
             | None
         ) = None,
-        attachment: ActWebApiModelsAttachmentsAttachment2 | ActWebApiModelsAttachmentsAttachment2Dict | None = None,
+        attachment: (
+            ActWebApiModelsAttachmentsAttachmentVariantEvjgva
+            | ActWebApiModelsAttachmentsAttachmentVariantEvjgvaDict
+            | None
+        ) = None,
         request_options: RequestOptionsOrDict | None = None,
     ) -> ApiResult[ActWebApiModelsNotesNote, NotesPatch5F3A0F8FErrorBody]:
         """NoteTypeID is optional. If not supplied, the existing note type is preserved. Passing an invalid NoteTypeID
@@ -1718,9 +1750,13 @@ class NotesWithRawResponse(BaseRawResponse[RawClient, Server]):
                         | None
                     )
                 ]("opportunities", opportunities),
-                param[ActWebApiModelsAttachmentsAttachment2 | ActWebApiModelsAttachmentsAttachment2Dict | None](
-                    "attachment", attachment
-                ),
+                param[
+                    (
+                        ActWebApiModelsAttachmentsAttachmentVariantEvjgva
+                        | ActWebApiModelsAttachmentsAttachmentVariantEvjgvaDict
+                        | None
+                    )
+                ]("attachment", attachment),
             ),
             decoder=json_decoder[ActWebApiModelsNotesNote],
             error_mapper=notes_patch5_f3_a0_f8_f_error_mapper,
@@ -1752,7 +1788,11 @@ class NotesWithRawResponse(BaseRawResponse[RawClient, Server]):
             list[ActWebApiModelsOpportunitiesEmbeddedOpportunity | ActWebApiModelsOpportunitiesEmbeddedOpportunityDict]
             | None
         ) = None,
-        attachment: ActWebApiModelsAttachmentsAttachment2 | ActWebApiModelsAttachmentsAttachment2Dict | None = None,
+        attachment: (
+            ActWebApiModelsAttachmentsAttachmentVariantEvjgva
+            | ActWebApiModelsAttachmentsAttachmentVariantEvjgvaDict
+            | None
+        ) = None,
         request_options: RequestOptionsOrDict | None = None,
     ) -> ApiResult[ActWebApiModelsNotesNote, NotesPostDe6D7616ErrorBody]:
         """NoteTypeID is optional. If not supplied, it defaults to 100 (General).
@@ -1817,9 +1857,13 @@ class NotesWithRawResponse(BaseRawResponse[RawClient, Server]):
                         | None
                     )
                 ]("opportunities", opportunities),
-                param[ActWebApiModelsAttachmentsAttachment2 | ActWebApiModelsAttachmentsAttachment2Dict | None](
-                    "attachment", attachment
-                ),
+                param[
+                    (
+                        ActWebApiModelsAttachmentsAttachmentVariantEvjgva
+                        | ActWebApiModelsAttachmentsAttachmentVariantEvjgvaDict
+                        | None
+                    )
+                ]("attachment", attachment),
             ),
             decoder=json_decoder[ActWebApiModelsNotesNote],
             error_mapper=notes_post_de6_d7616_error_mapper,
@@ -1875,7 +1919,11 @@ class NotesWithRawResponse(BaseRawResponse[RawClient, Server]):
             list[ActWebApiModelsOpportunitiesEmbeddedOpportunity | ActWebApiModelsOpportunitiesEmbeddedOpportunityDict]
             | None
         ) = None,
-        attachment: ActWebApiModelsAttachmentsAttachment2 | ActWebApiModelsAttachmentsAttachment2Dict | None = None,
+        attachment: (
+            ActWebApiModelsAttachmentsAttachmentVariantEvjgva
+            | ActWebApiModelsAttachmentsAttachmentVariantEvjgvaDict
+            | None
+        ) = None,
         request_options: RequestOptionsOrDict | None = None,
     ) -> ApiResult[ActWebApiModelsNotesNote, NotesPut3281Df1BErrorBody]:
         """Send a ``PUT`` request.
@@ -1942,9 +1990,13 @@ class NotesWithRawResponse(BaseRawResponse[RawClient, Server]):
                         | None
                     )
                 ]("opportunities", opportunities),
-                param[ActWebApiModelsAttachmentsAttachment2 | ActWebApiModelsAttachmentsAttachment2Dict | None](
-                    "attachment", attachment
-                ),
+                param[
+                    (
+                        ActWebApiModelsAttachmentsAttachmentVariantEvjgva
+                        | ActWebApiModelsAttachmentsAttachmentVariantEvjgvaDict
+                        | None
+                    )
+                ]("attachment", attachment),
             ),
             decoder=json_decoder[ActWebApiModelsNotesNote],
             error_mapper=notes_put3281_df1_b_error_mapper,
@@ -1955,7 +2007,7 @@ class NotesWithRawResponse(BaseRawResponse[RawClient, Server]):
 class AsyncNotesWithRawResponse(BaseRawResponse[AsyncRawClient, Server]):
     async def notes_deprecate_disassociate_note_from_contact_a08_a29_ee(
         self, id_: str, contact_id: str, *, request_options: AsyncRequestOptionsOrDict | None = None
-    ) -> ApiResult[Any, NotesDeprecateDisassociateNoteFromContactA08A29EeErrorBody]:
+    ) -> ApiResult[dict[str, Any], NotesDeprecateDisassociateNoteFromContactA08A29EeErrorBody]:
         """Send a ``POST`` request.
 
         Args:
@@ -1971,14 +2023,14 @@ class AsyncNotesWithRawResponse(BaseRawResponse[AsyncRawClient, Server]):
             url_template=self._server.default("/api/notes/{id}/contacts/{contactId}"),
             path_params=[param[str]("id", id_), param[str]("contactId", contact_id)],
             headers=[param[UUID]("Idempotency-Key", uuid4())],
-            decoder=async_json_decoder[Any],
+            decoder=async_json_decoder[dict[str, Any]],
             error_mapper=notes_deprecate_disassociate_note_from_contact_a08_a29_ee_error_mapper,
             request_options=request_options,
         )
 
     async def notes_delete_note_from_contact_285_bfdc0(
         self, id_: str, contact_id: str, *, request_options: AsyncRequestOptionsOrDict | None = None
-    ) -> ApiResult[Any, NotesDeleteNoteFromContact285Bfdc0ErrorBody]:
+    ) -> ApiResult[dict[str, Any], NotesDeleteNoteFromContact285Bfdc0ErrorBody]:
         """Send a ``DELETE`` request.
 
         Args:
@@ -1994,14 +2046,14 @@ class AsyncNotesWithRawResponse(BaseRawResponse[AsyncRawClient, Server]):
             url_template=self._server.default("/api/contacts/{contactId}/notes/{id}"),
             path_params=[param[str]("id", id_), param[str]("contactId", contact_id)],
             headers=[param[UUID]("Idempotency-Key", uuid4())],
-            decoder=async_json_decoder[Any],
+            decoder=async_json_decoder[dict[str, Any]],
             error_mapper=notes_delete_note_from_contact285_bfdc0_error_mapper,
             request_options=request_options,
         )
 
     async def notes_delete_158_a8476(
         self, id_: str, *, request_options: AsyncRequestOptionsOrDict | None = None
-    ) -> ApiResult[Any, NotesDelete158A8476ErrorBody]:
+    ) -> ApiResult[dict[str, Any], NotesDelete158A8476ErrorBody]:
         """Send a ``DELETE`` request.
 
         Args:
@@ -2016,14 +2068,14 @@ class AsyncNotesWithRawResponse(BaseRawResponse[AsyncRawClient, Server]):
             url_template=self._server.default("/api/notes/{id}"),
             path_params=[param[str]("id", id_)],
             headers=[param[UUID]("Idempotency-Key", uuid4())],
-            decoder=async_json_decoder[Any],
+            decoder=async_json_decoder[dict[str, Any]],
             error_mapper=notes_delete158_a8476_error_mapper,
             request_options=request_options,
         )
 
     async def notes_disassociate_note_from_contact_8_feb308_d(
         self, id_: str, contact_id: str, *, request_options: AsyncRequestOptionsOrDict | None = None
-    ) -> ApiResult[Any, NotesDisassociateNoteFromContact8Feb308DErrorBody]:
+    ) -> ApiResult[dict[str, Any], NotesDisassociateNoteFromContact8Feb308DErrorBody]:
         """Send a ``DELETE`` request.
 
         Args:
@@ -2039,7 +2091,7 @@ class AsyncNotesWithRawResponse(BaseRawResponse[AsyncRawClient, Server]):
             url_template=self._server.default("/api/notes/{id}/contacts/{contactId}"),
             path_params=[param[str]("id", id_), param[str]("contactId", contact_id)],
             headers=[param[UUID]("Idempotency-Key", uuid4())],
-            decoder=async_json_decoder[Any],
+            decoder=async_json_decoder[dict[str, Any]],
             error_mapper=notes_disassociate_note_from_contact8_feb308_d_error_mapper,
             request_options=request_options,
         )
@@ -2070,7 +2122,8 @@ class AsyncNotesWithRawResponse(BaseRawResponse[AsyncRawClient, Server]):
             url_template=self._server.default("/api/companies/{id}/notes"),
             path_params=[param[str]("id", id_)],
             query_params=[
-                param[ShowForOrStr | None]("showFor", show_for), param[FormatOrStr | None]("format", format_)
+                param[ShowForOrStr | None]("showFor", show_for),
+                param[FormatOrStr | None]("format", format_),
             ],
             decoder=async_json_decoder[list[ActWebApiModelsNotesNote]],
             error_mapper=notes_get_by_companies_afa93_dff_error_mapper,
@@ -2129,7 +2182,7 @@ class AsyncNotesWithRawResponse(BaseRawResponse[AsyncRawClient, Server]):
         self,
         id_: str,
         *,
-        show_for: ShowFor1OrStr | None = None,
+        show_for: ShowForNotesGetByGroup032215FfOrStr | None = None,
         format_: FormatOrStr | None = None,
         request_options: AsyncRequestOptionsOrDict | None = None,
     ) -> ApiResult[list[ActWebApiModelsNotesNote], NotesGetByGroup032215FfErrorBody]:
@@ -2151,7 +2204,8 @@ class AsyncNotesWithRawResponse(BaseRawResponse[AsyncRawClient, Server]):
             url_template=self._server.default("/api/groups/{id}/notes"),
             path_params=[param[str]("id", id_)],
             query_params=[
-                param[ShowFor1OrStr | None]("showFor", show_for), param[FormatOrStr | None]("format", format_)
+                param[ShowForNotesGetByGroup032215FfOrStr | None]("showFor", show_for),
+                param[FormatOrStr | None]("format", format_),
             ],
             decoder=async_json_decoder[list[ActWebApiModelsNotesNote]],
             error_mapper=notes_get_by_group032215_ff_error_mapper,
@@ -2278,7 +2332,11 @@ class AsyncNotesWithRawResponse(BaseRawResponse[AsyncRawClient, Server]):
             list[ActWebApiModelsOpportunitiesEmbeddedOpportunity | ActWebApiModelsOpportunitiesEmbeddedOpportunityDict]
             | None
         ) = None,
-        attachment: ActWebApiModelsAttachmentsAttachment2 | ActWebApiModelsAttachmentsAttachment2Dict | None = None,
+        attachment: (
+            ActWebApiModelsAttachmentsAttachmentVariantEvjgva
+            | ActWebApiModelsAttachmentsAttachmentVariantEvjgvaDict
+            | None
+        ) = None,
         request_options: AsyncRequestOptionsOrDict | None = None,
     ) -> ApiResult[ActWebApiModelsNotesNote, NotesPatch5F3A0F8FErrorBody]:
         """NoteTypeID is optional. If not supplied, the existing note type is preserved. Passing an invalid NoteTypeID
@@ -2346,9 +2404,13 @@ class AsyncNotesWithRawResponse(BaseRawResponse[AsyncRawClient, Server]):
                         | None
                     )
                 ]("opportunities", opportunities),
-                param[ActWebApiModelsAttachmentsAttachment2 | ActWebApiModelsAttachmentsAttachment2Dict | None](
-                    "attachment", attachment
-                ),
+                param[
+                    (
+                        ActWebApiModelsAttachmentsAttachmentVariantEvjgva
+                        | ActWebApiModelsAttachmentsAttachmentVariantEvjgvaDict
+                        | None
+                    )
+                ]("attachment", attachment),
             ),
             decoder=async_json_decoder[ActWebApiModelsNotesNote],
             error_mapper=notes_patch5_f3_a0_f8_f_error_mapper,
@@ -2380,7 +2442,11 @@ class AsyncNotesWithRawResponse(BaseRawResponse[AsyncRawClient, Server]):
             list[ActWebApiModelsOpportunitiesEmbeddedOpportunity | ActWebApiModelsOpportunitiesEmbeddedOpportunityDict]
             | None
         ) = None,
-        attachment: ActWebApiModelsAttachmentsAttachment2 | ActWebApiModelsAttachmentsAttachment2Dict | None = None,
+        attachment: (
+            ActWebApiModelsAttachmentsAttachmentVariantEvjgva
+            | ActWebApiModelsAttachmentsAttachmentVariantEvjgvaDict
+            | None
+        ) = None,
         request_options: AsyncRequestOptionsOrDict | None = None,
     ) -> ApiResult[ActWebApiModelsNotesNote, NotesPostDe6D7616ErrorBody]:
         """NoteTypeID is optional. If not supplied, it defaults to 100 (General).
@@ -2445,9 +2511,13 @@ class AsyncNotesWithRawResponse(BaseRawResponse[AsyncRawClient, Server]):
                         | None
                     )
                 ]("opportunities", opportunities),
-                param[ActWebApiModelsAttachmentsAttachment2 | ActWebApiModelsAttachmentsAttachment2Dict | None](
-                    "attachment", attachment
-                ),
+                param[
+                    (
+                        ActWebApiModelsAttachmentsAttachmentVariantEvjgva
+                        | ActWebApiModelsAttachmentsAttachmentVariantEvjgvaDict
+                        | None
+                    )
+                ]("attachment", attachment),
             ),
             decoder=async_json_decoder[ActWebApiModelsNotesNote],
             error_mapper=notes_post_de6_d7616_error_mapper,
@@ -2503,7 +2573,11 @@ class AsyncNotesWithRawResponse(BaseRawResponse[AsyncRawClient, Server]):
             list[ActWebApiModelsOpportunitiesEmbeddedOpportunity | ActWebApiModelsOpportunitiesEmbeddedOpportunityDict]
             | None
         ) = None,
-        attachment: ActWebApiModelsAttachmentsAttachment2 | ActWebApiModelsAttachmentsAttachment2Dict | None = None,
+        attachment: (
+            ActWebApiModelsAttachmentsAttachmentVariantEvjgva
+            | ActWebApiModelsAttachmentsAttachmentVariantEvjgvaDict
+            | None
+        ) = None,
         request_options: AsyncRequestOptionsOrDict | None = None,
     ) -> ApiResult[ActWebApiModelsNotesNote, NotesPut3281Df1BErrorBody]:
         """Send a ``PUT`` request.
@@ -2570,9 +2644,13 @@ class AsyncNotesWithRawResponse(BaseRawResponse[AsyncRawClient, Server]):
                         | None
                     )
                 ]("opportunities", opportunities),
-                param[ActWebApiModelsAttachmentsAttachment2 | ActWebApiModelsAttachmentsAttachment2Dict | None](
-                    "attachment", attachment
-                ),
+                param[
+                    (
+                        ActWebApiModelsAttachmentsAttachmentVariantEvjgva
+                        | ActWebApiModelsAttachmentsAttachmentVariantEvjgvaDict
+                        | None
+                    )
+                ]("attachment", attachment),
             ),
             decoder=async_json_decoder[ActWebApiModelsNotesNote],
             error_mapper=notes_put3281_df1_b_error_mapper,

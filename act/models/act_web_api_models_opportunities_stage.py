@@ -7,9 +7,9 @@ from typing_extensions import NotRequired, TypedDict
 from ..core import UNSET, Optional, SdkBaseModel
 
 if TYPE_CHECKING:
-    from .act_web_api_models_opportunities_process2 import (
-        ActWebApiModelsOpportunitiesProcess2,
-        ActWebApiModelsOpportunitiesProcess2Dict,
+    from .act_web_api_models_opportunities_process_act_web_api_models_opportunities_stage import (
+        ActWebApiModelsOpportunitiesProcessActWebApiModelsOpportunitiesStage,
+        ActWebApiModelsOpportunitiesProcessActWebApiModelsOpportunitiesStageDict,
     )
 
 
@@ -31,7 +31,7 @@ class ActWebApiModelsOpportunitiesStage(SdkBaseModel):
     number: Optional[int] = UNSET
     """The order of the stage progresses throw the process lifecycle."""
 
-    process: Optional[ActWebApiModelsOpportunitiesProcess2] = UNSET
+    process: Optional[ActWebApiModelsOpportunitiesProcessActWebApiModelsOpportunitiesStage] = UNSET
     """Represents the current process for a given opportunity"""
 
 
@@ -41,4 +41,4 @@ class ActWebApiModelsOpportunitiesStageDict(TypedDict):
     description: NotRequired[str]
     probability: NotRequired[int]
     number: NotRequired[int]
-    process: NotRequired[ActWebApiModelsOpportunitiesProcess2Dict]
+    process: NotRequired[ActWebApiModelsOpportunitiesProcessActWebApiModelsOpportunitiesStageDict]

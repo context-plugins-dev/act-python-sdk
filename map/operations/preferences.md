@@ -12,8 +12,8 @@ Each `###` block is one operation and assumes `sdk-map.md` is loaded: blocks omi
 - **Signature**: `def preferences_delete_preferences_dac20_ccd(id_: str, *, request_options: RequestOptionsOrDict | None = None)`
   - required, positional: `id_`
 - **Params**: `id_` — path `id`
-- **Returns (parsed)**: `Any`
-- **Returns (raw)**: `ApiResult[Any, PreferencesDeletePreferencesDac20CcdErrorBody]`
+- **Returns (parsed)**: `dict[str, Any]`
+- **Returns (raw)**: `ApiResult[dict[str, Any], PreferencesDeletePreferencesDac20CcdErrorBody]`
 - **Error**: `PreferencesDeletePreferencesDac20CcdErrorBody` — **Case A (typed)**
 - **Error arms**: `RawError` [400, 401, 404, 500, anything unmapped]
 
@@ -115,7 +115,7 @@ Each `###` block is one operation and assumes `sdk-map.md` is loaded: blocks omi
 ### client.preferences.preferences_post_preferences_ac8_ae5_e2
 
 - **Route**: `POST /api/preferences`
-- **Signature**: `def preferences_post_preferences_ac8_ae5_e2(*, id_: str | None = None, name: str | None = None, value: Any | None = None, is_admin: bool | None = None, request_options: RequestOptionsOrDict | None = None)`
+- **Signature**: `def preferences_post_preferences_ac8_ae5_e2(*, id_: str | None = None, name: str | None = None, value: dict[str, Any] | None = None, is_admin: bool | None = None, request_options: RequestOptionsOrDict | None = None)`
 - **Params**: `id_` — form field `id` · `name` — form field · `value` — form field · `is_admin` — form field `isAdmin`
 - **Returns (parsed)**: `ActWebApiModelsUsersPreference`
 - **Returns (raw)**: `ApiResult[ActWebApiModelsUsersPreference, PreferencesPostPreferencesAc8Ae5E2ErrorBody]`
@@ -166,7 +166,7 @@ Each `###` block is one operation and assumes `sdk-map.md` is loaded: blocks omi
 ### client.preferences.preferences_put_preferences_6_dbb04_e0
 
 - **Route**: `PUT /api/preferences/{id}`
-- **Signature**: `def preferences_put_preferences_6_dbb04_e0(id_template: str, *, id_: str | None = None, name: str | None = None, value: Any | None = None, is_admin: bool | None = None, request_options: RequestOptionsOrDict | None = None)`
+- **Signature**: `def preferences_put_preferences_6_dbb04_e0(id_template: str, *, id_: str | None = None, name: str | None = None, value: dict[str, Any] | None = None, is_admin: bool | None = None, request_options: RequestOptionsOrDict | None = None)`
   - required, positional: `id_template`
 - **Params**: `id_template` — path `id` · `id_` — form field `id` · `name` — form field · `value` — form field · `is_admin` — form field `isAdmin`
 - **Returns (parsed)**: `ActWebApiModelsUsersPreference`

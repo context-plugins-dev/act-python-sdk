@@ -4,7 +4,10 @@ from pydantic import Field
 from typing_extensions import NotRequired, TypedDict
 
 from ..core import UNSET, Optional, SdkBaseModel
-from .act_web_api_models_users_feature_set2 import ActWebApiModelsUsersFeatureSet2, ActWebApiModelsUsersFeatureSet2Dict
+from .act_web_api_models_users_feature_set_act_web_api_models_users_feature import (
+    ActWebApiModelsUsersFeatureSetActWebApiModelsUsersFeature,
+    ActWebApiModelsUsersFeatureSetActWebApiModelsUsersFeatureDict,
+)
 from .enums.type_act_web_api_users_api import TypeActWebApiUsersApiOrStr
 
 
@@ -27,7 +30,7 @@ class ActWebApiModelsUsersFeature(SdkBaseModel):
     type_: Optional[TypeActWebApiUsersApiOrStr] = Field(default=UNSET, alias="type")
     """Gets or sets the feature type of the feature."""
 
-    category: Optional[ActWebApiModelsUsersFeatureSet2] = UNSET
+    category: Optional[ActWebApiModelsUsersFeatureSetActWebApiModelsUsersFeature] = UNSET
     """The feature set of which this feature is a part."""
 
 
@@ -38,4 +41,4 @@ class ActWebApiModelsUsersFeatureDict(TypedDict):
     description: NotRequired[str]
     is_allowed: NotRequired[bool]
     type_: NotRequired[TypeActWebApiUsersApiOrStr]
-    category: NotRequired[ActWebApiModelsUsersFeatureSet2Dict]
+    category: NotRequired[ActWebApiModelsUsersFeatureSetActWebApiModelsUsersFeatureDict]

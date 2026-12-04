@@ -12,8 +12,8 @@ Each `###` block is one operation and assumes `sdk-map.md` is loaded: blocks omi
 - **Signature**: `def documents_delete_279427_f5(id_: str, *, request_options: RequestOptionsOrDict | None = None)`
   - required, positional: `id_`
 - **Params**: `id_` — path `id`
-- **Returns (parsed)**: `Any`
-- **Returns (raw)**: `ApiResult[Any, DocumentsDelete279427F5ErrorBody]`
+- **Returns (parsed)**: `dict[str, Any]`
+- **Returns (raw)**: `ApiResult[dict[str, Any], DocumentsDelete279427F5ErrorBody]`
 - **Error**: `DocumentsDelete279427F5ErrorBody` — **Case A (typed)**
 - **Error arms**: `RawError` [400, 401, 404, 423, 500, anything unmapped]
 
@@ -59,7 +59,7 @@ Each `###` block is one operation and assumes `sdk-map.md` is loaded: blocks omi
 ### client.documents.documents_get_by_group_ee07_fd6_e
 
 - **Route**: `GET /api/groups/{id}/documents`
-- **Signature**: `def documents_get_by_group_ee07_fd6_e(id_: str, *, show_for: ShowFor1OrStr | None = None, format_: FormatOrStr | None = None, request_options: RequestOptionsOrDict | None = None)`
+- **Signature**: `def documents_get_by_group_ee07_fd6_e(id_: str, *, show_for: ShowForDocumentsGetByGroupEe07Fd6EOrStr | None = None, format_: FormatOrStr | None = None, request_options: RequestOptionsOrDict | None = None)`
   - required, positional: `id_`
 - **Params**: `id_` — path `id` · `show_for` — query `showFor` · `format_` — query `format`
 - **Returns (parsed)**: `list[ActWebApiModelsHistoriesHistory]`
@@ -69,7 +69,7 @@ Each `###` block is one operation and assumes `sdk-map.md` is loaded: blocks omi
 
 | Type | Source |
 | --- | --- |
-| `ShowFor1OrStr` | `act/models/enums/show_for1.py` |
+| `ShowForDocumentsGetByGroupEe07Fd6EOrStr` | `act/models/enums/show_for_documents_get_by_group_ee07_fd6_e.py` |
 | `FormatOrStr` | `act/models/enums/format.py` |
 | `ActWebApiModelsHistoriesHistory` | `act/models/act_web_api_models_histories_history.py` |
 | `DocumentsGetByGroupEe07Fd6EErrorBody` | `act/errors/documents_get_by_group_ee07_fd6_e_error.py` |
@@ -127,7 +127,7 @@ Each `###` block is one operation and assumes `sdk-map.md` is loaded: blocks omi
 ### client.documents.documents_post_eff22_da1
 
 - **Route**: `POST /api/Documents`
-- **Signature**: `def documents_post_eff22_da1(*, format_: FormatOrStr | None = None, id_: str | None = None, record_manager_id: str | None = None, record_manager: str | None = None, create_user_id: str | None = None, create_user_name: str | None = None, edit_user_id: str | None = None, edit_user_name: str | None = None, contact_email: str | None = None, contact_phone: str | None = None, contact_phone_ext: str | None = None, contact_company: str | None = None, is_private: bool | None = None, details: str | None = None, regarding: str | None = None, duration: str | None = None, start_time: RFC3339DateTime | None = None, end_time: RFC3339DateTime | None = None, outlook_id: str | None = None, history_type_id: int | None = None, history_type: ActWebApiModelsHistoriesHistoryType | ActWebApiModelsHistoriesHistoryTypeDict | None = None, created: RFC3339DateTime | None = None, edited: RFC3339DateTime | None = None, companies: list[ActWebApiModelsCompaniesEmbeddedCompany | ActWebApiModelsCompaniesEmbeddedCompanyDict] | None = None, contacts: list[ActWebApiModelsContactsEmbeddedContact | ActWebApiModelsContactsEmbeddedContactDict] | None = None, groups: list[ActWebApiModelsGroupsEmbeddedGroup | ActWebApiModelsGroupsEmbeddedGroupDict] | None = None, opportunities: list[ActWebApiModelsOpportunitiesEmbeddedOpportunity | ActWebApiModelsOpportunitiesEmbeddedOpportunityDict] | None = None, attachment: ActWebApiModelsAttachmentsAttachment1 | ActWebApiModelsAttachmentsAttachment1Dict | None = None, request_options: RequestOptionsOrDict | None = None)`
+- **Signature**: `def documents_post_eff22_da1(*, format_: FormatOrStr | None = None, id_: str | None = None, record_manager_id: str | None = None, record_manager: str | None = None, create_user_id: str | None = None, create_user_name: str | None = None, edit_user_id: str | None = None, edit_user_name: str | None = None, contact_email: str | None = None, contact_phone: str | None = None, contact_phone_ext: str | None = None, contact_company: str | None = None, is_private: bool | None = None, details: str | None = None, regarding: str | None = None, duration: str | None = None, start_time: RFC3339DateTime | None = None, end_time: RFC3339DateTime | None = None, outlook_id: str | None = None, history_type_id: int | None = None, history_type: ActWebApiModelsHistoriesHistoryType | ActWebApiModelsHistoriesHistoryTypeDict | None = None, created: RFC3339DateTime | None = None, edited: RFC3339DateTime | None = None, companies: list[ActWebApiModelsCompaniesEmbeddedCompany | ActWebApiModelsCompaniesEmbeddedCompanyDict] | None = None, contacts: list[ActWebApiModelsContactsEmbeddedContact | ActWebApiModelsContactsEmbeddedContactDict] | None = None, groups: list[ActWebApiModelsGroupsEmbeddedGroup | ActWebApiModelsGroupsEmbeddedGroupDict] | None = None, opportunities: list[ActWebApiModelsOpportunitiesEmbeddedOpportunity | ActWebApiModelsOpportunitiesEmbeddedOpportunityDict] | None = None, attachment: ActWebApiModelsAttachmentsAttachmentVariantCzfkdr | ActWebApiModelsAttachmentsAttachmentVariantCzfkdrDict | None = None, request_options: RequestOptionsOrDict | None = None)`
 - **Params**: `format_` — query `format` · `id_` — form field `id` · `record_manager_id` — form field `recordManagerID` · `record_manager` — form field `recordManager` · `create_user_id` — form field `createUserID` · `create_user_name` — form field `createUserName` · `edit_user_id` — form field `editUserID` · `edit_user_name` — form field `editUserName` · `contact_email` — form field `contactEmail` · `contact_phone` — form field `contactPhone` · `contact_phone_ext` — form field `contactPhoneExt` · `contact_company` — form field `contactCompany` · `is_private` — form field `isPrivate` · `details` — form field · `regarding` — form field · `duration` — form field · `start_time` — form field `startTime` · `end_time` — form field `endTime` · `outlook_id` — form field `outlookID` · `history_type_id` — form field `historyTypeID` · `history_type` — form field `historyType` · `created` — form field · `edited` — form field · `companies` — form field · `contacts` — form field · `groups` — form field · `opportunities` — form field · `attachment` — form field
 - **Returns (parsed)**: `ActWebApiModelsHistoriesHistory`
 - **Returns (raw)**: `ApiResult[ActWebApiModelsHistoriesHistory, DocumentsPostEff22Da1ErrorBody]`
@@ -147,15 +147,15 @@ Each `###` block is one operation and assumes `sdk-map.md` is loaded: blocks omi
 | `ActWebApiModelsGroupsEmbeddedGroupDict` | `act/models/act_web_api_models_groups_embedded_group.py` |
 | `ActWebApiModelsOpportunitiesEmbeddedOpportunity` | `act/models/act_web_api_models_opportunities_embedded_opportunity.py` |
 | `ActWebApiModelsOpportunitiesEmbeddedOpportunityDict` | `act/models/act_web_api_models_opportunities_embedded_opportunity.py` |
-| `ActWebApiModelsAttachmentsAttachment1` | `act/models/act_web_api_models_attachments_attachment1.py` |
-| `ActWebApiModelsAttachmentsAttachment1Dict` | `act/models/act_web_api_models_attachments_attachment1.py` |
+| `ActWebApiModelsAttachmentsAttachmentVariantCzfkdr` | `act/models/act_web_api_models_attachments_attachment_variant_czfkdr.py` |
+| `ActWebApiModelsAttachmentsAttachmentVariantCzfkdrDict` | `act/models/act_web_api_models_attachments_attachment_variant_czfkdr.py` |
 | `ActWebApiModelsHistoriesHistory` | `act/models/act_web_api_models_histories_history.py` |
 | `DocumentsPostEff22Da1ErrorBody` | `act/errors/documents_post_eff22_da1_error.py` |
 
 ### client.documents.documents_put_33_a1_cd5_b
 
 - **Route**: `PUT /api/Documents/{id}`
-- **Signature**: `def documents_put_33_a1_cd5_b(id_template: str, *, format_: FormatOrStr | None = None, id_: str | None = None, record_manager_id: str | None = None, record_manager: str | None = None, create_user_id: str | None = None, create_user_name: str | None = None, edit_user_id: str | None = None, edit_user_name: str | None = None, contact_email: str | None = None, contact_phone: str | None = None, contact_phone_ext: str | None = None, contact_company: str | None = None, is_private: bool | None = None, details: str | None = None, regarding: str | None = None, duration: str | None = None, start_time: RFC3339DateTime | None = None, end_time: RFC3339DateTime | None = None, outlook_id: str | None = None, history_type_id: int | None = None, history_type: ActWebApiModelsHistoriesHistoryType | ActWebApiModelsHistoriesHistoryTypeDict | None = None, created: RFC3339DateTime | None = None, edited: RFC3339DateTime | None = None, companies: list[ActWebApiModelsCompaniesEmbeddedCompany | ActWebApiModelsCompaniesEmbeddedCompanyDict] | None = None, contacts: list[ActWebApiModelsContactsEmbeddedContact | ActWebApiModelsContactsEmbeddedContactDict] | None = None, groups: list[ActWebApiModelsGroupsEmbeddedGroup | ActWebApiModelsGroupsEmbeddedGroupDict] | None = None, opportunities: list[ActWebApiModelsOpportunitiesEmbeddedOpportunity | ActWebApiModelsOpportunitiesEmbeddedOpportunityDict] | None = None, attachment: ActWebApiModelsAttachmentsAttachment1 | ActWebApiModelsAttachmentsAttachment1Dict | None = None, request_options: RequestOptionsOrDict | None = None)`
+- **Signature**: `def documents_put_33_a1_cd5_b(id_template: str, *, format_: FormatOrStr | None = None, id_: str | None = None, record_manager_id: str | None = None, record_manager: str | None = None, create_user_id: str | None = None, create_user_name: str | None = None, edit_user_id: str | None = None, edit_user_name: str | None = None, contact_email: str | None = None, contact_phone: str | None = None, contact_phone_ext: str | None = None, contact_company: str | None = None, is_private: bool | None = None, details: str | None = None, regarding: str | None = None, duration: str | None = None, start_time: RFC3339DateTime | None = None, end_time: RFC3339DateTime | None = None, outlook_id: str | None = None, history_type_id: int | None = None, history_type: ActWebApiModelsHistoriesHistoryType | ActWebApiModelsHistoriesHistoryTypeDict | None = None, created: RFC3339DateTime | None = None, edited: RFC3339DateTime | None = None, companies: list[ActWebApiModelsCompaniesEmbeddedCompany | ActWebApiModelsCompaniesEmbeddedCompanyDict] | None = None, contacts: list[ActWebApiModelsContactsEmbeddedContact | ActWebApiModelsContactsEmbeddedContactDict] | None = None, groups: list[ActWebApiModelsGroupsEmbeddedGroup | ActWebApiModelsGroupsEmbeddedGroupDict] | None = None, opportunities: list[ActWebApiModelsOpportunitiesEmbeddedOpportunity | ActWebApiModelsOpportunitiesEmbeddedOpportunityDict] | None = None, attachment: ActWebApiModelsAttachmentsAttachmentVariantCzfkdr | ActWebApiModelsAttachmentsAttachmentVariantCzfkdrDict | None = None, request_options: RequestOptionsOrDict | None = None)`
   - required, positional: `id_template`
 - **Params**: `id_template` — path `id` · `format_` — query `format` · `id_` — form field `id` · `record_manager_id` — form field `recordManagerID` · `record_manager` — form field `recordManager` · `create_user_id` — form field `createUserID` · `create_user_name` — form field `createUserName` · `edit_user_id` — form field `editUserID` · `edit_user_name` — form field `editUserName` · `contact_email` — form field `contactEmail` · `contact_phone` — form field `contactPhone` · `contact_phone_ext` — form field `contactPhoneExt` · `contact_company` — form field `contactCompany` · `is_private` — form field `isPrivate` · `details` — form field · `regarding` — form field · `duration` — form field · `start_time` — form field `startTime` · `end_time` — form field `endTime` · `outlook_id` — form field `outlookID` · `history_type_id` — form field `historyTypeID` · `history_type` — form field `historyType` · `created` — form field · `edited` — form field · `companies` — form field · `contacts` — form field · `groups` — form field · `opportunities` — form field · `attachment` — form field
 - **Returns (parsed)**: `ActWebApiModelsHistoriesHistory`
@@ -176,8 +176,8 @@ Each `###` block is one operation and assumes `sdk-map.md` is loaded: blocks omi
 | `ActWebApiModelsGroupsEmbeddedGroupDict` | `act/models/act_web_api_models_groups_embedded_group.py` |
 | `ActWebApiModelsOpportunitiesEmbeddedOpportunity` | `act/models/act_web_api_models_opportunities_embedded_opportunity.py` |
 | `ActWebApiModelsOpportunitiesEmbeddedOpportunityDict` | `act/models/act_web_api_models_opportunities_embedded_opportunity.py` |
-| `ActWebApiModelsAttachmentsAttachment1` | `act/models/act_web_api_models_attachments_attachment1.py` |
-| `ActWebApiModelsAttachmentsAttachment1Dict` | `act/models/act_web_api_models_attachments_attachment1.py` |
+| `ActWebApiModelsAttachmentsAttachmentVariantCzfkdr` | `act/models/act_web_api_models_attachments_attachment_variant_czfkdr.py` |
+| `ActWebApiModelsAttachmentsAttachmentVariantCzfkdrDict` | `act/models/act_web_api_models_attachments_attachment_variant_czfkdr.py` |
 | `ActWebApiModelsHistoriesHistory` | `act/models/act_web_api_models_histories_history.py` |
 | `DocumentsPut33A1Cd5BErrorBody` | `act/errors/documents_put33_a1_cd5_b_error.py` |
 

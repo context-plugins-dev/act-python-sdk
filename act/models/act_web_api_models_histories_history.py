@@ -4,9 +4,9 @@ from pydantic import Field
 from typing_extensions import NotRequired, TypedDict
 
 from ..core import UNSET, Optional, RFC3339DateTime, SdkBaseModel
-from .act_web_api_models_attachments_attachment1 import (
-    ActWebApiModelsAttachmentsAttachment1,
-    ActWebApiModelsAttachmentsAttachment1Dict,
+from .act_web_api_models_attachments_attachment_variant_czfkdr import (
+    ActWebApiModelsAttachmentsAttachmentVariantCzfkdr,
+    ActWebApiModelsAttachmentsAttachmentVariantCzfkdrDict,
 )
 from .act_web_api_models_companies_embedded_company import (
     ActWebApiModelsCompaniesEmbeddedCompany,
@@ -67,7 +67,7 @@ class ActWebApiModelsHistoriesHistory(SdkBaseModel):
     opportunities: Optional[list[ActWebApiModelsOpportunitiesEmbeddedOpportunity]] = UNSET
     """List a opportunities that are associated to this history entity."""
 
-    attachment: Optional[ActWebApiModelsAttachmentsAttachment1] = UNSET
+    attachment: Optional[ActWebApiModelsAttachmentsAttachmentVariantCzfkdr] = UNSET
     """Gets the attachment referenced by this history item."""
 
 
@@ -98,4 +98,4 @@ class ActWebApiModelsHistoriesHistoryDict(TypedDict):
     contacts: NotRequired[list[ActWebApiModelsContactsEmbeddedContactDict]]
     groups: NotRequired[list[ActWebApiModelsGroupsEmbeddedGroupDict]]
     opportunities: NotRequired[list[ActWebApiModelsOpportunitiesEmbeddedOpportunityDict]]
-    attachment: NotRequired[ActWebApiModelsAttachmentsAttachment1Dict]
+    attachment: NotRequired[ActWebApiModelsAttachmentsAttachmentVariantCzfkdrDict]

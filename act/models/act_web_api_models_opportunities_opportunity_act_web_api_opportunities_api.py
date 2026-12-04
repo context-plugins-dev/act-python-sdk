@@ -18,11 +18,11 @@ from .act_web_api_models_groups_embedded_group import (
     ActWebApiModelsGroupsEmbeddedGroup,
     ActWebApiModelsGroupsEmbeddedGroupDict,
 )
-from .act_web_api_models_opportunities_stage1 import (
-    ActWebApiModelsOpportunitiesStage1,
-    ActWebApiModelsOpportunitiesStage1Dict,
+from .act_web_api_models_opportunities_stage_variant_vthvwc import (
+    ActWebApiModelsOpportunitiesStageVariantVthvwc,
+    ActWebApiModelsOpportunitiesStageVariantVthvwcDict,
 )
-from .enums.status1 import Status1OrStr
+from .enums.status_open import StatusOpenOrStr
 
 
 class ActWebApiModelsOpportunitiesOpportunityActWebApiOpportunitiesApi(SdkBaseModel):
@@ -97,10 +97,10 @@ class ActWebApiModelsOpportunitiesOpportunityActWebApiOpportunitiesApi(SdkBaseMo
     source_id: Optional[str] = Field(default=UNSET, alias="sourceId")
     """The external source id for the opportunity"""
 
-    stage: Optional[ActWebApiModelsOpportunitiesStage1] = UNSET
+    stage: Optional[ActWebApiModelsOpportunitiesStageVariantVthvwc] = UNSET
     """The stage of the opportunity."""
 
-    status: Optional[Status1OrStr] = UNSET
+    status: Optional[StatusOpenOrStr] = UNSET
     """This gets/sets the opportunity status (0 = Open, 1 = Won, 2 = Lost, or 3 = inactive)."""
 
     status_name: Optional[str] = Field(default=UNSET, alias="statusName")
@@ -130,7 +130,7 @@ class ActWebApiModelsOpportunitiesOpportunityActWebApiOpportunitiesApi(SdkBaseMo
     record_manager_id: Optional[str] = Field(default=UNSET, alias="recordManagerID")
     """The record manager."""
 
-    custom_fields: Optional[dict[str, Any]] = Field(default=UNSET, alias="customFields")
+    custom_fields: Optional[dict[str, dict[str, Any]]] = Field(default=UNSET, alias="customFields")
     created: Optional[RFC3339DateTime] = UNSET
     edited: Optional[RFC3339DateTime] = UNSET
     edited_by: Optional[str] = Field(default=UNSET, alias="editedBy")
@@ -161,8 +161,8 @@ class ActWebApiModelsOpportunitiesOpportunityActWebApiOpportunitiesApiDict(Typed
     reason: NotRequired[str]
     source: NotRequired[str]
     source_id: NotRequired[str]
-    stage: NotRequired[ActWebApiModelsOpportunitiesStage1Dict]
-    status: NotRequired[Status1OrStr]
+    stage: NotRequired[ActWebApiModelsOpportunitiesStageVariantVthvwcDict]
+    status: NotRequired[StatusOpenOrStr]
     status_name: NotRequired[str]
     import_date: NotRequired[RFC3339DateTime]
     total_per_company: NotRequired[float]
@@ -172,7 +172,7 @@ class ActWebApiModelsOpportunitiesOpportunityActWebApiOpportunitiesApiDict(Typed
     quickbooks_invoice_id: NotRequired[str]
     related_entities_resolver: NotRequired[bool]
     record_manager_id: NotRequired[str]
-    custom_fields: NotRequired[dict[str, Any]]
+    custom_fields: NotRequired[dict[str, dict[str, Any]]]
     created: NotRequired[RFC3339DateTime]
     edited: NotRequired[RFC3339DateTime]
     edited_by: NotRequired[str]

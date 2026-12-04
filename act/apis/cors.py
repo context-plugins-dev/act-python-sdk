@@ -40,7 +40,7 @@ class Cors:
 
     def cors_delete_allowed_cors_origin_c0_a842_d5(
         self, id_: str, *, request_options: RequestOptionsOrDict | None = None
-    ) -> Any:
+    ) -> dict[str, Any]:
         """Send a ``DELETE`` request.
 
         Args:
@@ -125,7 +125,7 @@ class AsyncCors:
 
     async def cors_delete_allowed_cors_origin_c0_a842_d5(
         self, id_: str, *, request_options: AsyncRequestOptionsOrDict | None = None
-    ) -> Any:
+    ) -> dict[str, Any]:
         """Send a ``DELETE`` request.
 
         Args:
@@ -215,7 +215,7 @@ class AsyncCors:
 class CorsWithRawResponse(BaseRawResponse[RawClient, Server]):
     def cors_delete_allowed_cors_origin_c0_a842_d5(
         self, id_: str, *, request_options: RequestOptionsOrDict | None = None
-    ) -> ApiResult[Any, CorsDeleteAllowedCorsOriginC0A842D5ErrorBody]:
+    ) -> ApiResult[dict[str, Any], CorsDeleteAllowedCorsOriginC0A842D5ErrorBody]:
         """Send a ``DELETE`` request.
 
         Args:
@@ -230,7 +230,7 @@ class CorsWithRawResponse(BaseRawResponse[RawClient, Server]):
             url_template=self._server.default("/api/Cors/{id}"),
             path_params=[param[str]("id", id_)],
             headers=[param[UUID]("Idempotency-Key", uuid4())],
-            decoder=json_decoder[Any],
+            decoder=json_decoder[dict[str, Any]],
             error_mapper=cors_delete_allowed_cors_origin_c0_a842_d5_error_mapper,
             request_options=request_options,
         )
@@ -301,7 +301,7 @@ class CorsWithRawResponse(BaseRawResponse[RawClient, Server]):
 class AsyncCorsWithRawResponse(BaseRawResponse[AsyncRawClient, Server]):
     async def cors_delete_allowed_cors_origin_c0_a842_d5(
         self, id_: str, *, request_options: AsyncRequestOptionsOrDict | None = None
-    ) -> ApiResult[Any, CorsDeleteAllowedCorsOriginC0A842D5ErrorBody]:
+    ) -> ApiResult[dict[str, Any], CorsDeleteAllowedCorsOriginC0A842D5ErrorBody]:
         """Send a ``DELETE`` request.
 
         Args:
@@ -316,7 +316,7 @@ class AsyncCorsWithRawResponse(BaseRawResponse[AsyncRawClient, Server]):
             url_template=self._server.default("/api/Cors/{id}"),
             path_params=[param[str]("id", id_)],
             headers=[param[UUID]("Idempotency-Key", uuid4())],
-            decoder=async_json_decoder[Any],
+            decoder=async_json_decoder[dict[str, Any]],
             error_mapper=cors_delete_allowed_cors_origin_c0_a842_d5_error_mapper,
             request_options=request_options,
         )

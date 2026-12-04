@@ -42,7 +42,7 @@ class SyncData:
 
     def sync_data_post_refresh_email_integarion_cache_480299_e9(
         self, *, request_options: RequestOptionsOrDict | None = None
-    ) -> Any:
+    ) -> dict[str, Any]:
         """Send a ``POST`` request.
 
         Args:
@@ -151,7 +151,7 @@ class AsyncSyncData:
 
     async def sync_data_post_refresh_email_integarion_cache_480299_e9(
         self, *, request_options: AsyncRequestOptionsOrDict | None = None
-    ) -> Any:
+    ) -> dict[str, Any]:
         """Send a ``POST`` request.
 
         Args:
@@ -257,7 +257,7 @@ class AsyncSyncData:
 class SyncDataWithRawResponse(BaseRawResponse[RawClient, Server]):
     def sync_data_post_refresh_email_integarion_cache_480299_e9(
         self, *, request_options: RequestOptionsOrDict | None = None
-    ) -> ApiResult[Any, SyncDataPostRefreshEmailIntegarionCache480299E9ErrorBody]:
+    ) -> ApiResult[dict[str, Any], SyncDataPostRefreshEmailIntegarionCache480299E9ErrorBody]:
         """Send a ``POST`` request.
 
         Args:
@@ -270,7 +270,7 @@ class SyncDataWithRawResponse(BaseRawResponse[RawClient, Server]):
             http_method="POST",
             url_template=self._server.default("/api/email-integration-cache-refresh"),
             headers=[param[UUID]("Idempotency-Key", uuid4())],
-            decoder=json_decoder[Any],
+            decoder=json_decoder[dict[str, Any]],
             error_mapper=sync_data_post_refresh_email_integarion_cache480299_e9_error_mapper,
             request_options=request_options,
         )
@@ -347,7 +347,7 @@ class SyncDataWithRawResponse(BaseRawResponse[RawClient, Server]):
 class AsyncSyncDataWithRawResponse(BaseRawResponse[AsyncRawClient, Server]):
     async def sync_data_post_refresh_email_integarion_cache_480299_e9(
         self, *, request_options: AsyncRequestOptionsOrDict | None = None
-    ) -> ApiResult[Any, SyncDataPostRefreshEmailIntegarionCache480299E9ErrorBody]:
+    ) -> ApiResult[dict[str, Any], SyncDataPostRefreshEmailIntegarionCache480299E9ErrorBody]:
         """Send a ``POST`` request.
 
         Args:
@@ -360,7 +360,7 @@ class AsyncSyncDataWithRawResponse(BaseRawResponse[AsyncRawClient, Server]):
             http_method="POST",
             url_template=self._server.default("/api/email-integration-cache-refresh"),
             headers=[param[UUID]("Idempotency-Key", uuid4())],
-            decoder=async_json_decoder[Any],
+            decoder=async_json_decoder[dict[str, Any]],
             error_mapper=sync_data_post_refresh_email_integarion_cache480299_e9_error_mapper,
             request_options=request_options,
         )

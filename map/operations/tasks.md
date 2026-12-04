@@ -12,8 +12,8 @@ Each `###` block is one operation and assumes `sdk-map.md` is loaded: blocks omi
 - **Signature**: `def tasks_delete_associated_tasks_from_contact_b922_c336(contact_id: str, task_id: str, *, request_options: RequestOptionsOrDict | None = None)`
   - required, positional: `contact_id`, `task_id`
 - **Params**: `contact_id` — path `contactId` · `task_id` — path `taskId`
-- **Returns (parsed)**: `Any`
-- **Returns (raw)**: `ApiResult[Any, TasksDeleteAssociatedTasksFromContactB922C336ErrorBody]`
+- **Returns (parsed)**: `dict[str, Any]`
+- **Returns (raw)**: `ApiResult[dict[str, Any], TasksDeleteAssociatedTasksFromContactB922C336ErrorBody]`
 - **Error**: `TasksDeleteAssociatedTasksFromContactB922C336ErrorBody` — **Case A (typed)**
 - **Error arms**: `RawError` [400, 401, 404, 500, anything unmapped]
 
@@ -27,8 +27,8 @@ Each `###` block is one operation and assumes `sdk-map.md` is loaded: blocks omi
 - **Signature**: `def tasks_delete_clear_task_3_dc85_a04(task_id: str, *, request_options: RequestOptionsOrDict | None = None)`
   - required, positional: `task_id`
 - **Params**: `task_id` — path `taskId`
-- **Returns (parsed)**: `Any`
-- **Returns (raw)**: `ApiResult[Any, TasksDeleteClearTask3Dc85A04ErrorBody]`
+- **Returns (parsed)**: `dict[str, Any]`
+- **Returns (raw)**: `ApiResult[dict[str, Any], TasksDeleteClearTask3Dc85A04ErrorBody]`
 - **Error**: `TasksDeleteClearTask3Dc85A04ErrorBody` — **Case A (typed)**
 - **Error arms**: `RawError` [400, 401, 404, 500, anything unmapped]
 
@@ -41,8 +41,8 @@ Each `###` block is one operation and assumes `sdk-map.md` is loaded: blocks omi
 - **Route**: `DELETE /api/tasks/clear`
 - **Signature**: `def tasks_delete_clear_task_e382_b558(*, tasks: list[str] | None = None, request_options: RequestOptionsOrDict | None = None)`
 - **Params**: `tasks` — form field
-- **Returns (parsed)**: `Any`
-- **Returns (raw)**: `ApiResult[Any, TasksDeleteClearTaskE382B558ErrorBody]`
+- **Returns (parsed)**: `dict[str, Any]`
+- **Returns (raw)**: `ApiResult[dict[str, Any], TasksDeleteClearTaskE382B558ErrorBody]`
 - **Error**: `TasksDeleteClearTaskE382B558ErrorBody` — **Case A (typed)**
 - **Error arms**: `RawError` [400, 401, 404, 500, anything unmapped]
 
@@ -56,8 +56,8 @@ Each `###` block is one operation and assumes `sdk-map.md` is loaded: blocks omi
 - **Signature**: `def tasks_delete_recurring_tasks_82_deae6_f(recurring_id: str, *, request_options: RequestOptionsOrDict | None = None)`
   - required, positional: `recurring_id`
 - **Params**: `recurring_id` — path `recurringId`
-- **Returns (parsed)**: `Any`
-- **Returns (raw)**: `ApiResult[Any, TasksDeleteRecurringTasks82Deae6FErrorBody]`
+- **Returns (parsed)**: `dict[str, Any]`
+- **Returns (raw)**: `ApiResult[dict[str, Any], TasksDeleteRecurringTasks82Deae6FErrorBody]`
 - **Error**: `TasksDeleteRecurringTasks82Deae6FErrorBody` — **Case A (typed)**
 - **Error arms**: `RawError` [400, 401, 404, 500, anything unmapped]
 
@@ -71,8 +71,8 @@ Each `###` block is one operation and assumes `sdk-map.md` is loaded: blocks omi
 - **Signature**: `def tasks_delete_task_79_c0_b39_f(task_id: str, *, request_options: RequestOptionsOrDict | None = None)`
   - required, positional: `task_id`
 - **Params**: `task_id` — path `taskId`
-- **Returns (parsed)**: `Any`
-- **Returns (raw)**: `ApiResult[Any, TasksDeleteTask79C0B39FErrorBody]`
+- **Returns (parsed)**: `dict[str, Any]`
+- **Returns (raw)**: `ApiResult[dict[str, Any], TasksDeleteTask79C0B39FErrorBody]`
 - **Error**: `TasksDeleteTask79C0B39FErrorBody` — **Case A (typed)**
 - **Error arms**: `RawError` [400, 401, 404, 500, anything unmapped]
 
@@ -85,8 +85,8 @@ Each `###` block is one operation and assumes `sdk-map.md` is loaded: blocks omi
 - **Route**: `DELETE /api/tasks`
 - **Signature**: `def tasks_delete_tasks_1_fef77_b8(*, tasks: list[str] | None = None, request_options: RequestOptionsOrDict | None = None)`
 - **Params**: `tasks` — form field
-- **Returns (parsed)**: `Any`
-- **Returns (raw)**: `ApiResult[Any, TasksDeleteTasks1Fef77B8ErrorBody]`
+- **Returns (parsed)**: `dict[str, Any]`
+- **Returns (raw)**: `ApiResult[dict[str, Any], TasksDeleteTasks1Fef77B8ErrorBody]`
 - **Error**: `TasksDeleteTasks1Fef77B8ErrorBody` — **Case A (typed)**
 - **Error arms**: `RawError` [400, 401, 404, 500, anything unmapped]
 
@@ -168,8 +168,8 @@ Each `###` block is one operation and assumes `sdk-map.md` is loaded: blocks omi
 - **Route**: `GET /api/recurring-tasks`
 - **Signature**: `def tasks_get_recurring_tasks_662_bb41_b(*, format_: FormatOrStr | None = None, restriction: RestrictionOrStr | None = None, filter_by: FilterByOrStr | None = None, request_options: RequestOptionsOrDict | None = None)`
 - **Params**: `format_` — query `format` · `restriction` — query · `filter_by` — query `filterBy`
-- **Returns (parsed)**: `list[ActWebApiModelsActivitiesActivitySeriesActWebApiTasksApi]`
-- **Returns (raw)**: `ApiResult[list[ActWebApiModelsActivitiesActivitySeriesActWebApiTasksApi], TasksGetRecurringTasks662Bb41BErrorBody]`
+- **Returns (parsed)**: `list[ActWebApiModelsActivitiesActivitySeries]`
+- **Returns (raw)**: `ApiResult[list[ActWebApiModelsActivitiesActivitySeries], TasksGetRecurringTasks662Bb41BErrorBody]`
 - **Error**: `TasksGetRecurringTasks662Bb41BErrorBody` — **Case A (typed)**
 - **Error arms**: `RawError` [400, 401, 500, anything unmapped]
 
@@ -178,7 +178,7 @@ Each `###` block is one operation and assumes `sdk-map.md` is loaded: blocks omi
 | `FormatOrStr` | `act/models/enums/format.py` |
 | `RestrictionOrStr` | `act/models/enums/restriction.py` |
 | `FilterByOrStr` | `act/models/enums/filter_by.py` |
-| `ActWebApiModelsActivitiesActivitySeriesActWebApiTasksApi` | `act/models/act_web_api_models_activities_activity_series_act_web_api_tasks_api.py` |
+| `ActWebApiModelsActivitiesActivitySeries` | `act/models/act_web_api_models_activities_activity_series.py` |
 | `TasksGetRecurringTasks662Bb41BErrorBody` | `act/errors/tasks_get_recurring_tasks662_bb41_b_error.py` |
 
 ### client.tasks.tasks_get_recurring_tasks_6_d8_fb44_e
@@ -187,15 +187,15 @@ Each `###` block is one operation and assumes `sdk-map.md` is loaded: blocks omi
 - **Signature**: `def tasks_get_recurring_tasks_6_d8_fb44_e(recurring_id: str, *, format_: FormatOrStr | None = None, request_options: RequestOptionsOrDict | None = None)`
   - required, positional: `recurring_id`
 - **Params**: `recurring_id` — path `recurringId` · `format_` — query `format`
-- **Returns (parsed)**: `ActWebApiModelsActivitiesActivitySeriesActWebApiTasksApi`
-- **Returns (raw)**: `ApiResult[ActWebApiModelsActivitiesActivitySeriesActWebApiTasksApi, TasksGetRecurringTasks6D8Fb44EErrorBody]`
+- **Returns (parsed)**: `ActWebApiModelsActivitiesActivitySeries`
+- **Returns (raw)**: `ApiResult[ActWebApiModelsActivitiesActivitySeries, TasksGetRecurringTasks6D8Fb44EErrorBody]`
 - **Error**: `TasksGetRecurringTasks6D8Fb44EErrorBody` — **Case A (typed)**
 - **Error arms**: `RawError` [400, 401, 404, 500, anything unmapped]
 
 | Type | Source |
 | --- | --- |
 | `FormatOrStr` | `act/models/enums/format.py` |
-| `ActWebApiModelsActivitiesActivitySeriesActWebApiTasksApi` | `act/models/act_web_api_models_activities_activity_series_act_web_api_tasks_api.py` |
+| `ActWebApiModelsActivitiesActivitySeries` | `act/models/act_web_api_models_activities_activity_series.py` |
 | `TasksGetRecurringTasks6D8Fb44EErrorBody` | `act/errors/tasks_get_recurring_tasks6_d8_fb44_e_error.py` |
 
 ### client.tasks.tasks_get_task_alarm_updates_31784_c81
@@ -295,21 +295,21 @@ Each `###` block is one operation and assumes `sdk-map.md` is loaded: blocks omi
 ### client.tasks.tasks_patch_recurring_tasks_ae95_dd6_c
 
 - **Route**: `PATCH /api/recurring-tasks/{recurringId}`
-- **Signature**: `def tasks_patch_recurring_tasks_ae95_dd6_c(recurring_id: str, *, format_: FormatOrStr | None = None, id_: str | None = None, is_cleared: bool | None = None, is_alarm_cleared: bool | None = None, is_alarmed: bool | None = None, lead_minutes: int | None = None, alarm_due: str | None = None, original_time: RFC3339DateTime | None = None, start_time: RFC3339DateTime | None = None, end_time: RFC3339DateTime | None = None, external_id: str | None = None, calendar_uid: str | None = None, duration: str | None = None, duration_display: str | None = None, location: str | None = None, is_timeless: bool | None = None, is_all_day: bool | None = None, is_private: bool | None = None, is_recurring: bool | None = None, activity_priority_id: int | None = None, activity_priority_name: str | None = None, activity_type_id: int | None = None, activity_type_name: str | None = None, attachment: ActWebApiModelsAttachmentsAttachment1ActWebApiTasksApi | ActWebApiModelsAttachmentsAttachment1ActWebApiTasksApiDict | None = None, banner_color: str | None = None, details: str | None = None, subject: str | None = None, recur_spec: ActWebApiModelsActivitiesRecurSpec2 | ActWebApiModelsActivitiesRecurSpec2Dict | None = None, created: RFC3339DateTime | None = None, edited: RFC3339DateTime | None = None, scheduled_by_id: str | None = None, scheduled_by: str | None = None, scheduled_for_id: str | None = None, scheduled_for: str | None = None, scheduled_with_company: str | None = None, scheduled_with_email: str | None = None, scheduled_with_phone: str | None = None, scheduled_with_phone_ext: str | None = None, companies: list[ActWebApiModelsCompaniesEmbeddedCompany | ActWebApiModelsCompaniesEmbeddedCompanyDict] | None = None, contacts: list[ActWebApiModelsActivitiesEmbededActivityContact | ActWebApiModelsActivitiesEmbededActivityContactDict] | None = None, groups: list[ActWebApiModelsGroupsEmbeddedGroup | ActWebApiModelsGroupsEmbeddedGroupDict] | None = None, opportunities: list[ActWebApiModelsOpportunitiesEmbeddedOpportunity | ActWebApiModelsOpportunitiesEmbeddedOpportunityDict] | None = None, request_options: RequestOptionsOrDict | None = None)`
+- **Signature**: `def tasks_patch_recurring_tasks_ae95_dd6_c(recurring_id: str, *, format_: FormatOrStr | None = None, id_: str | None = None, is_cleared: bool | None = None, is_alarm_cleared: bool | None = None, is_alarmed: bool | None = None, lead_minutes: int | None = None, alarm_due: str | None = None, original_time: RFC3339DateTime | None = None, start_time: RFC3339DateTime | None = None, end_time: RFC3339DateTime | None = None, external_id: str | None = None, calendar_uid: str | None = None, duration: str | None = None, duration_display: str | None = None, location: str | None = None, is_timeless: bool | None = None, is_all_day: bool | None = None, is_private: bool | None = None, is_recurring: bool | None = None, activity_priority_id: int | None = None, activity_priority_name: str | None = None, activity_type_id: int | None = None, activity_type_name: str | None = None, attachment: ActWebApiModelsAttachmentsAttachmentVariantEvjgva | ActWebApiModelsAttachmentsAttachmentVariantEvjgvaDict | None = None, banner_color: str | None = None, details: str | None = None, subject: str | None = None, recur_spec: ActWebApiModelsActivitiesRecurSpecVariantVdwzqe | ActWebApiModelsActivitiesRecurSpecVariantVdwzqeDict | None = None, created: RFC3339DateTime | None = None, edited: RFC3339DateTime | None = None, scheduled_by_id: str | None = None, scheduled_by: str | None = None, scheduled_for_id: str | None = None, scheduled_for: str | None = None, scheduled_with_company: str | None = None, scheduled_with_email: str | None = None, scheduled_with_phone: str | None = None, scheduled_with_phone_ext: str | None = None, companies: list[ActWebApiModelsCompaniesEmbeddedCompany | ActWebApiModelsCompaniesEmbeddedCompanyDict] | None = None, contacts: list[ActWebApiModelsActivitiesEmbededActivityContact | ActWebApiModelsActivitiesEmbededActivityContactDict] | None = None, groups: list[ActWebApiModelsGroupsEmbeddedGroup | ActWebApiModelsGroupsEmbeddedGroupDict] | None = None, opportunities: list[ActWebApiModelsOpportunitiesEmbeddedOpportunity | ActWebApiModelsOpportunitiesEmbeddedOpportunityDict] | None = None, request_options: RequestOptionsOrDict | None = None)`
   - required, positional: `recurring_id`
 - **Params**: `recurring_id` — path `recurringId` · `format_` — query `format` · `id_` — form field `id` · `is_cleared` — form field `isCleared` · `is_alarm_cleared` — form field `isAlarmCleared` · `is_alarmed` — form field `isAlarmed` · `lead_minutes` — form field `leadMinutes` · `alarm_due` — form field `alarmDue` · `original_time` — form field `originalTime` · `start_time` — form field `startTime` · `end_time` — form field `endTime` · `external_id` — form field `externalId` · `calendar_uid` — form field `calendarUid` · `duration` — form field · `duration_display` — form field `durationDisplay` · `location` — form field · `is_timeless` — form field `isTimeless` · `is_all_day` — form field `isAllDay` · `is_private` — form field `isPrivate` · `is_recurring` — form field `isRecurring` · `activity_priority_id` — form field `activityPriorityId` · `activity_priority_name` — form field `activityPriorityName` · `activity_type_id` — form field `activityTypeId` · `activity_type_name` — form field `activityTypeName` · `attachment` — form field · `banner_color` — form field `bannerColor` · `details` — form field · `subject` — form field · `recur_spec` — form field `recurSpec` · `created` — form field · `edited` — form field · `scheduled_by_id` — form field `scheduledById` · `scheduled_by` — form field `scheduledBy` · `scheduled_for_id` — form field `scheduledForId` · `scheduled_for` — form field `scheduledFor` · `scheduled_with_company` — form field `scheduledWithCompany` · `scheduled_with_email` — form field `scheduledWithEmail` · `scheduled_with_phone` — form field `scheduledWithPhone` · `scheduled_with_phone_ext` — form field `scheduledWithPhoneExt` · `companies` — form field · `contacts` — form field · `groups` — form field · `opportunities` — form field
-- **Returns (parsed)**: `ActWebApiModelsActivitiesActivitySeriesActWebApiTasksApi`
-- **Returns (raw)**: `ApiResult[ActWebApiModelsActivitiesActivitySeriesActWebApiTasksApi, TasksPatchRecurringTasksAe95Dd6CErrorBody]`
+- **Returns (parsed)**: `ActWebApiModelsActivitiesActivitySeries`
+- **Returns (raw)**: `ApiResult[ActWebApiModelsActivitiesActivitySeries, TasksPatchRecurringTasksAe95Dd6CErrorBody]`
 - **Error**: `TasksPatchRecurringTasksAe95Dd6CErrorBody` — **Case A (typed)**
 - **Error arms**: `RawError` [400, 401, 404, 500, anything unmapped]
 
 | Type | Source |
 | --- | --- |
 | `FormatOrStr` | `act/models/enums/format.py` |
-| `ActWebApiModelsAttachmentsAttachment1ActWebApiTasksApi` | `act/models/act_web_api_models_attachments_attachment1_act_web_api_tasks_api.py` |
-| `ActWebApiModelsAttachmentsAttachment1ActWebApiTasksApiDict` | `act/models/act_web_api_models_attachments_attachment1_act_web_api_tasks_api.py` |
-| `ActWebApiModelsActivitiesRecurSpec2` | `act/models/act_web_api_models_activities_recur_spec2.py` |
-| `ActWebApiModelsActivitiesRecurSpec2Dict` | `act/models/act_web_api_models_activities_recur_spec2.py` |
+| `ActWebApiModelsAttachmentsAttachmentVariantEvjgva` | `act/models/act_web_api_models_attachments_attachment_variant_evjgva.py` |
+| `ActWebApiModelsAttachmentsAttachmentVariantEvjgvaDict` | `act/models/act_web_api_models_attachments_attachment_variant_evjgva.py` |
+| `ActWebApiModelsActivitiesRecurSpecVariantVdwzqe` | `act/models/act_web_api_models_activities_recur_spec_variant_vdwzqe.py` |
+| `ActWebApiModelsActivitiesRecurSpecVariantVdwzqeDict` | `act/models/act_web_api_models_activities_recur_spec_variant_vdwzqe.py` |
 | `ActWebApiModelsCompaniesEmbeddedCompany` | `act/models/act_web_api_models_companies_embedded_company.py` |
 | `ActWebApiModelsCompaniesEmbeddedCompanyDict` | `act/models/act_web_api_models_companies_embedded_company.py` |
 | `ActWebApiModelsActivitiesEmbededActivityContact` | `act/models/act_web_api_models_activities_embeded_activity_contact.py` |
@@ -318,13 +318,13 @@ Each `###` block is one operation and assumes `sdk-map.md` is loaded: blocks omi
 | `ActWebApiModelsGroupsEmbeddedGroupDict` | `act/models/act_web_api_models_groups_embedded_group.py` |
 | `ActWebApiModelsOpportunitiesEmbeddedOpportunity` | `act/models/act_web_api_models_opportunities_embedded_opportunity.py` |
 | `ActWebApiModelsOpportunitiesEmbeddedOpportunityDict` | `act/models/act_web_api_models_opportunities_embedded_opportunity.py` |
-| `ActWebApiModelsActivitiesActivitySeriesActWebApiTasksApi` | `act/models/act_web_api_models_activities_activity_series_act_web_api_tasks_api.py` |
+| `ActWebApiModelsActivitiesActivitySeries` | `act/models/act_web_api_models_activities_activity_series.py` |
 | `TasksPatchRecurringTasksAe95Dd6CErrorBody` | `act/errors/tasks_patch_recurring_tasks_ae95_dd6_c_error.py` |
 
 ### client.tasks.tasks_patch_tasks_419_eca90
 
 - **Route**: `PATCH /api/tasks/{taskId}`
-- **Signature**: `def tasks_patch_tasks_419_eca90(task_id: str, *, format_: FormatOrStr | None = None, id_: str | None = None, is_cleared: bool | None = None, is_alarm_cleared: bool | None = None, is_alarmed: bool | None = None, lead_minutes: int | None = None, alarm_due: str | None = None, series_id: str | None = None, original_time: RFC3339DateTime | None = None, start_time: RFC3339DateTime | None = None, end_time: RFC3339DateTime | None = None, duration: str | None = None, external_id: str | None = None, calendar_uid: str | None = None, accessor_id: str | None = None, location: str | None = None, is_timeless: bool | None = None, is_all_day: bool | None = None, is_private: bool | None = None, is_recurring: bool | None = None, activity_priority_id: int | None = None, activity_priority_name: str | None = None, activity_type_id: int | None = None, activity_type_name: str | None = None, attachment: ActWebApiModelsAttachmentsAttachment1ActWebApiTasksApi | ActWebApiModelsAttachmentsAttachment1ActWebApiTasksApiDict | None = None, banner_color: str | None = None, details: str | None = None, subject: str | None = None, recur_spec: ActWebApiModelsActivitiesRecurSpec2 | ActWebApiModelsActivitiesRecurSpec2Dict | None = None, created: RFC3339DateTime | None = None, edited: RFC3339DateTime | None = None, scheduled_by_id: str | None = None, scheduled_by: str | None = None, scheduled_for_id: str | None = None, scheduled_for: str | None = None, scheduled_with_company: str | None = None, scheduled_with_email: str | None = None, scheduled_with_phone: str | None = None, scheduled_with_phone_ext: str | None = None, companies: list[ActWebApiModelsCompaniesEmbeddedCompany | ActWebApiModelsCompaniesEmbeddedCompanyDict] | None = None, contacts: list[ActWebApiModelsActivitiesEmbededActivityContact | ActWebApiModelsActivitiesEmbededActivityContactDict] | None = None, groups: list[ActWebApiModelsGroupsEmbeddedGroup | ActWebApiModelsGroupsEmbeddedGroupDict] | None = None, opportunities: list[ActWebApiModelsOpportunitiesEmbeddedOpportunity | ActWebApiModelsOpportunitiesEmbeddedOpportunityDict] | None = None, request_options: RequestOptionsOrDict | None = None)`
+- **Signature**: `def tasks_patch_tasks_419_eca90(task_id: str, *, format_: FormatOrStr | None = None, id_: str | None = None, is_cleared: bool | None = None, is_alarm_cleared: bool | None = None, is_alarmed: bool | None = None, lead_minutes: int | None = None, alarm_due: str | None = None, series_id: str | None = None, original_time: RFC3339DateTime | None = None, start_time: RFC3339DateTime | None = None, end_time: RFC3339DateTime | None = None, duration: str | None = None, external_id: str | None = None, calendar_uid: str | None = None, accessor_id: str | None = None, location: str | None = None, is_timeless: bool | None = None, is_all_day: bool | None = None, is_private: bool | None = None, is_recurring: bool | None = None, activity_priority_id: int | None = None, activity_priority_name: str | None = None, activity_type_id: int | None = None, activity_type_name: str | None = None, attachment: ActWebApiModelsAttachmentsAttachmentVariantEvjgva | ActWebApiModelsAttachmentsAttachmentVariantEvjgvaDict | None = None, banner_color: str | None = None, details: str | None = None, subject: str | None = None, recur_spec: ActWebApiModelsActivitiesRecurSpecVariantVdwzqe | ActWebApiModelsActivitiesRecurSpecVariantVdwzqeDict | None = None, created: RFC3339DateTime | None = None, edited: RFC3339DateTime | None = None, scheduled_by_id: str | None = None, scheduled_by: str | None = None, scheduled_for_id: str | None = None, scheduled_for: str | None = None, scheduled_with_company: str | None = None, scheduled_with_email: str | None = None, scheduled_with_phone: str | None = None, scheduled_with_phone_ext: str | None = None, companies: list[ActWebApiModelsCompaniesEmbeddedCompany | ActWebApiModelsCompaniesEmbeddedCompanyDict] | None = None, contacts: list[ActWebApiModelsActivitiesEmbededActivityContact | ActWebApiModelsActivitiesEmbededActivityContactDict] | None = None, groups: list[ActWebApiModelsGroupsEmbeddedGroup | ActWebApiModelsGroupsEmbeddedGroupDict] | None = None, opportunities: list[ActWebApiModelsOpportunitiesEmbeddedOpportunity | ActWebApiModelsOpportunitiesEmbeddedOpportunityDict] | None = None, request_options: RequestOptionsOrDict | None = None)`
   - required, positional: `task_id`
 - **Params**: `task_id` — path `taskId` · `format_` — query `format` · `id_` — form field `id` · `is_cleared` — form field `isCleared` · `is_alarm_cleared` — form field `isAlarmCleared` · `is_alarmed` — form field `isAlarmed` · `lead_minutes` — form field `leadMinutes` · `alarm_due` — form field `alarmDue` · `series_id` — form field `seriesID` · `original_time` — form field `originalTime` · `start_time` — form field `startTime` · `end_time` — form field `endTime` · `duration` — form field · `external_id` — form field `externalId` · `calendar_uid` — form field `calendarUid` · `accessor_id` — form field `accessorId` · `location` — form field · `is_timeless` — form field `isTimeless` · `is_all_day` — form field `isAllDay` · `is_private` — form field `isPrivate` · `is_recurring` — form field `isRecurring` · `activity_priority_id` — form field `activityPriorityId` · `activity_priority_name` — form field `activityPriorityName` · `activity_type_id` — form field `activityTypeId` · `activity_type_name` — form field `activityTypeName` · `attachment` — form field · `banner_color` — form field `bannerColor` · `details` — form field · `subject` — form field · `recur_spec` — form field `recurSpec` · `created` — form field · `edited` — form field · `scheduled_by_id` — form field `scheduledById` · `scheduled_by` — form field `scheduledBy` · `scheduled_for_id` — form field `scheduledForId` · `scheduled_for` — form field `scheduledFor` · `scheduled_with_company` — form field `scheduledWithCompany` · `scheduled_with_email` — form field `scheduledWithEmail` · `scheduled_with_phone` — form field `scheduledWithPhone` · `scheduled_with_phone_ext` — form field `scheduledWithPhoneExt` · `companies` — form field · `contacts` — form field · `groups` — form field · `opportunities` — form field
 - **Returns (parsed)**: `ActWebApiModelsActivitiesActivityOccurrence`
@@ -335,10 +335,10 @@ Each `###` block is one operation and assumes `sdk-map.md` is loaded: blocks omi
 | Type | Source |
 | --- | --- |
 | `FormatOrStr` | `act/models/enums/format.py` |
-| `ActWebApiModelsAttachmentsAttachment1ActWebApiTasksApi` | `act/models/act_web_api_models_attachments_attachment1_act_web_api_tasks_api.py` |
-| `ActWebApiModelsAttachmentsAttachment1ActWebApiTasksApiDict` | `act/models/act_web_api_models_attachments_attachment1_act_web_api_tasks_api.py` |
-| `ActWebApiModelsActivitiesRecurSpec2` | `act/models/act_web_api_models_activities_recur_spec2.py` |
-| `ActWebApiModelsActivitiesRecurSpec2Dict` | `act/models/act_web_api_models_activities_recur_spec2.py` |
+| `ActWebApiModelsAttachmentsAttachmentVariantEvjgva` | `act/models/act_web_api_models_attachments_attachment_variant_evjgva.py` |
+| `ActWebApiModelsAttachmentsAttachmentVariantEvjgvaDict` | `act/models/act_web_api_models_attachments_attachment_variant_evjgva.py` |
+| `ActWebApiModelsActivitiesRecurSpecVariantVdwzqe` | `act/models/act_web_api_models_activities_recur_spec_variant_vdwzqe.py` |
+| `ActWebApiModelsActivitiesRecurSpecVariantVdwzqeDict` | `act/models/act_web_api_models_activities_recur_spec_variant_vdwzqe.py` |
 | `ActWebApiModelsCompaniesEmbeddedCompany` | `act/models/act_web_api_models_companies_embedded_company.py` |
 | `ActWebApiModelsCompaniesEmbeddedCompanyDict` | `act/models/act_web_api_models_companies_embedded_company.py` |
 | `ActWebApiModelsActivitiesEmbededActivityContact` | `act/models/act_web_api_models_activities_embeded_activity_contact.py` |
@@ -353,20 +353,20 @@ Each `###` block is one operation and assumes `sdk-map.md` is loaded: blocks omi
 ### client.tasks.tasks_post_recurring_task_6_d08_c5_a4
 
 - **Route**: `POST /api/recurring-tasks`
-- **Signature**: `def tasks_post_recurring_task_6_d08_c5_a4(*, format_: FormatOrStr | None = None, id_: str | None = None, is_cleared: bool | None = None, is_alarm_cleared: bool | None = None, is_alarmed: bool | None = None, lead_minutes: int | None = None, alarm_due: str | None = None, original_time: RFC3339DateTime | None = None, start_time: RFC3339DateTime | None = None, end_time: RFC3339DateTime | None = None, external_id: str | None = None, calendar_uid: str | None = None, duration: str | None = None, duration_display: str | None = None, location: str | None = None, is_timeless: bool | None = None, is_all_day: bool | None = None, is_private: bool | None = None, is_recurring: bool | None = None, activity_priority_id: int | None = None, activity_priority_name: str | None = None, activity_type_id: int | None = None, activity_type_name: str | None = None, attachment: ActWebApiModelsAttachmentsAttachment1ActWebApiTasksApi | ActWebApiModelsAttachmentsAttachment1ActWebApiTasksApiDict | None = None, banner_color: str | None = None, details: str | None = None, subject: str | None = None, recur_spec: ActWebApiModelsActivitiesRecurSpec2 | ActWebApiModelsActivitiesRecurSpec2Dict | None = None, created: RFC3339DateTime | None = None, edited: RFC3339DateTime | None = None, scheduled_by_id: str | None = None, scheduled_by: str | None = None, scheduled_for_id: str | None = None, scheduled_for: str | None = None, scheduled_with_company: str | None = None, scheduled_with_email: str | None = None, scheduled_with_phone: str | None = None, scheduled_with_phone_ext: str | None = None, companies: list[ActWebApiModelsCompaniesEmbeddedCompany | ActWebApiModelsCompaniesEmbeddedCompanyDict] | None = None, contacts: list[ActWebApiModelsActivitiesEmbededActivityContact | ActWebApiModelsActivitiesEmbededActivityContactDict] | None = None, groups: list[ActWebApiModelsGroupsEmbeddedGroup | ActWebApiModelsGroupsEmbeddedGroupDict] | None = None, opportunities: list[ActWebApiModelsOpportunitiesEmbeddedOpportunity | ActWebApiModelsOpportunitiesEmbeddedOpportunityDict] | None = None, request_options: RequestOptionsOrDict | None = None)`
+- **Signature**: `def tasks_post_recurring_task_6_d08_c5_a4(*, format_: FormatOrStr | None = None, id_: str | None = None, is_cleared: bool | None = None, is_alarm_cleared: bool | None = None, is_alarmed: bool | None = None, lead_minutes: int | None = None, alarm_due: str | None = None, original_time: RFC3339DateTime | None = None, start_time: RFC3339DateTime | None = None, end_time: RFC3339DateTime | None = None, external_id: str | None = None, calendar_uid: str | None = None, duration: str | None = None, duration_display: str | None = None, location: str | None = None, is_timeless: bool | None = None, is_all_day: bool | None = None, is_private: bool | None = None, is_recurring: bool | None = None, activity_priority_id: int | None = None, activity_priority_name: str | None = None, activity_type_id: int | None = None, activity_type_name: str | None = None, attachment: ActWebApiModelsAttachmentsAttachmentVariantEvjgva | ActWebApiModelsAttachmentsAttachmentVariantEvjgvaDict | None = None, banner_color: str | None = None, details: str | None = None, subject: str | None = None, recur_spec: ActWebApiModelsActivitiesRecurSpecVariantVdwzqe | ActWebApiModelsActivitiesRecurSpecVariantVdwzqeDict | None = None, created: RFC3339DateTime | None = None, edited: RFC3339DateTime | None = None, scheduled_by_id: str | None = None, scheduled_by: str | None = None, scheduled_for_id: str | None = None, scheduled_for: str | None = None, scheduled_with_company: str | None = None, scheduled_with_email: str | None = None, scheduled_with_phone: str | None = None, scheduled_with_phone_ext: str | None = None, companies: list[ActWebApiModelsCompaniesEmbeddedCompany | ActWebApiModelsCompaniesEmbeddedCompanyDict] | None = None, contacts: list[ActWebApiModelsActivitiesEmbededActivityContact | ActWebApiModelsActivitiesEmbededActivityContactDict] | None = None, groups: list[ActWebApiModelsGroupsEmbeddedGroup | ActWebApiModelsGroupsEmbeddedGroupDict] | None = None, opportunities: list[ActWebApiModelsOpportunitiesEmbeddedOpportunity | ActWebApiModelsOpportunitiesEmbeddedOpportunityDict] | None = None, request_options: RequestOptionsOrDict | None = None)`
 - **Params**: `format_` — query `format` · `id_` — form field `id` · `is_cleared` — form field `isCleared` · `is_alarm_cleared` — form field `isAlarmCleared` · `is_alarmed` — form field `isAlarmed` · `lead_minutes` — form field `leadMinutes` · `alarm_due` — form field `alarmDue` · `original_time` — form field `originalTime` · `start_time` — form field `startTime` · `end_time` — form field `endTime` · `external_id` — form field `externalId` · `calendar_uid` — form field `calendarUid` · `duration` — form field · `duration_display` — form field `durationDisplay` · `location` — form field · `is_timeless` — form field `isTimeless` · `is_all_day` — form field `isAllDay` · `is_private` — form field `isPrivate` · `is_recurring` — form field `isRecurring` · `activity_priority_id` — form field `activityPriorityId` · `activity_priority_name` — form field `activityPriorityName` · `activity_type_id` — form field `activityTypeId` · `activity_type_name` — form field `activityTypeName` · `attachment` — form field · `banner_color` — form field `bannerColor` · `details` — form field · `subject` — form field · `recur_spec` — form field `recurSpec` · `created` — form field · `edited` — form field · `scheduled_by_id` — form field `scheduledById` · `scheduled_by` — form field `scheduledBy` · `scheduled_for_id` — form field `scheduledForId` · `scheduled_for` — form field `scheduledFor` · `scheduled_with_company` — form field `scheduledWithCompany` · `scheduled_with_email` — form field `scheduledWithEmail` · `scheduled_with_phone` — form field `scheduledWithPhone` · `scheduled_with_phone_ext` — form field `scheduledWithPhoneExt` · `companies` — form field · `contacts` — form field · `groups` — form field · `opportunities` — form field
-- **Returns (parsed)**: `ActWebApiModelsActivitiesActivitySeriesActWebApiTasksApi`
-- **Returns (raw)**: `ApiResult[ActWebApiModelsActivitiesActivitySeriesActWebApiTasksApi, TasksPostRecurringTask6D08C5A4ErrorBody]`
+- **Returns (parsed)**: `ActWebApiModelsActivitiesActivitySeries`
+- **Returns (raw)**: `ApiResult[ActWebApiModelsActivitiesActivitySeries, TasksPostRecurringTask6D08C5A4ErrorBody]`
 - **Error**: `TasksPostRecurringTask6D08C5A4ErrorBody` — **Case A (typed)**
 - **Error arms**: `RawError` [400, 401, 404, 500, anything unmapped]
 
 | Type | Source |
 | --- | --- |
 | `FormatOrStr` | `act/models/enums/format.py` |
-| `ActWebApiModelsAttachmentsAttachment1ActWebApiTasksApi` | `act/models/act_web_api_models_attachments_attachment1_act_web_api_tasks_api.py` |
-| `ActWebApiModelsAttachmentsAttachment1ActWebApiTasksApiDict` | `act/models/act_web_api_models_attachments_attachment1_act_web_api_tasks_api.py` |
-| `ActWebApiModelsActivitiesRecurSpec2` | `act/models/act_web_api_models_activities_recur_spec2.py` |
-| `ActWebApiModelsActivitiesRecurSpec2Dict` | `act/models/act_web_api_models_activities_recur_spec2.py` |
+| `ActWebApiModelsAttachmentsAttachmentVariantEvjgva` | `act/models/act_web_api_models_attachments_attachment_variant_evjgva.py` |
+| `ActWebApiModelsAttachmentsAttachmentVariantEvjgvaDict` | `act/models/act_web_api_models_attachments_attachment_variant_evjgva.py` |
+| `ActWebApiModelsActivitiesRecurSpecVariantVdwzqe` | `act/models/act_web_api_models_activities_recur_spec_variant_vdwzqe.py` |
+| `ActWebApiModelsActivitiesRecurSpecVariantVdwzqeDict` | `act/models/act_web_api_models_activities_recur_spec_variant_vdwzqe.py` |
 | `ActWebApiModelsCompaniesEmbeddedCompany` | `act/models/act_web_api_models_companies_embedded_company.py` |
 | `ActWebApiModelsCompaniesEmbeddedCompanyDict` | `act/models/act_web_api_models_companies_embedded_company.py` |
 | `ActWebApiModelsActivitiesEmbededActivityContact` | `act/models/act_web_api_models_activities_embeded_activity_contact.py` |
@@ -375,13 +375,13 @@ Each `###` block is one operation and assumes `sdk-map.md` is loaded: blocks omi
 | `ActWebApiModelsGroupsEmbeddedGroupDict` | `act/models/act_web_api_models_groups_embedded_group.py` |
 | `ActWebApiModelsOpportunitiesEmbeddedOpportunity` | `act/models/act_web_api_models_opportunities_embedded_opportunity.py` |
 | `ActWebApiModelsOpportunitiesEmbeddedOpportunityDict` | `act/models/act_web_api_models_opportunities_embedded_opportunity.py` |
-| `ActWebApiModelsActivitiesActivitySeriesActWebApiTasksApi` | `act/models/act_web_api_models_activities_activity_series_act_web_api_tasks_api.py` |
+| `ActWebApiModelsActivitiesActivitySeries` | `act/models/act_web_api_models_activities_activity_series.py` |
 | `TasksPostRecurringTask6D08C5A4ErrorBody` | `act/errors/tasks_post_recurring_task6_d08_c5_a4_error.py` |
 
 ### client.tasks.tasks_post_scheduled_for_activity_8_c8_b84_e3
 
 - **Route**: `POST /api/organizers/{userId}/tasks`
-- **Signature**: `def tasks_post_scheduled_for_activity_8_c8_b84_e3(user_id: str, *, format_: FormatOrStr | None = None, id_: str | None = None, is_cleared: bool | None = None, is_alarm_cleared: bool | None = None, is_alarmed: bool | None = None, lead_minutes: int | None = None, alarm_due: str | None = None, series_id: str | None = None, original_time: RFC3339DateTime | None = None, start_time: RFC3339DateTime | None = None, end_time: RFC3339DateTime | None = None, duration: str | None = None, external_id: str | None = None, calendar_uid: str | None = None, accessor_id: str | None = None, location: str | None = None, is_timeless: bool | None = None, is_all_day: bool | None = None, is_private: bool | None = None, is_recurring: bool | None = None, activity_priority_id: int | None = None, activity_priority_name: str | None = None, activity_type_id: int | None = None, activity_type_name: str | None = None, attachment: ActWebApiModelsAttachmentsAttachment1ActWebApiTasksApi | ActWebApiModelsAttachmentsAttachment1ActWebApiTasksApiDict | None = None, banner_color: str | None = None, details: str | None = None, subject: str | None = None, recur_spec: ActWebApiModelsActivitiesRecurSpec2 | ActWebApiModelsActivitiesRecurSpec2Dict | None = None, created: RFC3339DateTime | None = None, edited: RFC3339DateTime | None = None, scheduled_by_id: str | None = None, scheduled_by: str | None = None, scheduled_for_id: str | None = None, scheduled_for: str | None = None, scheduled_with_company: str | None = None, scheduled_with_email: str | None = None, scheduled_with_phone: str | None = None, scheduled_with_phone_ext: str | None = None, companies: list[ActWebApiModelsCompaniesEmbeddedCompany | ActWebApiModelsCompaniesEmbeddedCompanyDict] | None = None, contacts: list[ActWebApiModelsActivitiesEmbededActivityContact | ActWebApiModelsActivitiesEmbededActivityContactDict] | None = None, groups: list[ActWebApiModelsGroupsEmbeddedGroup | ActWebApiModelsGroupsEmbeddedGroupDict] | None = None, opportunities: list[ActWebApiModelsOpportunitiesEmbeddedOpportunity | ActWebApiModelsOpportunitiesEmbeddedOpportunityDict] | None = None, request_options: RequestOptionsOrDict | None = None)`
+- **Signature**: `def tasks_post_scheduled_for_activity_8_c8_b84_e3(user_id: str, *, format_: FormatOrStr | None = None, id_: str | None = None, is_cleared: bool | None = None, is_alarm_cleared: bool | None = None, is_alarmed: bool | None = None, lead_minutes: int | None = None, alarm_due: str | None = None, series_id: str | None = None, original_time: RFC3339DateTime | None = None, start_time: RFC3339DateTime | None = None, end_time: RFC3339DateTime | None = None, duration: str | None = None, external_id: str | None = None, calendar_uid: str | None = None, accessor_id: str | None = None, location: str | None = None, is_timeless: bool | None = None, is_all_day: bool | None = None, is_private: bool | None = None, is_recurring: bool | None = None, activity_priority_id: int | None = None, activity_priority_name: str | None = None, activity_type_id: int | None = None, activity_type_name: str | None = None, attachment: ActWebApiModelsAttachmentsAttachmentVariantEvjgva | ActWebApiModelsAttachmentsAttachmentVariantEvjgvaDict | None = None, banner_color: str | None = None, details: str | None = None, subject: str | None = None, recur_spec: ActWebApiModelsActivitiesRecurSpecVariantVdwzqe | ActWebApiModelsActivitiesRecurSpecVariantVdwzqeDict | None = None, created: RFC3339DateTime | None = None, edited: RFC3339DateTime | None = None, scheduled_by_id: str | None = None, scheduled_by: str | None = None, scheduled_for_id: str | None = None, scheduled_for: str | None = None, scheduled_with_company: str | None = None, scheduled_with_email: str | None = None, scheduled_with_phone: str | None = None, scheduled_with_phone_ext: str | None = None, companies: list[ActWebApiModelsCompaniesEmbeddedCompany | ActWebApiModelsCompaniesEmbeddedCompanyDict] | None = None, contacts: list[ActWebApiModelsActivitiesEmbededActivityContact | ActWebApiModelsActivitiesEmbededActivityContactDict] | None = None, groups: list[ActWebApiModelsGroupsEmbeddedGroup | ActWebApiModelsGroupsEmbeddedGroupDict] | None = None, opportunities: list[ActWebApiModelsOpportunitiesEmbeddedOpportunity | ActWebApiModelsOpportunitiesEmbeddedOpportunityDict] | None = None, request_options: RequestOptionsOrDict | None = None)`
   - required, positional: `user_id`
 - **Params**: `user_id` — path `userId` · `format_` — query `format` · `id_` — form field `id` · `is_cleared` — form field `isCleared` · `is_alarm_cleared` — form field `isAlarmCleared` · `is_alarmed` — form field `isAlarmed` · `lead_minutes` — form field `leadMinutes` · `alarm_due` — form field `alarmDue` · `series_id` — form field `seriesID` · `original_time` — form field `originalTime` · `start_time` — form field `startTime` · `end_time` — form field `endTime` · `duration` — form field · `external_id` — form field `externalId` · `calendar_uid` — form field `calendarUid` · `accessor_id` — form field `accessorId` · `location` — form field · `is_timeless` — form field `isTimeless` · `is_all_day` — form field `isAllDay` · `is_private` — form field `isPrivate` · `is_recurring` — form field `isRecurring` · `activity_priority_id` — form field `activityPriorityId` · `activity_priority_name` — form field `activityPriorityName` · `activity_type_id` — form field `activityTypeId` · `activity_type_name` — form field `activityTypeName` · `attachment` — form field · `banner_color` — form field `bannerColor` · `details` — form field · `subject` — form field · `recur_spec` — form field `recurSpec` · `created` — form field · `edited` — form field · `scheduled_by_id` — form field `scheduledById` · `scheduled_by` — form field `scheduledBy` · `scheduled_for_id` — form field `scheduledForId` · `scheduled_for` — form field `scheduledFor` · `scheduled_with_company` — form field `scheduledWithCompany` · `scheduled_with_email` — form field `scheduledWithEmail` · `scheduled_with_phone` — form field `scheduledWithPhone` · `scheduled_with_phone_ext` — form field `scheduledWithPhoneExt` · `companies` — form field · `contacts` — form field · `groups` — form field · `opportunities` — form field
 - **Returns (parsed)**: `ActWebApiModelsActivitiesActivityOccurrence`
@@ -392,10 +392,10 @@ Each `###` block is one operation and assumes `sdk-map.md` is loaded: blocks omi
 | Type | Source |
 | --- | --- |
 | `FormatOrStr` | `act/models/enums/format.py` |
-| `ActWebApiModelsAttachmentsAttachment1ActWebApiTasksApi` | `act/models/act_web_api_models_attachments_attachment1_act_web_api_tasks_api.py` |
-| `ActWebApiModelsAttachmentsAttachment1ActWebApiTasksApiDict` | `act/models/act_web_api_models_attachments_attachment1_act_web_api_tasks_api.py` |
-| `ActWebApiModelsActivitiesRecurSpec2` | `act/models/act_web_api_models_activities_recur_spec2.py` |
-| `ActWebApiModelsActivitiesRecurSpec2Dict` | `act/models/act_web_api_models_activities_recur_spec2.py` |
+| `ActWebApiModelsAttachmentsAttachmentVariantEvjgva` | `act/models/act_web_api_models_attachments_attachment_variant_evjgva.py` |
+| `ActWebApiModelsAttachmentsAttachmentVariantEvjgvaDict` | `act/models/act_web_api_models_attachments_attachment_variant_evjgva.py` |
+| `ActWebApiModelsActivitiesRecurSpecVariantVdwzqe` | `act/models/act_web_api_models_activities_recur_spec_variant_vdwzqe.py` |
+| `ActWebApiModelsActivitiesRecurSpecVariantVdwzqeDict` | `act/models/act_web_api_models_activities_recur_spec_variant_vdwzqe.py` |
 | `ActWebApiModelsCompaniesEmbeddedCompany` | `act/models/act_web_api_models_companies_embedded_company.py` |
 | `ActWebApiModelsCompaniesEmbeddedCompanyDict` | `act/models/act_web_api_models_companies_embedded_company.py` |
 | `ActWebApiModelsActivitiesEmbededActivityContact` | `act/models/act_web_api_models_activities_embeded_activity_contact.py` |
@@ -410,7 +410,7 @@ Each `###` block is one operation and assumes `sdk-map.md` is loaded: blocks omi
 ### client.tasks.tasks_post_tasks_87_e31868
 
 - **Route**: `POST /api/tasks`
-- **Signature**: `def tasks_post_tasks_87_e31868(*, format_: FormatOrStr | None = None, id_: str | None = None, is_cleared: bool | None = None, is_alarm_cleared: bool | None = None, is_alarmed: bool | None = None, lead_minutes: int | None = None, alarm_due: str | None = None, series_id: str | None = None, original_time: RFC3339DateTime | None = None, start_time: RFC3339DateTime | None = None, end_time: RFC3339DateTime | None = None, duration: str | None = None, external_id: str | None = None, calendar_uid: str | None = None, accessor_id: str | None = None, location: str | None = None, is_timeless: bool | None = None, is_all_day: bool | None = None, is_private: bool | None = None, is_recurring: bool | None = None, activity_priority_id: int | None = None, activity_priority_name: str | None = None, activity_type_id: int | None = None, activity_type_name: str | None = None, attachment: ActWebApiModelsAttachmentsAttachment1ActWebApiTasksApi | ActWebApiModelsAttachmentsAttachment1ActWebApiTasksApiDict | None = None, banner_color: str | None = None, details: str | None = None, subject: str | None = None, recur_spec: ActWebApiModelsActivitiesRecurSpec2 | ActWebApiModelsActivitiesRecurSpec2Dict | None = None, created: RFC3339DateTime | None = None, edited: RFC3339DateTime | None = None, scheduled_by_id: str | None = None, scheduled_by: str | None = None, scheduled_for_id: str | None = None, scheduled_for: str | None = None, scheduled_with_company: str | None = None, scheduled_with_email: str | None = None, scheduled_with_phone: str | None = None, scheduled_with_phone_ext: str | None = None, companies: list[ActWebApiModelsCompaniesEmbeddedCompany | ActWebApiModelsCompaniesEmbeddedCompanyDict] | None = None, contacts: list[ActWebApiModelsActivitiesEmbededActivityContact | ActWebApiModelsActivitiesEmbededActivityContactDict] | None = None, groups: list[ActWebApiModelsGroupsEmbeddedGroup | ActWebApiModelsGroupsEmbeddedGroupDict] | None = None, opportunities: list[ActWebApiModelsOpportunitiesEmbeddedOpportunity | ActWebApiModelsOpportunitiesEmbeddedOpportunityDict] | None = None, request_options: RequestOptionsOrDict | None = None)`
+- **Signature**: `def tasks_post_tasks_87_e31868(*, format_: FormatOrStr | None = None, id_: str | None = None, is_cleared: bool | None = None, is_alarm_cleared: bool | None = None, is_alarmed: bool | None = None, lead_minutes: int | None = None, alarm_due: str | None = None, series_id: str | None = None, original_time: RFC3339DateTime | None = None, start_time: RFC3339DateTime | None = None, end_time: RFC3339DateTime | None = None, duration: str | None = None, external_id: str | None = None, calendar_uid: str | None = None, accessor_id: str | None = None, location: str | None = None, is_timeless: bool | None = None, is_all_day: bool | None = None, is_private: bool | None = None, is_recurring: bool | None = None, activity_priority_id: int | None = None, activity_priority_name: str | None = None, activity_type_id: int | None = None, activity_type_name: str | None = None, attachment: ActWebApiModelsAttachmentsAttachmentVariantEvjgva | ActWebApiModelsAttachmentsAttachmentVariantEvjgvaDict | None = None, banner_color: str | None = None, details: str | None = None, subject: str | None = None, recur_spec: ActWebApiModelsActivitiesRecurSpecVariantVdwzqe | ActWebApiModelsActivitiesRecurSpecVariantVdwzqeDict | None = None, created: RFC3339DateTime | None = None, edited: RFC3339DateTime | None = None, scheduled_by_id: str | None = None, scheduled_by: str | None = None, scheduled_for_id: str | None = None, scheduled_for: str | None = None, scheduled_with_company: str | None = None, scheduled_with_email: str | None = None, scheduled_with_phone: str | None = None, scheduled_with_phone_ext: str | None = None, companies: list[ActWebApiModelsCompaniesEmbeddedCompany | ActWebApiModelsCompaniesEmbeddedCompanyDict] | None = None, contacts: list[ActWebApiModelsActivitiesEmbededActivityContact | ActWebApiModelsActivitiesEmbededActivityContactDict] | None = None, groups: list[ActWebApiModelsGroupsEmbeddedGroup | ActWebApiModelsGroupsEmbeddedGroupDict] | None = None, opportunities: list[ActWebApiModelsOpportunitiesEmbeddedOpportunity | ActWebApiModelsOpportunitiesEmbeddedOpportunityDict] | None = None, request_options: RequestOptionsOrDict | None = None)`
 - **Params**: `format_` — query `format` · `id_` — form field `id` · `is_cleared` — form field `isCleared` · `is_alarm_cleared` — form field `isAlarmCleared` · `is_alarmed` — form field `isAlarmed` · `lead_minutes` — form field `leadMinutes` · `alarm_due` — form field `alarmDue` · `series_id` — form field `seriesID` · `original_time` — form field `originalTime` · `start_time` — form field `startTime` · `end_time` — form field `endTime` · `duration` — form field · `external_id` — form field `externalId` · `calendar_uid` — form field `calendarUid` · `accessor_id` — form field `accessorId` · `location` — form field · `is_timeless` — form field `isTimeless` · `is_all_day` — form field `isAllDay` · `is_private` — form field `isPrivate` · `is_recurring` — form field `isRecurring` · `activity_priority_id` — form field `activityPriorityId` · `activity_priority_name` — form field `activityPriorityName` · `activity_type_id` — form field `activityTypeId` · `activity_type_name` — form field `activityTypeName` · `attachment` — form field · `banner_color` — form field `bannerColor` · `details` — form field · `subject` — form field · `recur_spec` — form field `recurSpec` · `created` — form field · `edited` — form field · `scheduled_by_id` — form field `scheduledById` · `scheduled_by` — form field `scheduledBy` · `scheduled_for_id` — form field `scheduledForId` · `scheduled_for` — form field `scheduledFor` · `scheduled_with_company` — form field `scheduledWithCompany` · `scheduled_with_email` — form field `scheduledWithEmail` · `scheduled_with_phone` — form field `scheduledWithPhone` · `scheduled_with_phone_ext` — form field `scheduledWithPhoneExt` · `companies` — form field · `contacts` — form field · `groups` — form field · `opportunities` — form field
 - **Returns (parsed)**: `ActWebApiModelsActivitiesActivityOccurrence`
 - **Returns (raw)**: `ApiResult[ActWebApiModelsActivitiesActivityOccurrence, TasksPostTasks87E31868ErrorBody]`
@@ -420,10 +420,10 @@ Each `###` block is one operation and assumes `sdk-map.md` is loaded: blocks omi
 | Type | Source |
 | --- | --- |
 | `FormatOrStr` | `act/models/enums/format.py` |
-| `ActWebApiModelsAttachmentsAttachment1ActWebApiTasksApi` | `act/models/act_web_api_models_attachments_attachment1_act_web_api_tasks_api.py` |
-| `ActWebApiModelsAttachmentsAttachment1ActWebApiTasksApiDict` | `act/models/act_web_api_models_attachments_attachment1_act_web_api_tasks_api.py` |
-| `ActWebApiModelsActivitiesRecurSpec2` | `act/models/act_web_api_models_activities_recur_spec2.py` |
-| `ActWebApiModelsActivitiesRecurSpec2Dict` | `act/models/act_web_api_models_activities_recur_spec2.py` |
+| `ActWebApiModelsAttachmentsAttachmentVariantEvjgva` | `act/models/act_web_api_models_attachments_attachment_variant_evjgva.py` |
+| `ActWebApiModelsAttachmentsAttachmentVariantEvjgvaDict` | `act/models/act_web_api_models_attachments_attachment_variant_evjgva.py` |
+| `ActWebApiModelsActivitiesRecurSpecVariantVdwzqe` | `act/models/act_web_api_models_activities_recur_spec_variant_vdwzqe.py` |
+| `ActWebApiModelsActivitiesRecurSpecVariantVdwzqeDict` | `act/models/act_web_api_models_activities_recur_spec_variant_vdwzqe.py` |
 | `ActWebApiModelsCompaniesEmbeddedCompany` | `act/models/act_web_api_models_companies_embedded_company.py` |
 | `ActWebApiModelsCompaniesEmbeddedCompanyDict` | `act/models/act_web_api_models_companies_embedded_company.py` |
 | `ActWebApiModelsActivitiesEmbededActivityContact` | `act/models/act_web_api_models_activities_embeded_activity_contact.py` |
@@ -455,8 +455,8 @@ Each `###` block is one operation and assumes `sdk-map.md` is loaded: blocks omi
 
 - **Route**: `PUT /api/tasks/clear-all-alarms`
 - **Signature**: `def tasks_put_clear_all_task_alarms_bfab9_d20(*, request_options: RequestOptionsOrDict | None = None)`
-- **Returns (parsed)**: `Any`
-- **Returns (raw)**: `ApiResult[Any, TasksPutClearAllTaskAlarmsBfab9D20ErrorBody]`
+- **Returns (parsed)**: `dict[str, Any]`
+- **Returns (raw)**: `ApiResult[dict[str, Any], TasksPutClearAllTaskAlarmsBfab9D20ErrorBody]`
 - **Error**: `TasksPutClearAllTaskAlarmsBfab9D20ErrorBody` — **Case A (typed)**
 - **Error arms**: `RawError` [401, 500, anything unmapped]
 
@@ -469,8 +469,8 @@ Each `###` block is one operation and assumes `sdk-map.md` is loaded: blocks omi
 - **Route**: `PUT /api/tasks/clear-alarms`
 - **Signature**: `def tasks_put_clear_task_alarms_multi_6_d1600_dd(*, ids: list[str] | None = None, request_options: RequestOptionsOrDict | None = None)`
 - **Params**: `ids` — form field
-- **Returns (parsed)**: `Any`
-- **Returns (raw)**: `ApiResult[Any, TasksPutClearTaskAlarmsMulti6D1600DdErrorBody]`
+- **Returns (parsed)**: `dict[str, Any]`
+- **Returns (raw)**: `ApiResult[dict[str, Any], TasksPutClearTaskAlarmsMulti6D1600DdErrorBody]`
 - **Error**: `TasksPutClearTaskAlarmsMulti6D1600DdErrorBody` — **Case A (typed)**
 - **Error arms**: `RawError` [400, 401, 500, anything unmapped]
 
@@ -568,8 +568,8 @@ Each `###` block is one operation and assumes `sdk-map.md` is loaded: blocks omi
 
 - **Route**: `PUT /api/tasks/alarms/mark-all-snooze-read`
 - **Signature**: `def tasks_put_mark_all_task_snooze_alarms_read_25_db106_b(*, request_options: RequestOptionsOrDict | None = None)`
-- **Returns (parsed)**: `Any`
-- **Returns (raw)**: `ApiResult[Any, TasksPutMarkAllTaskSnoozeAlarmsRead25Db106BErrorBody]`
+- **Returns (parsed)**: `dict[str, Any]`
+- **Returns (raw)**: `ApiResult[dict[str, Any], TasksPutMarkAllTaskSnoozeAlarmsRead25Db106BErrorBody]`
 - **Error**: `TasksPutMarkAllTaskSnoozeAlarmsRead25Db106BErrorBody` — **Case A (typed)**
 - **Error arms**: `RawError` [401, 500, anything unmapped]
 
@@ -582,8 +582,8 @@ Each `###` block is one operation and assumes `sdk-map.md` is loaded: blocks omi
 - **Route**: `PUT /api/tasks/alarms/mark-snooze-read`
 - **Signature**: `def tasks_put_mark_task_snooze_alarms_read_3_a2_bcc86(*, activity_ids: list[str] | None = None, request_options: RequestOptionsOrDict | None = None)`
 - **Params**: `activity_ids` — form field `activityIds`
-- **Returns (parsed)**: `Any`
-- **Returns (raw)**: `ApiResult[Any, TasksPutMarkTaskSnoozeAlarmsRead3A2Bcc86ErrorBody]`
+- **Returns (parsed)**: `dict[str, Any]`
+- **Returns (raw)**: `ApiResult[dict[str, Any], TasksPutMarkTaskSnoozeAlarmsRead3A2Bcc86ErrorBody]`
 - **Error**: `TasksPutMarkTaskSnoozeAlarmsRead3A2Bcc86ErrorBody` — **Case A (typed)**
 - **Error arms**: `RawError` [400, 401, 500, anything unmapped]
 
@@ -594,21 +594,21 @@ Each `###` block is one operation and assumes `sdk-map.md` is loaded: blocks omi
 ### client.tasks.tasks_put_recurring_task_0777_aa11
 
 - **Route**: `PUT /api/recurring-tasks/{recurringId}`
-- **Signature**: `def tasks_put_recurring_task_0777_aa11(recurring_id: str, *, format_: FormatOrStr | None = None, id_: str | None = None, is_cleared: bool | None = None, is_alarm_cleared: bool | None = None, is_alarmed: bool | None = None, lead_minutes: int | None = None, alarm_due: str | None = None, original_time: RFC3339DateTime | None = None, start_time: RFC3339DateTime | None = None, end_time: RFC3339DateTime | None = None, external_id: str | None = None, calendar_uid: str | None = None, duration: str | None = None, duration_display: str | None = None, location: str | None = None, is_timeless: bool | None = None, is_all_day: bool | None = None, is_private: bool | None = None, is_recurring: bool | None = None, activity_priority_id: int | None = None, activity_priority_name: str | None = None, activity_type_id: int | None = None, activity_type_name: str | None = None, attachment: ActWebApiModelsAttachmentsAttachment1ActWebApiTasksApi | ActWebApiModelsAttachmentsAttachment1ActWebApiTasksApiDict | None = None, banner_color: str | None = None, details: str | None = None, subject: str | None = None, recur_spec: ActWebApiModelsActivitiesRecurSpec2 | ActWebApiModelsActivitiesRecurSpec2Dict | None = None, created: RFC3339DateTime | None = None, edited: RFC3339DateTime | None = None, scheduled_by_id: str | None = None, scheduled_by: str | None = None, scheduled_for_id: str | None = None, scheduled_for: str | None = None, scheduled_with_company: str | None = None, scheduled_with_email: str | None = None, scheduled_with_phone: str | None = None, scheduled_with_phone_ext: str | None = None, companies: list[ActWebApiModelsCompaniesEmbeddedCompany | ActWebApiModelsCompaniesEmbeddedCompanyDict] | None = None, contacts: list[ActWebApiModelsActivitiesEmbededActivityContact | ActWebApiModelsActivitiesEmbededActivityContactDict] | None = None, groups: list[ActWebApiModelsGroupsEmbeddedGroup | ActWebApiModelsGroupsEmbeddedGroupDict] | None = None, opportunities: list[ActWebApiModelsOpportunitiesEmbeddedOpportunity | ActWebApiModelsOpportunitiesEmbeddedOpportunityDict] | None = None, request_options: RequestOptionsOrDict | None = None)`
+- **Signature**: `def tasks_put_recurring_task_0777_aa11(recurring_id: str, *, format_: FormatOrStr | None = None, id_: str | None = None, is_cleared: bool | None = None, is_alarm_cleared: bool | None = None, is_alarmed: bool | None = None, lead_minutes: int | None = None, alarm_due: str | None = None, original_time: RFC3339DateTime | None = None, start_time: RFC3339DateTime | None = None, end_time: RFC3339DateTime | None = None, external_id: str | None = None, calendar_uid: str | None = None, duration: str | None = None, duration_display: str | None = None, location: str | None = None, is_timeless: bool | None = None, is_all_day: bool | None = None, is_private: bool | None = None, is_recurring: bool | None = None, activity_priority_id: int | None = None, activity_priority_name: str | None = None, activity_type_id: int | None = None, activity_type_name: str | None = None, attachment: ActWebApiModelsAttachmentsAttachmentVariantEvjgva | ActWebApiModelsAttachmentsAttachmentVariantEvjgvaDict | None = None, banner_color: str | None = None, details: str | None = None, subject: str | None = None, recur_spec: ActWebApiModelsActivitiesRecurSpecVariantVdwzqe | ActWebApiModelsActivitiesRecurSpecVariantVdwzqeDict | None = None, created: RFC3339DateTime | None = None, edited: RFC3339DateTime | None = None, scheduled_by_id: str | None = None, scheduled_by: str | None = None, scheduled_for_id: str | None = None, scheduled_for: str | None = None, scheduled_with_company: str | None = None, scheduled_with_email: str | None = None, scheduled_with_phone: str | None = None, scheduled_with_phone_ext: str | None = None, companies: list[ActWebApiModelsCompaniesEmbeddedCompany | ActWebApiModelsCompaniesEmbeddedCompanyDict] | None = None, contacts: list[ActWebApiModelsActivitiesEmbededActivityContact | ActWebApiModelsActivitiesEmbededActivityContactDict] | None = None, groups: list[ActWebApiModelsGroupsEmbeddedGroup | ActWebApiModelsGroupsEmbeddedGroupDict] | None = None, opportunities: list[ActWebApiModelsOpportunitiesEmbeddedOpportunity | ActWebApiModelsOpportunitiesEmbeddedOpportunityDict] | None = None, request_options: RequestOptionsOrDict | None = None)`
   - required, positional: `recurring_id`
 - **Params**: `recurring_id` — path `recurringId` · `format_` — query `format` · `id_` — form field `id` · `is_cleared` — form field `isCleared` · `is_alarm_cleared` — form field `isAlarmCleared` · `is_alarmed` — form field `isAlarmed` · `lead_minutes` — form field `leadMinutes` · `alarm_due` — form field `alarmDue` · `original_time` — form field `originalTime` · `start_time` — form field `startTime` · `end_time` — form field `endTime` · `external_id` — form field `externalId` · `calendar_uid` — form field `calendarUid` · `duration` — form field · `duration_display` — form field `durationDisplay` · `location` — form field · `is_timeless` — form field `isTimeless` · `is_all_day` — form field `isAllDay` · `is_private` — form field `isPrivate` · `is_recurring` — form field `isRecurring` · `activity_priority_id` — form field `activityPriorityId` · `activity_priority_name` — form field `activityPriorityName` · `activity_type_id` — form field `activityTypeId` · `activity_type_name` — form field `activityTypeName` · `attachment` — form field · `banner_color` — form field `bannerColor` · `details` — form field · `subject` — form field · `recur_spec` — form field `recurSpec` · `created` — form field · `edited` — form field · `scheduled_by_id` — form field `scheduledById` · `scheduled_by` — form field `scheduledBy` · `scheduled_for_id` — form field `scheduledForId` · `scheduled_for` — form field `scheduledFor` · `scheduled_with_company` — form field `scheduledWithCompany` · `scheduled_with_email` — form field `scheduledWithEmail` · `scheduled_with_phone` — form field `scheduledWithPhone` · `scheduled_with_phone_ext` — form field `scheduledWithPhoneExt` · `companies` — form field · `contacts` — form field · `groups` — form field · `opportunities` — form field
-- **Returns (parsed)**: `ActWebApiModelsActivitiesActivitySeriesActWebApiTasksApi`
-- **Returns (raw)**: `ApiResult[ActWebApiModelsActivitiesActivitySeriesActWebApiTasksApi, TasksPutRecurringTask0777Aa11ErrorBody]`
+- **Returns (parsed)**: `ActWebApiModelsActivitiesActivitySeries`
+- **Returns (raw)**: `ApiResult[ActWebApiModelsActivitiesActivitySeries, TasksPutRecurringTask0777Aa11ErrorBody]`
 - **Error**: `TasksPutRecurringTask0777Aa11ErrorBody` — **Case A (typed)**
 - **Error arms**: `RawError` [400, 401, 404, 500, anything unmapped]
 
 | Type | Source |
 | --- | --- |
 | `FormatOrStr` | `act/models/enums/format.py` |
-| `ActWebApiModelsAttachmentsAttachment1ActWebApiTasksApi` | `act/models/act_web_api_models_attachments_attachment1_act_web_api_tasks_api.py` |
-| `ActWebApiModelsAttachmentsAttachment1ActWebApiTasksApiDict` | `act/models/act_web_api_models_attachments_attachment1_act_web_api_tasks_api.py` |
-| `ActWebApiModelsActivitiesRecurSpec2` | `act/models/act_web_api_models_activities_recur_spec2.py` |
-| `ActWebApiModelsActivitiesRecurSpec2Dict` | `act/models/act_web_api_models_activities_recur_spec2.py` |
+| `ActWebApiModelsAttachmentsAttachmentVariantEvjgva` | `act/models/act_web_api_models_attachments_attachment_variant_evjgva.py` |
+| `ActWebApiModelsAttachmentsAttachmentVariantEvjgvaDict` | `act/models/act_web_api_models_attachments_attachment_variant_evjgva.py` |
+| `ActWebApiModelsActivitiesRecurSpecVariantVdwzqe` | `act/models/act_web_api_models_activities_recur_spec_variant_vdwzqe.py` |
+| `ActWebApiModelsActivitiesRecurSpecVariantVdwzqeDict` | `act/models/act_web_api_models_activities_recur_spec_variant_vdwzqe.py` |
 | `ActWebApiModelsCompaniesEmbeddedCompany` | `act/models/act_web_api_models_companies_embedded_company.py` |
 | `ActWebApiModelsCompaniesEmbeddedCompanyDict` | `act/models/act_web_api_models_companies_embedded_company.py` |
 | `ActWebApiModelsActivitiesEmbededActivityContact` | `act/models/act_web_api_models_activities_embeded_activity_contact.py` |
@@ -617,7 +617,7 @@ Each `###` block is one operation and assumes `sdk-map.md` is loaded: blocks omi
 | `ActWebApiModelsGroupsEmbeddedGroupDict` | `act/models/act_web_api_models_groups_embedded_group.py` |
 | `ActWebApiModelsOpportunitiesEmbeddedOpportunity` | `act/models/act_web_api_models_opportunities_embedded_opportunity.py` |
 | `ActWebApiModelsOpportunitiesEmbeddedOpportunityDict` | `act/models/act_web_api_models_opportunities_embedded_opportunity.py` |
-| `ActWebApiModelsActivitiesActivitySeriesActWebApiTasksApi` | `act/models/act_web_api_models_activities_activity_series_act_web_api_tasks_api.py` |
+| `ActWebApiModelsActivitiesActivitySeries` | `act/models/act_web_api_models_activities_activity_series.py` |
 | `TasksPutRecurringTask0777Aa11ErrorBody` | `act/errors/tasks_put_recurring_task0777_aa11_error.py` |
 
 ### client.tasks.tasks_put_scheduled_for_activity_625_fbbdc
@@ -626,8 +626,8 @@ Each `###` block is one operation and assumes `sdk-map.md` is loaded: blocks omi
 - **Signature**: `def tasks_put_scheduled_for_activity_625_fbbdc(task_id: str, user_id: str, *, request_options: RequestOptionsOrDict | None = None)`
   - required, positional: `task_id`, `user_id`
 - **Params**: `task_id` — path `taskId` · `user_id` — path `userId`
-- **Returns (parsed)**: `Any`
-- **Returns (raw)**: `ApiResult[Any, TasksPutScheduledForActivity625FbbdcErrorBody]`
+- **Returns (parsed)**: `dict[str, Any]`
+- **Returns (raw)**: `ApiResult[dict[str, Any], TasksPutScheduledForActivity625FbbdcErrorBody]`
 - **Error**: `TasksPutScheduledForActivity625FbbdcErrorBody` — **Case A (typed)**
 - **Error arms**: `RawError` [400, 401, 500, anything unmapped]
 
@@ -640,8 +640,8 @@ Each `###` block is one operation and assumes `sdk-map.md` is loaded: blocks omi
 - **Route**: `PUT /api/tasks/alarms/snooze`
 - **Signature**: `def tasks_put_snooze_task_alarms_0_badf053(*, activity_ids: list[str] | None = None, snooze_minutes: int | None = None, request_options: RequestOptionsOrDict | None = None)`
 - **Params**: `activity_ids` — form field `activityIds` · `snooze_minutes` — form field `snoozeMinutes`
-- **Returns (parsed)**: `Any`
-- **Returns (raw)**: `ApiResult[Any, TasksPutSnoozeTaskAlarms0Badf053ErrorBody]`
+- **Returns (parsed)**: `dict[str, Any]`
+- **Returns (raw)**: `ApiResult[dict[str, Any], TasksPutSnoozeTaskAlarms0Badf053ErrorBody]`
 - **Error**: `TasksPutSnoozeTaskAlarms0Badf053ErrorBody` — **Case A (typed)**
 - **Error arms**: `RawError` [400, 401, 500, anything unmapped]
 
@@ -652,7 +652,7 @@ Each `###` block is one operation and assumes `sdk-map.md` is loaded: blocks omi
 ### client.tasks.tasks_put_tasks_f1_b2_c288
 
 - **Route**: `PUT /api/tasks/{taskId}`
-- **Signature**: `def tasks_put_tasks_f1_b2_c288(task_id: str, *, format_: FormatOrStr | None = None, id_: str | None = None, is_cleared: bool | None = None, is_alarm_cleared: bool | None = None, is_alarmed: bool | None = None, lead_minutes: int | None = None, alarm_due: str | None = None, series_id: str | None = None, original_time: RFC3339DateTime | None = None, start_time: RFC3339DateTime | None = None, end_time: RFC3339DateTime | None = None, duration: str | None = None, external_id: str | None = None, calendar_uid: str | None = None, accessor_id: str | None = None, location: str | None = None, is_timeless: bool | None = None, is_all_day: bool | None = None, is_private: bool | None = None, is_recurring: bool | None = None, activity_priority_id: int | None = None, activity_priority_name: str | None = None, activity_type_id: int | None = None, activity_type_name: str | None = None, attachment: ActWebApiModelsAttachmentsAttachment1ActWebApiTasksApi | ActWebApiModelsAttachmentsAttachment1ActWebApiTasksApiDict | None = None, banner_color: str | None = None, details: str | None = None, subject: str | None = None, recur_spec: ActWebApiModelsActivitiesRecurSpec2 | ActWebApiModelsActivitiesRecurSpec2Dict | None = None, created: RFC3339DateTime | None = None, edited: RFC3339DateTime | None = None, scheduled_by_id: str | None = None, scheduled_by: str | None = None, scheduled_for_id: str | None = None, scheduled_for: str | None = None, scheduled_with_company: str | None = None, scheduled_with_email: str | None = None, scheduled_with_phone: str | None = None, scheduled_with_phone_ext: str | None = None, companies: list[ActWebApiModelsCompaniesEmbeddedCompany | ActWebApiModelsCompaniesEmbeddedCompanyDict] | None = None, contacts: list[ActWebApiModelsActivitiesEmbededActivityContact | ActWebApiModelsActivitiesEmbededActivityContactDict] | None = None, groups: list[ActWebApiModelsGroupsEmbeddedGroup | ActWebApiModelsGroupsEmbeddedGroupDict] | None = None, opportunities: list[ActWebApiModelsOpportunitiesEmbeddedOpportunity | ActWebApiModelsOpportunitiesEmbeddedOpportunityDict] | None = None, request_options: RequestOptionsOrDict | None = None)`
+- **Signature**: `def tasks_put_tasks_f1_b2_c288(task_id: str, *, format_: FormatOrStr | None = None, id_: str | None = None, is_cleared: bool | None = None, is_alarm_cleared: bool | None = None, is_alarmed: bool | None = None, lead_minutes: int | None = None, alarm_due: str | None = None, series_id: str | None = None, original_time: RFC3339DateTime | None = None, start_time: RFC3339DateTime | None = None, end_time: RFC3339DateTime | None = None, duration: str | None = None, external_id: str | None = None, calendar_uid: str | None = None, accessor_id: str | None = None, location: str | None = None, is_timeless: bool | None = None, is_all_day: bool | None = None, is_private: bool | None = None, is_recurring: bool | None = None, activity_priority_id: int | None = None, activity_priority_name: str | None = None, activity_type_id: int | None = None, activity_type_name: str | None = None, attachment: ActWebApiModelsAttachmentsAttachmentVariantEvjgva | ActWebApiModelsAttachmentsAttachmentVariantEvjgvaDict | None = None, banner_color: str | None = None, details: str | None = None, subject: str | None = None, recur_spec: ActWebApiModelsActivitiesRecurSpecVariantVdwzqe | ActWebApiModelsActivitiesRecurSpecVariantVdwzqeDict | None = None, created: RFC3339DateTime | None = None, edited: RFC3339DateTime | None = None, scheduled_by_id: str | None = None, scheduled_by: str | None = None, scheduled_for_id: str | None = None, scheduled_for: str | None = None, scheduled_with_company: str | None = None, scheduled_with_email: str | None = None, scheduled_with_phone: str | None = None, scheduled_with_phone_ext: str | None = None, companies: list[ActWebApiModelsCompaniesEmbeddedCompany | ActWebApiModelsCompaniesEmbeddedCompanyDict] | None = None, contacts: list[ActWebApiModelsActivitiesEmbededActivityContact | ActWebApiModelsActivitiesEmbededActivityContactDict] | None = None, groups: list[ActWebApiModelsGroupsEmbeddedGroup | ActWebApiModelsGroupsEmbeddedGroupDict] | None = None, opportunities: list[ActWebApiModelsOpportunitiesEmbeddedOpportunity | ActWebApiModelsOpportunitiesEmbeddedOpportunityDict] | None = None, request_options: RequestOptionsOrDict | None = None)`
   - required, positional: `task_id`
 - **Params**: `task_id` — path `taskId` · `format_` — query `format` · `id_` — form field `id` · `is_cleared` — form field `isCleared` · `is_alarm_cleared` — form field `isAlarmCleared` · `is_alarmed` — form field `isAlarmed` · `lead_minutes` — form field `leadMinutes` · `alarm_due` — form field `alarmDue` · `series_id` — form field `seriesID` · `original_time` — form field `originalTime` · `start_time` — form field `startTime` · `end_time` — form field `endTime` · `duration` — form field · `external_id` — form field `externalId` · `calendar_uid` — form field `calendarUid` · `accessor_id` — form field `accessorId` · `location` — form field · `is_timeless` — form field `isTimeless` · `is_all_day` — form field `isAllDay` · `is_private` — form field `isPrivate` · `is_recurring` — form field `isRecurring` · `activity_priority_id` — form field `activityPriorityId` · `activity_priority_name` — form field `activityPriorityName` · `activity_type_id` — form field `activityTypeId` · `activity_type_name` — form field `activityTypeName` · `attachment` — form field · `banner_color` — form field `bannerColor` · `details` — form field · `subject` — form field · `recur_spec` — form field `recurSpec` · `created` — form field · `edited` — form field · `scheduled_by_id` — form field `scheduledById` · `scheduled_by` — form field `scheduledBy` · `scheduled_for_id` — form field `scheduledForId` · `scheduled_for` — form field `scheduledFor` · `scheduled_with_company` — form field `scheduledWithCompany` · `scheduled_with_email` — form field `scheduledWithEmail` · `scheduled_with_phone` — form field `scheduledWithPhone` · `scheduled_with_phone_ext` — form field `scheduledWithPhoneExt` · `companies` — form field · `contacts` — form field · `groups` — form field · `opportunities` — form field
 - **Returns (parsed)**: `ActWebApiModelsActivitiesActivityOccurrence`
@@ -663,10 +663,10 @@ Each `###` block is one operation and assumes `sdk-map.md` is loaded: blocks omi
 | Type | Source |
 | --- | --- |
 | `FormatOrStr` | `act/models/enums/format.py` |
-| `ActWebApiModelsAttachmentsAttachment1ActWebApiTasksApi` | `act/models/act_web_api_models_attachments_attachment1_act_web_api_tasks_api.py` |
-| `ActWebApiModelsAttachmentsAttachment1ActWebApiTasksApiDict` | `act/models/act_web_api_models_attachments_attachment1_act_web_api_tasks_api.py` |
-| `ActWebApiModelsActivitiesRecurSpec2` | `act/models/act_web_api_models_activities_recur_spec2.py` |
-| `ActWebApiModelsActivitiesRecurSpec2Dict` | `act/models/act_web_api_models_activities_recur_spec2.py` |
+| `ActWebApiModelsAttachmentsAttachmentVariantEvjgva` | `act/models/act_web_api_models_attachments_attachment_variant_evjgva.py` |
+| `ActWebApiModelsAttachmentsAttachmentVariantEvjgvaDict` | `act/models/act_web_api_models_attachments_attachment_variant_evjgva.py` |
+| `ActWebApiModelsActivitiesRecurSpecVariantVdwzqe` | `act/models/act_web_api_models_activities_recur_spec_variant_vdwzqe.py` |
+| `ActWebApiModelsActivitiesRecurSpecVariantVdwzqeDict` | `act/models/act_web_api_models_activities_recur_spec_variant_vdwzqe.py` |
 | `ActWebApiModelsCompaniesEmbeddedCompany` | `act/models/act_web_api_models_companies_embedded_company.py` |
 | `ActWebApiModelsCompaniesEmbeddedCompanyDict` | `act/models/act_web_api_models_companies_embedded_company.py` |
 | `ActWebApiModelsActivitiesEmbededActivityContact` | `act/models/act_web_api_models_activities_embeded_activity_contact.py` |

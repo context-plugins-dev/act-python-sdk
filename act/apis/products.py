@@ -37,7 +37,9 @@ class Products:
     def __init__(self, client: RawClient, server: Server) -> None:
         self._with_raw_response = ProductsWithRawResponse(client, server)
 
-    def products_delete_8_eb4_a086(self, id_: str, *, request_options: RequestOptionsOrDict | None = None) -> Any:
+    def products_delete_8_eb4_a086(
+        self, id_: str, *, request_options: RequestOptionsOrDict | None = None
+    ) -> dict[str, Any]:
         """Send a ``DELETE`` request.
 
         Args:
@@ -254,7 +256,7 @@ class AsyncProducts:
 
     async def products_delete_8_eb4_a086(
         self, id_: str, *, request_options: AsyncRequestOptionsOrDict | None = None
-    ) -> Any:
+    ) -> dict[str, Any]:
         """Send a ``DELETE`` request.
 
         Args:
@@ -468,7 +470,7 @@ class AsyncProducts:
 class ProductsWithRawResponse(BaseRawResponse[RawClient, Server]):
     def products_delete_8_eb4_a086(
         self, id_: str, *, request_options: RequestOptionsOrDict | None = None
-    ) -> ApiResult[Any, ProductsDelete8Eb4A086ErrorBody]:
+    ) -> ApiResult[dict[str, Any], ProductsDelete8Eb4A086ErrorBody]:
         """Send a ``DELETE`` request.
 
         Args:
@@ -483,7 +485,7 @@ class ProductsWithRawResponse(BaseRawResponse[RawClient, Server]):
             url_template=self._server.default("/api/Products/{id}"),
             path_params=[param[str]("id", id_)],
             headers=[param[UUID]("Idempotency-Key", uuid4())],
-            decoder=json_decoder[Any],
+            decoder=json_decoder[dict[str, Any]],
             error_mapper=products_delete8_eb4_a086_error_mapper,
             request_options=request_options,
         )
@@ -673,7 +675,7 @@ class ProductsWithRawResponse(BaseRawResponse[RawClient, Server]):
 class AsyncProductsWithRawResponse(BaseRawResponse[AsyncRawClient, Server]):
     async def products_delete_8_eb4_a086(
         self, id_: str, *, request_options: AsyncRequestOptionsOrDict | None = None
-    ) -> ApiResult[Any, ProductsDelete8Eb4A086ErrorBody]:
+    ) -> ApiResult[dict[str, Any], ProductsDelete8Eb4A086ErrorBody]:
         """Send a ``DELETE`` request.
 
         Args:
@@ -688,7 +690,7 @@ class AsyncProductsWithRawResponse(BaseRawResponse[AsyncRawClient, Server]):
             url_template=self._server.default("/api/Products/{id}"),
             path_params=[param[str]("id", id_)],
             headers=[param[UUID]("Idempotency-Key", uuid4())],
-            decoder=async_json_decoder[Any],
+            decoder=async_json_decoder[dict[str, Any]],
             error_mapper=products_delete8_eb4_a086_error_mapper,
             request_options=request_options,
         )

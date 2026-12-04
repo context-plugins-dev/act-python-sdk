@@ -7,7 +7,7 @@ from .act_web_api_models_opportunities_stage_info import (
     ActWebApiModelsOpportunitiesStageInfo,
     ActWebApiModelsOpportunitiesStageInfoDict,
 )
-from .enums.status1_act_web_api_opportunities_api import Status1ActWebApiOpportunitiesApiOrStr
+from .enums.status_variant_hzilgy import StatusVariantHzilgyOrStr
 
 
 class ActWebApiModelsOpportunitiesProcessRequest(SdkBaseModel):
@@ -16,7 +16,7 @@ class ActWebApiModelsOpportunitiesProcessRequest(SdkBaseModel):
     name: Optional[str] = UNSET
     """The name of the process."""
 
-    status: Optional[Status1ActWebApiOpportunitiesApiOrStr] = UNSET
+    status: Optional[StatusVariantHzilgyOrStr] = UNSET
     description: Optional[str] = UNSET
     """The description of the process."""
 
@@ -26,6 +26,6 @@ class ActWebApiModelsOpportunitiesProcessRequest(SdkBaseModel):
 
 class ActWebApiModelsOpportunitiesProcessRequestDict(TypedDict):
     name: NotRequired[str]
-    status: NotRequired[Status1ActWebApiOpportunitiesApiOrStr]
+    status: NotRequired[StatusVariantHzilgyOrStr]
     description: NotRequired[str]
     stages: NotRequired[list[ActWebApiModelsOpportunitiesStageInfoDict]]

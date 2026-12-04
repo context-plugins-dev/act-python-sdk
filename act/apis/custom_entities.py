@@ -46,7 +46,7 @@ class CustomEntities:
 
     def custom_entities_delete_b426_ab4_b(
         self, entity_name: str, id_: str, *, request_options: RequestOptionsOrDict | None = None
-    ) -> Any:
+    ) -> dict[str, Any]:
         """Send a ``DELETE`` request.
 
         Args:
@@ -117,7 +117,7 @@ class CustomEntities:
         )
 
     def custom_entities_post_4_be499_f1(
-        self, entity_name: str, body: dict[str, Any], *, request_options: RequestOptionsOrDict | None = None
+        self, entity_name: str, body: dict[str, dict[str, Any]], *, request_options: RequestOptionsOrDict | None = None
     ) -> ActWebApiModelsCustomEntity:
         """Send a ``POST`` request.
 
@@ -141,7 +141,12 @@ class CustomEntities:
         )
 
     def custom_entities_put_e2_ee1_d22(
-        self, entity_name: str, id_: str, body: dict[str, Any], *, request_options: RequestOptionsOrDict | None = None
+        self,
+        entity_name: str,
+        id_: str,
+        body: dict[str, dict[str, Any]],
+        *,
+        request_options: RequestOptionsOrDict | None = None,
     ) -> ActWebApiModelsCustomEntity:
         """Send a ``PUT`` request.
 
@@ -178,7 +183,7 @@ class AsyncCustomEntities:
 
     async def custom_entities_delete_b426_ab4_b(
         self, entity_name: str, id_: str, *, request_options: AsyncRequestOptionsOrDict | None = None
-    ) -> Any:
+    ) -> dict[str, Any]:
         """Send a ``DELETE`` request.
 
         Args:
@@ -253,7 +258,11 @@ class AsyncCustomEntities:
         )
 
     async def custom_entities_post_4_be499_f1(
-        self, entity_name: str, body: dict[str, Any], *, request_options: AsyncRequestOptionsOrDict | None = None
+        self,
+        entity_name: str,
+        body: dict[str, dict[str, Any]],
+        *,
+        request_options: AsyncRequestOptionsOrDict | None = None,
     ) -> ActWebApiModelsCustomEntity:
         """Send a ``POST`` request.
 
@@ -282,7 +291,7 @@ class AsyncCustomEntities:
         self,
         entity_name: str,
         id_: str,
-        body: dict[str, Any],
+        body: dict[str, dict[str, Any]],
         *,
         request_options: AsyncRequestOptionsOrDict | None = None,
     ) -> ActWebApiModelsCustomEntity:
@@ -318,7 +327,7 @@ class AsyncCustomEntities:
 class CustomEntitiesWithRawResponse(BaseRawResponse[RawClient, Server]):
     def custom_entities_delete_b426_ab4_b(
         self, entity_name: str, id_: str, *, request_options: RequestOptionsOrDict | None = None
-    ) -> ApiResult[Any, CustomEntitiesDeleteB426Ab4BErrorBody]:
+    ) -> ApiResult[dict[str, Any], CustomEntitiesDeleteB426Ab4BErrorBody]:
         """Send a ``DELETE`` request.
 
         Args:
@@ -334,7 +343,7 @@ class CustomEntitiesWithRawResponse(BaseRawResponse[RawClient, Server]):
             url_template=self._server.default("/api/custom/entities/{entityName}/{id}"),
             path_params=[param[str]("entityName", entity_name), param[str]("id", id_)],
             headers=[param[UUID]("Idempotency-Key", uuid4())],
-            decoder=json_decoder[Any],
+            decoder=json_decoder[dict[str, Any]],
             error_mapper=custom_entities_delete_b426_ab4_b_error_mapper,
             request_options=request_options,
         )
@@ -383,7 +392,7 @@ class CustomEntitiesWithRawResponse(BaseRawResponse[RawClient, Server]):
         )
 
     def custom_entities_post_4_be499_f1(
-        self, entity_name: str, body: dict[str, Any], *, request_options: RequestOptionsOrDict | None = None
+        self, entity_name: str, body: dict[str, dict[str, Any]], *, request_options: RequestOptionsOrDict | None = None
     ) -> ApiResult[ActWebApiModelsCustomEntity, CustomEntitiesPost4Be499F1ErrorBody]:
         """Send a ``POST`` request.
 
@@ -400,14 +409,19 @@ class CustomEntitiesWithRawResponse(BaseRawResponse[RawClient, Server]):
             url_template=self._server.default("/api/custom/entities/{entityName}"),
             path_params=[param[str]("entityName", entity_name)],
             headers=[param[UUID]("Idempotency-Key", uuid4())],
-            body=json_body[dict[str, Any]](body),
+            body=json_body[dict[str, dict[str, Any]]](body),
             decoder=json_decoder[ActWebApiModelsCustomEntity],
             error_mapper=custom_entities_post4_be499_f1_error_mapper,
             request_options=request_options,
         )
 
     def custom_entities_put_e2_ee1_d22(
-        self, entity_name: str, id_: str, body: dict[str, Any], *, request_options: RequestOptionsOrDict | None = None
+        self,
+        entity_name: str,
+        id_: str,
+        body: dict[str, dict[str, Any]],
+        *,
+        request_options: RequestOptionsOrDict | None = None,
     ) -> ApiResult[ActWebApiModelsCustomEntity, CustomEntitiesPutE2Ee1D22ErrorBody]:
         """Send a ``PUT`` request.
 
@@ -425,7 +439,7 @@ class CustomEntitiesWithRawResponse(BaseRawResponse[RawClient, Server]):
             url_template=self._server.default("/api/custom/entities/{entityName}/{id}"),
             path_params=[param[str]("entityName", entity_name), param[str]("id", id_)],
             headers=[param[UUID]("Idempotency-Key", uuid4())],
-            body=json_body[dict[str, Any]](body),
+            body=json_body[dict[str, dict[str, Any]]](body),
             decoder=json_decoder[ActWebApiModelsCustomEntity],
             error_mapper=custom_entities_put_e2_ee1_d22_error_mapper,
             request_options=request_options,
@@ -435,7 +449,7 @@ class CustomEntitiesWithRawResponse(BaseRawResponse[RawClient, Server]):
 class AsyncCustomEntitiesWithRawResponse(BaseRawResponse[AsyncRawClient, Server]):
     async def custom_entities_delete_b426_ab4_b(
         self, entity_name: str, id_: str, *, request_options: AsyncRequestOptionsOrDict | None = None
-    ) -> ApiResult[Any, CustomEntitiesDeleteB426Ab4BErrorBody]:
+    ) -> ApiResult[dict[str, Any], CustomEntitiesDeleteB426Ab4BErrorBody]:
         """Send a ``DELETE`` request.
 
         Args:
@@ -451,7 +465,7 @@ class AsyncCustomEntitiesWithRawResponse(BaseRawResponse[AsyncRawClient, Server]
             url_template=self._server.default("/api/custom/entities/{entityName}/{id}"),
             path_params=[param[str]("entityName", entity_name), param[str]("id", id_)],
             headers=[param[UUID]("Idempotency-Key", uuid4())],
-            decoder=async_json_decoder[Any],
+            decoder=async_json_decoder[dict[str, Any]],
             error_mapper=custom_entities_delete_b426_ab4_b_error_mapper,
             request_options=request_options,
         )
@@ -500,7 +514,11 @@ class AsyncCustomEntitiesWithRawResponse(BaseRawResponse[AsyncRawClient, Server]
         )
 
     async def custom_entities_post_4_be499_f1(
-        self, entity_name: str, body: dict[str, Any], *, request_options: AsyncRequestOptionsOrDict | None = None
+        self,
+        entity_name: str,
+        body: dict[str, dict[str, Any]],
+        *,
+        request_options: AsyncRequestOptionsOrDict | None = None,
     ) -> ApiResult[ActWebApiModelsCustomEntity, CustomEntitiesPost4Be499F1ErrorBody]:
         """Send a ``POST`` request.
 
@@ -517,7 +535,7 @@ class AsyncCustomEntitiesWithRawResponse(BaseRawResponse[AsyncRawClient, Server]
             url_template=self._server.default("/api/custom/entities/{entityName}"),
             path_params=[param[str]("entityName", entity_name)],
             headers=[param[UUID]("Idempotency-Key", uuid4())],
-            body=json_body[dict[str, Any]](body),
+            body=json_body[dict[str, dict[str, Any]]](body),
             decoder=async_json_decoder[ActWebApiModelsCustomEntity],
             error_mapper=custom_entities_post4_be499_f1_error_mapper,
             request_options=request_options,
@@ -527,7 +545,7 @@ class AsyncCustomEntitiesWithRawResponse(BaseRawResponse[AsyncRawClient, Server]
         self,
         entity_name: str,
         id_: str,
-        body: dict[str, Any],
+        body: dict[str, dict[str, Any]],
         *,
         request_options: AsyncRequestOptionsOrDict | None = None,
     ) -> ApiResult[ActWebApiModelsCustomEntity, CustomEntitiesPutE2Ee1D22ErrorBody]:
@@ -547,7 +565,7 @@ class AsyncCustomEntitiesWithRawResponse(BaseRawResponse[AsyncRawClient, Server]
             url_template=self._server.default("/api/custom/entities/{entityName}/{id}"),
             path_params=[param[str]("entityName", entity_name), param[str]("id", id_)],
             headers=[param[UUID]("Idempotency-Key", uuid4())],
-            body=json_body[dict[str, Any]](body),
+            body=json_body[dict[str, dict[str, Any]]](body),
             decoder=async_json_decoder[ActWebApiModelsCustomEntity],
             error_mapper=custom_entities_put_e2_ee1_d22_error_mapper,
             request_options=request_options,

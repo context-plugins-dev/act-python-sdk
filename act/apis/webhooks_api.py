@@ -50,7 +50,9 @@ class WebhooksApi:
     def __init__(self, client: RawClient, server: Server) -> None:
         self._with_raw_response = WebhooksApiWithRawResponse(client, server)
 
-    def webhooks_continue_511537_a0(self, id_: str, *, request_options: RequestOptionsOrDict | None = None) -> Any:
+    def webhooks_continue_511537_a0(
+        self, id_: str, *, request_options: RequestOptionsOrDict | None = None
+    ) -> dict[str, Any]:
         """Send a ``PUT`` request.
 
         Args:
@@ -70,7 +72,9 @@ class WebhooksApi:
                 resource does not exist on the server. Unexpected error. ``error`` is ``RawError``."""
         return unwrap(self._with_raw_response.webhooks_continue_511537_a0(id_, request_options=request_options))
 
-    def webhooks_delete_649_f8293(self, id_: str, *, request_options: RequestOptionsOrDict | None = None) -> Any:
+    def webhooks_delete_649_f8293(
+        self, id_: str, *, request_options: RequestOptionsOrDict | None = None
+    ) -> dict[str, Any]:
         """Send a ``DELETE`` request.
 
         Args:
@@ -320,7 +324,9 @@ class WebhooksApi:
             ),
         )
 
-    def webhooks_suspend_a12_b132_d(self, id_: str, *, request_options: RequestOptionsOrDict | None = None) -> Any:
+    def webhooks_suspend_a12_b132_d(
+        self, id_: str, *, request_options: RequestOptionsOrDict | None = None
+    ) -> dict[str, Any]:
         """Send a ``PUT`` request.
 
         Args:
@@ -351,7 +357,7 @@ class AsyncWebhooksApi:
 
     async def webhooks_continue_511537_a0(
         self, id_: str, *, request_options: AsyncRequestOptionsOrDict | None = None
-    ) -> Any:
+    ) -> dict[str, Any]:
         """Send a ``PUT`` request.
 
         Args:
@@ -373,7 +379,7 @@ class AsyncWebhooksApi:
 
     async def webhooks_delete_649_f8293(
         self, id_: str, *, request_options: AsyncRequestOptionsOrDict | None = None
-    ) -> Any:
+    ) -> dict[str, Any]:
         """Send a ``DELETE`` request.
 
         Args:
@@ -627,7 +633,7 @@ class AsyncWebhooksApi:
 
     async def webhooks_suspend_a12_b132_d(
         self, id_: str, *, request_options: AsyncRequestOptionsOrDict | None = None
-    ) -> Any:
+    ) -> dict[str, Any]:
         """Send a ``PUT`` request.
 
         Args:
@@ -655,7 +661,7 @@ class AsyncWebhooksApi:
 class WebhooksApiWithRawResponse(BaseRawResponse[RawClient, Server]):
     def webhooks_continue_511537_a0(
         self, id_: str, *, request_options: RequestOptionsOrDict | None = None
-    ) -> ApiResult[Any, WebhooksContinue511537A0ErrorBody]:
+    ) -> ApiResult[dict[str, Any], WebhooksContinue511537A0ErrorBody]:
         """Send a ``PUT`` request.
 
         Args:
@@ -670,14 +676,14 @@ class WebhooksApiWithRawResponse(BaseRawResponse[RawClient, Server]):
             url_template=self._server.default("/api/webhooks/{id}/continue"),
             path_params=[param[str]("id", id_)],
             headers=[param[UUID]("Idempotency-Key", uuid4())],
-            decoder=json_decoder[Any],
+            decoder=json_decoder[dict[str, Any]],
             error_mapper=webhooks_continue511537_a0_error_mapper,
             request_options=request_options,
         )
 
     def webhooks_delete_649_f8293(
         self, id_: str, *, request_options: RequestOptionsOrDict | None = None
-    ) -> ApiResult[Any, WebhooksDelete649F8293ErrorBody]:
+    ) -> ApiResult[dict[str, Any], WebhooksDelete649F8293ErrorBody]:
         """Send a ``DELETE`` request.
 
         Args:
@@ -692,7 +698,7 @@ class WebhooksApiWithRawResponse(BaseRawResponse[RawClient, Server]):
             url_template=self._server.default("/api/webhooks/{id}"),
             path_params=[param[str]("id", id_)],
             headers=[param[UUID]("Idempotency-Key", uuid4())],
-            decoder=json_decoder[Any],
+            decoder=json_decoder[dict[str, Any]],
             error_mapper=webhooks_delete649_f8293_error_mapper,
             request_options=request_options,
         )
@@ -924,7 +930,7 @@ class WebhooksApiWithRawResponse(BaseRawResponse[RawClient, Server]):
 
     def webhooks_suspend_a12_b132_d(
         self, id_: str, *, request_options: RequestOptionsOrDict | None = None
-    ) -> ApiResult[Any, WebhooksSuspendA12B132DErrorBody]:
+    ) -> ApiResult[dict[str, Any], WebhooksSuspendA12B132DErrorBody]:
         """Send a ``PUT`` request.
 
         Args:
@@ -939,7 +945,7 @@ class WebhooksApiWithRawResponse(BaseRawResponse[RawClient, Server]):
             url_template=self._server.default("/api/webhooks/{id}/suspend"),
             path_params=[param[str]("id", id_)],
             headers=[param[UUID]("Idempotency-Key", uuid4())],
-            decoder=json_decoder[Any],
+            decoder=json_decoder[dict[str, Any]],
             error_mapper=webhooks_suspend_a12_b132_d_error_mapper,
             request_options=request_options,
         )
@@ -948,7 +954,7 @@ class WebhooksApiWithRawResponse(BaseRawResponse[RawClient, Server]):
 class AsyncWebhooksApiWithRawResponse(BaseRawResponse[AsyncRawClient, Server]):
     async def webhooks_continue_511537_a0(
         self, id_: str, *, request_options: AsyncRequestOptionsOrDict | None = None
-    ) -> ApiResult[Any, WebhooksContinue511537A0ErrorBody]:
+    ) -> ApiResult[dict[str, Any], WebhooksContinue511537A0ErrorBody]:
         """Send a ``PUT`` request.
 
         Args:
@@ -963,14 +969,14 @@ class AsyncWebhooksApiWithRawResponse(BaseRawResponse[AsyncRawClient, Server]):
             url_template=self._server.default("/api/webhooks/{id}/continue"),
             path_params=[param[str]("id", id_)],
             headers=[param[UUID]("Idempotency-Key", uuid4())],
-            decoder=async_json_decoder[Any],
+            decoder=async_json_decoder[dict[str, Any]],
             error_mapper=webhooks_continue511537_a0_error_mapper,
             request_options=request_options,
         )
 
     async def webhooks_delete_649_f8293(
         self, id_: str, *, request_options: AsyncRequestOptionsOrDict | None = None
-    ) -> ApiResult[Any, WebhooksDelete649F8293ErrorBody]:
+    ) -> ApiResult[dict[str, Any], WebhooksDelete649F8293ErrorBody]:
         """Send a ``DELETE`` request.
 
         Args:
@@ -985,7 +991,7 @@ class AsyncWebhooksApiWithRawResponse(BaseRawResponse[AsyncRawClient, Server]):
             url_template=self._server.default("/api/webhooks/{id}"),
             path_params=[param[str]("id", id_)],
             headers=[param[UUID]("Idempotency-Key", uuid4())],
-            decoder=async_json_decoder[Any],
+            decoder=async_json_decoder[dict[str, Any]],
             error_mapper=webhooks_delete649_f8293_error_mapper,
             request_options=request_options,
         )
@@ -1217,7 +1223,7 @@ class AsyncWebhooksApiWithRawResponse(BaseRawResponse[AsyncRawClient, Server]):
 
     async def webhooks_suspend_a12_b132_d(
         self, id_: str, *, request_options: AsyncRequestOptionsOrDict | None = None
-    ) -> ApiResult[Any, WebhooksSuspendA12B132DErrorBody]:
+    ) -> ApiResult[dict[str, Any], WebhooksSuspendA12B132DErrorBody]:
         """Send a ``PUT`` request.
 
         Args:
@@ -1232,7 +1238,7 @@ class AsyncWebhooksApiWithRawResponse(BaseRawResponse[AsyncRawClient, Server]):
             url_template=self._server.default("/api/webhooks/{id}/suspend"),
             path_params=[param[str]("id", id_)],
             headers=[param[UUID]("Idempotency-Key", uuid4())],
-            decoder=async_json_decoder[Any],
+            decoder=async_json_decoder[dict[str, Any]],
             error_mapper=webhooks_suspend_a12_b132_d_error_mapper,
             request_options=request_options,
         )

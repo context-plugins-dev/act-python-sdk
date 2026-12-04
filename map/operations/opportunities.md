@@ -12,8 +12,8 @@ Each `###` block is one operation and assumes `sdk-map.md` is loaded: blocks omi
 - **Signature**: `def opportunities_delete_associated_opportunities_from_company_041429_a2(company_id: str, *, opportunities: list[str] | None = None, request_options: RequestOptionsOrDict | None = None)`
   - required, positional: `company_id`
 - **Params**: `company_id` — path `companyId` · `opportunities` — form field
-- **Returns (parsed)**: `Any`
-- **Returns (raw)**: `ApiResult[Any, OpportunitiesDeleteAssociatedOpportunitiesFromCompany041429A2ErrorBody]`
+- **Returns (parsed)**: `dict[str, Any]`
+- **Returns (raw)**: `ApiResult[dict[str, Any], OpportunitiesDeleteAssociatedOpportunitiesFromCompany041429A2ErrorBody]`
 - **Error**: `OpportunitiesDeleteAssociatedOpportunitiesFromCompany041429A2ErrorBody` — **Case A (typed)**
 - **Error arms**: `RawError` [400, 401, 404, 500, anything unmapped]
 
@@ -27,8 +27,8 @@ Each `###` block is one operation and assumes `sdk-map.md` is loaded: blocks omi
 - **Signature**: `def opportunities_delete_associated_opportunities_from_company_dbeae28_f(company_id: str, opportunity_id: str, *, request_options: RequestOptionsOrDict | None = None)`
   - required, positional: `company_id`, `opportunity_id`
 - **Params**: `company_id` — path `companyId` · `opportunity_id` — path `opportunityId`
-- **Returns (parsed)**: `Any`
-- **Returns (raw)**: `ApiResult[Any, OpportunitiesDeleteAssociatedOpportunitiesFromCompanyDbeae28FErrorBody]`
+- **Returns (parsed)**: `dict[str, Any]`
+- **Returns (raw)**: `ApiResult[dict[str, Any], OpportunitiesDeleteAssociatedOpportunitiesFromCompanyDbeae28FErrorBody]`
 - **Error**: `OpportunitiesDeleteAssociatedOpportunitiesFromCompanyDbeae28FErrorBody` — **Case A (typed)**
 - **Error arms**: `RawError` [400, 401, 404, 500, anything unmapped]
 
@@ -42,8 +42,8 @@ Each `###` block is one operation and assumes `sdk-map.md` is loaded: blocks omi
 - **Signature**: `def opportunities_delete_associated_opportunities_from_contact_5_c2_f219_c(contact_id: str, opportunity_id: str, *, request_options: RequestOptionsOrDict | None = None)`
   - required, positional: `contact_id`, `opportunity_id`
 - **Params**: `contact_id` — path `contactId` · `opportunity_id` — path `opportunityId`
-- **Returns (parsed)**: `Any`
-- **Returns (raw)**: `ApiResult[Any, OpportunitiesDeleteAssociatedOpportunitiesFromContact5C2F219CErrorBody]`
+- **Returns (parsed)**: `dict[str, Any]`
+- **Returns (raw)**: `ApiResult[dict[str, Any], OpportunitiesDeleteAssociatedOpportunitiesFromContact5C2F219CErrorBody]`
 - **Error**: `OpportunitiesDeleteAssociatedOpportunitiesFromContact5C2F219CErrorBody` — **Case A (typed)**
 - **Error arms**: `RawError` [400, 401, 404, 500, anything unmapped]
 
@@ -57,8 +57,8 @@ Each `###` block is one operation and assumes `sdk-map.md` is loaded: blocks omi
 - **Signature**: `def opportunities_delete_associated_opportunities_from_contact_73_bca205(contact_id: str, *, opportunities: list[str] | None = None, request_options: RequestOptionsOrDict | None = None)`
   - required, positional: `contact_id`
 - **Params**: `contact_id` — path `contactId` · `opportunities` — form field
-- **Returns (parsed)**: `Any`
-- **Returns (raw)**: `ApiResult[Any, OpportunitiesDeleteAssociatedOpportunitiesFromContact73Bca205ErrorBody]`
+- **Returns (parsed)**: `dict[str, Any]`
+- **Returns (raw)**: `ApiResult[dict[str, Any], OpportunitiesDeleteAssociatedOpportunitiesFromContact73Bca205ErrorBody]`
 - **Error**: `OpportunitiesDeleteAssociatedOpportunitiesFromContact73Bca205ErrorBody` — **Case A (typed)**
 - **Error arms**: `RawError` [400, 401, 404, 500, anything unmapped]
 
@@ -104,8 +104,8 @@ Each `###` block is one operation and assumes `sdk-map.md` is loaded: blocks omi
 - **Signature**: `def opportunities_delete_opportunity_process_97684_f2_c(process_id: str, *, request_options: RequestOptionsOrDict | None = None)`
   - required, positional: `process_id`
 - **Params**: `process_id` — path `processId`
-- **Returns (parsed)**: `Any`
-- **Returns (raw)**: `ApiResult[Any, OpportunitiesDeleteOpportunityProcess97684F2CErrorBody]`
+- **Returns (parsed)**: `dict[str, Any]`
+- **Returns (raw)**: `ApiResult[dict[str, Any], OpportunitiesDeleteOpportunityProcess97684F2CErrorBody]`
 - **Error**: `OpportunitiesDeleteOpportunityProcess97684F2CErrorBody` — **Case A (typed)**
 - **Error arms**: `RawError` [400, 401, 404, 500, anything unmapped]
 
@@ -119,8 +119,8 @@ Each `###` block is one operation and assumes `sdk-map.md` is loaded: blocks omi
 - **Signature**: `def opportunities_delete_opportunity_product_82_b0765_d(opportunity_id: str, product_id: str, *, request_options: RequestOptionsOrDict | None = None)`
   - required, positional: `opportunity_id`, `product_id`
 - **Params**: `opportunity_id` — path `opportunityId` · `product_id` — path `productId`
-- **Returns (parsed)**: `Any`
-- **Returns (raw)**: `ApiResult[Any, OpportunitiesDeleteOpportunityProduct82B0765DErrorBody]`
+- **Returns (parsed)**: `dict[str, Any]`
+- **Returns (raw)**: `ApiResult[dict[str, Any], OpportunitiesDeleteOpportunityProduct82B0765DErrorBody]`
 - **Error**: `OpportunitiesDeleteOpportunityProduct82B0765DErrorBody` — **Case A (typed)**
 - **Error arms**: `RawError` [400, 401, 404, 500, anything unmapped]
 
@@ -134,8 +134,8 @@ Each `###` block is one operation and assumes `sdk-map.md` is loaded: blocks omi
 - **Signature**: `def opportunities_delete_opportunity_stage_fbc359_ae(stage_id: str, *, request_options: RequestOptionsOrDict | None = None)`
   - required, positional: `stage_id`
 - **Params**: `stage_id` — path `stageId`
-- **Returns (parsed)**: `Any`
-- **Returns (raw)**: `ApiResult[Any, OpportunitiesDeleteOpportunityStageFbc359AeErrorBody]`
+- **Returns (parsed)**: `dict[str, Any]`
+- **Returns (raw)**: `ApiResult[dict[str, Any], OpportunitiesDeleteOpportunityStageFbc359AeErrorBody]`
 - **Error**: `OpportunitiesDeleteOpportunityStageFbc359AeErrorBody` — **Case A (typed)**
 - **Error arms**: `RawError` [400, 401, 404, 500, anything unmapped]
 
@@ -149,8 +149,8 @@ Each `###` block is one operation and assumes `sdk-map.md` is loaded: blocks omi
 - **Signature**: `def opportunities_delete_opportunity_c205_c3_a0(opportunity_id: str, *, request_options: RequestOptionsOrDict | None = None)`
   - required, positional: `opportunity_id`
 - **Params**: `opportunity_id` — path `opportunityId`
-- **Returns (parsed)**: `Any`
-- **Returns (raw)**: `ApiResult[Any, OpportunitiesDeleteOpportunityC205C3A0ErrorBody]`
+- **Returns (parsed)**: `dict[str, Any]`
+- **Returns (raw)**: `ApiResult[dict[str, Any], OpportunitiesDeleteOpportunityC205C3A0ErrorBody]`
 - **Error**: `OpportunitiesDeleteOpportunityC205C3A0ErrorBody` — **Case A (typed)**
 - **Error arms**: `RawError` [400, 401, 404, 500, anything unmapped]
 
@@ -226,8 +226,8 @@ Each `###` block is one operation and assumes `sdk-map.md` is loaded: blocks omi
 
 - **Route**: `GET /api/opportunities/lookup`
 - **Signature**: `def opportunities_get_lookup_bee648_b9(*, request_options: RequestOptionsOrDict | None = None)`
-- **Returns (parsed)**: `Any`
-- **Returns (raw)**: `ApiResult[Any, RawError]`
+- **Returns (parsed)**: `dict[str, Any]`
+- **Returns (raw)**: `ApiResult[dict[str, Any], RawError]`
 - **Error**: `RawError` — **Case B**
 
 ### client.opportunities.opportunities_get_opportunities_dc941_a41
@@ -422,7 +422,7 @@ Each `###` block is one operation and assumes `sdk-map.md` is loaded: blocks omi
 ### client.opportunities.opportunities_patch_opportunity_product_647_e55_bb
 
 - **Route**: `PATCH /api/opportunities/{opportunityId}/products/{productId}`
-- **Signature**: `def opportunities_patch_opportunity_product_647_e55_bb(opportunity_id_template: str, product_id_template: str, *, id_: str | None = None, name: str | None = None, cost: float | None = None, create_date: RFC3339DateTime | None = None, discount: float | None = None, discount_price: float | None = None, edit_date: RFC3339DateTime | None = None, item_number: str | None = None, opportunity_id: str | None = None, price: float | None = None, product_id: str | None = None, quantity: float | None = None, type_: str | None = None, total: float | None = None, is_quickbooks_product: bool | None = None, custom_fields: dict[str, Any] | None = None, created: RFC3339DateTime | None = None, edited: RFC3339DateTime | None = None, edited_by: str | None = None, record_manager: str | None = None, request_options: RequestOptionsOrDict | None = None)`
+- **Signature**: `def opportunities_patch_opportunity_product_647_e55_bb(opportunity_id_template: str, product_id_template: str, *, id_: str | None = None, name: str | None = None, cost: float | None = None, create_date: RFC3339DateTime | None = None, discount: float | None = None, discount_price: float | None = None, edit_date: RFC3339DateTime | None = None, item_number: str | None = None, opportunity_id: str | None = None, price: float | None = None, product_id: str | None = None, quantity: float | None = None, type_: str | None = None, total: float | None = None, is_quickbooks_product: bool | None = None, custom_fields: dict[str, dict[str, Any]] | None = None, created: RFC3339DateTime | None = None, edited: RFC3339DateTime | None = None, edited_by: str | None = None, record_manager: str | None = None, request_options: RequestOptionsOrDict | None = None)`
   - required, positional: `opportunity_id_template`, `product_id_template`
 - **Params**: `opportunity_id_template` — path `opportunityId` · `product_id_template` — path `productId` · `id_` — form field `id` · `name` — form field · `cost` — form field · `create_date` — form field `createDate` · `discount` — form field · `discount_price` — form field `discountPrice` · `edit_date` — form field `editDate` · `item_number` — form field `itemNumber` · `opportunity_id` — form field `opportunityID` · `price` — form field · `product_id` — form field `productID` · `quantity` — form field · `type_` — form field `type` · `total` — form field · `is_quickbooks_product` — form field `isQuickbooksProduct` · `custom_fields` — form field `customFields` · `created` — form field · `edited` — form field · `edited_by` — form field `editedBy` · `record_manager` — form field `recordManager`
 - **Returns (parsed)**: `ActWebApiModelsOpportunitiesOpportunityProduct`
@@ -438,7 +438,7 @@ Each `###` block is one operation and assumes `sdk-map.md` is loaded: blocks omi
 ### client.opportunities.opportunities_patch_opportunity_stage_33_fd1_f55
 
 - **Route**: `PATCH /api/opportunities/stages/{stageId}`
-- **Signature**: `def opportunities_patch_opportunity_stage_33_fd1_f55(stage_id: str, *, id_: str | None = None, name: str | None = None, description: str | None = None, probability: int | None = None, number: int | None = None, process: ActWebApiModelsOpportunitiesProcess1 | ActWebApiModelsOpportunitiesProcess1Dict | None = None, request_options: RequestOptionsOrDict | None = None)`
+- **Signature**: `def opportunities_patch_opportunity_stage_33_fd1_f55(stage_id: str, *, id_: str | None = None, name: str | None = None, description: str | None = None, probability: int | None = None, number: int | None = None, process: ActWebApiModelsOpportunitiesProcessVariantAziqqt | ActWebApiModelsOpportunitiesProcessVariantAziqqtDict | None = None, request_options: RequestOptionsOrDict | None = None)`
   - required, positional: `stage_id`
 - **Params**: `stage_id` — path `stageId` · `id_` — form field `id` · `name` — form field · `description` — form field · `probability` — form field · `number` — form field · `process` — form field
 - **Returns (parsed)**: `ActWebApiModelsOpportunitiesStageActWebApiOpportunitiesApi`
@@ -448,15 +448,15 @@ Each `###` block is one operation and assumes `sdk-map.md` is loaded: blocks omi
 
 | Type | Source |
 | --- | --- |
-| `ActWebApiModelsOpportunitiesProcess1` | `act/models/act_web_api_models_opportunities_process1.py` |
-| `ActWebApiModelsOpportunitiesProcess1Dict` | `act/models/act_web_api_models_opportunities_process1.py` |
+| `ActWebApiModelsOpportunitiesProcessVariantAziqqt` | `act/models/act_web_api_models_opportunities_process_variant_aziqqt.py` |
+| `ActWebApiModelsOpportunitiesProcessVariantAziqqtDict` | `act/models/act_web_api_models_opportunities_process_variant_aziqqt.py` |
 | `ActWebApiModelsOpportunitiesStageActWebApiOpportunitiesApi` | `act/models/act_web_api_models_opportunities_stage_act_web_api_opportunities_api.py` |
 | `OpportunitiesPatchOpportunityStage33Fd1F55ErrorBody` | `act/errors/opportunities_patch_opportunity_stage33_fd1_f55_error.py` |
 
 ### client.opportunities.opportunities_patch_opportunity_254_e3997
 
 - **Route**: `PATCH /api/opportunities/{opportunityId}`
-- **Signature**: `def opportunities_patch_opportunity_254_e3997(opportunity_id: str, *, id_: str | None = None, name: str | None = None, actual_close_date: RFC3339DateTime | None = None, companies: list[ActWebApiModelsCompaniesEmbeddedCompany | ActWebApiModelsCompaniesEmbeddedCompanyDict] | None = None, competitor: str | None = None, contact_names: str | None = None, contacts: list[ActWebApiModelsContactsEmbeddedContact | ActWebApiModelsContactsEmbeddedContactDict] | None = None, creator: str | None = None, days_open: int | None = None, days_in_stage: int | None = None, estimated_close_date: RFC3339DateTime | None = None, stage_start_date: RFC3339DateTime | None = None, gross_margin: float | None = None, groups: list[ActWebApiModelsGroupsEmbeddedGroup | ActWebApiModelsGroupsEmbeddedGroupDict] | None = None, is_private: bool | None = None, acl: str | None = None, open_date: RFC3339DateTime | None = None, probability: int | None = None, product_total: float | None = None, product: str | None = None, reason: str | None = None, source: str | None = None, source_id: str | None = None, stage: ActWebApiModelsOpportunitiesStage1 | ActWebApiModelsOpportunitiesStage1Dict | None = None, status: Status1OrStr | None = None, status_name: str | None = None, import_date: RFC3339DateTime | None = None, total_per_company: float | None = None, total_per_contact: float | None = None, total_per_group: float | None = None, weighted_total: float | None = None, quickbooks_invoice_id: str | None = None, related_entities_resolver: bool | None = None, record_manager_id: str | None = None, custom_fields: dict[str, Any] | None = None, created: RFC3339DateTime | None = None, edited: RFC3339DateTime | None = None, edited_by: str | None = None, record_manager: str | None = None, request_options: RequestOptionsOrDict | None = None)`
+- **Signature**: `def opportunities_patch_opportunity_254_e3997(opportunity_id: str, *, id_: str | None = None, name: str | None = None, actual_close_date: RFC3339DateTime | None = None, companies: list[ActWebApiModelsCompaniesEmbeddedCompany | ActWebApiModelsCompaniesEmbeddedCompanyDict] | None = None, competitor: str | None = None, contact_names: str | None = None, contacts: list[ActWebApiModelsContactsEmbeddedContact | ActWebApiModelsContactsEmbeddedContactDict] | None = None, creator: str | None = None, days_open: int | None = None, days_in_stage: int | None = None, estimated_close_date: RFC3339DateTime | None = None, stage_start_date: RFC3339DateTime | None = None, gross_margin: float | None = None, groups: list[ActWebApiModelsGroupsEmbeddedGroup | ActWebApiModelsGroupsEmbeddedGroupDict] | None = None, is_private: bool | None = None, acl: str | None = None, open_date: RFC3339DateTime | None = None, probability: int | None = None, product_total: float | None = None, product: str | None = None, reason: str | None = None, source: str | None = None, source_id: str | None = None, stage: ActWebApiModelsOpportunitiesStageVariantVthvwc | ActWebApiModelsOpportunitiesStageVariantVthvwcDict | None = None, status: StatusOpenOrStr | None = None, status_name: str | None = None, import_date: RFC3339DateTime | None = None, total_per_company: float | None = None, total_per_contact: float | None = None, total_per_group: float | None = None, weighted_total: float | None = None, quickbooks_invoice_id: str | None = None, related_entities_resolver: bool | None = None, record_manager_id: str | None = None, custom_fields: dict[str, dict[str, Any]] | None = None, created: RFC3339DateTime | None = None, edited: RFC3339DateTime | None = None, edited_by: str | None = None, record_manager: str | None = None, request_options: RequestOptionsOrDict | None = None)`
   - required, positional: `opportunity_id`
 - **Params**: `opportunity_id` — path `opportunityId` · `id_` — form field `id` · `name` — form field · `actual_close_date` — form field `actualCloseDate` · `companies` — form field · `competitor` — form field · `contact_names` — form field `contactNames` · `contacts` — form field · `creator` — form field · `days_open` — form field `daysOpen` · `days_in_stage` — form field `daysInStage` · `estimated_close_date` — form field `estimatedCloseDate` · `stage_start_date` — form field `stageStartDate` · `gross_margin` — form field `grossMargin` · `groups` — form field · `is_private` — form field `isPrivate` · `acl` — form field · `open_date` — form field `openDate` · `probability` — form field · `product_total` — form field `productTotal` · `product` — form field · `reason` — form field · `source` — form field · `source_id` — form field `sourceId` · `stage` — form field · `status` — form field · `status_name` — form field `statusName` · `import_date` — form field `importDate` · `total_per_company` — form field `totalPerCompany` · `total_per_contact` — form field `totalPerContact` · `total_per_group` — form field `totalPerGroup` · `weighted_total` — form field `weightedTotal` · `quickbooks_invoice_id` — form field `quickbooksInvoiceId` · `related_entities_resolver` — form field `relatedEntitiesResolver` · `record_manager_id` — form field `recordManagerID` · `custom_fields` — form field `customFields` · `created` — form field · `edited` — form field · `edited_by` — form field `editedBy` · `record_manager` — form field `recordManager`
 - **Returns (parsed)**: `ActWebApiModelsOpportunitiesOpportunityActWebApiOpportunitiesApi`
@@ -472,16 +472,16 @@ Each `###` block is one operation and assumes `sdk-map.md` is loaded: blocks omi
 | `ActWebApiModelsContactsEmbeddedContactDict` | `act/models/act_web_api_models_contacts_embedded_contact.py` |
 | `ActWebApiModelsGroupsEmbeddedGroup` | `act/models/act_web_api_models_groups_embedded_group.py` |
 | `ActWebApiModelsGroupsEmbeddedGroupDict` | `act/models/act_web_api_models_groups_embedded_group.py` |
-| `ActWebApiModelsOpportunitiesStage1` | `act/models/act_web_api_models_opportunities_stage1.py` |
-| `ActWebApiModelsOpportunitiesStage1Dict` | `act/models/act_web_api_models_opportunities_stage1.py` |
-| `Status1OrStr` | `act/models/enums/status1.py` |
+| `ActWebApiModelsOpportunitiesStageVariantVthvwc` | `act/models/act_web_api_models_opportunities_stage_variant_vthvwc.py` |
+| `ActWebApiModelsOpportunitiesStageVariantVthvwcDict` | `act/models/act_web_api_models_opportunities_stage_variant_vthvwc.py` |
+| `StatusOpenOrStr` | `act/models/enums/status_open.py` |
 | `ActWebApiModelsOpportunitiesOpportunityActWebApiOpportunitiesApi` | `act/models/act_web_api_models_opportunities_opportunity_act_web_api_opportunities_api.py` |
 | `OpportunitiesPatchOpportunity254E3997ErrorBody` | `act/errors/opportunities_patch_opportunity254_e3997_error.py` |
 
 ### client.opportunities.opportunities_post_opportunity_process_4_f592_a0_c
 
 - **Route**: `POST /api/opportunities/processes`
-- **Signature**: `def opportunities_post_opportunity_process_4_f592_a0_c(*, name: str | None = None, status: Status1ActWebApiOpportunitiesApiOrStr | None = None, description: str | None = None, stages: list[ActWebApiModelsOpportunitiesStageInfo | ActWebApiModelsOpportunitiesStageInfoDict] | None = None, request_options: RequestOptionsOrDict | None = None)`
+- **Signature**: `def opportunities_post_opportunity_process_4_f592_a0_c(*, name: str | None = None, status: StatusVariantHzilgyOrStr | None = None, description: str | None = None, stages: list[ActWebApiModelsOpportunitiesStageInfo | ActWebApiModelsOpportunitiesStageInfoDict] | None = None, request_options: RequestOptionsOrDict | None = None)`
 - **Params**: `name` — form field · `status` — form field · `description` — form field · `stages` — form field
 - **Returns (parsed)**: `ActWebApiModelsOpportunitiesProcessRequest`
 - **Returns (raw)**: `ApiResult[ActWebApiModelsOpportunitiesProcessRequest, OpportunitiesPostOpportunityProcess4F592A0CErrorBody]`
@@ -490,7 +490,7 @@ Each `###` block is one operation and assumes `sdk-map.md` is loaded: blocks omi
 
 | Type | Source |
 | --- | --- |
-| `Status1ActWebApiOpportunitiesApiOrStr` | `act/models/enums/status1_act_web_api_opportunities_api.py` |
+| `StatusVariantHzilgyOrStr` | `act/models/enums/status_variant_hzilgy.py` |
 | `ActWebApiModelsOpportunitiesStageInfo` | `act/models/act_web_api_models_opportunities_stage_info.py` |
 | `ActWebApiModelsOpportunitiesStageInfoDict` | `act/models/act_web_api_models_opportunities_stage_info.py` |
 | `ActWebApiModelsOpportunitiesProcessRequest` | `act/models/act_web_api_models_opportunities_process_request.py` |
@@ -499,7 +499,7 @@ Each `###` block is one operation and assumes `sdk-map.md` is loaded: blocks omi
 ### client.opportunities.opportunities_post_opportunity_product_128_dc173
 
 - **Route**: `POST /api/opportunities/{opportunityId}/products`
-- **Signature**: `def opportunities_post_opportunity_product_128_dc173(opportunity_id_template: str, *, id_: str | None = None, name: str | None = None, cost: float | None = None, create_date: RFC3339DateTime | None = None, discount: float | None = None, discount_price: float | None = None, edit_date: RFC3339DateTime | None = None, item_number: str | None = None, opportunity_id: str | None = None, price: float | None = None, product_id: str | None = None, quantity: float | None = None, type_: str | None = None, total: float | None = None, is_quickbooks_product: bool | None = None, custom_fields: dict[str, Any] | None = None, created: RFC3339DateTime | None = None, edited: RFC3339DateTime | None = None, edited_by: str | None = None, record_manager: str | None = None, request_options: RequestOptionsOrDict | None = None)`
+- **Signature**: `def opportunities_post_opportunity_product_128_dc173(opportunity_id_template: str, *, id_: str | None = None, name: str | None = None, cost: float | None = None, create_date: RFC3339DateTime | None = None, discount: float | None = None, discount_price: float | None = None, edit_date: RFC3339DateTime | None = None, item_number: str | None = None, opportunity_id: str | None = None, price: float | None = None, product_id: str | None = None, quantity: float | None = None, type_: str | None = None, total: float | None = None, is_quickbooks_product: bool | None = None, custom_fields: dict[str, dict[str, Any]] | None = None, created: RFC3339DateTime | None = None, edited: RFC3339DateTime | None = None, edited_by: str | None = None, record_manager: str | None = None, request_options: RequestOptionsOrDict | None = None)`
   - required, positional: `opportunity_id_template`
 - **Params**: `opportunity_id_template` — path `opportunityId` · `id_` — form field `id` · `name` — form field · `cost` — form field · `create_date` — form field `createDate` · `discount` — form field · `discount_price` — form field `discountPrice` · `edit_date` — form field `editDate` · `item_number` — form field `itemNumber` · `opportunity_id` — form field `opportunityID` · `price` — form field · `product_id` — form field `productID` · `quantity` — form field · `type_` — form field `type` · `total` — form field · `is_quickbooks_product` — form field `isQuickbooksProduct` · `custom_fields` — form field `customFields` · `created` — form field · `edited` — form field · `edited_by` — form field `editedBy` · `record_manager` — form field `recordManager`
 - **Returns (parsed)**: `ActWebApiModelsOpportunitiesOpportunityProduct`
@@ -531,7 +531,7 @@ Each `###` block is one operation and assumes `sdk-map.md` is loaded: blocks omi
 ### client.opportunities.opportunities_post_opportunity_a5_efcd6_e
 
 - **Route**: `POST /api/opportunities`
-- **Signature**: `def opportunities_post_opportunity_a5_efcd6_e(*, id_: str | None = None, name: str | None = None, actual_close_date: RFC3339DateTime | None = None, companies: list[ActWebApiModelsCompaniesEmbeddedCompany | ActWebApiModelsCompaniesEmbeddedCompanyDict] | None = None, competitor: str | None = None, contact_names: str | None = None, contacts: list[ActWebApiModelsContactsEmbeddedContact | ActWebApiModelsContactsEmbeddedContactDict] | None = None, creator: str | None = None, days_open: int | None = None, days_in_stage: int | None = None, estimated_close_date: RFC3339DateTime | None = None, stage_start_date: RFC3339DateTime | None = None, gross_margin: float | None = None, groups: list[ActWebApiModelsGroupsEmbeddedGroup | ActWebApiModelsGroupsEmbeddedGroupDict] | None = None, is_private: bool | None = None, acl: str | None = None, open_date: RFC3339DateTime | None = None, probability: int | None = None, product_total: float | None = None, product: str | None = None, reason: str | None = None, source: str | None = None, source_id: str | None = None, stage: ActWebApiModelsOpportunitiesStage1 | ActWebApiModelsOpportunitiesStage1Dict | None = None, status: Status1OrStr | None = None, status_name: str | None = None, import_date: RFC3339DateTime | None = None, total_per_company: float | None = None, total_per_contact: float | None = None, total_per_group: float | None = None, weighted_total: float | None = None, quickbooks_invoice_id: str | None = None, related_entities_resolver: bool | None = None, record_manager_id: str | None = None, custom_fields: dict[str, Any] | None = None, created: RFC3339DateTime | None = None, edited: RFC3339DateTime | None = None, edited_by: str | None = None, record_manager: str | None = None, request_options: RequestOptionsOrDict | None = None)`
+- **Signature**: `def opportunities_post_opportunity_a5_efcd6_e(*, id_: str | None = None, name: str | None = None, actual_close_date: RFC3339DateTime | None = None, companies: list[ActWebApiModelsCompaniesEmbeddedCompany | ActWebApiModelsCompaniesEmbeddedCompanyDict] | None = None, competitor: str | None = None, contact_names: str | None = None, contacts: list[ActWebApiModelsContactsEmbeddedContact | ActWebApiModelsContactsEmbeddedContactDict] | None = None, creator: str | None = None, days_open: int | None = None, days_in_stage: int | None = None, estimated_close_date: RFC3339DateTime | None = None, stage_start_date: RFC3339DateTime | None = None, gross_margin: float | None = None, groups: list[ActWebApiModelsGroupsEmbeddedGroup | ActWebApiModelsGroupsEmbeddedGroupDict] | None = None, is_private: bool | None = None, acl: str | None = None, open_date: RFC3339DateTime | None = None, probability: int | None = None, product_total: float | None = None, product: str | None = None, reason: str | None = None, source: str | None = None, source_id: str | None = None, stage: ActWebApiModelsOpportunitiesStageVariantVthvwc | ActWebApiModelsOpportunitiesStageVariantVthvwcDict | None = None, status: StatusOpenOrStr | None = None, status_name: str | None = None, import_date: RFC3339DateTime | None = None, total_per_company: float | None = None, total_per_contact: float | None = None, total_per_group: float | None = None, weighted_total: float | None = None, quickbooks_invoice_id: str | None = None, related_entities_resolver: bool | None = None, record_manager_id: str | None = None, custom_fields: dict[str, dict[str, Any]] | None = None, created: RFC3339DateTime | None = None, edited: RFC3339DateTime | None = None, edited_by: str | None = None, record_manager: str | None = None, request_options: RequestOptionsOrDict | None = None)`
 - **Params**: `id_` — form field `id` · `name` — form field · `actual_close_date` — form field `actualCloseDate` · `companies` — form field · `competitor` — form field · `contact_names` — form field `contactNames` · `contacts` — form field · `creator` — form field · `days_open` — form field `daysOpen` · `days_in_stage` — form field `daysInStage` · `estimated_close_date` — form field `estimatedCloseDate` · `stage_start_date` — form field `stageStartDate` · `gross_margin` — form field `grossMargin` · `groups` — form field · `is_private` — form field `isPrivate` · `acl` — form field · `open_date` — form field `openDate` · `probability` — form field · `product_total` — form field `productTotal` · `product` — form field · `reason` — form field · `source` — form field · `source_id` — form field `sourceId` · `stage` — form field · `status` — form field · `status_name` — form field `statusName` · `import_date` — form field `importDate` · `total_per_company` — form field `totalPerCompany` · `total_per_contact` — form field `totalPerContact` · `total_per_group` — form field `totalPerGroup` · `weighted_total` — form field `weightedTotal` · `quickbooks_invoice_id` — form field `quickbooksInvoiceId` · `related_entities_resolver` — form field `relatedEntitiesResolver` · `record_manager_id` — form field `recordManagerID` · `custom_fields` — form field `customFields` · `created` — form field · `edited` — form field · `edited_by` — form field `editedBy` · `record_manager` — form field `recordManager`
 - **Returns (parsed)**: `ActWebApiModelsOpportunitiesOpportunityActWebApiOpportunitiesApi`
 - **Returns (raw)**: `ApiResult[ActWebApiModelsOpportunitiesOpportunityActWebApiOpportunitiesApi, OpportunitiesPostOpportunityA5Efcd6EErrorBody]`
@@ -546,9 +546,9 @@ Each `###` block is one operation and assumes `sdk-map.md` is loaded: blocks omi
 | `ActWebApiModelsContactsEmbeddedContactDict` | `act/models/act_web_api_models_contacts_embedded_contact.py` |
 | `ActWebApiModelsGroupsEmbeddedGroup` | `act/models/act_web_api_models_groups_embedded_group.py` |
 | `ActWebApiModelsGroupsEmbeddedGroupDict` | `act/models/act_web_api_models_groups_embedded_group.py` |
-| `ActWebApiModelsOpportunitiesStage1` | `act/models/act_web_api_models_opportunities_stage1.py` |
-| `ActWebApiModelsOpportunitiesStage1Dict` | `act/models/act_web_api_models_opportunities_stage1.py` |
-| `Status1OrStr` | `act/models/enums/status1.py` |
+| `ActWebApiModelsOpportunitiesStageVariantVthvwc` | `act/models/act_web_api_models_opportunities_stage_variant_vthvwc.py` |
+| `ActWebApiModelsOpportunitiesStageVariantVthvwcDict` | `act/models/act_web_api_models_opportunities_stage_variant_vthvwc.py` |
+| `StatusOpenOrStr` | `act/models/enums/status_open.py` |
 | `ActWebApiModelsOpportunitiesOpportunityActWebApiOpportunitiesApi` | `act/models/act_web_api_models_opportunities_opportunity_act_web_api_opportunities_api.py` |
 | `OpportunitiesPostOpportunityA5Efcd6EErrorBody` | `act/errors/opportunities_post_opportunity_a5_efcd6_e_error.py` |
 
@@ -691,7 +691,7 @@ Each `###` block is one operation and assumes `sdk-map.md` is loaded: blocks omi
 ### client.opportunities.opportunities_put_opportunity_product_9_e7_ea7_c6
 
 - **Route**: `PUT /api/opportunities/{opportunityId}/products/{productId}`
-- **Signature**: `def opportunities_put_opportunity_product_9_e7_ea7_c6(opportunity_id_template: str, product_id_template: str, *, id_: str | None = None, name: str | None = None, cost: float | None = None, create_date: RFC3339DateTime | None = None, discount: float | None = None, discount_price: float | None = None, edit_date: RFC3339DateTime | None = None, item_number: str | None = None, opportunity_id: str | None = None, price: float | None = None, product_id: str | None = None, quantity: float | None = None, type_: str | None = None, total: float | None = None, is_quickbooks_product: bool | None = None, custom_fields: dict[str, Any] | None = None, created: RFC3339DateTime | None = None, edited: RFC3339DateTime | None = None, edited_by: str | None = None, record_manager: str | None = None, request_options: RequestOptionsOrDict | None = None)`
+- **Signature**: `def opportunities_put_opportunity_product_9_e7_ea7_c6(opportunity_id_template: str, product_id_template: str, *, id_: str | None = None, name: str | None = None, cost: float | None = None, create_date: RFC3339DateTime | None = None, discount: float | None = None, discount_price: float | None = None, edit_date: RFC3339DateTime | None = None, item_number: str | None = None, opportunity_id: str | None = None, price: float | None = None, product_id: str | None = None, quantity: float | None = None, type_: str | None = None, total: float | None = None, is_quickbooks_product: bool | None = None, custom_fields: dict[str, dict[str, Any]] | None = None, created: RFC3339DateTime | None = None, edited: RFC3339DateTime | None = None, edited_by: str | None = None, record_manager: str | None = None, request_options: RequestOptionsOrDict | None = None)`
   - required, positional: `opportunity_id_template`, `product_id_template`
 - **Params**: `opportunity_id_template` — path `opportunityId` · `product_id_template` — path `productId` · `id_` — form field `id` · `name` — form field · `cost` — form field · `create_date` — form field `createDate` · `discount` — form field · `discount_price` — form field `discountPrice` · `edit_date` — form field `editDate` · `item_number` — form field `itemNumber` · `opportunity_id` — form field `opportunityID` · `price` — form field · `product_id` — form field `productID` · `quantity` — form field · `type_` — form field `type` · `total` — form field · `is_quickbooks_product` — form field `isQuickbooksProduct` · `custom_fields` — form field `customFields` · `created` — form field · `edited` — form field · `edited_by` — form field `editedBy` · `record_manager` — form field `recordManager`
 - **Returns (parsed)**: `ActWebApiModelsOpportunitiesOpportunityProduct`
@@ -707,7 +707,7 @@ Each `###` block is one operation and assumes `sdk-map.md` is loaded: blocks omi
 ### client.opportunities.opportunities_put_opportunity_stage_c1_a3196_d
 
 - **Route**: `PUT /api/opportunities/stages/{stageId}`
-- **Signature**: `def opportunities_put_opportunity_stage_c1_a3196_d(stage_id: str, *, id_: str | None = None, name: str | None = None, description: str | None = None, probability: int | None = None, number: int | None = None, process: ActWebApiModelsOpportunitiesProcess1 | ActWebApiModelsOpportunitiesProcess1Dict | None = None, request_options: RequestOptionsOrDict | None = None)`
+- **Signature**: `def opportunities_put_opportunity_stage_c1_a3196_d(stage_id: str, *, id_: str | None = None, name: str | None = None, description: str | None = None, probability: int | None = None, number: int | None = None, process: ActWebApiModelsOpportunitiesProcessVariantAziqqt | ActWebApiModelsOpportunitiesProcessVariantAziqqtDict | None = None, request_options: RequestOptionsOrDict | None = None)`
   - required, positional: `stage_id`
 - **Params**: `stage_id` — path `stageId` · `id_` — form field `id` · `name` — form field · `description` — form field · `probability` — form field · `number` — form field · `process` — form field
 - **Returns (parsed)**: `ActWebApiModelsOpportunitiesStageActWebApiOpportunitiesApi`
@@ -717,15 +717,15 @@ Each `###` block is one operation and assumes `sdk-map.md` is loaded: blocks omi
 
 | Type | Source |
 | --- | --- |
-| `ActWebApiModelsOpportunitiesProcess1` | `act/models/act_web_api_models_opportunities_process1.py` |
-| `ActWebApiModelsOpportunitiesProcess1Dict` | `act/models/act_web_api_models_opportunities_process1.py` |
+| `ActWebApiModelsOpportunitiesProcessVariantAziqqt` | `act/models/act_web_api_models_opportunities_process_variant_aziqqt.py` |
+| `ActWebApiModelsOpportunitiesProcessVariantAziqqtDict` | `act/models/act_web_api_models_opportunities_process_variant_aziqqt.py` |
 | `ActWebApiModelsOpportunitiesStageActWebApiOpportunitiesApi` | `act/models/act_web_api_models_opportunities_stage_act_web_api_opportunities_api.py` |
 | `OpportunitiesPutOpportunityStageC1A3196DErrorBody` | `act/errors/opportunities_put_opportunity_stage_c1_a3196_d_error.py` |
 
 ### client.opportunities.opportunities_put_opportunity_a7_a0_ec30
 
 - **Route**: `PUT /api/opportunities/{opportunityId}`
-- **Signature**: `def opportunities_put_opportunity_a7_a0_ec30(opportunity_id: str, *, id_: str | None = None, name: str | None = None, actual_close_date: RFC3339DateTime | None = None, companies: list[ActWebApiModelsCompaniesEmbeddedCompany | ActWebApiModelsCompaniesEmbeddedCompanyDict] | None = None, competitor: str | None = None, contact_names: str | None = None, contacts: list[ActWebApiModelsContactsEmbeddedContact | ActWebApiModelsContactsEmbeddedContactDict] | None = None, creator: str | None = None, days_open: int | None = None, days_in_stage: int | None = None, estimated_close_date: RFC3339DateTime | None = None, stage_start_date: RFC3339DateTime | None = None, gross_margin: float | None = None, groups: list[ActWebApiModelsGroupsEmbeddedGroup | ActWebApiModelsGroupsEmbeddedGroupDict] | None = None, is_private: bool | None = None, acl: str | None = None, open_date: RFC3339DateTime | None = None, probability: int | None = None, product_total: float | None = None, product: str | None = None, reason: str | None = None, source: str | None = None, source_id: str | None = None, stage: ActWebApiModelsOpportunitiesStage1 | ActWebApiModelsOpportunitiesStage1Dict | None = None, status: Status1OrStr | None = None, status_name: str | None = None, import_date: RFC3339DateTime | None = None, total_per_company: float | None = None, total_per_contact: float | None = None, total_per_group: float | None = None, weighted_total: float | None = None, quickbooks_invoice_id: str | None = None, related_entities_resolver: bool | None = None, record_manager_id: str | None = None, custom_fields: dict[str, Any] | None = None, created: RFC3339DateTime | None = None, edited: RFC3339DateTime | None = None, edited_by: str | None = None, record_manager: str | None = None, request_options: RequestOptionsOrDict | None = None)`
+- **Signature**: `def opportunities_put_opportunity_a7_a0_ec30(opportunity_id: str, *, id_: str | None = None, name: str | None = None, actual_close_date: RFC3339DateTime | None = None, companies: list[ActWebApiModelsCompaniesEmbeddedCompany | ActWebApiModelsCompaniesEmbeddedCompanyDict] | None = None, competitor: str | None = None, contact_names: str | None = None, contacts: list[ActWebApiModelsContactsEmbeddedContact | ActWebApiModelsContactsEmbeddedContactDict] | None = None, creator: str | None = None, days_open: int | None = None, days_in_stage: int | None = None, estimated_close_date: RFC3339DateTime | None = None, stage_start_date: RFC3339DateTime | None = None, gross_margin: float | None = None, groups: list[ActWebApiModelsGroupsEmbeddedGroup | ActWebApiModelsGroupsEmbeddedGroupDict] | None = None, is_private: bool | None = None, acl: str | None = None, open_date: RFC3339DateTime | None = None, probability: int | None = None, product_total: float | None = None, product: str | None = None, reason: str | None = None, source: str | None = None, source_id: str | None = None, stage: ActWebApiModelsOpportunitiesStageVariantVthvwc | ActWebApiModelsOpportunitiesStageVariantVthvwcDict | None = None, status: StatusOpenOrStr | None = None, status_name: str | None = None, import_date: RFC3339DateTime | None = None, total_per_company: float | None = None, total_per_contact: float | None = None, total_per_group: float | None = None, weighted_total: float | None = None, quickbooks_invoice_id: str | None = None, related_entities_resolver: bool | None = None, record_manager_id: str | None = None, custom_fields: dict[str, dict[str, Any]] | None = None, created: RFC3339DateTime | None = None, edited: RFC3339DateTime | None = None, edited_by: str | None = None, record_manager: str | None = None, request_options: RequestOptionsOrDict | None = None)`
   - required, positional: `opportunity_id`
 - **Params**: `opportunity_id` — path `opportunityId` · `id_` — form field `id` · `name` — form field · `actual_close_date` — form field `actualCloseDate` · `companies` — form field · `competitor` — form field · `contact_names` — form field `contactNames` · `contacts` — form field · `creator` — form field · `days_open` — form field `daysOpen` · `days_in_stage` — form field `daysInStage` · `estimated_close_date` — form field `estimatedCloseDate` · `stage_start_date` — form field `stageStartDate` · `gross_margin` — form field `grossMargin` · `groups` — form field · `is_private` — form field `isPrivate` · `acl` — form field · `open_date` — form field `openDate` · `probability` — form field · `product_total` — form field `productTotal` · `product` — form field · `reason` — form field · `source` — form field · `source_id` — form field `sourceId` · `stage` — form field · `status` — form field · `status_name` — form field `statusName` · `import_date` — form field `importDate` · `total_per_company` — form field `totalPerCompany` · `total_per_contact` — form field `totalPerContact` · `total_per_group` — form field `totalPerGroup` · `weighted_total` — form field `weightedTotal` · `quickbooks_invoice_id` — form field `quickbooksInvoiceId` · `related_entities_resolver` — form field `relatedEntitiesResolver` · `record_manager_id` — form field `recordManagerID` · `custom_fields` — form field `customFields` · `created` — form field · `edited` — form field · `edited_by` — form field `editedBy` · `record_manager` — form field `recordManager`
 - **Returns (parsed)**: `ActWebApiModelsOpportunitiesOpportunityActWebApiOpportunitiesApi`
@@ -741,9 +741,9 @@ Each `###` block is one operation and assumes `sdk-map.md` is loaded: blocks omi
 | `ActWebApiModelsContactsEmbeddedContactDict` | `act/models/act_web_api_models_contacts_embedded_contact.py` |
 | `ActWebApiModelsGroupsEmbeddedGroup` | `act/models/act_web_api_models_groups_embedded_group.py` |
 | `ActWebApiModelsGroupsEmbeddedGroupDict` | `act/models/act_web_api_models_groups_embedded_group.py` |
-| `ActWebApiModelsOpportunitiesStage1` | `act/models/act_web_api_models_opportunities_stage1.py` |
-| `ActWebApiModelsOpportunitiesStage1Dict` | `act/models/act_web_api_models_opportunities_stage1.py` |
-| `Status1OrStr` | `act/models/enums/status1.py` |
+| `ActWebApiModelsOpportunitiesStageVariantVthvwc` | `act/models/act_web_api_models_opportunities_stage_variant_vthvwc.py` |
+| `ActWebApiModelsOpportunitiesStageVariantVthvwcDict` | `act/models/act_web_api_models_opportunities_stage_variant_vthvwc.py` |
+| `StatusOpenOrStr` | `act/models/enums/status_open.py` |
 | `ActWebApiModelsOpportunitiesOpportunityActWebApiOpportunitiesApi` | `act/models/act_web_api_models_opportunities_opportunity_act_web_api_opportunities_api.py` |
 | `OpportunitiesPutOpportunityA7A0Ec30ErrorBody` | `act/errors/opportunities_put_opportunity_a7_a0_ec30_error.py` |
 

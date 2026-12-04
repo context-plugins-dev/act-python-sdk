@@ -10,8 +10,8 @@ Each `###` block is one operation and assumes `sdk-map.md` is loaded: blocks omi
 
 - **Route**: `POST /api/email-integration-cache-refresh`
 - **Signature**: `def sync_data_post_refresh_email_integarion_cache_480299_e9(*, request_options: RequestOptionsOrDict | None = None)`
-- **Returns (parsed)**: `Any`
-- **Returns (raw)**: `ApiResult[Any, SyncDataPostRefreshEmailIntegarionCache480299E9ErrorBody]`
+- **Returns (parsed)**: `dict[str, Any]`
+- **Returns (raw)**: `ApiResult[dict[str, Any], SyncDataPostRefreshEmailIntegarionCache480299E9ErrorBody]`
 - **Error**: `SyncDataPostRefreshEmailIntegarionCache480299E9ErrorBody` — **Case A (typed)**
 - **Error arms**: `RawError` [400, 401, 500, anything unmapped]
 

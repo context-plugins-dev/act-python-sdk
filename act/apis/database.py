@@ -83,7 +83,7 @@ class Database:
 
     def database_delete_database_backup_13928_ffb(
         self, filename: str, *, request_options: RequestOptionsOrDict | None = None
-    ) -> Any:
+    ) -> dict[str, Any]:
         """Send a ``DELETE`` request.
 
         Args:
@@ -105,7 +105,9 @@ class Database:
             self._with_raw_response.database_delete_database_backup_13928_ffb(filename, request_options=request_options)
         )
 
-    def database_delete_demo_data_e0546_cc6(self, *, request_options: RequestOptionsOrDict | None = None) -> Any:
+    def database_delete_demo_data_e0546_cc6(
+        self, *, request_options: RequestOptionsOrDict | None = None
+    ) -> dict[str, Any]:
         """Send a ``DELETE`` request.
 
         Args:
@@ -167,7 +169,9 @@ class Database:
                 resource does not exist on the server. Unexpected error. ``error`` is ``RawError``."""
         return unwrap(self._with_raw_response.database_get_database_backups_202_fe0_bb(request_options=request_options))
 
-    def database_get_demo_data_status_d1_cd9_d1_f(self, *, request_options: RequestOptionsOrDict | None = None) -> Any:
+    def database_get_demo_data_status_d1_cd9_d1_f(
+        self, *, request_options: RequestOptionsOrDict | None = None
+    ) -> dict[str, Any]:
         """Send a ``GET`` request.
 
         Args:
@@ -185,7 +189,7 @@ class Database:
             self._with_raw_response.database_get_demo_data_status_d1_cd9_d1_f(request_options=request_options)
         )
 
-    def database_get_lock_1_b68_f9_f3(self, *, request_options: RequestOptionsOrDict | None = None) -> Any:
+    def database_get_lock_1_b68_f9_f3(self, *, request_options: RequestOptionsOrDict | None = None) -> dict[str, Any]:
         """Send a ``GET`` request.
 
         Args:
@@ -201,7 +205,9 @@ class Database:
                 ``RawError``."""
         return unwrap(self._with_raw_response.database_get_lock_1_b68_f9_f3(request_options=request_options))
 
-    def database_get_open_sessions_e10_d6976(self, *, request_options: RequestOptionsOrDict | None = None) -> Any:
+    def database_get_open_sessions_e10_d6976(
+        self, *, request_options: RequestOptionsOrDict | None = None
+    ) -> dict[str, Any]:
         """Send a ``GET`` request.
 
         Args:
@@ -286,7 +292,9 @@ class Database:
             ),
         )
 
-    def database_post_demo_data_8_bc3_a811(self, *, request_options: RequestOptionsOrDict | None = None) -> Any:
+    def database_post_demo_data_8_bc3_a811(
+        self, *, request_options: RequestOptionsOrDict | None = None
+    ) -> dict[str, Any]:
         """Send a ``POST`` request.
 
         Args:
@@ -335,7 +343,7 @@ class Database:
             ),
         )
 
-    def database_post_unlock_2_cd3_dc88(self, *, request_options: RequestOptionsOrDict | None = None) -> Any:
+    def database_post_unlock_2_cd3_dc88(self, *, request_options: RequestOptionsOrDict | None = None) -> dict[str, Any]:
         """Send a ``POST`` request.
 
         Args:
@@ -382,7 +390,7 @@ class AsyncDatabase:
 
     async def database_delete_database_backup_13928_ffb(
         self, filename: str, *, request_options: AsyncRequestOptionsOrDict | None = None
-    ) -> Any:
+    ) -> dict[str, Any]:
         """Send a ``DELETE`` request.
 
         Args:
@@ -408,7 +416,7 @@ class AsyncDatabase:
 
     async def database_delete_demo_data_e0546_cc6(
         self, *, request_options: AsyncRequestOptionsOrDict | None = None
-    ) -> Any:
+    ) -> dict[str, Any]:
         """Send a ``DELETE`` request.
 
         Args:
@@ -478,7 +486,7 @@ class AsyncDatabase:
 
     async def database_get_demo_data_status_d1_cd9_d1_f(
         self, *, request_options: AsyncRequestOptionsOrDict | None = None
-    ) -> Any:
+    ) -> dict[str, Any]:
         """Send a ``GET`` request.
 
         Args:
@@ -496,7 +504,9 @@ class AsyncDatabase:
             await self._with_raw_response.database_get_demo_data_status_d1_cd9_d1_f(request_options=request_options)
         )
 
-    async def database_get_lock_1_b68_f9_f3(self, *, request_options: AsyncRequestOptionsOrDict | None = None) -> Any:
+    async def database_get_lock_1_b68_f9_f3(
+        self, *, request_options: AsyncRequestOptionsOrDict | None = None
+    ) -> dict[str, Any]:
         """Send a ``GET`` request.
 
         Args:
@@ -514,7 +524,7 @@ class AsyncDatabase:
 
     async def database_get_open_sessions_e10_d6976(
         self, *, request_options: AsyncRequestOptionsOrDict | None = None
-    ) -> Any:
+    ) -> dict[str, Any]:
         """Send a ``GET`` request.
 
         Args:
@@ -603,7 +613,7 @@ class AsyncDatabase:
 
     async def database_post_demo_data_8_bc3_a811(
         self, *, request_options: AsyncRequestOptionsOrDict | None = None
-    ) -> Any:
+    ) -> dict[str, Any]:
         """Send a ``POST`` request.
 
         Args:
@@ -652,7 +662,9 @@ class AsyncDatabase:
             ),
         )
 
-    async def database_post_unlock_2_cd3_dc88(self, *, request_options: AsyncRequestOptionsOrDict | None = None) -> Any:
+    async def database_post_unlock_2_cd3_dc88(
+        self, *, request_options: AsyncRequestOptionsOrDict | None = None
+    ) -> dict[str, Any]:
         """Send a ``POST`` request.
 
         Args:
@@ -698,7 +710,7 @@ class AsyncDatabase:
 class DatabaseWithRawResponse(BaseRawResponse[RawClient, Server]):
     def database_delete_database_backup_13928_ffb(
         self, filename: str, *, request_options: RequestOptionsOrDict | None = None
-    ) -> ApiResult[Any, DatabaseDeleteDatabaseBackup13928FfbErrorBody]:
+    ) -> ApiResult[dict[str, Any], DatabaseDeleteDatabaseBackup13928FfbErrorBody]:
         """Send a ``DELETE`` request.
 
         Args:
@@ -713,14 +725,14 @@ class DatabaseWithRawResponse(BaseRawResponse[RawClient, Server]):
             url_template=self._server.default("/api/database/backups/{filename}"),
             path_params=[param[str]("filename", filename)],
             headers=[param[UUID]("Idempotency-Key", uuid4())],
-            decoder=json_decoder[Any],
+            decoder=json_decoder[dict[str, Any]],
             error_mapper=database_delete_database_backup13928_ffb_error_mapper,
             request_options=request_options,
         )
 
     def database_delete_demo_data_e0546_cc6(
         self, *, request_options: RequestOptionsOrDict | None = None
-    ) -> ApiResult[Any, DatabaseDeleteDemoDataE0546Cc6ErrorBody]:
+    ) -> ApiResult[dict[str, Any], DatabaseDeleteDemoDataE0546Cc6ErrorBody]:
         """Send a ``DELETE`` request.
 
         Args:
@@ -733,7 +745,7 @@ class DatabaseWithRawResponse(BaseRawResponse[RawClient, Server]):
             http_method="DELETE",
             url_template=self._server.default("/api/database/demo-data"),
             headers=[param[UUID]("Idempotency-Key", uuid4())],
-            decoder=json_decoder[Any],
+            decoder=json_decoder[dict[str, Any]],
             error_mapper=database_delete_demo_data_e0546_cc6_error_mapper,
             request_options=request_options,
         )
@@ -780,7 +792,7 @@ class DatabaseWithRawResponse(BaseRawResponse[RawClient, Server]):
 
     def database_get_demo_data_status_d1_cd9_d1_f(
         self, *, request_options: RequestOptionsOrDict | None = None
-    ) -> ApiResult[Any, DatabaseGetDemoDataStatusD1Cd9D1FErrorBody]:
+    ) -> ApiResult[dict[str, Any], DatabaseGetDemoDataStatusD1Cd9D1FErrorBody]:
         """Send a ``GET`` request.
 
         Args:
@@ -792,14 +804,14 @@ class DatabaseWithRawResponse(BaseRawResponse[RawClient, Server]):
         return self._client.execute(
             http_method="GET",
             url_template=self._server.default("/api/database/demo-data-status"),
-            decoder=json_decoder[Any],
+            decoder=json_decoder[dict[str, Any]],
             error_mapper=database_get_demo_data_status_d1_cd9_d1_f_error_mapper,
             request_options=request_options,
         )
 
     def database_get_lock_1_b68_f9_f3(
         self, *, request_options: RequestOptionsOrDict | None = None
-    ) -> ApiResult[Any, DatabaseGetLock1B68F9F3ErrorBody]:
+    ) -> ApiResult[dict[str, Any], DatabaseGetLock1B68F9F3ErrorBody]:
         """Send a ``GET`` request.
 
         Args:
@@ -811,14 +823,14 @@ class DatabaseWithRawResponse(BaseRawResponse[RawClient, Server]):
         return self._client.execute(
             http_method="GET",
             url_template=self._server.default("/api/database/maintenance/lock"),
-            decoder=json_decoder[Any],
+            decoder=json_decoder[dict[str, Any]],
             error_mapper=database_get_lock1_b68_f9_f3_error_mapper,
             request_options=request_options,
         )
 
     def database_get_open_sessions_e10_d6976(
         self, *, request_options: RequestOptionsOrDict | None = None
-    ) -> ApiResult[Any, DatabaseGetOpenSessionsE10D6976ErrorBody]:
+    ) -> ApiResult[dict[str, Any], DatabaseGetOpenSessionsE10D6976ErrorBody]:
         """Send a ``GET`` request.
 
         Args:
@@ -830,7 +842,7 @@ class DatabaseWithRawResponse(BaseRawResponse[RawClient, Server]):
         return self._client.execute(
             http_method="GET",
             url_template=self._server.default("/api/opened/sessions"),
-            decoder=json_decoder[Any],
+            decoder=json_decoder[dict[str, Any]],
             error_mapper=database_get_open_sessions_e10_d6976_error_mapper,
             request_options=request_options,
         )
@@ -905,7 +917,7 @@ class DatabaseWithRawResponse(BaseRawResponse[RawClient, Server]):
 
     def database_post_demo_data_8_bc3_a811(
         self, *, request_options: RequestOptionsOrDict | None = None
-    ) -> ApiResult[Any, DatabasePostDemoData8Bc3A811ErrorBody]:
+    ) -> ApiResult[dict[str, Any], DatabasePostDemoData8Bc3A811ErrorBody]:
         """Send a ``POST`` request.
 
         Args:
@@ -918,7 +930,7 @@ class DatabaseWithRawResponse(BaseRawResponse[RawClient, Server]):
             http_method="POST",
             url_template=self._server.default("/api/database/demo-data"),
             headers=[param[UUID]("Idempotency-Key", uuid4())],
-            decoder=json_decoder[Any],
+            decoder=json_decoder[dict[str, Any]],
             error_mapper=database_post_demo_data8_bc3_a811_error_mapper,
             request_options=request_options,
         )
@@ -958,7 +970,7 @@ class DatabaseWithRawResponse(BaseRawResponse[RawClient, Server]):
 
     def database_post_unlock_2_cd3_dc88(
         self, *, request_options: RequestOptionsOrDict | None = None
-    ) -> ApiResult[Any, DatabasePostUnlock2Cd3Dc88ErrorBody]:
+    ) -> ApiResult[dict[str, Any], DatabasePostUnlock2Cd3Dc88ErrorBody]:
         """Send a ``POST`` request.
 
         Args:
@@ -971,7 +983,7 @@ class DatabaseWithRawResponse(BaseRawResponse[RawClient, Server]):
             http_method="POST",
             url_template=self._server.default("/api/database/maintenance/unlock"),
             headers=[param[UUID]("Idempotency-Key", uuid4())],
-            decoder=json_decoder[Any],
+            decoder=json_decoder[dict[str, Any]],
             error_mapper=database_post_unlock2_cd3_dc88_error_mapper,
             request_options=request_options,
         )
@@ -1000,7 +1012,7 @@ class DatabaseWithRawResponse(BaseRawResponse[RawClient, Server]):
 class AsyncDatabaseWithRawResponse(BaseRawResponse[AsyncRawClient, Server]):
     async def database_delete_database_backup_13928_ffb(
         self, filename: str, *, request_options: AsyncRequestOptionsOrDict | None = None
-    ) -> ApiResult[Any, DatabaseDeleteDatabaseBackup13928FfbErrorBody]:
+    ) -> ApiResult[dict[str, Any], DatabaseDeleteDatabaseBackup13928FfbErrorBody]:
         """Send a ``DELETE`` request.
 
         Args:
@@ -1015,14 +1027,14 @@ class AsyncDatabaseWithRawResponse(BaseRawResponse[AsyncRawClient, Server]):
             url_template=self._server.default("/api/database/backups/{filename}"),
             path_params=[param[str]("filename", filename)],
             headers=[param[UUID]("Idempotency-Key", uuid4())],
-            decoder=async_json_decoder[Any],
+            decoder=async_json_decoder[dict[str, Any]],
             error_mapper=database_delete_database_backup13928_ffb_error_mapper,
             request_options=request_options,
         )
 
     async def database_delete_demo_data_e0546_cc6(
         self, *, request_options: AsyncRequestOptionsOrDict | None = None
-    ) -> ApiResult[Any, DatabaseDeleteDemoDataE0546Cc6ErrorBody]:
+    ) -> ApiResult[dict[str, Any], DatabaseDeleteDemoDataE0546Cc6ErrorBody]:
         """Send a ``DELETE`` request.
 
         Args:
@@ -1035,7 +1047,7 @@ class AsyncDatabaseWithRawResponse(BaseRawResponse[AsyncRawClient, Server]):
             http_method="DELETE",
             url_template=self._server.default("/api/database/demo-data"),
             headers=[param[UUID]("Idempotency-Key", uuid4())],
-            decoder=async_json_decoder[Any],
+            decoder=async_json_decoder[dict[str, Any]],
             error_mapper=database_delete_demo_data_e0546_cc6_error_mapper,
             request_options=request_options,
         )
@@ -1082,7 +1094,7 @@ class AsyncDatabaseWithRawResponse(BaseRawResponse[AsyncRawClient, Server]):
 
     async def database_get_demo_data_status_d1_cd9_d1_f(
         self, *, request_options: AsyncRequestOptionsOrDict | None = None
-    ) -> ApiResult[Any, DatabaseGetDemoDataStatusD1Cd9D1FErrorBody]:
+    ) -> ApiResult[dict[str, Any], DatabaseGetDemoDataStatusD1Cd9D1FErrorBody]:
         """Send a ``GET`` request.
 
         Args:
@@ -1094,14 +1106,14 @@ class AsyncDatabaseWithRawResponse(BaseRawResponse[AsyncRawClient, Server]):
         return await self._client.execute(
             http_method="GET",
             url_template=self._server.default("/api/database/demo-data-status"),
-            decoder=async_json_decoder[Any],
+            decoder=async_json_decoder[dict[str, Any]],
             error_mapper=database_get_demo_data_status_d1_cd9_d1_f_error_mapper,
             request_options=request_options,
         )
 
     async def database_get_lock_1_b68_f9_f3(
         self, *, request_options: AsyncRequestOptionsOrDict | None = None
-    ) -> ApiResult[Any, DatabaseGetLock1B68F9F3ErrorBody]:
+    ) -> ApiResult[dict[str, Any], DatabaseGetLock1B68F9F3ErrorBody]:
         """Send a ``GET`` request.
 
         Args:
@@ -1113,14 +1125,14 @@ class AsyncDatabaseWithRawResponse(BaseRawResponse[AsyncRawClient, Server]):
         return await self._client.execute(
             http_method="GET",
             url_template=self._server.default("/api/database/maintenance/lock"),
-            decoder=async_json_decoder[Any],
+            decoder=async_json_decoder[dict[str, Any]],
             error_mapper=database_get_lock1_b68_f9_f3_error_mapper,
             request_options=request_options,
         )
 
     async def database_get_open_sessions_e10_d6976(
         self, *, request_options: AsyncRequestOptionsOrDict | None = None
-    ) -> ApiResult[Any, DatabaseGetOpenSessionsE10D6976ErrorBody]:
+    ) -> ApiResult[dict[str, Any], DatabaseGetOpenSessionsE10D6976ErrorBody]:
         """Send a ``GET`` request.
 
         Args:
@@ -1132,7 +1144,7 @@ class AsyncDatabaseWithRawResponse(BaseRawResponse[AsyncRawClient, Server]):
         return await self._client.execute(
             http_method="GET",
             url_template=self._server.default("/api/opened/sessions"),
-            decoder=async_json_decoder[Any],
+            decoder=async_json_decoder[dict[str, Any]],
             error_mapper=database_get_open_sessions_e10_d6976_error_mapper,
             request_options=request_options,
         )
@@ -1207,7 +1219,7 @@ class AsyncDatabaseWithRawResponse(BaseRawResponse[AsyncRawClient, Server]):
 
     async def database_post_demo_data_8_bc3_a811(
         self, *, request_options: AsyncRequestOptionsOrDict | None = None
-    ) -> ApiResult[Any, DatabasePostDemoData8Bc3A811ErrorBody]:
+    ) -> ApiResult[dict[str, Any], DatabasePostDemoData8Bc3A811ErrorBody]:
         """Send a ``POST`` request.
 
         Args:
@@ -1220,7 +1232,7 @@ class AsyncDatabaseWithRawResponse(BaseRawResponse[AsyncRawClient, Server]):
             http_method="POST",
             url_template=self._server.default("/api/database/demo-data"),
             headers=[param[UUID]("Idempotency-Key", uuid4())],
-            decoder=async_json_decoder[Any],
+            decoder=async_json_decoder[dict[str, Any]],
             error_mapper=database_post_demo_data8_bc3_a811_error_mapper,
             request_options=request_options,
         )
@@ -1260,7 +1272,7 @@ class AsyncDatabaseWithRawResponse(BaseRawResponse[AsyncRawClient, Server]):
 
     async def database_post_unlock_2_cd3_dc88(
         self, *, request_options: AsyncRequestOptionsOrDict | None = None
-    ) -> ApiResult[Any, DatabasePostUnlock2Cd3Dc88ErrorBody]:
+    ) -> ApiResult[dict[str, Any], DatabasePostUnlock2Cd3Dc88ErrorBody]:
         """Send a ``POST`` request.
 
         Args:
@@ -1273,7 +1285,7 @@ class AsyncDatabaseWithRawResponse(BaseRawResponse[AsyncRawClient, Server]):
             http_method="POST",
             url_template=self._server.default("/api/database/maintenance/unlock"),
             headers=[param[UUID]("Idempotency-Key", uuid4())],
-            decoder=async_json_decoder[Any],
+            decoder=async_json_decoder[dict[str, Any]],
             error_mapper=database_post_unlock2_cd3_dc88_error_mapper,
             request_options=request_options,
         )
